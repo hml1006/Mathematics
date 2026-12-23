@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 392" width="880" height="392" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Archimedes 性质</title>
+<defs>
+<clipPath id="k2b03fb_0"><rect x="22" y="86.5" width="258.67" height="292.33" rx="4"/></clipPath>
+<clipPath id="k2b03fb_1"><rect x="310.67" y="86.5" width="258.67" height="292.33" rx="4"/></clipPath>
+<clipPath id="k2b03fb_2"><rect x="599.33" y="86.5" width="258.67" height="292.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Archimedes 性质</text>
+<rect x="14" y="56" width="274.67" height="322.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >陈述：小步累加，总能超过 b</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="322.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >证明：反设后 na 有上确界 α</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="322.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：(m+1)a 超过 α，矛盾</tspan></text>
+<g clip-path="url(#k2b03fb_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >任意 a, b &gt; 0：总存在 n 使 na &gt; b</tspan></text>
+<rect x="34" y="110.1" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<text x="47" y="134.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >1</tspan></text>
+<text x="47" y="100.22" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >a</tspan></text>
+<rect x="74" y="110.1" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="74" y="98.2" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<text x="87" y="134.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >2</tspan></text>
+<text x="87" y="88.32" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >2a</tspan></text>
+<rect x="114" y="110.1" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="114" y="98.2" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="114" y="86.3" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<text x="127" y="134.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >3</tspan></text>
+<text x="127" y="76.42" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >3a</tspan></text>
+<rect x="154" y="110.1" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="154" y="98.2" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="154" y="86.3" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="154" y="74.4" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<text x="167" y="134.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >4</tspan></text>
+<text x="167" y="64.52" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >4a</tspan></text>
+<rect x="194" y="110.1" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="194" y="98.2" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="194" y="86.3" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="194" y="74.4" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="194" y="62.5" width="26" height="11.9" rx="2" fill="#d1dff5" stroke="#2F6FD0" stroke-width="0.7"/>
+<text x="207" y="134.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >5</tspan></text>
+<text x="207" y="52.62" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >5a</tspan></text>
+<line x1="18" y1="71" x2="246" y2="71" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="246" y="62.28" text-anchor="end" font-size="12" fill="#D14343" font-weight="600"><tspan >b</tspan></text>
+<text x="129.33" y="153.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >步长 a 再小，累加足够多次总能超过 b</tspan></text>
+<text x="129.33" y="174.32" text-anchor="middle" font-size="12" fill="#D14343"><tspan >例：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0.35, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1.5</tspan><tspan > ⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">5</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1.75&gt;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan></text>
+<text x="129.33" y="195.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >等价说法：1/n 可小于任意 ε &gt; 0</tspan></text>
+<line x1="6" y1="240" x2="252.67" y2="240" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="252.67,240 245.67,236.85 245.67,243.15" fill="#1F2933"/>
+<polygon points="6,240 13,243.15 13,236.85" fill="#1F2933"/>
+<line x1="16" y1="236" x2="16" y2="244" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="16" y="255.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="119.03" y1="236" x2="119.03" y2="244" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="119.03" y="255.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="222.06" y1="236" x2="222.06" y2="244" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="222.06" y="255.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >1</tspan></text>
+<circle cx="222.06" cy="240" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="119.03" cy="240" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="84.69" cy="240" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="67.52" cy="240" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="57.21" cy="240" r="4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="50.34" cy="240" r="4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="222.06" y="222.4" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >1</tspan></text>
+<text x="119.03" y="222.4" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >1/2</tspan></text>
+<text x="84" y="222.4" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >1/3</tspan></text>
+<line x1="61.33" y1="222" x2="61.33" y2="240" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="56.33" y="213.28" text-anchor="end" font-size="12" fill="#D14343" font-weight="700"><tspan >ε</tspan></text>
+<text x="129.33" y="273.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >n 足够大 ⇒ 1/n &lt; ε</tspan></text></g></g>
+<g clip-path="url(#k2b03fb_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >反设：对一切 n 都有 na ≤ b</tspan></text>
+<line x1="6" y1="60" x2="252.67" y2="60" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="252.67,60 245.67,56.85 245.67,63.15" fill="#1F2933"/>
+<polygon points="6,60 13,63.15 13,56.85" fill="#1F2933"/>
+<line x1="16" y1="56" x2="16" y2="64" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="16" y="76.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="59.59" y1="56" x2="59.59" y2="64" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="59.59" y="76.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="103.18" y1="56" x2="103.18" y2="64" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="103.18" y="76.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="146.77" y1="56" x2="146.77" y2="64" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="146.77" y="76.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >1.5</tspan></text>
+<line x1="190.36" y1="56" x2="190.36" y2="64" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="190.36" y="76.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="233.95" y1="56" x2="233.95" y2="64" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="233.95" y="76.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >2.5</tspan></text>
+<circle cx="42.15" cy="60" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="68.31" cy="60" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="94.46" cy="60" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="120.62" cy="60" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="146.77" cy="60" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="172.92" cy="60" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="199.08" cy="60" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="225.23" cy="60" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="42.15" y="42.4" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >a</tspan></text>
+<text x="68.31" y="42.4" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >2a</tspan></text>
+<text x="94.46" y="42.4" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >3a</tspan></text>
+<text x="146.77" y="41.28" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan >…</tspan></text>
+<line x1="238.31" y1="34" x2="238.31" y2="60" stroke="#D14343" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="238.31" y="25.28" text-anchor="middle" font-size="12" fill="#D14343" font-weight="700"><tspan >b</tspan></text>
+<text x="129.33" y="97.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >A = a, 2a, 3a, … 有上界 b</tspan></text>
+<rect x="6" y="108" width="72.67" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="42.33" y="126.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >A 有上界 b</tspan></text>
+<line x1="78.67" y1="125" x2="87.87" y2="125" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="92.67,125 86.67,122.3 86.67,127.7" fill="#1F2933"/>
+<rect x="92.67" y="108" width="72.67" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129" y="126.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >确界原理</tspan></text>
+<line x1="165.33" y1="125" x2="174.53" y2="125" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="179.33,125 173.33,122.3 173.33,127.7" fill="#1F2933"/>
+<rect x="179.33" y="108" width="72.67" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="215.67" y="126.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">α=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sup</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan></text>
+<text x="129.33" y="162.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >α 是最小的上界</tspan></text>
+<line x1="6" y1="206" x2="252.67" y2="206" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="252.67,206 245.67,202.85 245.67,209.15" fill="#1F2933"/>
+<polygon points="6,206 13,209.15 13,202.85" fill="#1F2933"/>
+<line x1="16" y1="202" x2="16" y2="210" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="16" y="222.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="103.18" y1="202" x2="103.18" y2="210" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="103.18" y="222.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="190.36" y1="202" x2="190.36" y2="210" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="190.36" y="222.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >1</tspan></text>
+<circle cx="59.59" cy="206" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="103.18" cy="206" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="146.77" cy="206" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="190.36" cy="206" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="205.79" y="184.72" text-anchor="middle" font-size="13" fill="#2F6FD0"><tspan >…</tspan></text>
+<line x1="225.23" y1="184" x2="225.23" y2="206" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="225.23" y="175.28" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="700"><tspan >α</tspan></text>
+<text x="129.33" y="243.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >比 α 小一点的数，都不再是上界</tspan></text>
+<text x="129.33" y="267.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >反设之下 α 存在，下一步却推出矛盾</tspan></text></g></g>
+<g clip-path="url(#k2b03fb_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >取 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan > 使 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ma</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&gt;α-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan></text>
+<line x1="20" y1="84" x2="246" y2="84" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="138" y1="54" x2="138" y2="84" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="186" y1="54" x2="186" y2="84" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="150" cy="84" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="198" cy="84" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="150" y1="66" x2="192" y2="66" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="198,66 190.5,62.62 190.5,69.38" fill="#D14343"/>
+<text x="174" y="57.65" text-anchor="middle" font-size="11" fill="#D14343" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >+a</tspan></text>
+<text x="150" y="101.46" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="600"><tspan >ma</tspan></text>
+<text x="138" y="119.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >α − a</tspan></text>
+<text x="198" y="101.46" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600"><tspan >(m+1)a</tspan></text>
+<text x="186" y="120.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="700"><tspan >α</tspan></text>
+<text x="129.33" y="150.04" text-anchor="middle" font-size="14" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ma</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&gt;α</tspan></text>
+<text x="129.33" y="172.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >且 (m+1)a ∈ A，却超过上界 α</tspan></text>
+<rect x="8" y="184" width="114" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="65" y="201.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >(m+1)a ∈ A</tspan></text>
+<line x1="122" y1="200" x2="131.2" y2="200" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="136,200 130,197.3 130,202.7" fill="#1F2933"/>
+<rect x="136" y="184" width="114" height="32" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="193" y="201.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >与「α 是上界」矛盾</tspan></text>
+<text x="129.33" y="238.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >故 Archimedes 性质成立</tspan></text></g></g>
+</svg>

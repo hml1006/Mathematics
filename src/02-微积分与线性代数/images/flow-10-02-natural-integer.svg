@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 354" width="880" height="354" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>自然数 ℕ 与整数 ℤ</title>
+<defs>
+<clipPath id="k610bba_0"><rect x="22" y="86.5" width="258.67" height="253.75" rx="4"/></clipPath>
+<clipPath id="k610bba_1"><rect x="310.67" y="86.5" width="258.67" height="253.75" rx="4"/></clipPath>
+<clipPath id="k610bba_2"><rect x="599.33" y="86.5" width="258.67" height="253.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">自然数 ℕ 与整数 ℤ</text>
+<rect x="14" y="56" width="274.67" height="284.25" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：有起始数与唯一后继</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="284.25" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >扩展：补上 0 与负数，减法封闭</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="284.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：以 0 为界两侧对称的珠串</tspan></text>
+<g clip-path="url(#k610bba_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >Peano 公理</tspan></text>
+<line x1="47" y1="58" x2="67" y2="58" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="71,58 66,55.75 66,60.25" fill="#E07B1F"/>
+<line x1="97" y1="58" x2="117" y2="58" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="121,58 116,55.75 116,60.25" fill="#E07B1F"/>
+<line x1="147" y1="58" x2="167" y2="58" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="171,58 166,55.75 166,60.25" fill="#E07B1F"/>
+<line x1="197" y1="58" x2="217" y2="58" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="221,58 216,55.75 216,60.25" fill="#E07B1F"/>
+<circle cx="34" cy="58" r="12" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="34" y="59.95" text-anchor="middle" font-size="13" fill="#23539c" font-weight="600"><tspan >1</tspan></text>
+<circle cx="84" cy="58" r="12" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="84" y="59.95" text-anchor="middle" font-size="13" fill="#23539c" font-weight="600"><tspan >2</tspan></text>
+<circle cx="134" cy="58" r="12" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="134" y="59.95" text-anchor="middle" font-size="13" fill="#23539c" font-weight="600"><tspan >3</tspan></text>
+<circle cx="184" cy="58" r="12" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="184" y="59.95" text-anchor="middle" font-size="13" fill="#23539c" font-weight="600"><tspan >4</tspan></text>
+<circle cx="234" cy="58" r="12" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="234" y="59.95" text-anchor="middle" font-size="13" fill="#23539c" font-weight="600"><tspan >…</tspan></text>
+<text x="59" y="45.03" text-anchor="middle" font-size="10.5" fill="#E07B1F"><tspan >后继</tspan></text>
+<text x="129.33" y="90.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">↦ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1</tspan><tspan >：每个数有唯一后继</tspan></text>
+<text x="129.33" y="113.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >数学归纳法原理成立：</tspan></text>
+<rect x="4" y="124" width="79.33" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="43.67" y="146.57" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >1 成立</tspan></text>
+<line x1="83.33" y1="145" x2="84.53" y2="145" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="89.33,145 83.33,142.3 83.33,147.7" fill="#1F2933"/>
+<rect x="89.33" y="124" width="79.33" height="42" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="139.12" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >n 成立 ⇒</tspan></text>
+<text x="129" y="154.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >n+1 成立</tspan></text>
+<line x1="168.67" y1="145" x2="169.87" y2="145" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="174.67,145 168.67,142.3 168.67,147.7" fill="#1F2933"/>
+<rect x="174.67" y="124" width="79.33" height="42" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="214.33" y="139.12" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >对一切 n</tspan></text>
+<text x="214.33" y="154.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >成立</tspan></text>
+<circle cx="30" cy="196" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="46" cy="196" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="62" cy="196" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="78" cy="196" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="94" cy="196" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="118" y1="196" x2="156" y2="196" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="160,196 155,193.75 155,198.25" fill="#6B7280"/>
+<circle cx="190" cy="196" r="13" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="190" y="198.1" text-anchor="middle" font-size="14" fill="#227644" font-weight="600"><tspan >5</tspan></text>
+<text x="129.33" y="234.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >自然数 ℕ：用来数个数的数</tspan></text></g></g>
+<g clip-path="url(#k610bba_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >在 ℕ 的基础上补上 0 和负数</tspan></text>
+<line x1="6" y1="62" x2="252.67" y2="62" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="252.67,62 245.67,58.85 245.67,65.15" fill="#1F2933"/>
+<polygon points="6,62 13,65.15 13,58.85" fill="#1F2933"/>
+<line x1="16" y1="58" x2="16" y2="66" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="16" y="78.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >-3</tspan></text>
+<line x1="53.78" y1="58" x2="53.78" y2="66" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="53.78" y="78.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >-2</tspan></text>
+<line x1="91.56" y1="58" x2="91.56" y2="66" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="91.56" y="78.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >-1</tspan></text>
+<line x1="129.33" y1="58" x2="129.33" y2="66" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129.33" y="78.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="167.11" y1="58" x2="167.11" y2="66" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="167.11" y="78.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="204.89" y1="58" x2="204.89" y2="66" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="204.89" y="78.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="242.67" y1="58" x2="242.67" y2="66" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="242.67" y="78.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >3</tspan></text>
+<rect x="138.78" y="55" width="103.89" height="4" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="190.72" y="44.12" text-anchor="middle" font-size="10.5" fill="#2F6FD0"><tspan >自然数 ℕ</tspan></text>
+<rect x="16" y="55" width="122.78" height="4" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="77.39" y="44.12" text-anchor="middle" font-size="10.5" fill="#E07B1F"><tspan >新增 0 与负数</tspan></text>
+<circle cx="16" cy="62" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="53.78" cy="62" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="91.56" cy="62" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="129.33" cy="62" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="167.11" cy="62" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="204.89" cy="62" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="242.67" cy="62" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<rect x="8" y="98" width="114" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="65" y="115.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >ℕ 中：3 − 5</tspan></text>
+<line x1="122" y1="114" x2="131.2" y2="114" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="136,114 130,111.3 130,116.7" fill="#1F2933"/>
+<rect x="136" y="98" width="114" height="32" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="193" y="115.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >无解（3 &lt; 5）</tspan></text>
+<rect x="8" y="142" width="114" height="32" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="65" y="159.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >ℤ 中：3 − 5</tspan></text>
+<line x1="122" y1="158" x2="131.2" y2="158" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="136,158 130,155.3 130,160.7" fill="#1F2933"/>
+<rect x="136" y="142" width="114" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="193" y="159.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >= −2 ∈ ℤ</tspan></text>
+<text x="129.33" y="196.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >任意两个整数的差仍是整数</tspan></text>
+<text x="129.33" y="218.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >减法在 ℤ 中封闭</tspan></text></g></g>
+<g clip-path="url(#k610bba_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >以 0 为分界，均匀排列、两侧延伸</tspan></text>
+<line x1="6" y1="54" x2="252.67" y2="54" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="252.67,54 245.67,50.85 245.67,57.15" fill="#1F2933"/>
+<polygon points="6,54 13,57.15 13,50.85" fill="#1F2933"/>
+<line x1="16" y1="50" x2="16" y2="58" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="16" y="70.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >-4</tspan></text>
+<line x1="44.33" y1="50" x2="44.33" y2="58" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="44.33" y="70.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >-3</tspan></text>
+<line x1="72.67" y1="50" x2="72.67" y2="58" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="72.67" y="70.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >-2</tspan></text>
+<line x1="101" y1="50" x2="101" y2="58" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="101" y="70.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >-1</tspan></text>
+<line x1="129.33" y1="50" x2="129.33" y2="58" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129.33" y="70.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="157.67" y1="50" x2="157.67" y2="58" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="157.67" y="70.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="186" y1="50" x2="186" y2="58" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="186" y="70.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="214.33" y1="50" x2="214.33" y2="58" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="214.33" y="70.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="242.67" y1="50" x2="242.67" y2="58" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="242.67" y="70.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >4</tspan></text>
+<circle cx="16" cy="54" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="44.33" cy="54" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="72.67" cy="54" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="101" cy="54" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="129.33" cy="54" r="6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="157.67" cy="54" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="186" cy="54" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="214.33" cy="54" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="242.67" cy="54" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="45.46" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="700"><tspan >0</tspan></text>
+<line x1="101" y1="82" x2="180" y2="82" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="186,82 178.5,78.62 178.5,85.38" fill="#E07B1F"/>
+<text x="143.5" y="96.65" text-anchor="middle" font-size="11" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >+3</tspan></text>
+<line x1="214.33" y1="106" x2="107" y2="106" stroke="#7A4FBF" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="101,106 108.5,109.38 108.5,102.62" fill="#7A4FBF"/>
+<text x="157.67" y="94.65" text-anchor="middle" font-size="11" fill="#7A4FBF" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >−4</tspan></text>
+<text x="129.33" y="142.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >同加同减，落点仍是整数</tspan></text>
+<text x="129.33" y="164.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >不会跑出 ℤ 这个圈子</tspan></text>
+<rect x="30" y="180" width="198" height="38" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >整数 + 整数、整数 − 整数 = 整数</tspan></text></g></g>
+</svg>

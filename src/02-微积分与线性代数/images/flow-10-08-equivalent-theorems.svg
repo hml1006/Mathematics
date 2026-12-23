@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 426" width="880" height="426" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>实数完备性的等价定理</title>
+<defs>
+<clipPath id="k630379_0"><rect x="22" y="86.5" width="403" height="139.5" rx="4"/></clipPath>
+<clipPath id="k630379_1"><rect x="455" y="86.5" width="403" height="139.5" rx="4"/></clipPath>
+<clipPath id="k630379_2"><rect x="22" y="278.5" width="836" height="133.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">实数完备性的等价定理</text>
+<rect x="14" y="56" width="419" height="178" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="419" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：实数完备性的六个等价刻画</tspan></text>
+<rect x="447" y="56" width="419" height="178" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="447" y="56" width="419" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="466" cy="75" r="10" fill="#2E9E5B"/>
+<text x="466" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="481" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >推导：常用的一条推导链</tspan></text>
+<rect x="14" y="248" width="852" height="164.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="14" y="248" width="852" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="33" cy="267" r="10" fill="#E07B1F"/>
+<text x="33" y="271.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="268.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：反向也能逐条推回，六条彼此等价</tspan></text>
+<g clip-path="url(#k630379_0)"><g transform="translate(22 86.5)"><rect x="6" y="4" width="124" height="56" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<circle cx="19" cy="17" r="8.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="19" y="18.5" text-anchor="middle" font-size="10" fill="#FFFFFF" font-weight="700"><tspan >1</tspan></text>
+<text x="32" y="19.75" text-anchor="start" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >确界原理</tspan></text>
+<text x="14" y="44.03" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >有上界必有上确界</tspan></text>
+<rect x="139" y="4" width="124" height="56" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<circle cx="152" cy="17" r="8.5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="152" y="18.5" text-anchor="middle" font-size="10" fill="#FFFFFF" font-weight="700"><tspan >2</tspan></text>
+<text x="165" y="19.75" text-anchor="start" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >单调有界</tspan></text>
+<text x="147" y="44.03" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >单调有界必收敛</tspan></text>
+<rect x="272" y="4" width="124" height="56" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<circle cx="285" cy="17" r="8.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="285" y="18.5" text-anchor="middle" font-size="10" fill="#FFFFFF" font-weight="700"><tspan >3</tspan></text>
+<text x="298" y="19.75" text-anchor="start" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >区间套</tspan></text>
+<text x="280" y="44.03" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >套出唯一公共点</tspan></text>
+<rect x="6" y="68" width="124" height="56" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<circle cx="19" cy="81" r="8.5" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<text x="19" y="82.5" text-anchor="middle" font-size="10" fill="#FFFFFF" font-weight="700"><tspan >4</tspan></text>
+<text x="32" y="83.75" text-anchor="start" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >柯西准则</tspan></text>
+<text x="14" y="108.03" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >收敛 ⇔ 是柯西列</tspan></text>
+<rect x="139" y="68" width="124" height="56" rx="6" fill="#def0f1" stroke="#14919B" stroke-width="1.3"/>
+<circle cx="152" cy="81" r="8.5" fill="#14919B" stroke="none" stroke-width="1.2"/>
+<text x="152" y="82.5" text-anchor="middle" font-size="10" fill="#FFFFFF" font-weight="700"><tspan >5</tspan></text>
+<text x="165" y="83.75" text-anchor="start" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >聚点定理</tspan></text>
+<text x="147" y="108.03" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >有界必有收敛子列</tspan></text>
+<rect x="272" y="68" width="124" height="56" rx="6" fill="#f9e6ef" stroke="#D64F8E" stroke-width="1.3"/>
+<circle cx="285" cy="81" r="8.5" fill="#D64F8E" stroke="none" stroke-width="1.2"/>
+<text x="285" y="82.5" text-anchor="middle" font-size="10" fill="#FFFFFF" font-weight="700"><tspan >6</tspan></text>
+<text x="298" y="83.75" text-anchor="start" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >有限覆盖</tspan></text>
+<text x="280" y="108.03" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >开覆盖有有限子覆盖</tspan></text></g></g>
+<g clip-path="url(#k630379_1)"><g transform="translate(455 86.5)"><rect x="14" y="10" width="112" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="70" y="31.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >确界原理</tspan></text>
+<rect x="144" y="10" width="112" height="40" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="200" y="31.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >单调有界</tspan></text>
+<rect x="274" y="10" width="112" height="40" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="330" y="31.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >区间套</tspan></text>
+<rect x="274" y="84" width="112" height="40" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="330" y="105.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >柯西准则</tspan></text>
+<rect x="144" y="84" width="112" height="40" rx="6" fill="#def0f1" stroke="#14919B" stroke-width="1.3"/>
+<text x="200" y="105.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >聚点定理</tspan></text>
+<rect x="14" y="84" width="112" height="40" rx="6" fill="#f9e6ef" stroke="#D64F8E" stroke-width="1.3"/>
+<text x="70" y="105.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >有限覆盖</tspan></text>
+<line x1="126" y1="30" x2="139.2" y2="30" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="144,30 138,27.3 138,32.7" fill="#2F6FD0"/>
+<line x1="256" y1="30" x2="269.2" y2="30" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="274,30 268,27.3 268,32.7" fill="#2F6FD0"/>
+<line x1="330" y1="50" x2="330" y2="79.2" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="330,84 332.7,78 327.3,78" fill="#2F6FD0"/>
+<line x1="274" y1="104" x2="260.8" y2="104" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="256,104 262,106.7 262,101.3" fill="#2F6FD0"/>
+<line x1="144" y1="104" x2="130.8" y2="104" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="126,104 132,106.7 132,101.3" fill="#2F6FD0"/>
+<text x="200" y="65.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0"><tspan >⇒ 逐条推出</tspan></text></g></g>
+<g clip-path="url(#k630379_2)"><g transform="translate(22 278.5)"><rect x="16" y="8" width="110" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="71" y="27.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >确界原理</tspan></text>
+<line x1="126" y1="26" x2="147.2" y2="26" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="152,26 146,23.3 146,28.7" fill="#2F6FD0"/>
+<rect x="16" y="58" width="110" height="36" rx="6" fill="#f9e6ef" stroke="#D64F8E" stroke-width="1.3"/>
+<text x="71" y="77.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >有限覆盖</tspan></text>
+<line x1="126" y1="76" x2="147.2" y2="76" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="152,76 146,73.3 146,78.7" fill="#E07B1F"/>
+<rect x="152" y="8" width="110" height="36" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="207" y="27.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >单调有界</tspan></text>
+<line x1="262" y1="26" x2="283.2" y2="26" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="288,26 282,23.3 282,28.7" fill="#2F6FD0"/>
+<rect x="152" y="58" width="110" height="36" rx="6" fill="#def0f1" stroke="#14919B" stroke-width="1.3"/>
+<text x="207" y="77.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >聚点定理</tspan></text>
+<line x1="262" y1="76" x2="283.2" y2="76" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="288,76 282,73.3 282,78.7" fill="#E07B1F"/>
+<rect x="288" y="8" width="110" height="36" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="343" y="27.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >区间套</tspan></text>
+<line x1="398" y1="26" x2="419.2" y2="26" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="424,26 418,23.3 418,28.7" fill="#2F6FD0"/>
+<rect x="288" y="58" width="110" height="36" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="343" y="77.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >柯西准则</tspan></text>
+<line x1="398" y1="76" x2="419.2" y2="76" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="424,76 418,73.3 418,78.7" fill="#E07B1F"/>
+<rect x="424" y="8" width="110" height="36" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="479" y="27.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >柯西准则</tspan></text>
+<line x1="534" y1="26" x2="555.2" y2="26" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="560,26 554,23.3 554,28.7" fill="#2F6FD0"/>
+<rect x="424" y="58" width="110" height="36" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="479" y="77.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >区间套</tspan></text>
+<line x1="534" y1="76" x2="555.2" y2="76" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="560,76 554,73.3 554,78.7" fill="#E07B1F"/>
+<rect x="560" y="8" width="110" height="36" rx="6" fill="#def0f1" stroke="#14919B" stroke-width="1.3"/>
+<text x="615" y="27.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >聚点定理</tspan></text>
+<line x1="670" y1="26" x2="691.2" y2="26" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="696,26 690,23.3 690,28.7" fill="#2F6FD0"/>
+<rect x="560" y="58" width="110" height="36" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="615" y="77.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >单调有界</tspan></text>
+<line x1="670" y1="76" x2="691.2" y2="76" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="696,76 690,73.3 690,78.7" fill="#E07B1F"/>
+<rect x="696" y="8" width="110" height="36" rx="6" fill="#f9e6ef" stroke="#D64F8E" stroke-width="1.3"/>
+<text x="751" y="27.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >有限覆盖</tspan></text>
+<rect x="696" y="58" width="110" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="751" y="77.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >确界原理</tspan></text>
+<text x="810" y="27.58" text-anchor="start" font-size="10.5" fill="#2F6FD0"><tspan >正向</tspan></text>
+<text x="810" y="77.58" text-anchor="start" font-size="10.5" fill="#E07B1F"><tspan >反向</tspan></text>
+<text x="418" y="114.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >承认其中任意一条，其余五条都能由它推出 ⇒ 六条定理彼此等价</tspan></text></g></g>
+</svg>

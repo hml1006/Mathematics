@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 371" width="880" height="371" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Bolzano–Weierstrass 定理：有界数列必有收敛子列</title>
+<defs>
+<clipPath id="kc8c43ac_1"><rect x="34" y="26" width="216" height="144"/></clipPath>
+<clipPath id="k8c43ac_0"><rect x="22" y="86.5" width="258.67" height="270.91" rx="4"/></clipPath>
+<clipPath id="k8c43ac_1"><rect x="310.67" y="86.5" width="258.67" height="270.91" rx="4"/></clipPath>
+<clipPath id="k8c43ac_2"><rect x="599.33" y="86.5" width="258.67" height="270.91" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Bolzano–Weierstrass 定理：有界数列必有收敛子列</text>
+<rect x="14" y="56" width="274.67" height="301.41" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >有界：所有项落在 [−M, M] 内</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="301.41" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >二分：留下含无穷多项的一半</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="301.41" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >取子列：在 Iₖ 内取项，逼向 ξ</tspan></text>
+<g clip-path="url(#k8c43ac_0)"><g transform="translate(22 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >设 xₙ 有界：|xₙ| ≤ M</tspan></text>
+<line x1="50.62" y1="26" x2="50.62" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="67.23" y1="26" x2="67.23" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="83.85" y1="26" x2="83.85" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="100.46" y1="26" x2="100.46" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="117.08" y1="26" x2="117.08" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="133.69" y1="26" x2="133.69" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="150.31" y1="26" x2="150.31" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="166.92" y1="26" x2="166.92" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="183.54" y1="26" x2="183.54" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="200.15" y1="26" x2="200.15" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="216.77" y1="26" x2="216.77" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="233.38" y1="26" x2="233.38" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="34" y1="151.33" x2="250" y2="151.33" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="34" y1="44.67" x2="250" y2="44.67" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="34" y1="98" x2="250" y2="98" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="34" y1="170" x2="34" y2="26" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="250,98 243,94.85 243,101.15" fill="#1F2933"/>
+<polygon points="34,26 30.85,33 37.15,33" fill="#1F2933"/>
+<line x1="50.62" y1="95" x2="50.62" y2="101" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="50.62" y="111.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="67.23" y1="95" x2="67.23" y2="101" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="67.23" y="111.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="83.85" y1="95" x2="83.85" y2="101" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="83.85" y="111.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="100.46" y1="95" x2="100.46" y2="101" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="100.46" y="111.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="117.08" y1="95" x2="117.08" y2="101" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="117.08" y="111.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >5</tspan></text>
+<line x1="133.69" y1="95" x2="133.69" y2="101" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="133.69" y="111.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >6</tspan></text>
+<line x1="150.31" y1="95" x2="150.31" y2="101" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="150.31" y="111.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >7</tspan></text>
+<line x1="166.92" y1="95" x2="166.92" y2="101" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="166.92" y="111.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >8</tspan></text>
+<line x1="183.54" y1="95" x2="183.54" y2="101" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="183.54" y="111.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >9</tspan></text>
+<line x1="200.15" y1="95" x2="200.15" y2="101" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="200.15" y="111.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >10</tspan></text>
+<line x1="216.77" y1="95" x2="216.77" y2="101" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="216.77" y="111.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >11</tspan></text>
+<line x1="233.38" y1="95" x2="233.38" y2="101" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="233.38" y="111.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >12</tspan></text>
+<line x1="31" y1="151.33" x2="37" y2="151.33" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="29" y="152.83" text-anchor="end" font-size="10" fill="#1F2933"><tspan >-1</tspan></text>
+<line x1="31" y1="44.67" x2="37" y2="44.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="29" y="46.17" text-anchor="end" font-size="10" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="34" y="44.67" width="216" height="106.67" rx="0" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.12"/>
+<line x1="34" y1="44.67" x2="250" y2="44.67" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 3"/>
+<line x1="34" y1="151.33" x2="250" y2="151.33" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 3"/>
+<circle cx="50.62" cy="69.18" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="67.23" cy="120.19" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="83.85" cy="150.8" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="100.46" cy="132.86" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="117.08" cy="82.87" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="133.69" cy="46.79" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="150.31" cy="57.79" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="166.92" cy="105.76" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="183.54" cy="146.59" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="200.15" cy="142.75" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="216.77" cy="97.76" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="233.38" cy="52.99" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="250" y="36.79" text-anchor="end" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >I₀ = [−M, M]</tspan></text>
+<text x="129.33" y="187.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >存在 M &gt; 0，对一切 n 有 |xₙ| ≤ M</tspan></text>
+<text x="129.33" y="210.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >所有项落在闭区间 I₀ = [−M, M] 内</tspan></text></g></g>
+<g clip-path="url(#k8c43ac_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >每次二等分，留下含无穷多项的一半</tspan></text>
+<text x="29" y="29.46" text-anchor="start" font-size="11" fill="#1F2933"><tspan >I₀ = [−M, M]：</tspan></text>
+<rect x="29" y="35" width="100" height="24" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+<text x="79" y="48.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >[−M, 0]</tspan></text>
+<rect x="129" y="35" width="100" height="24" rx="0" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="179" y="48.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >[0, M]</tspan></text>
+<text x="179" y="70.17" text-anchor="middle" font-size="9.5" fill="#E07B1F" font-weight="600"><tspan >含无穷多项 ✓</tspan></text>
+<line x1="243" y1="63" x2="243" y2="75.4" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="243,79 245.03,74.5 240.97,74.5" fill="#6B7280"/>
+<text x="29" y="91.46" text-anchor="start" font-size="11" fill="#1F2933"><tspan >I₁ = [0, M]：</tspan></text>
+<rect x="29" y="97" width="100" height="24" rx="0" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="79" y="110.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >[0, M/2]</tspan></text>
+<rect x="129" y="97" width="100" height="24" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+<text x="179" y="110.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >[M/2, M]</tspan></text>
+<text x="79" y="132.17" text-anchor="middle" font-size="9.5" fill="#E07B1F" font-weight="600"><tspan >含无穷多项 ✓</tspan></text>
+<line x1="243" y1="125" x2="243" y2="137.4" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="243,141 245.03,136.5 240.97,136.5" fill="#6B7280"/>
+<text x="29" y="153.46" text-anchor="start" font-size="11" fill="#1F2933"><tspan >I₂ = [0, M/2]：</tspan></text>
+<rect x="29" y="159" width="100" height="24" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+<text x="79" y="172.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >[0, M/4]</tspan></text>
+<rect x="129" y="159" width="100" height="24" rx="0" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="179" y="172.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >[M/4, M/2]</tspan></text>
+<text x="179" y="194.17" text-anchor="middle" font-size="9.5" fill="#E07B1F" font-weight="600"><tspan >含无穷多项 ✓</tspan></text>
+<text x="129.33" y="209.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₀⊃ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₁⊃ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₂⊃⋯</tspan></text>
+<text x="129.33" y="230.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ|=2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/2ⁿ→0</tspan></text>
+<text x="129.33" y="253.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >抽屉原理：两半中必有一半含无穷多项</tspan></text></g></g>
+<g clip-path="url(#k8c43ac_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >区间套定理 ⇒ 唯一的 ξ ∈ ⋂ Iₙ</tspan></text>
+<line x1="129" y1="26" x2="129" y2="192" stroke="#7A4FBF" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="29" y="36" width="200" height="16" rx="4" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1"/>
+<circle cx="189" cy="44" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="197" y="45.58" text-anchor="start" font-size="10.5" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ₁</tspan></text>
+<text x="34" y="45.58" text-anchor="start" font-size="10.5" fill="#23539c"><tspan >I1</tspan></text>
+<rect x="79" y="76" width="100" height="16" rx="4" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1"/>
+<circle cx="159" cy="84" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="167" y="85.58" text-anchor="start" font-size="10.5" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ₂</tspan></text>
+<text x="84" y="85.58" text-anchor="start" font-size="10.5" fill="#23539c"><tspan >I2</tspan></text>
+<rect x="104" y="116" width="50" height="16" rx="4" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1"/>
+<circle cx="139" cy="124" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="147" y="125.58" text-anchor="start" font-size="10.5" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ₃</tspan></text>
+<text x="109" y="125.58" text-anchor="start" font-size="10.5" fill="#23539c"><tspan >I3</tspan></text>
+<rect x="116.5" y="156" width="25" height="16" rx="4" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1"/>
+<circle cx="137" cy="164" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="145" y="165.57" text-anchor="start" font-size="10.5" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ₄</tspan></text>
+<text x="121.5" y="165.57" text-anchor="start" font-size="10.5" fill="#23539c"><tspan >I4</tspan></text>
+<polyline points="189,44 159,84 139,124 137,164" fill="none" stroke="#D14343" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 2"/>
+<text x="129" y="205.18" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="700"><tspan >ξ</tspan></text>
+<text x="129.33" y="223.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₁&lt;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₂&lt;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₃&lt;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₄</tspan><tspan >，且 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙₖ-ξ|≤|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₖ|→0</tspan></text>
+<text x="129.33" y="248.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >于是 xₙₖ → ξ：得到收敛子列</tspan></text></g></g>
+</svg>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 345" width="880" height="345" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>极限的 Heine 归并原理</title>
+<defs>
+<clipPath id="kc62557c_1"><rect x="30" y="26" width="220" height="144"/></clipPath>
+<clipPath id="k62557c_0"><rect x="22" y="86.5" width="258.67" height="245.04" rx="4"/></clipPath>
+<clipPath id="k62557c_1"><rect x="310.67" y="86.5" width="258.67" height="245.04" rx="4"/></clipPath>
+<clipPath id="k62557c_2"><rect x="599.33" y="86.5" width="258.67" height="245.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">极限的 Heine 归并原理</text>
+<rect x="14" y="56" width="274.67" height="275.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：任意 xₙ → x₀ 都有 f(xₙ) → A</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="275.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >翻译：函数极限 ↔ 数列极限</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="275.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：数列的工具搬到函数极限</tspan></text>
+<g clip-path="url(#k62557c_0)"><g transform="translate(22 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₀ (</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ≠ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₀)⟺ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ)→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan></text>
+<line x1="121.67" y1="26" x2="121.67" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="30" y1="44.78" x2="250" y2="44.78" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="30" y1="170" x2="250" y2="170" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="30" y1="170" x2="30" y2="26" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="250,170 243,166.85 243,173.15" fill="#1F2933"/>
+<polygon points="30,26 26.85,33 33.15,33" fill="#1F2933"/>
+<line x1="121.67" y1="167" x2="121.67" y2="173" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="121.67" y="183.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >x₀</tspan></text>
+<line x1="27" y1="44.78" x2="33" y2="44.78" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="25" y="46.28" text-anchor="end" font-size="10" fill="#1F2933"><tspan >A</tspan></text>
+<g clip-path="url(#kc62557c_1)">
+<polyline points="57.5,75.46 58.11,74.88 58.72,74.3 59.33,73.73 59.94,73.17 60.56,72.61 61.17,72.05 61.78,71.51 62.39,70.96 63,70.43 63.61,69.9 64.22,69.37 64.83,68.85 65.44,68.33 66.06,67.83 66.67,67.32 67.28,66.82 67.89,66.33 68.5,65.84 69.11,65.36 69.72,64.89 70.33,64.42 70.94,63.95 71.56,63.49 72.17,63.04 72.78,62.59 73.39,62.15 74,61.71 74.61,61.28 75.22,60.85 75.83,60.43 76.44,60.02 77.06,59.61 77.67,59.21 78.28,58.81 78.89,58.42 79.5,58.03 80.11,57.65 80.72,57.27 81.33,56.9 81.94,56.54 82.56,56.18 83.17,55.83 83.78,55.48 84.39,55.14 85,54.8 85.61,54.47 86.22,54.14 86.83,53.82 87.44,53.51 88.06,53.2 88.67,52.9 89.28,52.6 89.89,52.31 90.5,52.02 91.11,51.74 91.72,51.46 92.33,51.19 92.94,50.93 93.56,50.67 94.17,50.42 94.78,50.17 95.39,49.93 96,49.69 96.61,49.46 97.22,49.23 97.83,49.01 98.44,48.8 99.06,48.59 99.67,48.39 100.28,48.19 100.89,48 101.5,47.81 102.11,47.63 102.72,47.46 103.33,47.29 103.94,47.12 104.56,46.96 105.17,46.81 105.78,46.66 106.39,46.52 107,46.39 107.61,46.25 108.22,46.13 108.83,46.01 109.44,45.9 110.06,45.79 110.67,45.68 111.28,45.59 111.89,45.49 112.5,45.41 113.11,45.33 113.72,45.25 114.33,45.18 114.94,45.12 115.56,45.06 116.17,45.01 116.78,44.96 117.39,44.92 118,44.88 118.61,44.85 119.22,44.83 119.83,44.81 120.44,44.79 121.06,44.79 121.67,44.78 122.28,44.79 122.89,44.79 123.5,44.81 124.11,44.83 124.72,44.85 125.33,44.88 125.94,44.92 126.56,44.96 127.17,45.01 127.78,45.06 128.39,45.12 129,45.18 129.61,45.25 130.22,45.33 130.83,45.41 131.44,45.49 132.06,45.59 132.67,45.68 133.28,45.79 133.89,45.9 134.5,46.01 135.11,46.13 135.72,46.25 136.33,46.39 136.94,46.52 137.56,46.66 138.17,46.81 138.78,46.96 139.39,47.12 140,47.29 140.61,47.46 141.22,47.63 141.83,47.81 142.44,48 143.06,48.19 143.67,48.39 144.28,48.59 144.89,48.8 145.5,49.01 146.11,49.23 146.72,49.46 147.33,49.69 147.94,49.93 148.56,50.17 149.17,50.42 149.78,50.67 150.39,50.93 151,51.19 151.61,51.46 152.22,51.74 152.83,52.02 153.44,52.31 154.06,52.6 154.67,52.9 155.28,53.2 155.89,53.51 156.5,53.82 157.11,54.14 157.72,54.47 158.33,54.8 158.94,55.14 159.56,55.48 160.17,55.83 160.78,56.18 161.39,56.54 162,56.9 162.61,57.27 163.22,57.65 163.83,58.03 164.44,58.42 165.06,58.81 165.67,59.21 166.28,59.61 166.89,60.02 167.5,60.43 168.11,60.85 168.72,61.28 169.33,61.71 169.94,62.15 170.56,62.59 171.17,63.04 171.78,63.49 172.39,63.95 173,64.42 173.61,64.89 174.22,65.36 174.83,65.84 175.44,66.33 176.06,66.82 176.67,67.32 177.28,67.83 177.89,68.33 178.5,68.85 179.11,69.37 179.72,69.9 180.33,70.43 180.94,70.96 181.56,71.51 182.17,72.05 182.78,72.61 183.39,73.17 184,73.73 184.61,74.3 185.22,74.88 185.83,75.46 186.44,76.05 187.06,76.64 187.67,77.24 188.28,77.84 188.89,78.45 189.5,79.07 190.11,79.69 190.72,80.31 191.33,80.95 191.94,81.58 192.56,82.23 193.17,82.87 193.78,83.53 194.39,84.19 195,84.85 195.61,85.52 196.22,86.2 196.83,86.88 197.44,87.57 198.06,88.26 198.67,88.96 199.28,89.66 199.89,90.37 200.5,91.09 201.11,91.81 201.72,92.53 202.33,93.27 202.94,94 203.56,94.75 204.17,95.5" fill="none" stroke="#2F6FD0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<line x1="213.33" y1="170" x2="213.33" y2="107.39" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="30" y1="107.39" x2="213.33" y2="107.39" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="213.33" cy="170" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="213.33" cy="107.39" r="3.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="30" cy="107.39" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="167.5" y1="170" x2="167.5" y2="60.43" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="30" y1="60.43" x2="167.5" y2="60.43" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="167.5" cy="170" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="167.5" cy="60.43" r="3.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="30" cy="60.43" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="152.22" y1="170" x2="152.22" y2="51.74" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="30" y1="51.74" x2="152.22" y2="51.74" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="152.22" cy="170" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="152.22" cy="51.74" r="3.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="30" cy="51.74" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="144.58" y1="170" x2="144.58" y2="48.7" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="30" y1="48.7" x2="144.58" y2="48.7" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="144.58" cy="170" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="144.58" cy="48.7" r="3.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="30" cy="48.7" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="140" y1="170" x2="140" y2="47.29" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="30" y1="47.29" x2="140" y2="47.29" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="140" cy="170" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="140" cy="47.29" r="3.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="30" cy="47.29" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="227.08" y1="159.98" x2="176.08" y2="159.98" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="172.08,159.98 177.08,162.23 177.08,157.73" fill="#2F6FD0"/>
+<text x="199.58" y="171.56" text-anchor="middle" font-size="10.5" fill="#2F6FD0" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >xₙ → x₀</tspan></text>
+<line x1="39.17" y1="107.39" x2="39.17" y2="67.57" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="39.17,63.57 36.92,68.57 41.42,68.57" fill="#E07B1F"/>
+<text x="51.17" y="87.05" text-anchor="middle" font-size="10.5" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >f(xₙ) → A</tspan></text>
+<text x="129.33" y="205.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >无论 xₙ 从哪边趋近 x₀，f(xₙ) 都趋于 A</tspan></text>
+<text x="129.33" y="226.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₀⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ)→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan></text></g></g>
+<g clip-path="url(#k62557c_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >同一个意思，两种语言</tspan></text>
+<rect x="6" y="26" width="246" height="23.33" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="32" y="39.39" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"></text>
+<text x="100" y="39.39" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >数列极限</tspan></text>
+<text x="197" y="39.39" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >函数极限</tspan></text>
+<text x="32" y="62.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >自变量</tspan></text>
+<text x="100" y="62.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >n → ∞</tspan></text>
+<text x="197" y="62.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >x → x₀</tspan></text>
+<text x="32" y="86.05" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >门槛</tspan></text>
+<text x="100" y="86.05" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >N</tspan></text>
+<text x="197" y="86.05" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >δ</tspan></text>
+<text x="32" y="109.38" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >条件</tspan></text>
+<text x="100" y="109.38" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >n &gt; N</tspan></text>
+<text x="197" y="109.38" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0&lt;|x−x₀|&lt;δ</tspan></text>
+<text x="32" y="132.71" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >结论</tspan></text>
+<text x="100" y="132.71" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >aₙ → A</tspan></text>
+<text x="197" y="132.71" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >f(x) → A</tspan></text>
+<line x1="6" y1="26" x2="6" y2="142.65" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="58" y1="26" x2="58" y2="142.65" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="142" y1="26" x2="142" y2="142.65" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="252" y1="26" x2="252" y2="142.65" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="26" x2="252" y2="26" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="49.33" x2="252" y2="49.33" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="72.66" x2="252" y2="72.66" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="95.99" x2="252" y2="95.99" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="119.32" x2="252" y2="119.32" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="142.65" x2="252" y2="142.65" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="89.44" y="167.18" text-anchor="start" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">lim</tspan></text>
+<text x="111.17" y="166.43" text-anchor="start" font-size="9.1" fill="#1F2933" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"><tspan >x→x₀</tspan></text>
+<text x="131.19" y="167.18" text-anchor="start" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan></text>
+<text x="129.33" y="186.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟺</tspan><tspan > 任意 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₀</tspan><tspan > 都有 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ)→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan></text>
+<text x="129.33" y="210.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >Heine 定理：两种极限语言互相翻译</tspan></text></g></g>
+<g clip-path="url(#k62557c_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >数列极限里已经证明过的工具</tspan></text>
+<text x="65" y="31.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >数列极限</tspan></text>
+<text x="199" y="31.89" text-anchor="middle" font-size="11.5" fill="#a85c17" font-weight="600"><tspan >函数极限</tspan></text>
+<rect x="8" y="40" width="114" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="65" y="54.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >唯一性</tspan></text>
+<rect x="142" y="40" width="108" height="26" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="196" y="54.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >唯一性</tspan></text>
+<rect x="8" y="72" width="114" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="65" y="86.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >有界性</tspan></text>
+<rect x="142" y="72" width="108" height="26" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="196" y="86.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >局部有界性</tspan></text>
+<rect x="8" y="104" width="114" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="65" y="118.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >四则运算</tspan></text>
+<rect x="142" y="104" width="108" height="26" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="196" y="118.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >四则运算</tspan></text>
+<rect x="8" y="136" width="114" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="65" y="150.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >夹逼定理</tspan></text>
+<rect x="142" y="136" width="108" height="26" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="196" y="150.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >夹逼定理</tspan></text>
+<line x1="124" y1="53" x2="136.8" y2="53" stroke="#2E9E5B" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="140,53 136,51.2 136,54.8" fill="#2E9E5B"/>
+<line x1="124" y1="85" x2="136.8" y2="85" stroke="#2E9E5B" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="140,85 136,83.2 136,86.8" fill="#2E9E5B"/>
+<line x1="124" y1="117" x2="136.8" y2="117" stroke="#2E9E5B" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="140,117 136,115.2 136,118.8" fill="#2E9E5B"/>
+<line x1="124" y1="149" x2="136.8" y2="149" stroke="#2E9E5B" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="140,149 136,147.2 136,150.8" fill="#2E9E5B"/>
+<line x1="129.33" y1="172" x2="129.33" y2="182" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="129.33,186 131.58,181 127.08,181" fill="#2E9E5B"/>
+<text x="129.33" y="199.46" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="600"><tspan >借 Heine 定理整体平移到函数极限</tspan></text>
+<text x="129.33" y="221.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >不必重做 ε–δ 推导</tspan></text></g></g>
+</svg>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>单调子列定理</title>
+<defs>
+<clipPath id="kc1cd077_1"><rect x="32" y="28" width="218" height="140"/></clipPath>
+<clipPath id="k1cd077_0"><rect x="22" y="86.5" width="258.67" height="267.75" rx="4"/></clipPath>
+<clipPath id="k1cd077_1"><rect x="310.67" y="86.5" width="258.67" height="267.75" rx="4"/></clipPath>
+<clipPath id="k1cd077_2"><rect x="599.33" y="86.5" width="258.67" height="267.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">单调子列定理</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Monotone Subsequence Theorem</text>
+<rect x="14" y="56" width="274.67" height="298.25" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：任何数列都有单调子列</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="298.25" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >高点法：无穷多个高点 ⇒ 递减子列</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="298.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：高点有限 ⇒ 递增子列</tspan></text>
+<g clip-path="url(#k1cd077_0)"><g transform="translate(22 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >任一实数列 aₙ 都有单调子列 aₙₖ</tspan></text>
+<line x1="51.82" y1="28" x2="51.82" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="71.64" y1="28" x2="71.64" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="91.45" y1="28" x2="91.45" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="111.27" y1="28" x2="111.27" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="131.09" y1="28" x2="131.09" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="150.91" y1="28" x2="150.91" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="170.73" y1="28" x2="170.73" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="190.55" y1="28" x2="190.55" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="210.36" y1="28" x2="210.36" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="230.18" y1="28" x2="230.18" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="121.33" x2="250" y2="121.33" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="74.67" x2="250" y2="74.67" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="168" x2="250" y2="168" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="32" y1="168" x2="32" y2="28" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="250,168 243,164.85 243,171.15" fill="#1F2933"/>
+<polygon points="32,28 28.85,35 35.15,35" fill="#1F2933"/>
+<line x1="51.82" y1="165" x2="51.82" y2="171" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="51.82" y="181.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="71.64" y1="165" x2="71.64" y2="171" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="71.64" y="181.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="91.45" y1="165" x2="91.45" y2="171" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="91.45" y="181.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="111.27" y1="165" x2="111.27" y2="171" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="111.27" y="181.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="131.09" y1="165" x2="131.09" y2="171" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="131.09" y="181.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >5</tspan></text>
+<line x1="150.91" y1="165" x2="150.91" y2="171" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="150.91" y="181.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >6</tspan></text>
+<line x1="170.73" y1="165" x2="170.73" y2="171" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="170.73" y="181.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >7</tspan></text>
+<line x1="190.55" y1="165" x2="190.55" y2="171" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="190.55" y="181.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >8</tspan></text>
+<line x1="210.36" y1="165" x2="210.36" y2="171" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="210.36" y="181.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >9</tspan></text>
+<line x1="230.18" y1="165" x2="230.18" y2="171" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="230.18" y="181.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >10</tspan></text>
+<line x1="29" y1="121.33" x2="35" y2="121.33" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="27" y="122.76" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="29" y1="74.67" x2="35" y2="74.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="27" y="76.09" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >4</tspan></text>
+<polyline points="71.64,144.67 111.27,133 131.09,109.67 190.55,86.33 210.36,63" fill="none" stroke="#E07B1F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="51.82" cy="98" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="71.64" cy="144.67" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="91.45" cy="74.67" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="111.27" cy="133" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="131.09" cy="109.67" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="150.91" cy="51.33" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="170.73" cy="121.33" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="190.55" cy="86.33" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="210.36" cy="63" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="230.18" cy="116.67" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="71.64" y="132.35" text-anchor="middle" font-size="9.5" fill="#a85c17" font-weight="600"><tspan >a2</tspan></text>
+<text x="111.27" y="120.68" text-anchor="middle" font-size="9.5" fill="#a85c17" font-weight="600"><tspan >a4</tspan></text>
+<text x="131.09" y="97.35" text-anchor="middle" font-size="9.5" fill="#a85c17" font-weight="600"><tspan >a5</tspan></text>
+<text x="190.55" y="74.01" text-anchor="middle" font-size="9.5" fill="#a85c17" font-weight="600"><tspan >a8</tspan></text>
+<text x="210.36" y="50.68" text-anchor="middle" font-size="9.5" fill="#a85c17" font-weight="600"><tspan >a9</tspan></text>
+<text x="129.33" y="203.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >挑出下标 2 &lt; 4 &lt; 5 &lt; 8 &lt; 9</tspan></text>
+<text x="129.33" y="223.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >对应的值 1 &lt; 1.5 &lt; 2.5 &lt; 3.5 &lt; 4.5 递增</tspan></text>
+<text x="129.33" y="247.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >不论数列是否有界，都做得到</tspan></text></g></g>
+<g clip-path="url(#k1cd077_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="11.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >高点 aₘ：对一切 j &gt; m 有 aₘ ≥ aⱼ</tspan></text>
+<rect x="19" y="134" width="16" height="16" rx="2" fill="#B8C0CC" stroke="none" stroke-width="1.2"/>
+<text x="27" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >1</tspan></text>
+<rect x="41" y="70" width="16" height="80" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="49" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >2</tspan></text>
+<rect x="63" y="78" width="16" height="72" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="71" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >3</tspan></text>
+<rect x="85" y="102" width="16" height="48" rx="2" fill="#B8C0CC" stroke="none" stroke-width="1.2"/>
+<text x="93" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >4</tspan></text>
+<rect x="107" y="98.8" width="16" height="51.2" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="115" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >5</tspan></text>
+<rect x="129" y="108.4" width="16" height="41.6" rx="2" fill="#B8C0CC" stroke="none" stroke-width="1.2"/>
+<text x="137" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >6</tspan></text>
+<rect x="151" y="105.2" width="16" height="44.8" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="159" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >7</tspan></text>
+<rect x="173" y="126" width="16" height="24" rx="2" fill="#B8C0CC" stroke="none" stroke-width="1.2"/>
+<text x="181" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >8</tspan></text>
+<rect x="195" y="118" width="16" height="32" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="203" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >9</tspan></text>
+<rect x="217" y="142" width="16" height="8" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="225" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >10</tspan></text>
+<polyline points="49,65 71,73 115,93.8 159,100.2 203,113 225,137" fill="none" stroke="#D14343" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="49" cy="65" r="3.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="71" cy="73" r="3.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="115" cy="93.8" r="3.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="159" cy="100.2" r="3.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="203" cy="113" r="3.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="225" cy="137" r="3.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="40" cy="176" r="3.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="48" y="177.57" text-anchor="start" font-size="10.5" fill="#D14343" font-weight="600"><tspan >高点（红色折线按序相连）</tspan></text>
+<text x="129.33" y="205.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >高点有无穷多个时，按序取出</tspan></text>
+<text x="129.33" y="225.89" text-anchor="middle" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >5 ≥ 4.5 ≥ 3.2 ≥ 2.8 ≥ 2 ≥ 0.5</tspan></text>
+<text x="129.33" y="248.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >得到单调递减子列</tspan></text></g></g>
+<g clip-path="url(#k1cd077_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >若高点只有有限个</tspan></text>
+<text x="129.33" y="29.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >最后一个高点之后，每项后面都有更大的项</tspan></text>
+<rect x="19" y="72" width="16" height="78" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="27" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >1</tspan></text>
+<rect x="41" y="137" width="16" height="13" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="49" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >2</tspan></text>
+<rect x="63" y="111" width="16" height="39" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="71" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >3</tspan></text>
+<rect x="85" y="124" width="16" height="26" rx="2" fill="#B8C0CC" stroke="none" stroke-width="1.2"/>
+<text x="93" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >4</tspan></text>
+<rect x="107" y="98" width="16" height="52" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="115" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >5</tspan></text>
+<rect x="129" y="104.5" width="16" height="45.5" rx="2" fill="#B8C0CC" stroke="none" stroke-width="1.2"/>
+<text x="137" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >6</tspan></text>
+<rect x="151" y="85" width="16" height="65" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="159" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >7</tspan></text>
+<rect x="173" y="90.2" width="16" height="59.8" rx="2" fill="#B8C0CC" stroke="none" stroke-width="1.2"/>
+<text x="181" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >8</tspan></text>
+<rect x="195" y="78.5" width="16" height="71.5" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="203" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >9</tspan></text>
+<rect x="217" y="74.6" width="16" height="75.4" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="225" y="162.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >10</tspan></text>
+<line x1="49" y1="133" x2="68.67" y2="109.75" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="71,107 66.55,109.13 69.64,111.74" fill="#2E9E5B"/>
+<line x1="71" y1="107" x2="111.55" y2="95.02" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="115,94 110.11,93.33 111.26,97.22" fill="#2E9E5B"/>
+<line x1="115" y1="94" x2="155.55" y2="82.02" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="159,81 154.11,80.33 155.26,84.22" fill="#2E9E5B"/>
+<line x1="159" y1="81" x2="199.44" y2="75.03" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="203,74.5 198.25,73.15 198.84,77.16" fill="#2E9E5B"/>
+<line x1="203" y1="74.5" x2="221.46" y2="71.23" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="225,70.6 220.22,69.39 220.92,73.38" fill="#2E9E5B"/>
+<circle cx="49" cy="133" r="3" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="71" cy="107" r="3" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="115" cy="94" r="3" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="159" cy="81" r="3" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="203" cy="74.5" r="3" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="225" cy="70.6" r="3" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="27" cy="67" r="3.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="36" y="66.6" text-anchor="start" font-size="10" fill="#D14343" font-weight="600"><tspan >唯一的高点 6</tspan></text>
+<text x="129.33" y="181.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >从它之后递归地取更大的项：</tspan></text>
+<text x="129.33" y="202.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="700"><tspan >1 &lt; 3 &lt; 4 &lt; 5 &lt; 5.5 &lt; 5.8</tspan></text>
+<text x="129.33" y="224.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >得到严格递增子列</tspan></text>
+<text x="129.33" y="247.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF"><tspan >再加「有界」⇒ 单调有界定理 ⇒ 收敛</tspan></text></g></g>
+</svg>
