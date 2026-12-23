@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 435" width="880" height="435" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>预备知识二：费马引理</title>
+<defs>
+<clipPath id="kcb5e526_1"><rect x="36" y="6" width="210" height="144"/></clipPath>
+<clipPath id="kcb5e526_2"><rect x="36" y="6" width="210" height="144"/></clipPath>
+<clipPath id="kcb5e526_3"><rect x="36" y="6" width="210" height="144"/></clipPath>
+<clipPath id="kb5e526_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kb5e526_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kb5e526_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">预备知识二：费马引理</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Fermat's Theorem</text>
+<rect x="14" y="56" width="274.67" height="365.73" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >引理：可导的极值点处 f′(x₀)=0</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="365.73" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >证明：左右差商一正一负，夹出 0</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="365.73" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >注意：只是必要条件，不是充分条件</tspan></text>
+<g clip-path="url(#kb5e526_0)"><g transform="translate(22 86.5)"><line x1="36" y1="136.91" x2="246" y2="136.91" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="36" y1="150" x2="36" y2="6" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="246,136.91 239,133.76 239,140.06" fill="#1F2933"/>
+<polygon points="36,6 32.85,13 39.15,13" fill="#1F2933"/>
+<g clip-path="url(#kcb5e526_1)">
+<polyline points="38.28,93.81 39.14,92.69 39.99,91.55 40.85,90.4 41.71,89.23 42.56,88.06 43.42,86.88 44.27,85.69 45.13,84.49 45.99,83.28 46.84,82.07 47.7,80.85 48.55,79.63 49.41,78.41 50.27,77.18 51.12,75.95 51.98,74.73 52.83,73.5 53.69,72.28 54.55,71.05 55.4,69.84 56.26,68.62 57.11,67.42 57.97,66.22 58.83,65.02 59.68,63.84 60.54,62.66 61.39,61.5 62.25,60.34 63.11,59.2 63.96,58.07 64.82,56.96 65.67,55.86 66.53,54.78 67.39,53.71 68.24,52.66 69.1,51.63 69.95,50.62 70.81,49.63 71.67,48.66 72.52,47.71 73.38,46.78 74.23,45.87 75.09,44.99 75.95,44.14 76.8,43.31 77.66,42.5 78.51,41.72 79.37,40.97 80.23,40.24 81.08,39.55 81.94,38.88 82.79,38.24 83.65,37.63 84.51,37.05 85.36,36.51 86.22,35.99 87.07,35.5 87.93,35.05 88.79,34.63 89.64,34.24 90.5,33.88 91.35,33.56 92.21,33.27 93.07,33.02 93.92,32.79 94.78,32.61 95.63,32.45 96.49,32.33 97.35,32.25 98.2,32.2 99.06,32.18 99.91,32.2 100.77,32.25 101.62,32.34 102.48,32.46 103.34,32.62 104.19,32.81 105.05,33.03 105.9,33.29 106.76,33.58 107.62,33.91 108.47,34.27 109.33,34.66 110.18,35.08 111.04,35.54 111.9,36.03 112.75,36.55 113.61,37.1 114.46,37.68 115.32,38.29 116.18,38.93 117.03,39.6 117.89,40.3 118.74,41.03 119.6,41.78 120.46,42.56 121.31,43.37 122.17,44.2 123.02,45.06 123.88,45.94 124.74,46.85 125.59,47.78 126.45,48.73 127.3,49.7 128.16,50.7 129.02,51.71 129.87,52.74 130.73,53.79 131.58,54.86 132.44,55.95 133.3,57.05 134.15,58.16 135.01,59.29 135.86,60.43 136.72,61.59 137.58,62.75 138.43,63.93 139.29,65.11 140.14,66.31 141,67.51 141.86,68.72 142.71,69.93 143.57,71.15 144.42,72.37 145.28,73.6 146.14,74.82 146.99,76.05 147.85,77.28 148.7,78.5 149.56,79.73 150.42,80.95 151.27,82.16 152.13,83.37 152.98,84.58 153.84,85.78 154.7,86.97 155.55,88.15 156.41,89.32 157.26,90.48 158.12,91.63 158.98,92.77 159.83,93.9 160.69,95.01 161.54,96.1 162.4,97.18 163.26,98.24 164.11,99.28 164.97,100.31 165.82,101.32 166.68,102.3 167.54,103.27 168.39,104.21 169.25,105.13 170.1,106.03 170.96,106.9 171.82,107.75 172.67,108.57 173.53,109.37 174.38,110.14 175.24,110.89 176.1,111.6 176.95,112.29 177.81,112.95 178.66,113.58 179.52,114.18 180.38,114.75 181.23,115.29 182.09,115.8 182.94,116.27 183.8,116.72 184.65,117.13 185.51,117.51 186.37,117.85 187.22,118.17 188.08,118.45 188.93,118.69 189.79,118.9 190.65,119.08 191.5,119.22 192.36,119.33 193.21,119.41 194.07,119.45 194.93,119.45 195.78,119.42 196.64,119.36 197.49,119.26 198.35,119.13 199.21,118.96 200.06,118.76 200.92,118.53 201.77,118.26 202.63,117.96 203.49,117.62 204.34,117.25 205.2,116.85 206.05,116.42 206.91,115.95 207.77,115.46 208.62,114.93 209.48,114.37 210.33,113.78 211.19,113.16 212.05,112.51 212.9,111.83 213.76,111.12 214.61,110.39 215.47,109.63 216.33,108.84 217.18,108.02 218.04,107.18 218.89,106.31 219.75,105.42 220.61,104.51 221.46,103.58 222.32,102.62 223.17,101.64 224.03,100.64 224.89,99.62 225.74,98.58 226.6,97.53 227.45,96.45 228.31,95.36 229.17,94.26 230.02,93.14 230.88,92.01 231.73,90.86 232.59,89.7 233.45,88.53 234.3,87.35 235.16,86.17 236.01,84.97 236.87,83.77 237.73,82.56 238.58,81.34 239.44,80.12 240.29,78.9 241.15,77.67 242.01,76.45 242.86,75.22 243.72,73.99" fill="none" stroke="#2F6FD0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<line x1="76.2" y1="32.18" x2="121.85" y2="32.18" stroke="#D14343" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="171.81" y1="119.45" x2="217.46" y2="119.45" stroke="#D14343" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="99.02" cy="32.18" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="194.64" cy="119.45" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="99.02" cy="27.18" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="87.02" y1="18.22" x2="99.02" y2="27.18" stroke="#D14343" stroke-width="1" stroke-linecap="round"/>
+<text x="87.02" y="19.94" text-anchor="middle" font-size="11.5" fill="#D14343"><tspan >极大值点 x₀</tspan></text>
+<circle cx="190.64" cy="123.45" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="147.85" y1="131.67" x2="190.64" y2="123.45" stroke="#D14343" stroke-width="1" stroke-linecap="round"/>
+<text x="147.85" y="133.4" text-anchor="middle" font-size="11.5" fill="#D14343"><tspan >极小值点 x₁</tspan></text>
+<text x="132.81" y="33.91" text-anchor="start" font-size="11.5" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >f′(x₀) = 0</tspan></text>
+<text x="129.33" y="178.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >若 x₀ 是极值点且 f′(x₀) 存在，则 f′(x₀) = 0</tspan></text>
+<text x="53.46" y="204.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >登顶前一直在上坡：</tspan></text>
+<text x="170.1" y="204.32" text-anchor="start" font-size="12" fill="#2E9E5B" font-weight="700"><tspan >f′ &gt; 0</tspan></text>
+<text x="53.46" y="226.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >过山顶后转为下坡：</tspan></text>
+<text x="170.1" y="226.32" text-anchor="start" font-size="12" fill="#E07B1F" font-weight="700"><tspan >f′ &lt; 0</tspan></text>
+<text x="129.33" y="252.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >坡度从正到负连续变化，山顶处只能为 0</tspan></text>
+<text x="129.33" y="278.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >谷底同理：极小值点处的切线也是水平的</tspan></text></g></g>
+<g clip-path="url(#kb5e526_1)"><g transform="translate(310.67 86.5)"><line x1="36" y1="150" x2="246" y2="150" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="36" y1="150" x2="36" y2="6" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="246,150 239,146.85 239,153.15" fill="#1F2933"/>
+<polygon points="36,6 32.85,13 39.15,13" fill="#1F2933"/>
+<g clip-path="url(#kcb5e526_2)">
+<polyline points="36,153.55 36.88,151.95 37.75,150.35 38.62,148.76 39.5,147.17 40.38,145.58 41.25,144 42.12,142.42 43,140.85 43.88,139.28 44.75,137.72 45.62,136.16 46.5,134.61 47.38,133.07 48.25,131.53 49.12,130 50,128.48 50.88,126.96 51.75,125.45 52.62,123.94 53.5,122.45 54.38,120.96 55.25,119.48 56.12,118.01 57,116.54 57.88,115.09 58.75,113.64 59.62,112.21 60.5,110.78 61.37,109.36 62.25,107.95 63.12,106.55 64,105.16 64.88,103.78 65.75,102.41 66.62,101.06 67.5,99.71 68.38,98.37 69.25,97.05 70.12,95.73 71,94.43 71.88,93.14 72.75,91.86 73.62,90.6 74.5,89.34 75.38,88.1 76.25,86.87 77.12,85.65 78,84.45 78.88,83.26 79.75,82.08 80.62,80.92 81.5,79.77 82.38,78.63 83.25,77.51 84.12,76.4 85,75.31 85.88,74.23 86.75,73.16 87.62,72.11 88.5,71.07 89.38,70.05 90.25,69.05 91.12,68.06 92,67.08 92.88,66.12 93.75,65.18 94.62,64.25 95.5,63.34 96.38,62.45 97.25,61.57 98.13,60.7 99,59.86 99.88,59.03 100.75,58.21 101.62,57.42 102.5,56.64 103.38,55.87 104.25,55.13 105.12,54.4 106,53.69 106.88,53 107.75,52.32 108.63,51.66 109.5,51.02 110.38,50.4 111.25,49.79 112.13,49.21 113,48.64 113.88,48.09 114.75,47.55 115.62,47.04 116.5,46.55 117.38,46.07 118.25,45.61 119.13,45.17 120,44.75 120.88,44.35 121.75,43.96 122.62,43.6 123.5,43.25 124.37,42.92 125.25,42.61 126.13,42.33 127,42.05 127.88,41.8 128.75,41.57 129.62,41.36 130.5,41.16 131.38,40.99 132.25,40.84 133.12,40.7 134,40.58 134.88,40.49 135.75,40.41 136.62,40.35 137.5,40.31 138.38,40.29 139.25,40.29 140.12,40.31 141,40.34 141.88,40.4 142.75,40.48 143.62,40.57 144.5,40.69 145.38,40.82 146.25,40.98 147.12,41.15 148,41.34 148.88,41.55 149.75,41.78 150.62,42.03 151.5,42.3 152.38,42.59 153.25,42.9 154.12,43.22 155,43.57 155.88,43.93 156.75,44.31 157.62,44.71 158.5,45.13 159.38,45.57 160.25,46.03 161.13,46.51 162,47 162.88,47.51 163.75,48.04 164.62,48.59 165.5,49.16 166.38,49.74 167.25,50.35 168.12,50.97 169,51.61 169.88,52.27 170.75,52.94 171.62,53.63 172.5,54.34 173.38,55.07 174.25,55.81 175.12,56.57 176,57.35 176.88,58.15 177.75,58.96 178.62,59.79 179.5,60.63 180.37,61.5 181.25,62.37 182.12,63.27 183,64.18 183.88,65.1 184.75,66.05 185.62,67 186.5,67.98 187.38,68.97 188.25,69.97 189.12,70.99 190,72.03 190.88,73.07 191.75,74.14 192.62,75.22 193.5,76.31 194.38,77.42 195.25,78.54 196.12,79.67 197,80.82 197.87,81.99 198.75,83.16 199.62,84.35 200.5,85.55 201.38,86.77 202.25,88 203.12,89.24 204,90.49 204.88,91.76 205.75,93.04 206.62,94.33 207.5,95.63 208.38,96.94 209.25,98.26 210.12,99.6 211,100.95 211.88,102.3 212.75,103.67 213.62,105.05 214.5,106.44 215.37,107.84 216.25,109.24 217.12,110.66 218,112.09 218.88,113.53 219.75,114.97 220.63,116.43 221.5,117.89 222.38,119.36 223.25,120.84 224.12,122.33 225,123.82 225.88,125.32 226.75,126.83 227.63,128.35 228.5,129.88 229.38,131.41 230.25,132.94 231.13,134.49 232,136.04 232.88,137.59 233.75,139.15 234.62,140.72 235.5,142.29 236.38,143.87 237.25,145.45 238.12,147.04 239,148.63 239.88,150.22 240.75,151.82 241.62,153.42 242.5,155.03 243.38,156.63 244.25,158.24 245.12,159.86 246,161.47" fill="none" stroke="#2F6FD0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<line x1="89.11" y1="40.29" x2="188.58" y2="40.29" stroke="#D14343" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="72.53" y1="92.18" x2="138.85" y2="40.29" stroke="#2E9E5B" stroke-width="2" stroke-linecap="round"/>
+<line x1="138.85" y1="40.29" x2="205.16" y2="92.18" stroke="#E07B1F" stroke-width="2" stroke-linecap="round"/>
+<circle cx="72.53" cy="92.18" r="4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="205.16" cy="92.18" r="4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="138.85" cy="40.29" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="72.53" y="163.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B"><tspan >x₀+h</tspan></text>
+<text x="138.85" y="163.89" text-anchor="middle" font-size="11.5" fill="#D14343"><tspan >x₀</tspan></text>
+<text x="205.16" y="163.89" text-anchor="middle" font-size="11.5" fill="#E07B1F"><tspan >x₀+h</tspan></text>
+<text x="39.32" y="140.69" text-anchor="start" font-size="11.5" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >h&lt;0：差商≥0</tspan></text>
+<text x="242.68" y="140.69" text-anchor="end" font-size="11.5" fill="#E07B1F" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >h&gt;0：差商≤0</tspan></text>
+<text x="22.87" y="182.32" text-anchor="start" font-size="12" fill="#E07B1F" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&gt;0</tspan></text>
+<text x="46.45" y="182.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >：分子 ≤ 0、分母 &gt; 0 ⟹ 差商 ≤ 0</tspan></text>
+<text x="76.51" y="204.75" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan >右极限：</tspan></text>
+<text x="130.51" y="204.75" text-anchor="start" font-size="12.5" fill="#E07B1F" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.75" dy="2.5">0</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤0</tspan></text>
+<text x="22.87" y="230.32" text-anchor="start" font-size="12" fill="#2E9E5B" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&lt;0</tspan></text>
+<text x="46.45" y="230.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >：分子 ≤ 0、分母 &lt; 0 ⟹ 差商 ≥ 0</tspan></text>
+<text x="76.51" y="252.75" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan >左极限：</tspan></text>
+<text x="130.51" y="252.75" text-anchor="start" font-size="12.5" fill="#2E9E5B" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.75" dy="2.5">0</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≥0</tspan></text>
+<text x="129.33" y="269.61" text-anchor="middle" font-size="13.5" fill="#D14343" font-weight="700"><tspan >两者同时成立，只能 f′(x₀) = 0</tspan></text>
+<rect x="32" y="305" width="94" height="18" rx="4" fill="#f9e7d7" stroke="none" stroke-width="1.2"/>
+<rect x="130" y="305" width="94" height="18" rx="4" fill="#d9eee1" stroke="none" stroke-width="1.2"/>
+<text x="54.5" y="315.95" text-anchor="middle" font-size="13" fill="#a85c17" font-weight="700"><tspan >≤0</tspan></text>
+<text x="152.5" y="315.95" text-anchor="middle" font-size="13" fill="#227644" font-weight="700"><tspan >≥0</tspan></text>
+<text x="103.5" y="315.95" text-anchor="middle" font-size="13" fill="#a85c17" font-weight="700"><tspan >≤0</tspan></text>
+<text x="201.5" y="315.95" text-anchor="middle" font-size="13" fill="#227644" font-weight="700"><tspan >≥0</tspan></text>
+<circle cx="128" cy="314" r="9" fill="#FFFFFF" stroke="#D14343" stroke-width="1.3"/>
+<text x="128" y="315.72" text-anchor="middle" font-size="11.5" fill="#D14343" font-weight="700"><tspan >0</tspan></text>
+<text x="79" y="287.84" text-anchor="middle" font-size="11" fill="#a85c17" font-weight="700"><tspan >f′(x₀) ≤ 0</tspan></text>
+<text x="177" y="287.84" text-anchor="middle" font-size="11" fill="#227644" font-weight="700"><tspan >f′(x₀) ≥ 0</tspan></text></g></g>
+<g clip-path="url(#kb5e526_2)"><g transform="translate(599.33 86.5)"><line x1="75.38" y1="6" x2="75.38" y2="150" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="206.62" y1="6" x2="206.62" y2="150" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="36" y1="78" x2="246" y2="78" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="141" y1="150" x2="141" y2="6" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="246,78 239,74.85 239,81.15" fill="#1F2933"/>
+<polygon points="141,6 137.85,13 144.15,13" fill="#1F2933"/>
+<line x1="75.38" y1="75" x2="75.38" y2="81" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="75.38" y="92.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >-1</tspan></text>
+<line x1="206.62" y1="75" x2="206.62" y2="81" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="206.62" y="92.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<g clip-path="url(#kcb5e526_3)">
+<polyline points="36,164.74 36.88,162.59 37.75,160.47 38.62,158.39 39.5,156.35 40.38,154.34 41.25,152.37 42.12,150.43 43,148.52 43.88,146.65 44.75,144.81 45.62,143.01 46.5,141.23 47.38,139.49 48.25,137.78 49.12,136.11 50,134.46 50.87,132.85 51.75,131.27 52.62,129.72 53.5,128.2 54.38,126.71 55.25,125.24 56.12,123.81 57,122.41 57.88,121.04 58.75,119.69 59.63,118.38 60.5,117.09 61.38,115.83 62.25,114.59 63.12,113.39 64,112.21 64.88,111.05 65.75,109.93 66.62,108.83 67.5,107.75 68.38,106.7 69.25,105.68 70.12,104.68 71,103.7 71.88,102.75 72.75,101.82 73.62,100.92 74.5,100.03 75.38,99.18 76.25,98.34 77.12,97.53 78,96.74 78.88,95.97 79.75,95.22 80.62,94.49 81.5,93.78 82.38,93.1 83.25,92.43 84.12,91.79 85,91.16 85.88,90.55 86.75,89.96 87.62,89.39 88.5,88.84 89.38,88.31 90.25,87.79 91.12,87.3 92,86.82 92.88,86.35 93.75,85.9 94.62,85.47 95.5,85.06 96.38,84.66 97.25,84.27 98.12,83.91 99,83.55 99.88,83.21 100.75,82.89 101.62,82.57 102.5,82.28 103.38,81.99 104.25,81.72 105.12,81.46 106,81.21 106.87,80.98 107.75,80.75 108.62,80.54 109.5,80.34 110.37,80.15 111.25,79.97 112.13,79.8 113,79.64 113.88,79.5 114.75,79.36 115.62,79.22 116.5,79.1 117.37,78.99 118.25,78.88 119.12,78.78 120,78.69 120.88,78.61 121.75,78.53 122.62,78.46 123.5,78.4 124.38,78.34 125.25,78.29 126.12,78.25 127,78.21 127.87,78.17 128.75,78.14 129.62,78.11 130.5,78.09 131.38,78.07 132.25,78.05 133.12,78.04 134,78.03 134.88,78.02 135.75,78.01 136.62,78.01 137.5,78 138.38,78 139.25,78 140.12,78 141,78 141.88,78 142.75,78 143.62,78 144.5,78 145.38,77.99 146.25,77.99 147.12,77.98 148,77.97 148.88,77.96 149.75,77.95 150.62,77.93 151.5,77.91 152.38,77.89 153.25,77.86 154.12,77.83 155,77.79 155.88,77.75 156.75,77.71 157.62,77.66 158.5,77.6 159.38,77.54 160.25,77.47 161.12,77.39 162,77.31 162.88,77.22 163.75,77.12 164.62,77.01 165.5,76.9 166.38,76.78 167.25,76.64 168.13,76.5 169,76.36 169.88,76.2 170.75,76.03 171.62,75.85 172.5,75.66 173.37,75.46 174.25,75.25 175.12,75.02 176,74.79 176.88,74.54 177.75,74.28 178.62,74.01 179.5,73.72 180.38,73.43 181.25,73.11 182.12,72.79 183,72.45 183.88,72.09 184.75,71.73 185.62,71.34 186.5,70.94 187.38,70.53 188.25,70.1 189.12,69.65 190,69.18 190.88,68.7 191.75,68.21 192.63,67.69 193.5,67.16 194.38,66.61 195.25,66.04 196.12,65.45 197,64.84 197.88,64.21 198.75,63.57 199.62,62.9 200.5,62.22 201.38,61.51 202.25,60.78 203.12,60.03 204,59.26 204.87,58.47 205.75,57.66 206.62,56.82 207.5,55.97 208.38,55.08 209.25,54.18 210.12,53.25 211,52.3 211.88,51.32 212.75,50.32 213.62,49.3 214.5,48.25 215.38,47.17 216.25,46.07 217.12,44.95 218,43.79 218.88,42.61 219.75,41.41 220.62,40.17 221.5,38.91 222.38,37.62 223.25,36.31 224.12,34.96 225,33.59 225.88,32.19 226.75,30.76 227.63,29.29 228.5,27.8 229.38,26.28 230.25,24.73 231.12,23.15 232,21.54 232.88,19.89 233.75,18.22 234.62,16.51 235.5,14.77 236.38,12.99 237.25,11.19 238.12,9.35 239,7.48 239.88,5.57 240.75,3.63 241.62,1.66 242.5,-0.35 243.38,-2.39 244.25,-4.47 245.12,-6.59 246,-8.74" fill="none" stroke="#2F6FD0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<line x1="81.94" y1="78" x2="200.06" y2="78" stroke="#D14343" stroke-width="3" stroke-linecap="round"/>
+<circle cx="141" cy="78" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="148.88" y="71.37" text-anchor="start" font-size="11.5" fill="#D14343" font-weight="700"><tspan >f′(0) = 0</tspan></text>
+<text x="133.12" y="71.37" text-anchor="end" font-size="11.5" fill="#D14343" font-weight="700"><tspan >切线水平</tspan></text>
+<text x="147.56" y="26.48" text-anchor="start" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >y = x³</tspan></text>
+<rect x="8" y="172" width="104" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="60" y="190.8" text-anchor="middle" font-size="12" fill="#288b50"><tspan >可导的极值点</tspan></text>
+<rect x="156" y="172" width="94" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="203" y="190.8" text-anchor="middle" font-size="12" fill="#2962b7"><tspan >f′(x₀) = 0</tspan></text>
+<line x1="118" y1="189" x2="145.2" y2="189" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="150,189 144,186.3 144,191.7" fill="#2E9E5B"/>
+<text x="134" y="171.84" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<rect x="8" y="222" width="94" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="55" y="240.8" text-anchor="middle" font-size="12" fill="#2962b7"><tspan >f′(x₀) = 0</tspan></text>
+<rect x="146" y="222" width="104" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="198" y="240.8" text-anchor="middle" font-size="12" fill="#c56c1b"><tspan >极值点</tspan></text>
+<line x1="108" y1="239" x2="135.2" y2="239" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="140,239 134,236.3 134,241.7" fill="#D14343"/>
+<line x1="118" y1="233" x2="130" y2="245" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="118" y1="245" x2="130" y2="233" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<text x="124" y="221.84" text-anchor="middle" font-size="11" fill="#D14343" font-weight="700"><tspan >✗</tspan></text>
+<text x="129.33" y="280.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan >费马引理只是必要条件，不是充分条件</tspan></text>
+<text x="129.33" y="304.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >f(x) = x³ 在 x = 0 处 f′(0) = 0，却并非极值点</tspan></text></g></g>
+</svg>

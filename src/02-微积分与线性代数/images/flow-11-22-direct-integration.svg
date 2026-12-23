@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 435" width="880" height="435" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>直接积分法</title>
+<defs>
+<clipPath id="k435eef_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k435eef_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k435eef_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">直接积分法</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Direct Integration</text>
+<rect x="14" y="56" width="274.67" height="365.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >方法：先化简，再查表逐项积分</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="365.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >示例：逐项套用基本积分表</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="365.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >易错：漏 C、忘化简、n=−1 陷阱</tspan></text>
+<g clip-path="url(#k435eef_0)"><g transform="translate(22 86.5)"><rect x="6" y="6" width="72.67" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="42.33" y="24.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >化简展开</tspan></text>
+<line x1="78.67" y1="23" x2="87.87" y2="23" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="92.67,23 86.67,20.3 86.67,25.7" fill="#1F2933"/>
+<rect x="92.67" y="6" width="72.67" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="24.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >查积分表</tspan></text>
+<line x1="165.33" y1="23" x2="174.53" y2="23" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="179.33,23 173.33,20.3 173.33,25.7" fill="#1F2933"/>
+<rect x="179.33" y="6" width="72.67" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="215.67" y="24.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >逐项积分</tspan></text>
+<rect x="14" y="66" width="90" height="90" rx="0" fill="#d5e2f6" stroke="none" stroke-width="1.2"/>
+<rect x="104" y="66" width="36" height="90" rx="0" fill="#d5ecde" stroke="none" stroke-width="1.2"/>
+<rect x="14" y="156" width="90" height="36" rx="0" fill="#d5ecde" stroke="none" stroke-width="1.2"/>
+<rect x="104" y="156" width="36" height="36" rx="0" fill="#f6d7bc" stroke="none" stroke-width="1.2"/>
+<rect x="14" y="66" width="126" height="126" rx="0" fill="none" stroke="#1F2933" stroke-width="1.3"/>
+<line x1="104" y1="66" x2="104" y2="192" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="14" y1="156" x2="140" y2="156" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="59" y="113.1" text-anchor="middle" font-size="14" fill="#23539c" font-weight="700"><tspan >x²</tspan></text>
+<text x="122" y="113.1" text-anchor="middle" font-size="14" fill="#227644" font-weight="700"><tspan >x</tspan></text>
+<text x="59" y="176.1" text-anchor="middle" font-size="14" fill="#227644" font-weight="700"><tspan >x</tspan></text>
+<text x="122" y="176.1" text-anchor="middle" font-size="14" fill="#a85c17" font-weight="700"><tspan >1</tspan></text>
+<text x="59" y="54.56" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >x</tspan></text>
+<text x="122" y="54.56" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >1</tspan></text>
+<text x="8" y="112.73" text-anchor="end" font-size="11.5" fill="#6B7280"><tspan >x</tspan></text>
+<text x="8" y="175.73" text-anchor="end" font-size="11.5" fill="#6B7280"><tspan >1</tspan></text>
+<text x="77" y="211.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >(x + 1)² = x² + 2x + 1</tspan></text>
+<text x="150" y="79.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >逐项积分：</tspan></text>
+<text x="150" y="102.32" text-anchor="start" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >∫x²dx = x³/3</tspan></text>
+<text x="150" y="124.32" text-anchor="start" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >∫2x dx = x²</tspan></text>
+<text x="150" y="146.32" text-anchor="start" font-size="12" fill="#E07B1F" font-weight="600"><tspan >∫1 dx = x</tspan></text>
+<text x="150" y="172.32" text-anchor="start" font-size="12" fill="#D14343" font-weight="700"><tspan >+ C</tspan></text>
+<text x="129.33" y="232.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >例：∫(x+1)²dx = ∫(x²+2x+1)dx</tspan></text>
+<text x="65.11" y="257.18" text-anchor="start" font-size="13" fill="#6B7280"><tspan >结果 </tspan></text>
+<text x="97.12" y="257.18" text-anchor="start" font-size="13" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">³)/3+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="9.1" dy="-5.46">2</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan></text>
+<text x="129.33" y="284.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >先化简，再逐项套用基本积分表</tspan></text>
+<text x="129.33" y="308.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >这是最基础的一类积分方法</tspan></text></g></g>
+<g clip-path="url(#k435eef_1)"><g transform="translate(310.67 86.5)"><rect x="31.53" y="8" width="39.4" height="26" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="51.23" y="22.8" text-anchor="middle" font-size="12" fill="#c56c1b" font-weight="600"><tspan >x³</tspan></text>
+<line x1="51.23" y1="38" x2="51.23" y2="52" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="51.23,56 53.48,51 48.98,51" fill="#6B7280"/>
+<rect x="31.53" y="60" width="39.4" height="26" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="51.23" y="74.8" text-anchor="middle" font-size="12" fill="#288b50" font-weight="600"><tspan >x⁴/4</tspan></text>
+<rect x="80.93" y="8" width="41.08" height="26" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="101.47" y="22.8" text-anchor="middle" font-size="12" fill="#c56c1b" font-weight="600"><tspan >2x</tspan></text>
+<line x1="101.47" y1="38" x2="101.47" y2="52" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="101.47,56 103.72,51 99.22,51" fill="#6B7280"/>
+<rect x="80.93" y="60" width="41.08" height="26" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="101.47" y="74.8" text-anchor="middle" font-size="12" fill="#288b50" font-weight="600"><tspan >x²</tspan></text>
+<rect x="132.01" y="8" width="43.36" height="26" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="153.69" y="22.8" text-anchor="middle" font-size="12" fill="#c56c1b" font-weight="600"><tspan >−5</tspan></text>
+<line x1="153.69" y1="38" x2="153.69" y2="52" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="153.69,56 155.94,51 151.44,51" fill="#6B7280"/>
+<rect x="132.01" y="60" width="43.36" height="26" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="153.69" y="74.8" text-anchor="middle" font-size="12" fill="#288b50" font-weight="600"><tspan >−5x</tspan></text>
+<rect x="185.37" y="60" width="41.76" height="26" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="206.25" y="74.8" text-anchor="middle" font-size="12" fill="#b83b3b" font-weight="600"><tspan >+ C</tspan></text>
+<text x="129.33" y="109.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >∫(x³ + 2x − 5)dx = x⁴/4 + x² − 5x + C</tspan></text>
+<rect x="51.79" y="130" width="44.8" height="26" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="74.19" y="144.8" text-anchor="middle" font-size="12" fill="#c56c1b" font-weight="600"><tspan >3/x</tspan></text>
+<line x1="74.19" y1="160" x2="74.19" y2="174" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="74.19,178 76.44,173 71.94,173" fill="#6B7280"/>
+<rect x="51.79" y="182" width="44.8" height="26" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="74.19" y="196.8" text-anchor="middle" font-size="12" fill="#288b50" font-weight="600"><tspan >3ln|x|</tspan></text>
+<rect x="106.59" y="130" width="48.52" height="26" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="130.85" y="144.8" text-anchor="middle" font-size="12" fill="#c56c1b" font-weight="600"><tspan >2eˣ</tspan></text>
+<line x1="130.85" y1="160" x2="130.85" y2="174" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="130.85,178 133.1,173 128.6,173" fill="#6B7280"/>
+<rect x="106.59" y="182" width="48.52" height="26" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="130.85" y="196.8" text-anchor="middle" font-size="12" fill="#288b50" font-weight="600"><tspan >2eˣ</tspan></text>
+<rect x="165.11" y="182" width="41.76" height="26" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="185.99" y="196.8" text-anchor="middle" font-size="12" fill="#b83b3b" font-weight="600"><tspan >+ C</tspan></text>
+<text x="129.33" y="235.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >∫(3/x + 2eˣ)dx = 3ln|x| + 2eˣ + C</tspan></text>
+<text x="129.33" y="264.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >每一项都能在基本积分表里找到对应条目</tspan></text>
+<text x="129.33" y="290.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >系数 3、2 直接乘在积分结果里</tspan></text>
+<text x="129.33" y="316.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >被积函数代数化简后，逐项套表</tspan></text></g></g>
+<g clip-path="url(#k435eef_2)"><g transform="translate(599.33 86.5)"><text x="6" y="16.32" text-anchor="start" font-size="12" fill="#1F2933" font-weight="700"><tspan >① 漏写常数 C</tspan></text>
+<rect x="14" y="26" width="112" height="28" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="70" y="41.65" text-anchor="middle" font-size="11" fill="#5e6471"><tspan >∫x²dx = x³/3</tspan></text>
+<rect x="140" y="26" width="112" height="28" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="196" y="41.65" text-anchor="middle" font-size="11" fill="#288b50" font-weight="600"><tspan >∫x²dx = x³/3 + C</tspan></text>
+<line x1="3" y1="36" x2="11" y2="44" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="3" y1="44" x2="11" y2="36" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<text x="133" y="41.65" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<text x="6" y="80.32" text-anchor="start" font-size="12" fill="#1F2933" font-weight="700"><tspan >② 忘了先化简</tspan></text>
+<rect x="14" y="90" width="112" height="28" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="70" y="105.65" text-anchor="middle" font-size="11" fill="#5e6471"><tspan >不展开，直接套表</tspan></text>
+<rect x="140" y="90" width="112" height="28" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="196" y="105.65" text-anchor="middle" font-size="11" fill="#288b50" font-weight="600"><tspan >先展开，再逐项积分</tspan></text>
+<line x1="3" y1="100" x2="11" y2="108" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="3" y1="108" x2="11" y2="100" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<text x="133" y="105.65" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<text x="6" y="144.32" text-anchor="start" font-size="12" fill="#1F2933" font-weight="700"><tspan >③ n = −1 的陷阱</tspan></text>
+<rect x="14" y="154" width="112" height="46" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="70" y="170.84" text-anchor="middle" font-size="11" fill="#5e6471"><tspan >n = −1 时 n+1 = 0</tspan></text>
+<text x="70" y="186.46" text-anchor="middle" font-size="11" fill="#5e6471"><tspan >公式的分母为 0，失效</tspan></text>
+<rect x="140" y="154" width="112" height="46" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="196" y="170.84" text-anchor="middle" font-size="11" fill="#288b50" font-weight="600"><tspan >改用 ∫dx/x</tspan></text>
+<text x="196" y="186.46" text-anchor="middle" font-size="11" fill="#288b50" font-weight="600"><tspan >= ln|x| + C</tspan></text>
+<line x1="3" y1="173" x2="11" y2="181" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="3" y1="181" x2="11" y2="173" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<text x="133" y="178.65" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<text x="129.33" y="226.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >n = −1 是幂函数积分公式唯一的例外</tspan></text>
+<text x="20.5" y="252.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >n ≠ −1 时公式照用：</tspan></text>
+<text x="141.93" y="252.32" text-anchor="start" font-size="12" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="-5.04">-2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=-1/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan></text>
+<text x="129.33" y="282.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan >易错点都出在「先化简」和「+C」上</tspan></text>
+<text x="129.33" y="308.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >算完求导验算，能回到被积函数才算对</tspan></text></g></g>
+</svg>
