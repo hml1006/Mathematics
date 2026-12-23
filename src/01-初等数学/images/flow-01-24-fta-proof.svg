@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>唯一性证明（使用欧几里得引理）</title>
+<defs>
+<clipPath id="k3f9c1c_0"><rect x="202" y="64" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="k3f9c1c_1"><rect x="202" y="192" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="k3f9c1c_2"><rect x="202" y="320" width="656" height="98" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">唯一性证明（使用欧几里得引理）</text>
+<rect x="14" y="56" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="75.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >存</tspan><tspan >在</tspan><tspan >性</tspan><tspan >：</tspan><tspan >存</tspan><tspan >在</tspan><tspan >性</tspan><tspan >用</tspan><tspan >反</tspan><tspan >证</tspan></text>
+<text x="48" y="93.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >法</tspan></text>
+<rect x="14" y="184" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<circle cx="33" cy="203" r="10" fill="#2E9E5B"/>
+<text x="33" y="207.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="48" y="203.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >引</tspan><tspan >理</tspan><tspan >：</tspan><tspan >唯</tspan><tspan >一</tspan><tspan >性</tspan><tspan >依</tspan><tspan >赖</tspan><tspan >欧</tspan><tspan >几</tspan></text>
+<text x="48" y="221.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >里</tspan><tspan >得</tspan><tspan >引</tspan><tspan >理</tspan></text>
+<rect x="14" y="312" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<circle cx="33" cy="331" r="10" fill="#E07B1F"/>
+<text x="33" y="335.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="331.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >唯</tspan><tspan >一</tspan><tspan >性</tspan><tspan >：</tspan><tspan >设</tspan><tspan >同</tspan><tspan >一</tspan><tspan >数</tspan><tspan >有</tspan><tspan >两</tspan></text>
+<text x="48" y="349.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >种</tspan><tspan >质</tspan><tspan >因</tspan><tspan >数</tspan><tspan >分</tspan><tspan >解</tspan></text>
+<g clip-path="url(#k3f9c1c_0)"><g transform="translate(202 64)"><rect x="14" y="28" width="114" height="42" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="71" y="42.84" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >假</tspan><tspan >设</tspan><tspan >存</tspan><tspan >在</tspan><tspan >不</tspan><tspan >满</tspan><tspan >足</tspan><tspan >的</tspan><tspan >整</tspan></text>
+<text x="71" y="58.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >数</tspan></text>
+<line x1="128" y1="49" x2="137.2" y2="49" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="142,49 136,46.3 136,51.7" fill="#1F2933"/>
+<rect x="142" y="28" width="114" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="199" y="50.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >取其中最小的 n</tspan></text>
+<line x1="256" y1="49" x2="265.2" y2="49" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="270,49 264,46.3 264,51.7" fill="#1F2933"/>
+<rect x="270" y="28" width="114" height="42" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="327" y="42.84" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >n</tspan><tspan > </tspan><tspan >是</tspan><tspan >合</tspan><tspan >数</tspan><tspan >，</tspan><tspan >n</tspan><tspan >=</tspan><tspan >ab</tspan><tspan >（</tspan><tspan >a</tspan><tspan >,</tspan></text>
+<text x="327" y="58.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >b</tspan><tspan >&lt;</tspan><tspan >n</tspan><tspan >）</tspan></text>
+<line x1="384" y1="49" x2="393.2" y2="49" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="398,49 392,46.3 392,51.7" fill="#1F2933"/>
+<rect x="398" y="28" width="114" height="42" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="455" y="42.84" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >a</tspan><tspan >,</tspan><tspan >b</tspan><tspan > </tspan><tspan >可</tspan><tspan >分</tspan><tspan >解</tspan><tspan > </tspan><tspan >⇒</tspan><tspan > </tspan><tspan >n</tspan><tspan > </tspan><tspan >可</tspan><tspan >分</tspan></text>
+<text x="455" y="58.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >解</tspan></text>
+<line x1="512" y1="49" x2="521.2" y2="49" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="526,49 520,46.3 520,51.7" fill="#1F2933"/>
+<rect x="526" y="28" width="114" height="42" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="583" y="50.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >矛盾</tspan></text></g></g>
+<g clip-path="url(#k3f9c1c_1)"><g transform="translate(202 192)"><text x="14" y="50.88" text-anchor="start" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >欧几里得引理</tspan></text>
+<text x="130" y="51.25" text-anchor="start" font-size="15" fill="#1F2933"><tspan >若质数 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ab</tspan><tspan >，则 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan > 或 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan></text></g></g>
+<g clip-path="url(#k3f9c1c_2)"><g transform="translate(202 320)"><rect x="14" y="28" width="114" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="71" y="50.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2·3·5=5·3·2</tspan></text>
+<line x1="128" y1="49" x2="137.2" y2="49" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="142,49 136,46.3 136,51.7" fill="#1F2933"/>
+<rect x="142" y="28" width="114" height="42" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="199" y="50.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >消去 5</tspan></text>
+<line x1="256" y1="49" x2="265.2" y2="49" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="270,49 264,46.3 264,51.7" fill="#1F2933"/>
+<rect x="270" y="28" width="114" height="42" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="327" y="50.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >消去 3</tspan></text>
+<line x1="384" y1="49" x2="393.2" y2="49" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="398,49 392,46.3 392,51.7" fill="#1F2933"/>
+<rect x="398" y="28" width="114" height="42" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="455" y="50.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >消去 2</tspan></text>
+<line x1="512" y1="49" x2="521.2" y2="49" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="526,49 520,46.3 520,51.7" fill="#1F2933"/>
+<rect x="526" y="28" width="114" height="42" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="583" y="50.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1=1</tspan></text></g></g>
+</svg>

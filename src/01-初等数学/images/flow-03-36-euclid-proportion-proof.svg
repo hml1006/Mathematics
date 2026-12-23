@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>思想二：补成一个长方形（欧几里得式的比例）</title>
+<defs>
+<clipPath id="k96fc56_0"><rect x="22" y="86.5" width="453.28" height="329" rx="4"/></clipPath>
+<clipPath id="k96fc56_1"><rect x="505.28" y="86.5" width="352.72" height="139.5" rx="4"/></clipPath>
+<clipPath id="k96fc56_2"><rect x="505.28" y="278.5" width="352.72" height="139.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">思想二：补成一个长方形（欧几里得式的比例）</text>
+<rect x="14" y="56" width="469.28" height="359.5" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="469.28" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构造：斜边上的高把大正方形分成两个矩形</tspan></text>
+<rect x="497.28" y="56" width="368.72" height="178" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="497.28" y="56" width="368.72" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="516.28" cy="75" r="10" fill="#2E9E5B"/>
+<text x="516.28" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="531.28" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >搬移：全等三角形 + 同底等高</tspan></text>
+<rect x="497.28" y="248" width="368.72" height="178" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="497.28" y="248" width="368.72" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="516.28" cy="267" r="10" fill="#E07B1F"/>
+<text x="516.28" y="271.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="531.28" y="268.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：两个矩形面积相加得 a²+b²=c²</tspan></text>
+<g clip-path="url(#k96fc56_0)"><g transform="translate(22 86.5)"><polygon points="81.6,172 174.4,172 174.4,317 81.6,317" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<polygon points="174.4,172 226.6,172 226.6,317 174.4,317" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<polygon points="81.6,172 174.4,102.4 104.8,9.6 12,79.2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<polygon points="226.6,172 174.4,102.4 244,50.2 296.2,119.8" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<polygon points="81.6,172 226.6,172 174.4,102.4" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.8"/>
+<line x1="174.4" y1="102.4" x2="174.4" y2="317" stroke="#D14343" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="166.4,108.4 172.4,116.4 180.4,110.4" fill="none" stroke="#6B7280" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="174.4,162 184.4,162 184.4,172" fill="none" stroke="#6B7280" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="75.22" y="180.18" text-anchor="end" font-size="12" fill="#1F2933" font-weight="700"><tspan >A</tspan></text>
+<text x="232.98" y="180.18" text-anchor="start" font-size="12" fill="#1F2933" font-weight="700"><tspan >B</tspan></text>
+<text x="174.4" y="86.4" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="700"><tspan >C</tspan></text>
+<text x="170.34" y="182.5" text-anchor="end" font-size="12" fill="#1F2933" font-weight="700"><tspan >D</tspan></text>
+<text x="128" y="240.8" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="700"><tspan >b²</tspan></text>
+<text x="200.5" y="240.8" text-anchor="middle" font-size="14" fill="#a85c17" font-weight="700"><tspan >a²</tspan></text>
+<text x="93.2" y="92.9" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="700"><tspan >b²</tspan></text>
+<text x="238.2" y="113.2" text-anchor="middle" font-size="14" fill="#a85c17" font-weight="700"><tspan >a²</tspan></text>
+<text x="128" y="266.52" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan >= 16</tspan></text>
+<text x="200.5" y="266.52" text-anchor="middle" font-size="11.5" fill="#a85c17"><tspan >= 9</tspan></text>
+<text x="135.8" y="149.4" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >b</tspan></text>
+<text x="190.1" y="146.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >a</tspan></text>
+<text x="110.6" y="164.52" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >c</tspan></text>
+<text x="306" y="24.75" text-anchor="start" font-size="12.5" fill="#1F2933" font-weight="700"><tspan >作斜边 AB 上的高 CD</tspan></text>
+<text x="306" y="50.32" text-anchor="start" font-size="12" fill="#6B7280"><tspan >高把斜边上的正方形</tspan></text>
+<text x="306" y="67.36" text-anchor="start" font-size="12" fill="#6B7280"><tspan >分成两个矩形</tspan></text>
+<text x="306" y="96.32" text-anchor="start" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >蓝色矩形面积 = b² = 16</tspan></text>
+<text x="306" y="120.32" text-anchor="start" font-size="12" fill="#a85c17" font-weight="600"><tspan >橙色矩形面积 = a² = 9</tspan></text>
+<text x="306" y="149.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >直角在 C，D 为垂足</tspan></text>
+<text x="306" y="175.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >图中取 a=3、b=4、c=5：</tspan></text>
+<rect x="312" y="186" width="116" height="24" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="340" y="199.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >线段</tspan></text>
+<text x="398" y="199.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >长度</tspan></text>
+<text x="340" y="223.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >AD</tspan></text>
+<text x="398" y="223.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >16/5</tspan></text>
+<text x="340" y="247.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >DB</tspan></text>
+<text x="398" y="247.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >9/5</tspan></text>
+<text x="340" y="271.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >CD</tspan></text>
+<text x="398" y="271.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >12/5</tspan></text>
+<line x1="312" y1="186" x2="312" y2="282" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="368" y1="186" x2="368" y2="282" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="428" y1="186" x2="428" y2="282" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="312" y1="186" x2="428" y2="186" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="312" y1="210" x2="428" y2="210" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="312" y1="234" x2="428" y2="234" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="312" y1="258" x2="428" y2="258" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="312" y1="282" x2="428" y2="282" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/></g></g>
+<g clip-path="url(#k96fc56_1)"><g transform="translate(505.28 86.5)"><rect x="34" y="64" width="32" height="32" rx="0" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<polygon points="124,96 156,96 124,64" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<polygon points="214,96 246,96 214,64" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<rect x="310" y="46" width="20.5" height="50" rx="0" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<line x1="70" y1="80" x2="115.2" y2="80" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="120,80 114,77.3 114,82.7" fill="#6B7280"/>
+<line x1="160" y1="80" x2="205.2" y2="80" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="210,80 204,77.3 204,82.7" fill="#6B7280"/>
+<line x1="250" y1="80" x2="301.2" y2="80" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="306,80 300,77.3 300,82.7" fill="#6B7280"/>
+<text x="95" y="17.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >同底等高</tspan></text>
+<text x="95" y="36.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="700"><tspan >面积 × ½</tspan></text>
+<text x="185" y="17.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >SAS 全等</tspan></text>
+<text x="185" y="36.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="700"><tspan >≌</tspan></text>
+<text x="278" y="17.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >同底等高</tspan></text>
+<text x="278" y="36.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="700"><tspan >面积 × 2</tspan></text>
+<text x="50" y="113.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >直角边上的</tspan></text>
+<text x="50" y="130.22" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >正方形 b²</tspan></text>
+<text x="140" y="113.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >三角形</tspan></text>
+<text x="230" y="113.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >全等三角形</tspan></text>
+<text x="320" y="113.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >斜边上的</tspan></text>
+<text x="320" y="130.22" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >矩形 b²</tspan></text></g></g>
+<g clip-path="url(#k96fc56_2)"><g transform="translate(505.28 278.5)"><rect x="12" y="16" width="64" height="100" rx="0" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<rect x="76" y="16" width="36" height="100" rx="0" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="44" y="62.25" text-anchor="middle" font-size="15" fill="#23539c" font-weight="700"><tspan >b²</tspan></text>
+<text x="44" y="83.73" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan >=16</tspan></text>
+<text x="94" y="62.25" text-anchor="middle" font-size="15" fill="#a85c17" font-weight="700"><tspan >a²</tspan></text>
+<text x="94" y="83.73" text-anchor="middle" font-size="11.5" fill="#a85c17"><tspan >=9</tspan></text>
+<text x="126" y="15.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >边长 c 的正方形（面积 c²）</tspan></text>
+<text x="126" y="42.62" text-anchor="start" font-size="17" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="11.9" dy="-7.14">2</tspan><tspan dy="7.14" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="11.9" dy="-7.14">2</tspan><tspan dy="7.14" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="11.9" dy="-7.14">2</tspan></text>
+<text x="126" y="74.04" text-anchor="start" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">25=16+9</tspan></text>
+<text x="126" y="100.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >两个矩形拼成斜边上的正方形</tspan></text>
+<text x="126" y="128.32" text-anchor="start" font-size="12" fill="#2E9E5B" font-weight="700"><tspan >面积相加即得 a²+b²=c²</tspan></text></g></g>
+</svg>

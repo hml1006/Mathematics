@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 438" width="880" height="438" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>对数的概念</title>
+<defs>
+<clipPath id="k9e3e48_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k9e3e48_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k9e3e48_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">对数的概念</text>
+<rect x="14" y="56" width="274.67" height="368.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >问题：底数 2 乘几次得到 8</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="368.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：aᵇ=N 时 b=log</tspan><tspan font-size="9.1" dy="2.6">a</tspan><tspan dy="-2.6"> N</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="368.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >示例：指数式与对数式互写</tspan></text>
+<g clip-path="url(#k9e3e48_0)"><g transform="translate(22 86.5)"><text x="129.33" y="27.3" text-anchor="middle" font-size="22" fill="#2F6FD0" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="15.4" dy="-9.24">?</tspan><tspan dy="9.24" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=8</tspan></text>
+<text x="129.33" y="58.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >底数 2 要连乘几次，才能得到 8？</tspan></text>
+<line x1="47" y1="92" x2="73" y2="92" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="79,92 71.5,88.62 71.5,95.38" fill="#E07B1F"/>
+<text x="63" y="80.8" text-anchor="middle" font-size="12" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >×2</tspan></text>
+<text x="63" y="123.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >第 1 次</tspan></text>
+<line x1="113" y1="92" x2="139" y2="92" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="145,92 137.5,88.62 137.5,95.38" fill="#E07B1F"/>
+<text x="129" y="80.8" text-anchor="middle" font-size="12" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >×2</tspan></text>
+<text x="129" y="123.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >第 2 次</tspan></text>
+<line x1="179" y1="92" x2="205" y2="92" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="211,92 203.5,88.62 203.5,95.38" fill="#E07B1F"/>
+<text x="195" y="80.8" text-anchor="middle" font-size="12" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >×2</tspan></text>
+<text x="195" y="123.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >第 3 次</tspan></text>
+<circle cx="30" cy="92" r="15" fill="#acc5ec" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="30" y="93.95" text-anchor="middle" font-size="13" fill="#2a64bb" font-weight="600"><tspan >1</tspan></text>
+<circle cx="96" cy="92" r="15" fill="#acc5ec" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="96" y="93.95" text-anchor="middle" font-size="13" fill="#2a64bb" font-weight="600"><tspan >2</tspan></text>
+<circle cx="162" cy="92" r="15" fill="#acc5ec" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="162" y="93.95" text-anchor="middle" font-size="13" fill="#2a64bb" font-weight="600"><tspan >4</tspan></text>
+<circle cx="228" cy="92" r="15" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="228" y="93.95" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="600"><tspan >8</tspan></text>
+<text x="129.33" y="146.75" text-anchor="middle" font-size="12.5" fill="#ca6f1c" font-weight="600"><tspan >从 1 乘到 8，一共乘了 3 次，所以 ? = 3</tspan></text>
+<text x="129.33" y="169.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >把「乘了几次」记下来，就叫做对数：</tspan></text>
+<text x="129.33" y="199.6" text-anchor="middle" font-size="24" fill="#E07B1F" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-size="16.8" dy="4.8">2</tspan><tspan dy="-4.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">8=3</tspan></text>
+<rect x="14" y="230" width="230" height="30" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="246.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >问：底数 2 自乘几次，才能得到 8？</tspan></text>
+<rect x="14" y="268" width="230" height="30" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="284.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >答：3 次，所以 log₂ 8 = 3</tspan></text>
+<text x="129.33" y="318.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >对数 = 「底数连乘的次数」</tspan></text></g></g>
+<g clip-path="url(#k9e3e48_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="12.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >若 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="8.75" dy="-5.25">b</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan >（</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&gt;0</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≠1</tspan><tspan >）</tspan></text>
+<text x="129.33" y="32.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >则 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-size="8.75" dy="2.5">a</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan></text>
+<text x="129.33" y="73.9" text-anchor="middle" font-size="26" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-size="18.2" dy="5.2">a</tspan><tspan dy="-5.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan></text>
+<line x1="46.86" y1="42" x2="87.76" y2="56" stroke="#E07B1F" stroke-width="1" stroke-linecap="round"/>
+<circle cx="87.76" cy="56" r="2.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="34" y="33.8" text-anchor="middle" font-size="12" fill="#E07B1F"><tspan >对数 b</tspan></text>
+<line x1="210.3" y1="42" x2="166.66" y2="56" stroke="#2E9E5B" stroke-width="1" stroke-linecap="round"/>
+<circle cx="166.66" cy="56" r="2.4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="224" y="33.8" text-anchor="middle" font-size="12" fill="#2E9E5B"><tspan >真数 N</tspan></text>
+<line x1="183.14" y1="94" x2="153.12" y2="86" stroke="#2F6FD0" stroke-width="1" stroke-linecap="round"/>
+<circle cx="153.12" cy="86" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="196" y="105.8" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan >底数 a</tspan></text>
+<line x1="56" y1="250" x2="129" y2="186" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="202" y1="250" x2="129" y2="186" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="56" y1="250" x2="202" y2="250" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="93" y="166" width="72" height="40" rx="8" fill="#d9eee1" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="178.1" text-anchor="middle" font-size="14" fill="#298e52" font-weight="700"><tspan >N</tspan></text>
+<text x="129" y="196.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >幂 = 真数</tspan></text>
+<rect x="20" y="230" width="72" height="40" rx="8" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="56" y="242.1" text-anchor="middle" font-size="14" fill="#2a64bb" font-weight="700"><tspan >a</tspan></text>
+<text x="56" y="260.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >底数</tspan></text>
+<rect x="166" y="230" width="72" height="40" rx="8" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="202" y="242.1" text-anchor="middle" font-size="14" fill="#ca6f1c" font-weight="700"><tspan >b</tspan></text>
+<text x="202" y="260.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >指数 = 对数</tspan></text>
+<text x="129.33" y="293.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="9.1" dy="-5.46">b</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟺ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-size="9.1" dy="2.6">a</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan></text>
+<text x="129.33" y="317.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >同一组三个数，只是换了个角度去问</tspan></text></g></g>
+<g clip-path="url(#k9e3e48_2)"><g transform="translate(599.33 86.5)"><text x="60" y="12.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="700"><tspan >指数式</tspan></text>
+<text x="198" y="12.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="700"><tspan >对数式</tspan></text>
+<rect x="8" y="22" width="104" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="60" y="40.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="9.8" dy="-5.88">3</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=8</tspan></text>
+<rect x="146" y="22" width="104" height="32" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="198" y="40.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-size="9.8" dy="2.8">2</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">8=3</tspan></text>
+<line x1="114" y1="38" x2="140" y2="38" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="144,38 139,35.75 139,40.25" fill="#6B7280"/>
+<line x1="114" y1="38" x2="118" y2="38" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="114,38 119,40.25 119,35.75" fill="#6B7280"/>
+<rect x="8" y="80" width="104" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="60" y="98.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">10</tspan><tspan font-size="9.8" dy="-5.88">2</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=100</tspan></text>
+<rect x="146" y="80" width="104" height="32" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="198" y="98.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">lg</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">100=2</tspan></text>
+<line x1="114" y1="96" x2="140" y2="96" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="144,96 139,93.75 139,98.25" fill="#6B7280"/>
+<line x1="114" y1="96" x2="118" y2="96" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="114,96 119,98.25 119,93.75" fill="#6B7280"/>
+<text x="129.33" y="67.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >⇄ 可以互相改写</tspan></text>
+<text x="129.33" y="129.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >lg：以 10 为底（常用对数），10×10 = 100</tspan></text>
+<text x="129.33" y="151.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >ln：以 e 为底（自然对数），e ≈ 2.71828</tspan></text>
+<rect x="2" y="164" width="254.67" height="26" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="34.57" y="178.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"></text>
+<text x="89.85" y="178.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >底数</tspan></text>
+<text x="154.01" y="178.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >指数 = 对数</tspan></text>
+<text x="226.07" y="178.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >幂 = 真数</tspan></text>
+<rect x="2" y="190" width="254.67" height="26" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<rect x="2" y="190" width="65.15" height="26" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="34.57" y="204.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="8.75" dy="-5.25">3</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=8</tspan></text>
+<text x="89.85" y="204.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >2</tspan></text>
+<text x="154.01" y="204.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >3</tspan></text>
+<text x="226.07" y="204.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >8</tspan></text>
+<rect x="2" y="216" width="254.67" height="26" rx="0" fill="#f9e7d7" stroke="none" stroke-width="1.2"/>
+<rect x="2" y="216" width="65.15" height="26" rx="0" fill="#f9e7d7" stroke="none" stroke-width="1.2"/>
+<text x="34.57" y="230.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-size="8.75" dy="2.5">2</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">8=3</tspan></text>
+<text x="89.85" y="230.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >2</tspan></text>
+<text x="154.01" y="230.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >3</tspan></text>
+<text x="226.07" y="230.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >8</tspan></text>
+<line x1="2" y1="164" x2="2" y2="242" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="67.15" y1="164" x2="67.15" y2="242" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="112.55" y1="164" x2="112.55" y2="242" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="195.47" y1="164" x2="195.47" y2="242" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="256.67" y1="164" x2="256.67" y2="242" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="2" y1="164" x2="256.67" y2="164" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="2" y1="190" x2="256.67" y2="190" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="2" y1="216" x2="256.67" y2="216" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="2" y1="242" x2="256.67" y2="242" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="260.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >数没有变，只是身份的名字变了</tspan></text>
+<rect x="20" y="270" width="218" height="30" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="286.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">10</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=100⟺</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">lg</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">100=2</tspan></text>
+<text x="129.33" y="319.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >两种写法回答的是同一件事</tspan></text></g></g>
+</svg>

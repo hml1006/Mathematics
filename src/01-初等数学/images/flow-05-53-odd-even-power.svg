@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 436" width="880" height="436" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>变换四：奇偶次幂的积分策略</title>
+<defs>
+<clipPath id="kc429f9_0"><rect x="22" y="86.5" width="403" height="139.5" rx="4"/></clipPath>
+<clipPath id="kc429f9_1"><rect x="455" y="86.5" width="403" height="139.5" rx="4"/></clipPath>
+<clipPath id="kc429f9_2"><rect x="22" y="278.5" width="836" height="139.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">变换四：奇偶次幂的积分策略</text>
+<rect x="14" y="56" width="419" height="178" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="419" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：按 n、m 的奇偶选策略</tspan></text>
+<rect x="447" y="56" width="419" height="178" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="447" y="56" width="419" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="466" cy="75" r="10" fill="#2E9E5B"/>
+<text x="466" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="481" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >奇数：留一个因子凑微分</tspan></text>
+<rect x="14" y="248" width="852" height="174.96" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="14" y="248" width="852" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="33" cy="267" r="10" fill="#E07B1F"/>
+<text x="33" y="271.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="268.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >偶数：两个都是偶数就反复降幂</tspan></text>
+<g clip-path="url(#kc429f9_0)"><g transform="translate(22 86.5)"><rect x="4" y="50" width="132" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="70" y="71.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-size="8.75" dy="-5.25">n</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-size="8.75" dy="-5.25">m</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan></text>
+<rect x="210" y="4" width="189" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="304.5" y="23.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >m 为奇数 ⇒ 令 t = sin x</tspan></text>
+<line x1="138" y1="70" x2="204.04" y2="24.71" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="208,22 201.52,23.17 204.58,27.62" fill="#2F6FD0"/>
+<rect x="210" y="52" width="189" height="36" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="304.5" y="71.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >n 为奇数 ⇒ 令 t = cos x</tspan></text>
+<line x1="138" y1="70" x2="203.2" y2="70" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="208,70 202,67.3 202,72.7" fill="#E07B1F"/>
+<rect x="210" y="100" width="189" height="36" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="304.5" y="119.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >m、n 都是偶数 ⇒ 反复降幂</tspan></text>
+<line x1="138" y1="70" x2="204.04" y2="115.29" stroke="#2E9E5B" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="208,118 204.58,112.38 201.52,116.83" fill="#2E9E5B"/>
+<text x="172" y="36.12" text-anchor="middle" font-size="10.5" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >看奇偶</tspan></text></g></g>
+<g clip-path="url(#kc429f9_1)"><g transform="translate(455 86.5)"><text x="6" y="11.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >n 为奇数：留出一个 sin x dx 作 dt，令 t = cos x</tspan></text>
+<rect x="4" y="24" width="84" height="30" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="23.12" y="40.88" text-anchor="start" font-size="12.5" fill="#2F6FD0"><tspan >sin³x dx</tspan></text>
+<text x="98" y="40.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >=</tspan></text>
+<rect x="110" y="24" width="70" height="30" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="130.5" y="40.88" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan >sin²x</tspan></text>
+<text x="188" y="40.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >·</tspan></text>
+<rect x="198" y="24" width="112" height="30" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="215.44" y="40.88" text-anchor="start" font-size="12.5" fill="#2E9E5B"><tspan >sin x dx = −dt</tspan></text>
+<rect x="4" y="66" width="122.33" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="65.17" y="77.28" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan></text>
+<text x="65.17" y="94.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan></text>
+<line x1="126.33" y1="84" x2="135.53" y2="84" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="140.33,84 134.33,81.3 134.33,86.7" fill="#1F2933"/>
+<rect x="140.33" y="66" width="122.33" height="36" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="201.5" y="85.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫(1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)(-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dt</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="262.67" y1="84" x2="271.87" y2="84" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="276.67,84 270.67,81.3 270.67,86.7" fill="#1F2933"/>
+<rect x="276.67" y="66" width="122.33" height="36" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="337.83" y="85.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">³)/3</tspan></text>
+<text x="98.62" y="119.88" text-anchor="start" font-size="12.5" fill="#6B7280"><tspan >回代 t = cos x：</tspan></text>
+<text x="187.12" y="119.88" text-anchor="start" font-size="12.5" fill="#2E9E5B"><tspan >−cos x + cos³x/3 + C</tspan></text></g></g>
+<g clip-path="url(#kc429f9_2)"><g transform="translate(22 278.5)"><text x="6" y="15.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >m、n 都是偶数：没有多余的因子凑微分，只能反复降幂</tspan></text>
+<text x="84" y="37.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >4 次</tspan></text>
+<text x="331" y="37.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >2 次</tspan></text>
+<text x="681" y="37.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >1 次</tspan></text>
+<rect x="6" y="46" width="156" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="84" y="68.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-size="9.8" dy="-5.88">4</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<line x1="166" y1="66" x2="201.2" y2="66" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="206,66 200,63.3 200,68.7" fill="#E07B1F"/>
+<text x="186" y="52.12" text-anchor="middle" font-size="10.5" fill="#E07B1F"><tspan >降幂</tspan></text>
+<rect x="212" y="46" width="238" height="40" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="331" y="65.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >(1 − cos 2x)²/4</tspan></text>
+<text x="331" y="80.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >= (1 − 2cos 2x + cos²2x)/4</tspan></text>
+<line x1="454" y1="66" x2="521.2" y2="66" stroke="#2E9E5B" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="526,66 520,63.3 520,68.7" fill="#2E9E5B"/>
+<text x="490" y="52.12" text-anchor="middle" font-size="10.5" fill="#2E9E5B"><tspan >cos²2x 再降幂</tspan></text>
+<rect x="532" y="46" width="298" height="40" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="681" y="67.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3/8-1/2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1/8</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 4</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<text x="6" y="105.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >每降一次，次数减半：4 次 → 2 次 → 1 次，直到只剩 sin kx、cos kx 的一次式</tspan></text>
+<text x="6" y="125.18" text-anchor="start" font-size="13" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-size="9.1" dy="-5.46">4</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=3</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/8-(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)/4+(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 4</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)/32+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan></text></g></g>
+</svg>

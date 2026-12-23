@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>运算优先级</title>
+<defs>
+<clipPath id="kb3aca0_0"><rect x="202" y="64" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="kb3aca0_1"><rect x="202" y="192" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="kb3aca0_2"><rect x="202" y="320" width="656" height="98" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">运算优先级</text>
+<rect x="14" y="56" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="75.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >问题：若不定顺序</tspan></text>
+<rect x="14" y="184" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<circle cx="33" cy="203" r="10" fill="#2E9E5B"/>
+<text x="33" y="207.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="48" y="203.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >规则：规则是</tspan></text>
+<rect x="14" y="312" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<circle cx="33" cy="331" r="10" fill="#E07B1F"/>
+<text x="33" y="335.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="331.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >示例：按规则先算乘法</tspan></text>
+<g clip-path="url(#kb3aca0_0)"><g transform="translate(202 64)"><text x="14" y="51.55" text-anchor="start" font-size="17" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3+4×2</tspan></text>
+<rect x="130" y="26" width="248" height="46" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="254" y="50.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(3+4)×2=7×2=14</tspan></text>
+<line x1="378" y1="49" x2="387.2" y2="49" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="392,49 386,46.3 386,51.7" fill="#1F2933"/>
+<rect x="392" y="26" width="248" height="46" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="516" y="50.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3+(4×2)=3+8=11</tspan></text>
+<text x="385" y="21.46" text-anchor="middle" font-size="11" fill="#D14343"><tspan >两种算法结果不同，必须约定顺序</tspan></text></g></g>
+<g clip-path="url(#kb3aca0_1)"><g transform="translate(202 192)"><rect x="14" y="28" width="184.67" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="106.33" y="51.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >① 括号 ( )</tspan></text>
+<line x1="198.67" y1="49" x2="229.87" y2="49" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="234.67,49 228.67,46.3 228.67,51.7" fill="#1F2933"/>
+<text x="216.67" y="31.72" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >先算</tspan></text>
+<rect x="234.67" y="28" width="184.67" height="42" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="327" y="51.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >② 乘除 × ÷</tspan></text>
+<line x1="419.33" y1="49" x2="450.53" y2="49" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="455.33,49 449.33,46.3 449.33,51.7" fill="#1F2933"/>
+<text x="437.33" y="31.72" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >再算</tspan></text>
+<rect x="455.33" y="28" width="184.67" height="42" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="547.67" y="51.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >③ 加减 + −</tspan></text></g></g>
+<g clip-path="url(#kb3aca0_2)"><g transform="translate(202 320)"><text x="14" y="51.4" text-anchor="start" font-size="16" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3+4×2=3+8=11</tspan></text>
+<text x="330" y="51.4" text-anchor="start" font-size="16" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(3+4)×2=7×2=14</tspan></text>
+<text x="600" y="50.8" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >先乘后加</tspan></text></g></g>
+</svg>

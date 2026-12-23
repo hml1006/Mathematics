@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 426" width="880" height="426" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>技巧 15：解三角形中的面积与最值问题</title>
+<defs>
+<clipPath id="k28a290_0"><rect x="22" y="86.5" width="258.67" height="326" rx="4"/></clipPath>
+<clipPath id="k28a290_1"><rect x="310.67" y="86.5" width="258.67" height="326" rx="4"/></clipPath>
+<clipPath id="k28a290_2"><rect x="599.33" y="86.5" width="258.67" height="326" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">技巧 15：解三角形中的面积与最值问题</text>
+<rect x="14" y="56" width="274.67" height="356.5" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：两个面积公式</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="356.5" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >统一为角：a = 2R sin A</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="356.5" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >统一为边：余弦定理 + 基本不等式</tspan></text>
+<g clip-path="url(#k28a290_0)"><g transform="translate(22 86.5)"><polygon points="22,152 112,152 60,62" fill="#e2ebf8" stroke="#1F2933" stroke-width="1.4"/>
+<line x1="60" y1="62" x2="60" y2="152" stroke="#D14343" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 2"/>
+<path d="M40 152 A18 18 0 0 0 29 135.42" fill="none" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44.5" y="138.73" text-anchor="middle" font-size="11" fill="#D14343"><tspan >C</tspan></text>
+<text x="67" y="163.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >a</tspan></text>
+<text x="31.79" y="104.91" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >b</tspan></text>
+<text x="66" y="101.73" text-anchor="start" font-size="11.5" fill="#D14343"><tspan >h</tspan></text>
+<text x="67" y="192.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/2· </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">· </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan></text>
+<text x="67" y="211.89" text-anchor="middle" font-size="11.5" fill="#D14343"><tspan >h = b sin C</tspan></text>
+<text x="67" y="233.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >已知两边夹角</tspan></text>
+<polygon points="140,152 236,152 188,60" fill="#e2f1e8" stroke="#1F2933" stroke-width="1.4"/>
+<circle cx="188" cy="121.7" r="30.3" fill="#abd8bd" stroke="#227644" stroke-width="1.6"/>
+<line x1="188" y1="121.7" x2="140" y2="152" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="188" y1="121.7" x2="236" y2="152" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="188" y1="121.7" x2="161.1" y2="107.8" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="188" y1="121.7" x2="214.9" y2="107.8" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="188" y1="121.7" x2="188" y2="152" stroke="#2E9E5B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="194" y="141.65" text-anchor="start" font-size="11" fill="#227644"><tspan >r</tspan></text>
+<text x="188" y="165.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >a</tspan></text>
+<text x="172.87" y="112.43" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >b</tspan></text>
+<text x="203.13" y="112.43" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >c</tspan></text>
+<text x="188" y="192.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >S = pr</tspan></text>
+<text x="188" y="211.03" text-anchor="middle" font-size="10.5" fill="#227644"><tspan >S = ½ r(a + b + c)</tspan></text>
+<text x="188" y="233.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >已知三边，p 为半周长</tspan></text>
+<rect x="4" y="256" width="234" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="121" y="273.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >面积公式把边与角联系起来</tspan></text></g></g>
+<g clip-path="url(#k28a290_1)"><g transform="translate(310.67 86.5)"><rect x="4" y="8" width="250.67" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="26.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ab</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan></text>
+<line x1="129.33" y1="42" x2="129.33" y2="61.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,66 132.03,60 126.63,60" fill="#6B7280"/>
+<text x="137.33" y="55.65" text-anchor="start" font-size="11" fill="#6B7280"><tspan >边换成角</tspan></text>
+<rect x="4" y="66" width="250.67" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129.33" y="84.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >代入 a = 2R sin A，b = 2R sin B</tspan></text>
+<line x1="129.33" y1="100" x2="129.33" y2="119.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,124 132.03,118 126.63,118" fill="#6B7280"/>
+<text x="137.33" y="113.65" text-anchor="start" font-size="11" fill="#6B7280"><tspan >只含角的正弦</tspan></text>
+<rect x="4" y="124" width="250.67" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129.33" y="142.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan></text>
+<line x1="129.33" y1="158" x2="129.33" y2="177.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,182 132.03,176 126.63,176" fill="#6B7280"/>
+<text x="137.33" y="171.65" text-anchor="start" font-size="11" fill="#6B7280"><tspan >化简</tspan></text>
+<rect x="4" y="182" width="250.67" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="200.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >辅助角公式 → 单一三角函数 → 最值</tspan></text>
+<text x="121" y="245.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >例：a + b = 2R(sin A + sin B)</tspan></text>
+<text x="121" y="267.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >= 4R sin((A+B)/2) cos((A−B)/2)</tspan></text>
+<rect x="4" y="282" width="234" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="121" y="299.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >边 → 角：化成某一角的三角函数</tspan></text></g></g>
+<g clip-path="url(#k28a290_2)"><g transform="translate(599.33 86.5)"><rect x="4" y="8" width="250.67" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129.33" y="26.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">bc</tspan></text>
+<line x1="129.33" y1="42" x2="129.33" y2="59.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,64 132.03,58 126.63,58" fill="#6B7280"/>
+<text x="137.33" y="54.65" text-anchor="start" font-size="11" fill="#6B7280"><tspan >余弦定理</tspan></text>
+<rect x="4" y="64" width="250.67" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="74.28" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >b² + c² ≥ (b+c)²/2</tspan></text>
+<text x="129.33" y="91.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >bc ≤ (b+c)²/4</tspan></text>
+<line x1="129.33" y1="98" x2="129.33" y2="115.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,120 132.03,114 126.63,114" fill="#6B7280"/>
+<text x="137.33" y="110.65" text-anchor="start" font-size="11" fill="#6B7280"><tspan >基本不等式</tspan></text>
+<rect x="4" y="120" width="250.67" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="138.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3≥((</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)²)/4</tspan></text>
+<line x1="129.33" y1="154" x2="129.33" y2="171.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,176 132.03,170 126.63,170" fill="#6B7280"/>
+<text x="137.33" y="166.65" text-anchor="start" font-size="11" fill="#6B7280"><tspan >开方</tspan></text>
+<rect x="4" y="176" width="250.67" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129.33" y="194.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤2√3</tspan></text>
+<polygon points="86,272 156,272 121,211.5" fill="#e2f1e8" stroke="#1F2933" stroke-width="1.4"/>
+<text x="121" y="291.89" text-anchor="middle" font-size="11.5" fill="#227644"><tspan >b = c = √3（等边）时取等</tspan></text></g></g>
+</svg>

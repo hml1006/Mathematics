@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 365" width="880" height="365" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>三角形面积</title>
+<defs>
+<clipPath id="k70d29e_0"><rect x="22" y="86.5" width="258.67" height="265.04" rx="4"/></clipPath>
+<clipPath id="k70d29e_1"><rect x="310.67" y="105" width="258.67" height="246.54" rx="4"/></clipPath>
+<clipPath id="k70d29e_2"><rect x="599.33" y="86.5" width="258.67" height="265.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">三角形面积</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">S = ½ · b · h</text>
+<rect x="14" y="56" width="274.67" height="295.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：三角形底为 b、高为 h</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="295.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="49" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >拼</tspan><tspan >合</tspan><tspan >：</tspan><tspan >两</tspan><tspan >个</tspan><tspan >全</tspan><tspan >等</tspan><tspan >三</tspan><tspan >角</tspan><tspan >形</tspan><tspan >拼</tspan><tspan >成</tspan><tspan >平</tspan><tspan >行</tspan><tspan >四</tspan><tspan >边</tspan></text>
+<text x="336.67" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >形</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="295.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：三角形是平行四边形的一半</tspan></text>
+<g clip-path="url(#k70d29e_0)"><g transform="translate(22 86.5)"><polygon points="30,150 210,150 120,50" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1.5"/>
+<line x1="120" y1="50" x2="120" y2="150" stroke="#D14343" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="120,143 127,143 127,150" fill="none" stroke="#D14343" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="30" y1="162" x2="210" y2="162" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="30" y1="166" x2="30" y2="158" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="210" y1="166" x2="210" y2="158" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round"/>
+<text x="120" y="153.73" text-anchor="middle" font-size="11.5" fill="#2F6FD0" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >底 b</tspan></text>
+<text x="126" y="101.88" text-anchor="start" font-size="12.5" fill="#D14343"><tspan >高 h</tspan></text>
+<text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >任取一个三角形，底 b、高 h</tspan></text>
+<text x="129.33" y="201.18" text-anchor="middle" font-size="13" fill="#D14343" font-weight="600"><tspan >底和高必须相互垂直</tspan></text>
+<text x="129.33" y="224.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >高是从顶点到对边的垂线段</tspan></text></g></g>
+<g clip-path="url(#k70d29e_1)"><g transform="translate(310.67 105)"><polygon points="20,150 200,150 100,50" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="1.4"/>
+<polygon points="200,150 240,50 100,50" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.4"/>
+<line x1="200" y1="150" x2="100" y2="50" stroke="#D14343" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="107" y="130.04" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="700"><tspan >①</tspan></text>
+<text x="180" y="100.04" text-anchor="middle" font-size="14" fill="#E07B1F" font-weight="700"><tspan >②</tspan></text>
+<text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >两个完全一样的三角形</tspan></text>
+<text x="129.33" y="176.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >拼成同底同高的平行四边形，面积 = bh</tspan></text>
+<text x="129.33" y="200.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >把其中一个旋转 180° 接上去</tspan></text>
+<text x="129.33" y="227.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >两个三角形全等</tspan></text></g></g>
+<g clip-path="url(#k70d29e_2)"><g transform="translate(599.33 86.5)"><polygon points="20,150 200,150 100,50" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="1.4"/>
+<polygon points="200,150 240,50 100,50" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.4"/>
+<line x1="200" y1="150" x2="100" y2="50" stroke="#D14343" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="100" y1="50" x2="100" y2="150" stroke="#D14343" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polyline points="100,143 107,143 107,150" fill="none" stroke="#D14343" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="20" y1="162" x2="200" y2="162" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="20" y1="166" x2="20" y2="158" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="200" y1="166" x2="200" y2="158" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round"/>
+<text x="110" y="153.73" text-anchor="middle" font-size="11.5" fill="#2F6FD0" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >b</tspan></text>
+<text x="94" y="101.88" text-anchor="end" font-size="12.5" fill="#D14343" font-weight="600"><tspan >h</tspan></text>
+<text x="107" y="130.04" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="700"><tspan >S</tspan></text>
+<text x="180" y="100.04" text-anchor="middle" font-size="14" fill="#E07B1F" font-weight="700"><tspan >S</tspan></text>
+<text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >对角线把平行四边形分成两半</tspan></text>
+<text x="129.33" y="192.9" text-anchor="middle" font-size="15" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/2× </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">× </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">bh</tspan></text>
+<text x="129.33" y="223.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >三角形恰好是平行四边形的一半</tspan></text>
+<text x="129.33" y="246.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >公式里的 ½ 就这样来的</tspan></text></g></g>
+</svg>

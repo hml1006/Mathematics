@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>空间向量的应用：距离计算</title>
+<defs>
+<clipPath id="kaaa155_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kaaa155_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kaaa155_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">空间向量的应用：距离计算</text>
+<rect x="14" y="56" width="274.67" height="370" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >两点距离：坐标差平方和的开方</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="370" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >点面距离：PA 在法向量上的投影</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="370" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：距离都化为向量投影计算</tspan></text>
+<g clip-path="url(#kaaa155_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >坐标差 = 长方体的长、宽、高</tspan></text>
+<line x1="80" y1="186" x2="163.49" y2="224.96" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="168.2,227.16 163.55,221.76 161.07,227.06" fill="#1F2933"/>
+<text x="174.2" y="226.81" text-anchor="start" font-size="11" fill="#1F2933" font-style="italic"><tspan >x</tspan></text>
+<line x1="80" y1="186" x2="23.29" y2="231.74" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="19.24,235 26.14,233.2 22.46,228.64" fill="#1F2933"/>
+<text x="13.24" y="234.65" text-anchor="end" font-size="11" fill="#1F2933" font-style="italic"><tspan >y</tspan></text>
+<line x1="80" y1="186" x2="80" y2="93.2" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="80,88 77.08,94.5 82.92,94.5" fill="#1F2933"/>
+<text x="86" y="87.65" text-anchor="start" font-size="11" fill="#1F2933" font-style="italic"><tspan >z</tspan></text>
+<line x1="89.74" y1="181.41" x2="89.74" y2="108.61" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="89.74" y1="181.41" x2="51.55" y2="212.21" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="89.74" y1="181.41" x2="165.34" y2="216.69" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="89.74" y1="108.61" x2="51.55" y2="139.41" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="89.74" y1="108.61" x2="165.34" y2="143.89" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="51.55" y1="212.21" x2="51.55" y2="139.41" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="51.55" y1="212.21" x2="127.15" y2="247.49" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="51.55" y1="139.41" x2="127.15" y2="174.69" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="165.34" y1="216.69" x2="165.34" y2="143.89" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="165.34" y1="216.69" x2="127.15" y2="247.49" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="165.34" y1="143.89" x2="127.15" y2="174.69" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="127.15" y1="247.49" x2="127.15" y2="174.69" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="89.74" y1="181.41" x2="165.34" y2="216.69" stroke="#D14343" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="165.34" y1="216.69" x2="127.15" y2="247.49" stroke="#E07B1F" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="127.15" y1="247.49" x2="127.15" y2="174.69" stroke="#2E9E5B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="89.74" y1="181.41" x2="121.25" y2="175.75" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="127.15,174.69 119.17,172.69 120.37,179.34" fill="#2F6FD0"/>
+<circle cx="89.74" cy="181.41" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="127.15" cy="174.69" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="78.74" y="191.21" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A</tspan></text>
+<text x="138.15" y="168.49" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >B</tspan></text>
+<text x="133.54" y="193.51" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="7.7" dy="2.2">2</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="7.7" dy="2.2">1</tspan></text>
+<text x="144.25" y="257.55" text-anchor="middle" font-size="11" fill="#E07B1F" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="7.7" dy="2.2">2</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="7.7" dy="2.2">1</tspan></text>
+<text x="120.15" y="212.74" text-anchor="end" font-size="11" fill="#2E9E5B" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-size="7.7" dy="2.2">2</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-size="7.7" dy="2.2">1</tspan></text>
+<text x="129.33" y="278.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">AB</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=√((</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₂-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₁)²+(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₂-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₁)²+(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₂-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₁)²)</tspan></text>
+<text x="129.33" y="303.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >平面距离公式多了一项：竖直方向的差</tspan></text>
+<text x="129.33" y="320.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >正是长方体对角线 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="8.05" dy="-4.83">2</tspan></text></g></g>
+<g clip-path="url(#kaaa155_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >点 P 到平面 α 的距离 d</tspan></text>
+<polygon points="20,216 160,216 240,160 100,160" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.3" fill-opacity="0.45"/>
+<text x="30" y="218.04" text-anchor="middle" font-size="14" fill="#23539c" font-weight="700" font-style="italic"><tspan >α</tspan></text>
+<circle cx="110" cy="190" r="3" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<polyline points="117,190 117,183 110,183" fill="none" stroke="#D14343" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="110" y1="112" x2="110" y2="190" stroke="#D14343" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="110" y1="112" x2="182.62" y2="185.09" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="186,188.5 183.69,182.34 179.86,186.15" fill="#6B7280"/>
+<line x1="186" y1="188.5" x2="186" y2="105.6" stroke="#7A4FBF" stroke-width="2" stroke-linecap="round"/>
+<polygon points="186,100 182.85,107 189.15,107" fill="#7A4FBF"/>
+<circle cx="186" cy="188.5" r="3.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="110" cy="112" r="3.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="100" y="105.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >P</tspan></text>
+<text x="198" y="198.3" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A</tspan></text>
+<text x="100" y="201.8" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >Q</tspan></text>
+<text x="101" y="153.95" text-anchor="middle" font-size="13" fill="#D14343" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >d</tspan></text>
+<text x="197" y="99.95" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >n</tspan></text>
+<text x="155.8" y="144.3" text-anchor="middle" font-size="12" fill="#6B7280" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >PA</tspan></text>
+<text x="129.33" y="252.62" text-anchor="middle" font-size="17" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">PA</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⃗·</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⃗|)/(|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⃗|)</tspan></text>
+<text x="129.33" y="282.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >d 就是 PA 在法向量 n 方向上</tspan></text>
+<text x="129.33" y="300.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >投影的长度</tspan></text>
+<text x="129.33" y="325.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >在平面内另取一点，投影也不变</tspan></text></g></g>
+<g clip-path="url(#kaaa155_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >三种距离，同一个办法</tspan></text>
+<polygon points="13,104 87,104 99,84 25,84" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.45"/>
+<polygon points="92,104 166,104 178,84 104,84" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.45"/>
+<circle cx="50" cy="46" r="3.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="50" y1="46" x2="50" y2="92" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="50,96 52.25,91 47.75,91" fill="#D14343"/>
+<line x1="50" y1="46" x2="50" y2="50" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="50,46 47.75,51 52.25,51" fill="#D14343"/>
+<text x="50" y="37.46" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600"><tspan >P</tspan></text>
+<text x="58" y="79.89" text-anchor="start" font-size="11.5" fill="#D14343" font-weight="600"><tspan >d</tspan></text>
+<line x1="104" y1="44" x2="150.01" y2="40.32" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="154,40 148.84,38.16 149.2,42.64" fill="#1F2933"/>
+<line x1="104" y1="44" x2="107.99" y2="43.68" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="104,44 109.16,45.84 108.8,41.36" fill="#1F2933"/>
+<line x1="129" y1="42" x2="129" y2="92" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="129,96 131.25,91 126.75,91" fill="#D14343"/>
+<line x1="129" y1="42" x2="129" y2="46" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="129,42 126.75,47 131.25,47" fill="#D14343"/>
+<text x="137" y="77.89" text-anchor="start" font-size="11.5" fill="#D14343" font-weight="600"><tspan >d</tspan></text>
+<line x1="181" y1="42" x2="221.5" y2="60.9" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="214.6" y1="81.84" x2="182.98" y2="107.34" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="205.3" y1="53.34" x2="205.3" y2="85.34" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="205.3,89.34 207.55,84.34 203.05,84.34" fill="#D14343"/>
+<line x1="205.3" y1="53.34" x2="205.3" y2="57.34" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="205.3,53.34 203.05,58.34 207.55,58.34" fill="#D14343"/>
+<text x="211.3" y="81.23" text-anchor="start" font-size="11.5" fill="#D14343" font-weight="600"><tspan >d</tspan></text>
+<text x="229.5" y="59.55" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >l₁</tspan></text>
+<text x="223.6" y="81.49" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >l₂</tspan></text>
+<text x="50" y="127.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >点到平面</tspan></text>
+<text x="129" y="127.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >线到平面</tspan></text>
+<text x="208" y="127.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >异面直线间</tspan></text>
+<rect x="9.33" y="144" width="240" height="20" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="49.33" y="155.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >距离</tspan></text>
+<text x="169.33" y="155.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >用到的向量</tspan></text>
+<text x="49.33" y="175.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >点到平面</tspan></text>
+<text x="169.33" y="175.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >法向量 n 上的投影</tspan></text>
+<text x="49.33" y="195.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >线到平面</tspan></text>
+<text x="169.33" y="195.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >线上取一点化为点面</tspan></text>
+<text x="49.33" y="215.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >异面直线</tspan></text>
+<text x="169.33" y="215.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >公垂方向上的投影</tspan></text>
+<line x1="9.33" y1="144" x2="9.33" y2="224" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="89.33" y1="144" x2="89.33" y2="224" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="249.33" y1="144" x2="249.33" y2="224" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="9.33" y1="144" x2="249.33" y2="144" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="9.33" y1="164" x2="249.33" y2="164" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="9.33" y1="184" x2="249.33" y2="184" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="9.33" y1="204" x2="249.33" y2="204" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="9.33" y1="224" x2="249.33" y2="224" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="250.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >建系 → 写坐标 → 算点积</tspan></text>
+<text x="129.33" y="282.04" text-anchor="middle" font-size="14" fill="#D14343" font-weight="700"><tspan >不必费力找垂足</tspan></text>
+<text x="129.33" y="309.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >距离问题变成代数运算</tspan></text></g></g>
+</svg>

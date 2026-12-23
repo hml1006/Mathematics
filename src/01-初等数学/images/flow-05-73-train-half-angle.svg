@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 437" width="880" height="437" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>训练六：半角公式</title>
+<defs>
+<clipPath id="k30ec66_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k30ec66_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k30ec66_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">训练六：半角公式</text>
+<rect x="14" y="56" width="274.67" height="367.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：半角公式把角折半</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="367.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >示例：sin²22.5° = (2−√2)/4</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="367.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >示例：cos θ = 4/5，定号后求 sin(θ/2)</tspan></text>
+<g clip-path="url(#k30ec66_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >半角公式就是把倍角公式中的 2u 换成 θ</tspan></text>
+<rect x="6" y="26" width="130" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="71" y="44.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >cos 2u = 1 − 2 sin²u</tspan></text>
+<line x1="140" y1="43" x2="170" y2="43" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="174,43 169,40.75 169,45.25" fill="#6B7280"/>
+<text x="157" y="29.4" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >u = θ/2</tspan></text>
+<text x="182" y="44.65" text-anchor="start" font-size="11" fill="#6B7280"><tspan >代入得</tspan></text>
+<rect x="6" y="68" width="246" height="30" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="129" y="84.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >cos θ = 1 − 2 sin²(θ/2)，移项除以 2：</tspan></text>
+<rect x="6" y="100" width="246" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="119.03" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-size="9.45" dy="-5.67">2</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ/2=(1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ)/2</tspan></text>
+<rect x="6" y="150" width="130" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="71" y="168.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >cos 2u = 2cos²u − 1</tspan></text>
+<line x1="140" y1="167" x2="170" y2="167" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="174,167 169,164.75 169,169.25" fill="#6B7280"/>
+<text x="157" y="153.4" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >u = θ/2</tspan></text>
+<text x="182" y="168.65" text-anchor="start" font-size="11" fill="#6B7280"><tspan >代入得</tspan></text>
+<rect x="6" y="192" width="246" height="30" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="129" y="208.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >cos θ = 2cos²(θ/2) − 1，移项除以 2：</tspan></text>
+<rect x="6" y="224" width="246" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="243.02" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-size="9.45" dy="-5.67">2</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ/2=(1+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ)/2</tspan></text>
+<line x1="60" y1="322" x2="210" y2="322" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="60" y1="322" x2="198.58" y2="264.6" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="60" y1="322" x2="151.92" y2="230.08" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M110 322 A50 50 0 0 0 106.19 302.87" fill="none" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106.19 302.87 A50 50 0 0 0 95.36 286.64" fill="none" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130 322 A70 70 0 0 0 109.5 272.5" fill="none" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="109.5,272.5 112.61,280.7 117.7,275.61" fill="#2E9E5B"/>
+<text x="120.86" y="319.2" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >θ/2</tspan></text>
+<text x="111.55" y="296.58" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >θ/2</tspan></text>
+<text x="145" y="296.25" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="700"><tspan >θ</tspan></text></g></g>
+<g clip-path="url(#k30ec66_1)"><g transform="translate(310.67 86.5)"><circle cx="129" cy="86" r="56" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="65" y1="86" x2="193" y2="86" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<line x1="129" y1="86" x2="188.13" y2="61.51" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="129" y1="86" x2="174.25" y2="40.75" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M159 86 A30 30 0 0 0 156.72 74.52" fill="none" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M156.72 74.52 A30 30 0 0 0 150.21 64.79" fill="none" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170.19" y="86.41" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >22.5°</tspan></text>
+<text x="163.92" y="71.27" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >22.5°</tspan></text>
+<text x="180.67" y="44.36" text-anchor="start" font-size="10.5" fill="#E07B1F" font-weight="700"><tspan >45°</tspan></text>
+<text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >22.5° = 45°/2</tspan></text>
+<rect x="36.21" y="160" width="186.24" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="178.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 22.5</tspan><tspan font-size="8.75" dy="-5.25">∘</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 45^(∘))/2</tspan></text>
+<line x1="129.33" y1="194" x2="129.33" y2="203.2" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,208 132.03,202 126.63,202" fill="#1F2933"/>
+<rect x="36.21" y="208" width="186.24" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129.33" y="226.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(1-(√2)/2)/2</tspan></text>
+<line x1="129.33" y1="242" x2="129.33" y2="251.2" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,256 132.03,250 126.63,250" fill="#1F2933"/>
+<rect x="36.21" y="256" width="186.24" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129.33" y="274.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(2-√2)/4</tspan></text></g></g>
+<g clip-path="url(#k30ec66_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >cos θ = 4/5，且 π/2 &lt; θ &lt; π</tspan></text>
+<text x="129.33" y="36.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >于是 π/4 &lt; θ/2 &lt; π/2，sin(θ/2) &gt; 0</tspan></text>
+<path d="M185.57 93.43 A80 80 0 0 0 129 70 L129 150 Z" fill="#c0e2ce" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M209 150 A80 80 0 0 0 129 70" fill="none" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="39" y1="150" x2="221" y2="150" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<line x1="129" y1="160" x2="129" y2="60" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<line x1="129" y1="150" x2="169" y2="80.72" stroke="#2E9E5B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="174" y="88.61" text-anchor="start" font-size="11.5" fill="#2E9E5B" font-weight="700"><tspan >θ/2</tspan></text>
+<text x="193.23" y="105.23" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >π/4</tspan></text>
+<text x="135" y="69.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >π/2</tspan></text>
+<text x="129.33" y="256.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >sin²(θ/2) = (1 − 4/5)/2 = 1/10</tspan></text>
+<text x="129.33" y="283.61" text-anchor="middle" font-size="13.5" fill="#2E9E5B" font-weight="700"><tspan >sin(θ/2) = √(1/10) = √10/10</tspan></text></g></g>
+</svg>

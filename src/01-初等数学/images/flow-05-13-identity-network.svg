@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>三角恒等式的体系：一张"公式推导网络"把几十条记成两条</title>
+<defs>
+<clipPath id="k6dbc18_0"><rect x="22" y="86.5" width="453.28" height="330" rx="4"/></clipPath>
+<clipPath id="k6dbc18_1"><rect x="505.28" y="86.5" width="352.72" height="139.5" rx="4"/></clipPath>
+<clipPath id="k6dbc18_2"><rect x="505.28" y="278.5" width="352.72" height="139.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">三角恒等式的体系：一张"公式推导网络"把几十条记成两条</text>
+<rect x="14" y="56" width="469.28" height="360.5" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="469.28" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：只有两个根的公式树</tspan></text>
+<rect x="497.28" y="56" width="368.72" height="178" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="497.28" y="56" width="368.72" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="516.28" cy="75" r="10" fill="#2E9E5B"/>
+<text x="516.28" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="531.28" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >根一：两边同除 cos²θ</tspan></text>
+<rect x="497.28" y="248" width="368.72" height="178" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="497.28" y="248" width="368.72" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="516.28" cy="267" r="10" fill="#E07B1F"/>
+<text x="516.28" y="271.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="531.28" y="268.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >根二：令 α = β 得倍角，变形得半角</tspan></text>
+<g clip-path="url(#k6dbc18_0)"><g transform="translate(22 86.5)"><text x="226.64" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >几十条恒等式长在一棵只有两个根的树上</tspan></text>
+<rect x="14" y="30" width="190" height="54" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="109" y="55.46" text-anchor="middle" font-size="11" fill="#23539c" font-weight="600"><tspan >根一（来自勾股定理）</tspan></text>
+<text x="109" y="78.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ=1</tspan></text>
+<line x1="204" y1="50" x2="294.04" y2="37.55" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="298,37 292.74,35.46 293.36,39.91" fill="#6B7280"/>
+<line x1="204" y1="66" x2="294.04" y2="78.45" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="298,79 293.36,76.09 292.74,80.54" fill="#6B7280"/>
+<text x="250" y="39.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >÷ cos²θ</tspan></text>
+<text x="250" y="95.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >÷ sin²θ</tspan></text>
+<rect x="300" y="22" width="140" height="30" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="370" y="38.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">tan</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sec</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan></text>
+<rect x="300" y="64" width="140" height="30" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="370" y="80.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cot</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">csc</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan></text>
+<rect x="14" y="130" width="190" height="54" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="109" y="155.46" text-anchor="middle" font-size="11" fill="#a85c17" font-weight="600"><tspan >根二（来自单位圆旋转）</tspan></text>
+<text x="109" y="177.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(α+β)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">α</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">β</tspan></text>
+<line x1="204" y1="157" x2="236" y2="157" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="236" y1="126" x2="236" y2="303" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="236" y1="133" x2="254" y2="133" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="258,133 253,130.75 253,135.25" fill="#6B7280"/>
+<rect x="260" y="118" width="180" height="30" rx="5" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="268" y="134.73" text-anchor="start" font-size="11.5" fill="#a85c17" font-weight="600"><tspan >二倍角 sin 2θ</tspan></text>
+<text x="434" y="134.42" text-anchor="end" font-size="9.5" fill="#6B7280"><tspan >α=β=θ</tspan></text>
+<line x1="236" y1="167" x2="254" y2="167" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="258,167 253,164.75 253,169.25" fill="#6B7280"/>
+<rect x="260" y="152" width="180" height="30" rx="5" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="268" y="168.73" text-anchor="start" font-size="11.5" fill="#a85c17" font-weight="600"><tspan >半角公式</tspan></text>
+<text x="434" y="168.42" text-anchor="end" font-size="9.5" fill="#6B7280"><tspan >cos2θ 变形</tspan></text>
+<line x1="236" y1="201" x2="254" y2="201" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="258,201 253,198.75 253,203.25" fill="#6B7280"/>
+<rect x="260" y="186" width="180" height="30" rx="5" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="268" y="202.73" text-anchor="start" font-size="11.5" fill="#a85c17" font-weight="600"><tspan >和差化积</tspan></text>
+<text x="434" y="202.42" text-anchor="end" font-size="9.5" fill="#6B7280"><tspan >A=(α+β)/2</tspan></text>
+<line x1="236" y1="235" x2="254" y2="235" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="258,235 253,232.75 253,237.25" fill="#6B7280"/>
+<rect x="260" y="220" width="180" height="30" rx="5" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="268" y="236.73" text-anchor="start" font-size="11.5" fill="#a85c17" font-weight="600"><tspan >积化和差</tspan></text>
+<text x="434" y="236.42" text-anchor="end" font-size="9.5" fill="#6B7280"><tspan >反读和差化积</tspan></text>
+<line x1="236" y1="269" x2="254" y2="269" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="258,269 253,266.75 253,271.25" fill="#6B7280"/>
+<rect x="260" y="254" width="180" height="30" rx="5" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="268" y="270.72" text-anchor="start" font-size="11.5" fill="#a85c17" font-weight="600"><tspan >三倍角</tspan></text>
+<text x="434" y="270.43" text-anchor="end" font-size="9.5" fill="#6B7280"><tspan >β=2θ</tspan></text>
+<line x1="236" y1="303" x2="254" y2="303" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="258,303 253,300.75 253,305.25" fill="#6B7280"/>
+<rect x="260" y="288" width="180" height="30" rx="5" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="268" y="304.72" text-anchor="start" font-size="11.5" fill="#a85c17" font-weight="600"><tspan >诱导公式</tspan></text>
+<text x="434" y="304.43" text-anchor="end" font-size="9.5" fill="#6B7280"><tspan >β=π/2−α</tspan></text></g></g>
+<g clip-path="url(#k6dbc18_1)"><g transform="translate(505.28 86.5)"><text x="176.36" y="12.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >根一 sin²θ + cos²θ = 1，两边同除以 cos²θ</tspan></text>
+<rect x="40" y="24" width="78" height="16" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.2"/>
+<rect x="118" y="24" width="122" height="16" rx="3" fill="#fbede0" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="79" y="33.58" text-anchor="middle" font-size="10.5" fill="#23539c"><tspan >sin²θ</tspan></text>
+<text x="179" y="33.58" text-anchor="middle" font-size="10.5" fill="#a85c17"><tspan >cos²θ</tspan></text>
+<text x="246" y="33.8" text-anchor="start" font-size="12" fill="#1F2933"><tspan >= 1</tspan></text>
+<line x1="129" y1="46" x2="129" y2="58" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129,62 131.25,57 126.75,57" fill="#6B7280"/>
+<text x="136" y="55.58" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >两边同除以 cos²θ</tspan></text>
+<text x="176.36" y="88.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²θ)/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²θ)+(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²θ)/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²θ)=1/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²θ)</tspan></text>
+<text x="176.36" y="112.04" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">tan</tspan><tspan font-size="9.8" dy="-5.88">2</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ+1=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sec</tspan><tspan font-size="9.8" dy="-5.88">2</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan></text>
+<text x="176.36" y="132.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >同理，两边同除以 sin²θ 得 1 + cot²θ = csc²θ</tspan></text></g></g>
+<g clip-path="url(#k6dbc18_2)"><g transform="translate(505.28 278.5)"><text x="176.36" y="12.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >根二 sin(α+β) = sinα cosβ + cosα sinβ</tspan></text>
+<rect x="6" y="18" width="340" height="24" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="176" y="31.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(α+β)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">α</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">β+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">α</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">β</tspan></text>
+<line x1="60" y1="42" x2="60" y2="56" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="60,60 62.25,55 57.75,55" fill="#6B7280"/>
+<text x="66" y="52.5" text-anchor="start" font-size="10" fill="#6B7280"><tspan >令 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">α=β=θ</tspan></text>
+<rect x="6" y="62" width="164" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="88" y="75.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 2θ=2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan></text>
+<rect x="186" y="62" width="160" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="266" y="75.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 2θ=1-2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan></text>
+<line x1="266" y1="86" x2="266" y2="100" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="266,104 268.25,99 263.75,99" fill="#6B7280"/>
+<text x="272" y="96.42" text-anchor="start" font-size="9.5" fill="#6B7280"><tspan >变形：θ 换成 θ/2</tspan></text>
+<rect x="186" y="106" width="160" height="26" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="266" y="120.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ/2=(1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ)/2</tspan></text>
+<text x="178" y="120.58" text-anchor="end" font-size="10.5" fill="#2E9E5B"><tspan >半角公式</tspan></text></g></g>
+</svg>

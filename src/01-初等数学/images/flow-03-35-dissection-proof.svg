@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 386" width="880" height="386" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>思想一：割补拼图（赵爽弦图/总统证法）</title>
+<defs>
+<clipPath id="k1738d2_0"><rect x="22" y="105" width="258.67" height="267.75" rx="4"/></clipPath>
+<clipPath id="k1738d2_1"><rect x="310.67" y="86.5" width="258.67" height="286.25" rx="4"/></clipPath>
+<clipPath id="k1738d2_2"><rect x="599.33" y="86.5" width="258.67" height="286.25" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">思想一：割补拼图（赵爽弦图/总统证法）</text>
+<rect x="14" y="56" width="274.67" height="316.75" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="49" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构</tspan><tspan >图</tspan><tspan >：</tspan><tspan >边</tspan><tspan >长</tspan><tspan > </tspan><tspan >c</tspan><tspan > </tspan><tspan >的</tspan><tspan >正</tspan><tspan >方</tspan><tspan >形</tspan><tspan >套</tspan><tspan >四</tspan><tspan >个</tspan><tspan >直</tspan><tspan >角</tspan><tspan >三</tspan></text>
+<text x="48" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >角</tspan><tspan >形</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="316.75" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >两种算法：整体与分块</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="316.75" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：展开得 a²+b²=c²</tspan></text>
+<g clip-path="url(#k1738d2_0)"><g transform="translate(22 105)"><polygon points="54,30 204,30 150,102" fill="#e2ebf8" stroke="#1F2933" stroke-width="1.2"/>
+<polygon points="204,30 204,180 132,126" fill="#e2ebf8" stroke="#1F2933" stroke-width="1.2"/>
+<polygon points="204,180 54,180 108,108" fill="#e2ebf8" stroke="#1F2933" stroke-width="1.2"/>
+<polygon points="54,180 54,30 126,84" fill="#e2ebf8" stroke="#1F2933" stroke-width="1.2"/>
+<polygon points="150,102 132,126 108,108 126,84" fill="#fbede0" stroke="#1F2933" stroke-width="1.2"/>
+<text x="129" y="32.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >大正方形边长 c</tspan></text>
+<text x="36" y="85.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="700"><tspan >b</tspan></text>
+<text x="214" y="85.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="700"><tspan >a</tspan></text>
+<text x="129" y="119.18" text-anchor="middle" font-size="13" fill="#E07B1F" font-weight="700"><tspan >b−a</tspan></text>
+<text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan >构造边长为 c 的大正方形</tspan></text>
+<text x="129.33" y="200.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >四个直角三角形：直角边 a、b</tspan></text>
+<text x="129.33" y="224.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >斜边都是大正方形的边 c</tspan></text>
+<text x="129.33" y="248.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >中间空出边长 b − a 的小正方形</tspan></text></g></g>
+<g clip-path="url(#k1738d2_1)"><g transform="translate(310.67 86.5)"><rect x="24" y="34" width="100" height="100" rx="0" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="74" y="90.7" text-anchor="middle" font-size="18" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="12.6" dy="-7.56">2</tspan></text>
+<text x="74" y="32.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >整体：一个正方形</tspan></text>
+<polygon points="136,34 236,34 200,82" fill="#d5e2f6" stroke="#1F2933" stroke-width="1.2"/>
+<polygon points="236,34 236,134 188,98" fill="#d5e2f6" stroke="#1F2933" stroke-width="1.2"/>
+<polygon points="236,134 136,134 172,86" fill="#d5e2f6" stroke="#1F2933" stroke-width="1.2"/>
+<polygon points="136,134 136,34 184,70" fill="#d5e2f6" stroke="#1F2933" stroke-width="1.2"/>
+<polygon points="200,82 188,98 172,86 184,70" fill="#f3caa5" stroke="#1F2933" stroke-width="1.2"/>
+<text x="250" y="32.32" text-anchor="end" font-size="12" fill="#1F2933"><tspan >分块：数每一块</tspan></text>
+<text x="190.7" y="51.8" text-anchor="middle" font-size="12" fill="#23539c" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >½ab</tspan></text>
+<text x="220" y="90.5" text-anchor="middle" font-size="12" fill="#23539c" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >½ab</tspan></text>
+<text x="181.4" y="119.8" text-anchor="middle" font-size="12" fill="#23539c" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >½ab</tspan></text>
+<text x="152" y="81.2" text-anchor="middle" font-size="12" fill="#23539c" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >½ab</tspan></text>
+<text x="186" y="156.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >小正方形 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="8.4" dy="-5.04">2</tspan></text>
+<text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan >同一块面积，两种数法</tspan></text>
+<text x="74" y="157.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="9.1" dy="-5.46">2</tspan></text>
+<text x="129.33" y="184.9" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="10.5" dy="-6.3">2</tspan><tspan dy="6.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="10.5" dy="-6.3">2</tspan><tspan dy="6.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+4·1/2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ab</tspan></text>
+<text x="129.33" y="210.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >两种算法算的是同一个大正方形</tspan></text>
+<text x="129.33" y="234.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan >面积相等 → 等式成立</tspan></text></g></g>
+<g clip-path="url(#k1738d2_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="24.9" text-anchor="middle" font-size="15" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="10.5" dy="-6.3">2</tspan><tspan dy="6.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="10.5" dy="-6.3">2</tspan><tspan dy="6.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+4·1/2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ab</tspan></text>
+<text x="129.33" y="56.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >展开完全平方公式</tspan></text>
+<text x="67.49" y="86.4" text-anchor="start" font-size="16" fill="#6B7280"><tspan >=</tspan></text>
+<text x="75.97" y="86.4" text-anchor="start" font-size="16" fill="#1F2933"><tspan >b</tspan></text>
+<text x="84.45" y="86.4" text-anchor="start" font-size="16" fill="#1F2933"><tspan >2</tspan></text>
+<text x="93.41" y="86.4" text-anchor="start" font-size="16" fill="#D14343"><tspan >−2ab</tspan></text>
+<line x1="93.41" y1="84" x2="130.85" y2="84" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<text x="130.85" y="86.4" text-anchor="start" font-size="16" fill="#1F2933"><tspan >+a</tspan></text>
+<text x="147.81" y="86.4" text-anchor="start" font-size="16" fill="#1F2933"><tspan >2</tspan></text>
+<text x="156.77" y="86.4" text-anchor="start" font-size="16" fill="#2E9E5B"><tspan >+2ab</tspan></text>
+<line x1="156.77" y1="84" x2="191.17" y2="84" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<text x="129.33" y="124.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >−2ab 与 +2ab 正好抵消</tspan></text>
+<text x="129.33" y="167.48" text-anchor="middle" font-size="18" fill="#2E9E5B" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="12.6" dy="-7.56">2</tspan><tspan dy="7.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="12.6" dy="-7.56">2</tspan></text>
+<text x="129.33" y="204.62" text-anchor="middle" font-size="17" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒   </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="11.9" dy="-7.14">2</tspan><tspan dy="7.14" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="11.9" dy="-7.14">2</tspan><tspan dy="7.14" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="11.9" dy="-7.14">2</tspan></text>
+<text x="129.33" y="233.18" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="600"><tspan >勾股定理成立</tspan></text>
+<text x="129.33" y="258.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >面积法：同一图形，两种算法相等</tspan></text></g></g>
+</svg>

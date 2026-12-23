@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>变换十一：简化代换 t = tan x（万能公式的轻量版）</title>
+<defs>
+<clipPath id="k209e73_0"><rect x="22" y="86.5" width="258.67" height="268.33" rx="4"/></clipPath>
+<clipPath id="k209e73_1"><rect x="310.67" y="86.5" width="258.67" height="268.33" rx="4"/></clipPath>
+<clipPath id="k209e73_2"><rect x="599.33" y="86.5" width="258.67" height="268.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">变换十一：简化代换 t = tan x（万能公式的轻量版）</text>
+<rect x="14" y="56" width="274.67" height="298.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：只含平方与正切时用 t = tan x</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="298.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >公式：三个代换式</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="298.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >示例：∫ dx/(1+sin²x) = ∫ dt/(1+2t²)</tspan></text>
+<g clip-path="url(#k209e73_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >被积函数只含 sin²x、cos²x、tan x 时</tspan></text>
+<text x="129.33" y="36.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >令 t = tan x（角不用折半）</tspan></text>
+<rect x="6" y="48" width="118" height="44" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="65" y="67.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >万能公式</tspan></text>
+<text x="65" y="85.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >t = tan(x/2)</tspan></text>
+<rect x="134" y="48" width="118" height="44" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="193" y="71.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >t = tan x：更简洁</tspan></text>
+<polygon points="34,200 144,200 144,112" fill="#e0e9f8" stroke="#1F2933" stroke-width="1.3"/>
+<polyline points="137,200 137,193 144,193" fill="none" stroke="#6B7280" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54 200 A20 20 0 0 0 49.62 187.51" fill="none" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61.37" y="192.05" text-anchor="middle" font-size="11" fill="#D14343"><tspan >x</tspan></text>
+<text x="89" y="214.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >1</tspan></text>
+<text x="150" y="166.32" text-anchor="start" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >t</tspan></text>
+<text x="62" y="121.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >√(1+t²)</tspan></text>
+<text x="129.33" y="228.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >tan x = t/1 = t</tspan></text>
+<text x="129.33" y="249.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >斜边由勾股定理得 √(1+t²)</tspan></text></g></g>
+<g clip-path="url(#k209e73_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="16.04" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-size="9.8" dy="-5.88">2</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²)/(1+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²)</tspan></text>
+<text x="129.33" y="40.04" text-anchor="middle" font-size="14" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-size="9.8" dy="-5.88">2</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/(1+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²)</tspan></text>
+<text x="129.33" y="64.04" text-anchor="middle" font-size="14" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dt</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/(1+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²)</tspan></text>
+<text x="129.33" y="89.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >数值验证（t = tan x）：</tspan></text>
+<rect x="6" y="98" width="248.67" height="22" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="20.8" y="110.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >x</tspan></text>
+<text x="55.34" y="110.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >t</tspan></text>
+<text x="120.47" y="110.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >t²/(1+t²)</tspan></text>
+<text x="210.26" y="110.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >1/(1+t²)</tspan></text>
+<text x="20.8" y="132.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >π/6</tspan></text>
+<text x="55.34" y="132.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1/√3</tspan></text>
+<text x="120.47" y="132.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1/4</tspan></text>
+<text x="210.26" y="132.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >3/4</tspan></text>
+<text x="20.8" y="154.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >π/4</tspan></text>
+<text x="55.34" y="154.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<text x="120.47" y="154.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1/2</tspan></text>
+<text x="210.26" y="154.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1/2</tspan></text>
+<text x="20.8" y="176.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >π/3</tspan></text>
+<text x="55.34" y="176.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >√3</tspan></text>
+<text x="120.47" y="176.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >3/4</tspan></text>
+<text x="210.26" y="176.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1/4</tspan></text>
+<line x1="6" y1="98" x2="6" y2="186" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="35.6" y1="98" x2="35.6" y2="186" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="75.07" y1="98" x2="75.07" y2="186" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="165.86" y1="98" x2="165.86" y2="186" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="254.67" y1="98" x2="254.67" y2="186" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="98" x2="254.67" y2="98" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="120" x2="254.67" y2="120" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="142" x2="254.67" y2="142" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="164" x2="254.67" y2="164" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="186" x2="254.67" y2="186" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="201.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >右两列正是 sin²x 与 cos²x 的值</tspan></text>
+<text x="129.33" y="223.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >sin²x + cos²x = (t² + 1)/(1+t²) = 1 ✓</tspan></text>
+<text x="129.33" y="245.89" text-anchor="middle" font-size="11.5" fill="#E07B1F"><tspan >x = arctan t ⇒ dx = dt/(1+t²)</tspan></text></g></g>
+<g clip-path="url(#k209e73_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="16.9" text-anchor="middle" font-size="15" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/(1+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">² </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="42.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >1 + sin²x = 1 + t²/(1+t²) = (1 + 2t²)/(1+t²)</tspan></text>
+<text x="129.33" y="63.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >乘上 dx = dt/(1+t²)，被积表达式为</tspan></text>
+<text x="48.75" y="83.88" text-anchor="start" font-size="12.5" fill="#2E9E5B"><tspan >(1+t²)</tspan></text>
+<line x1="41.25" y1="92" x2="86.75" y2="92" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<text x="45.25" y="103.88" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan >(1+2t²)</tspan></text>
+<text x="106" y="94.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >×</tspan></text>
+<text x="144.75" y="83.88" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan >dt</tspan></text>
+<line x1="130.75" y1="92" x2="169.25" y2="92" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<text x="134.75" y="103.88" text-anchor="start" font-size="12.5" fill="#2E9E5B"><tspan >(1+t²)</tspan></text>
+<text x="190" y="94.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >=</tspan></text>
+<text x="222.75" y="83.88" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan >dt</tspan></text>
+<line x1="205.25" y1="92" x2="250.75" y2="92" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<text x="209.25" y="103.88" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan >(1+2t²)</tspan></text>
+<text x="107" y="135.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B"><tspan >两个 (1+t²) 约去</tspan></text>
+<text x="129.33" y="164.04" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/(1+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">² </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=∫</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dt</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/(1+2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²)</tspan></text>
+<text x="129.33" y="194.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >= (1/√2) arctan(√2 tan x) + C</tspan></text>
+<text x="129.33" y="221.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >有理函数积分总能积出来</tspan></text></g></g>
+</svg>

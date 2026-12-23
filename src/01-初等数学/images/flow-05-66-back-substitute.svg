@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 396" width="880" height="396" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>变换十七：三角代换后的"回代"——构造直角三角形读边</title>
+<defs>
+<clipPath id="kd0548b_0"><rect x="22" y="86.5" width="258.67" height="295.67" rx="4"/></clipPath>
+<clipPath id="kd0548b_1"><rect x="310.67" y="105" width="258.67" height="277.17" rx="4"/></clipPath>
+<clipPath id="kd0548b_2"><rect x="599.33" y="86.5" width="258.67" height="295.67" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">变换十七：三角代换后的"回代"——构造直角三角形读边</text>
+<rect x="14" y="56" width="274.67" height="326.17" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：把 θ 的结果回代成 x</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="326.17" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="49" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构</tspan><tspan >造</tspan><tspan >：</tspan><tspan >对</tspan><tspan >边</tspan><tspan > </tspan><tspan >x</tspan><tspan >、</tspan><tspan >斜</tspan><tspan >边</tspan><tspan > </tspan><tspan >a</tspan><tspan >、</tspan><tspan >邻</tspan><tspan >边</tspan><tspan > </tspan><tspan >√</tspan><tspan >(</tspan><tspan >a</tspan><tspan >²</tspan><tspan >−</tspan><tspan >x</tspan><tspan >²</tspan></text>
+<text x="336.67" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >)</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="326.17" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >读边：其余三角函数直接读边</tspan></text>
+<g clip-path="url(#kd0548b_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >x = a sin θ 的几何来源</tspan></text>
+<path d="M229 150 A100 100 0 0 0 29 150" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="21" y1="150" x2="237" y2="150" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="129,150 205.6,150 205.6,85.72" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<polyline points="205.6,144 199.6,144 199.6,150" fill="none" stroke="#6B7280" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="129" y1="150" x2="205.6" y2="85.72" stroke="#7A4FBF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="205.6" y1="85.72" x2="205.6" y2="150" stroke="#2F6FD0" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="129" y1="150" x2="205.6" y2="150" stroke="#2E9E5B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M155 150 A26 26 0 0 0 148.92 133.29" fill="none" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="161.89" y="139.68" text-anchor="middle" font-size="11" fill="#D14343"><tspan >θ</tspan></text>
+<text x="211.6" y="119.66" text-anchor="start" font-size="12" fill="#2F6FD0" font-weight="700"><tspan >x</tspan></text>
+<text x="167.3" y="163.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >√(a²−x²)</tspan></text>
+<text x="176" y="110.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="700"><tspan >a</tspan></text>
+<text x="129.33" y="186.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >x = a sin θ 对应圆内的直角三角形</tspan></text>
+<rect x="2" y="198" width="79.33" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="41.67" y="217.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >含 θ 的结果</tspan></text>
+<line x1="81.33" y1="216" x2="84.53" y2="216" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="89.33,216 83.33,213.3 83.33,218.7" fill="#1F2933"/>
+<rect x="89.33" y="198" width="79.33" height="36" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="217.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >画直角三角形</tspan></text>
+<line x1="168.67" y1="216" x2="171.87" y2="216" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="176.67,216 170.67,213.3 170.67,218.7" fill="#1F2933"/>
+<rect x="176.67" y="198" width="79.33" height="36" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="216.33" y="217.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >读边换回 x</tspan></text>
+<text x="129.33" y="257.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >不必解出 θ，直接读边</tspan></text></g></g>
+<g clip-path="url(#kd0548b_1)"><g transform="translate(310.67 105)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan >：对边 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan >、斜边 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan></text>
+<polygon points="40,190 160,190 40,106" fill="#e2ebf8" stroke="none" stroke-width="1.2"/>
+<line x1="40" y1="190" x2="160" y2="190" stroke="#2E9E5B" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<line x1="40" y1="190" x2="40" y2="106" stroke="#2F6FD0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="160" y1="190" x2="40" y2="106" stroke="#7A4FBF" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M140 190 A20 20 0 0 1 143.62 178.53" fill="none" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="132.34" y="182.93" text-anchor="middle" font-size="11" fill="#D14343"><tspan >θ</tspan></text>
+<text x="34" y="149.95" text-anchor="end" font-size="13" fill="#2F6FD0" font-weight="700"><tspan >x</tspan></text>
+<text x="96" y="115.18" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="700"><tspan >a</tspan></text>
+<text x="100" y="203.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >√(a² − x²) = ?</tspan></text>
+<text x="129.33" y="232.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >勾股定理：x² + (?)² = a²</tspan></text>
+<text x="129.33" y="257.61" text-anchor="middle" font-size="13.5" fill="#2E9E5B" font-weight="700"><tspan >邻边 = √(a² − x²)</tspan></text></g></g>
+<g clip-path="url(#kd0548b_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >把三条边代进去，逐个读出：</tspan></text>
+<rect x="6" y="22" width="248.67" height="26" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="35.6" y="36.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >要求的量</tspan></text>
+<text x="106.65" y="36.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >读法</tspan></text>
+<text x="201.38" y="36.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >结果</tspan></text>
+<text x="35.6" y="62.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >cos θ</tspan></text>
+<text x="106.65" y="62.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >邻边 / 斜边</tspan></text>
+<text x="201.38" y="62.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >√(a²−x²) / a</tspan></text>
+<text x="35.6" y="88.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >tan θ</tspan></text>
+<text x="106.65" y="88.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >对边 / 邻边</tspan></text>
+<text x="201.38" y="88.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >x / √(a²−x²)</tspan></text>
+<text x="35.6" y="114.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >θ</tspan></text>
+<text x="106.65" y="106.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >对</tspan><tspan >边</tspan><tspan > </tspan><tspan >/</tspan><tspan > </tspan><tspan >斜</tspan><tspan >边</tspan><tspan > </tspan><tspan >=</tspan><tspan > </tspan><tspan >x</tspan></text>
+<text x="106.65" y="122.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >/</tspan><tspan >a</tspan></text>
+<text x="201.38" y="114.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >arcsin(x/a)</tspan></text>
+<line x1="6" y1="22" x2="6" y2="126" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="65.21" y1="22" x2="65.21" y2="126" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="148.1" y1="22" x2="148.1" y2="126" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="254.67" y1="22" x2="254.67" y2="126" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="22" x2="254.67" y2="22" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="48" x2="254.67" y2="48" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="74" x2="254.67" y2="74" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="100" x2="254.67" y2="100" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="6" y1="126" x2="254.67" y2="126" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polygon points="60,216 156,216 156,168" fill="#fbede0" stroke="none" stroke-width="1.2"/>
+<line x1="60" y1="216" x2="156" y2="216" stroke="#2E9E5B" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="156" y1="216" x2="156" y2="168" stroke="#2F6FD0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="60" y1="216" x2="156" y2="168" stroke="#7A4FBF" stroke-width="2.6" stroke-linecap="round"/>
+<polyline points="150,216 150,210 156,210" fill="none" stroke="#6B7280" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 216 A18 18 0 0 0 76.1 207.95" fill="none" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86.28" y="211.45" text-anchor="middle" font-size="11" fill="#D14343"><tspan >θ</tspan></text>
+<text x="108" y="229.03" text-anchor="middle" font-size="10.5" fill="#2E9E5B" font-weight="600"><tspan >√(a²−x²)</tspan></text>
+<text x="162" y="193.73" text-anchor="start" font-size="11.5" fill="#2F6FD0" font-weight="700"><tspan >x</tspan></text>
+<text x="92" y="175.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="700"><tspan >a</tspan></text>
+<text x="178" y="184.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >=</tspan></text>
+<text x="202.22" y="175.85" text-anchor="start" font-size="11" fill="#2E9E5B"><tspan >√(a²−x²)</tspan></text>
+<line x1="198.22" y1="183" x2="249.78" y2="183" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<text x="221.09" y="193.45" text-anchor="start" font-size="11" fill="#7A4FBF"><tspan >a</tspan></text>
+<text x="178" y="220.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >=</tspan></text>
+<text x="221.09" y="211.85" text-anchor="start" font-size="11" fill="#2F6FD0"><tspan >x</tspan></text>
+<line x1="198.22" y1="219" x2="249.78" y2="219" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<text x="202.22" y="229.45" text-anchor="start" font-size="11" fill="#2E9E5B"><tspan >√(a²−x²)</tspan></text>
+<text x="129.33" y="249.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >由边读函数值，不必反解 θ</tspan></text></g></g>
+</svg>

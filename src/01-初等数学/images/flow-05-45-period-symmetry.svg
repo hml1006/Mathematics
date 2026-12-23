@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 407" width="880" height="407" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>技巧 18：性质分析"三件套"——周期、对称轴、对称中心</title>
+<defs>
+<clipPath id="kx71696_0_0"><rect x="392" y="44" width="436" height="274"/></clipPath>
+<clipPath id="kdf47f2_0"><rect x="20" y="62" width="840" height="331.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">技巧 18：性质分析"三件套"——周期、对称轴、对称中心</text>
+<rect x="14" y="56" width="852" height="337.04" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4"/>
+<g clip-path="url(#kdf47f2_0)"><g transform="translate(20 62)"><line x1="392" y1="181" x2="828" y2="181" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="423.14" y1="318" x2="423.14" y2="44" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="828,181 821,177.85 821,184.15" fill="#1F2933"/>
+<polygon points="423.14,44 419.99,51 426.29,51" fill="#1F2933"/>
+<text x="418.14" y="194.46" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="516.57" y1="178" x2="516.57" y2="184" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="516.57" y="195.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >π/2</tspan></text>
+<line x1="610" y1="178" x2="610" y2="184" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="610" y="195.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >π</tspan></text>
+<line x1="703.43" y1="178" x2="703.43" y2="184" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="703.43" y="195.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >3π/2</tspan></text>
+<line x1="796.86" y1="178" x2="796.86" y2="184" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="796.86" y="195.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >2π</tspan></text>
+<line x1="420.14" y1="300.13" x2="426.14" y2="300.13" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="418.14" y="301.78" text-anchor="end" font-size="11" fill="#1F2933"><tspan >-2</tspan></text>
+<line x1="420.14" y1="240.57" x2="426.14" y2="240.57" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="418.14" y="242.22" text-anchor="end" font-size="11" fill="#1F2933"><tspan >-1</tspan></text>
+<line x1="420.14" y1="121.43" x2="426.14" y2="121.43" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="418.14" y="123.08" text-anchor="end" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="420.14" y1="61.87" x2="426.14" y2="61.87" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="418.14" y="63.52" text-anchor="end" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="407.57" y1="44" x2="407.57" y2="318" stroke="#2E9E5B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="501" y1="44" x2="501" y2="318" stroke="#2E9E5B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="594.43" y1="44" x2="594.43" y2="318" stroke="#2E9E5B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="687.86" y1="44" x2="687.86" y2="318" stroke="#2E9E5B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="781.29" y1="44" x2="781.29" y2="318" stroke="#2E9E5B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<g clip-path="url(#kx71696_0_0)">
+<polyline points="392,232.58 393.82,234.31 395.63,235.83 397.45,237.15 399.27,238.26 401.08,239.15 402.9,239.83 404.72,240.29 406.53,240.53 408.35,240.54 410.17,240.34 411.98,239.91 413.8,239.26 415.62,238.4 417.43,237.32 419.25,236.03 421.07,234.54 422.88,232.84 424.7,230.96 426.52,228.88 428.33,226.63 430.15,224.21 431.97,221.62 433.78,218.89 435.6,216.01 437.42,213 439.23,209.88 441.05,206.64 442.87,203.31 444.68,199.9 446.5,196.42 448.32,192.88 450.13,189.29 451.95,185.67 453.77,182.04 455.58,178.4 457.4,174.77 459.22,171.17 461.03,167.6 462.85,164.08 464.67,160.63 466.48,157.25 468.3,153.96 470.12,150.77 471.93,147.69 473.75,144.74 475.57,141.92 477.38,139.25 479.2,136.73 481.02,134.38 482.83,132.21 484.65,130.21 486.47,128.41 488.28,126.8 490.1,125.39 491.92,124.19 493.73,123.2 495.55,122.43 497.37,121.88 499.18,121.55 501,121.43 502.82,121.55 504.63,121.88 506.45,122.43 508.27,123.2 510.08,124.19 511.9,125.39 513.72,126.8 515.53,128.41 517.35,130.21 519.17,132.21 520.98,134.38 522.8,136.73 524.62,139.25 526.43,141.92 528.25,144.74 530.07,147.69 531.88,150.77 533.7,153.96 535.52,157.25 537.33,160.63 539.15,164.08 540.97,167.6 542.78,171.17 544.6,174.77 546.42,178.4 548.23,182.04 550.05,185.67 551.87,189.29 553.68,192.88 555.5,196.42 557.32,199.9 559.13,203.31 560.95,206.64 562.77,209.88 564.58,213 566.4,216.01 568.22,218.89 570.03,221.62 571.85,224.21 573.67,226.63 575.48,228.88 577.3,230.96 579.12,232.84 580.93,234.54 582.75,236.03 584.57,237.32 586.38,238.4 588.2,239.26 590.02,239.91 591.83,240.34 593.65,240.54 595.47,240.53 597.28,240.29 599.1,239.83 600.92,239.15 602.73,238.26 604.55,237.15 606.37,235.83 608.18,234.31 610,232.58 611.82,230.67 613.63,228.57 615.45,226.29 617.27,223.85 619.08,221.24 620.9,218.49 622.72,215.59 624.53,212.56 626.35,209.42 628.17,206.17 629.98,202.83 631.8,199.41 633.62,195.91 635.43,192.37 637.25,188.77 639.07,185.16 640.88,181.52 642.7,177.88 644.52,174.26 646.33,170.66 648.15,167.09 649.97,163.58 651.78,160.14 653.6,156.77 655.42,153.5 657.23,150.32 659.05,147.26 660.87,144.33 662.68,141.53 664.5,138.88 666.32,136.39 668.13,134.06 669.95,131.91 671.77,129.94 673.58,128.17 675.4,126.58 677.22,125.21 679.03,124.04 680.85,123.08 682.67,122.34 684.48,121.82 686.3,121.52 688.12,121.44 689.93,121.58 691.75,121.94 693.57,122.53 695.38,123.33 697.2,124.35 699.02,125.58 700.83,127.02 702.65,128.65 704.47,130.49 706.28,132.51 708.1,134.71 709.92,137.08 711.73,139.62 713.55,142.32 715.37,145.15 717.18,148.12 719,151.22 720.82,154.42 722.63,157.73 724.45,161.12 726.27,164.58 728.08,168.11 729.9,171.68 731.72,175.29 733.53,178.92 735.35,182.56 737.17,186.19 738.98,189.8 740.8,193.38 742.62,196.92 744.43,200.39 746.25,203.79 748.07,207.11 749.88,210.33 751.7,213.44 753.52,216.43 755.33,219.29 757.15,222 758.97,224.56 760.78,226.96 762.6,229.19 764.42,231.24 766.23,233.1 768.05,234.76 769.87,236.23 771.68,237.49 773.5,238.54 775.32,239.37 777.13,239.99 778.95,240.38 780.77,240.56 782.58,240.51 784.4,240.24 786.22,239.75 788.03,239.04 789.85,238.11 791.67,236.97 793.48,235.62 795.3,234.07 797.12,232.32 798.93,230.38 800.75,228.26 802.57,225.95 804.38,223.48 806.2,220.86 808.02,218.08 809.83,215.17 811.65,212.12 813.47,208.96 815.28,205.7 817.1,202.35 818.92,198.91 820.73,195.41 822.55,191.85 824.37,188.26 826.18,184.64 828,181" fill="none" stroke="#2F6FD0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="454.29" cy="181" r="4.6" fill="#FFFFFF" stroke="#7A4FBF" stroke-width="2"/>
+<circle cx="547.71" cy="181" r="4.6" fill="#FFFFFF" stroke="#7A4FBF" stroke-width="2"/>
+<circle cx="641.14" cy="181" r="4.6" fill="#FFFFFF" stroke="#7A4FBF" stroke-width="2"/>
+<circle cx="734.57" cy="181" r="4.6" fill="#FFFFFF" stroke="#7A4FBF" stroke-width="2"/>
+<circle cx="828" cy="181" r="4.6" fill="#FFFFFF" stroke="#7A4FBF" stroke-width="2"/>
+<circle cx="501" cy="121.43" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="687.86" cy="121.43" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="501" y1="109.43" x2="687.86" y2="109.43" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="501" y1="113.43" x2="501" y2="105.43" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="687.86" y1="113.43" x2="687.86" y2="105.43" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round"/>
+<text x="594.43" y="122.16" text-anchor="middle" font-size="11.5" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >T = π</tspan></text>
+<line x1="392" y1="8" x2="420" y2="8" stroke="#2E9E5B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="426" y="9.89" text-anchor="start" font-size="11.5" fill="#1F2933"><tspan >绿虚线：对称轴（过最值点）</tspan></text>
+<circle cx="640" cy="8" r="4.6" fill="#FFFFFF" stroke="#7A4FBF" stroke-width="2"/>
+<text x="650" y="9.89" text-anchor="start" font-size="11.5" fill="#1F2933"><tspan >紫圈：对称中心（零点）</tspan></text>
+<circle cx="22" cy="22" r="10" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="22" y="23.88" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700"><tspan >1</tspan></text>
+<text x="38" y="23.18" text-anchor="start" font-size="13" fill="#1F2933" font-weight="600"><tspan >三件套：都用解方程的方式求</tspan></text>
+<rect x="14" y="40" width="338" height="24" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="44" y="53.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >性质</tspan></text>
+<text x="138" y="53.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >令</tspan></text>
+<text x="277" y="53.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >几何意义</tspan></text>
+<text x="44" y="77.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >周期</tspan></text>
+<text x="138" y="77.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >T = 2π/ω</tspan></text>
+<text x="277" y="77.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >相邻两最高点的距离</tspan></text>
+<text x="44" y="101.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >对称轴</tspan></text>
+<text x="138" y="101.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >ωx + φ = kπ + π/2</tspan></text>
+<text x="277" y="101.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >过最值点</tspan></text>
+<text x="44" y="125.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >对称中心</tspan></text>
+<text x="138" y="125.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >ωx + φ = kπ</tspan></text>
+<text x="277" y="125.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >零点</tspan></text>
+<line x1="14" y1="40" x2="14" y2="136" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="74" y1="40" x2="74" y2="136" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="202" y1="40" x2="202" y2="136" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="352" y1="40" x2="352" y2="136" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="14" y1="40" x2="352" y2="40" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="14" y1="64" x2="352" y2="64" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="14" y1="88" x2="352" y2="88" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="14" y1="112" x2="352" y2="112" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="14" y1="136" x2="352" y2="136" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<circle cx="22" cy="160" r="10" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="22" y="161.88" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700"><tspan >2</tspan></text>
+<text x="38" y="161.18" text-anchor="start" font-size="13" fill="#1F2933" font-weight="600"><tspan >周期 T = 2π/ω</tspan></text>
+<text x="14" y="186.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >几何意义：相邻两个最高点的水平距离</tspan></text>
+<text x="14" y="208.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >本例 y = sin(2x − π/3)：ω = 2，T = π</tspan></text>
+<circle cx="22" cy="240" r="10" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="22" y="241.88" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700"><tspan >3</tspan></text>
+<text x="38" y="241.18" text-anchor="start" font-size="13" fill="#1F2933" font-weight="600"><tspan >对称轴与对称中心</tspan></text>
+<text x="14" y="266.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >对称轴：令 ωx + φ = kπ + π/2（过最值点）</tspan></text>
+<text x="14" y="288.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >对称中心：令 ωx + φ = kπ（零点）</tspan></text>
+<text x="14" y="312.32" text-anchor="start" font-size="12" fill="#D14343"><tspan >先保证 ω &gt; 0，再求单调区间</tspan></text></g></g>
+</svg>

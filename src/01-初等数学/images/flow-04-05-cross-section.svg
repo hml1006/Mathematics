@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 426" width="880" height="426" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>用一个平面去截几何体：截面</title>
+<defs>
+<clipPath id="k2dd921_0"><rect x="22" y="86.5" width="258.67" height="326.33" rx="4"/></clipPath>
+<clipPath id="k2dd921_1"><rect x="310.67" y="86.5" width="258.67" height="326.33" rx="4"/></clipPath>
+<clipPath id="k2dd921_2"><rect x="599.33" y="86.5" width="258.67" height="326.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">用一个平面去截几何体：截面</text>
+<rect x="14" y="56" width="274.67" height="356.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：交线围成的平面图形</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="356.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构造：正方体截面最多六边形</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="356.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：球截面是圆与轴截面</tspan></text>
+<g clip-path="url(#k2dd921_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >用一个平面去截几何体</tspan></text>
+<polygon points="119,53 182,82.4 138.6,117.4 75.6,88" fill="#acc5ec" stroke="none" stroke-width="1.2" fill-opacity="0.9"/>
+<polygon points="182,152.4 138.6,187.4 138.6,117.4 182,82.4" fill="#d5e2f6" stroke="none" stroke-width="1.2" fill-opacity="0.9"/>
+<polygon points="75.6,158 138.6,187.4 138.6,117.4 75.6,88" fill="#eaf1fa" stroke="none" stroke-width="1.2" fill-opacity="0.9"/>
+<line x1="119" y1="123" x2="182" y2="152.4" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="119" y1="123" x2="75.6" y2="158" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="119" y1="123" x2="119" y2="53" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="182" y1="152.4" x2="138.6" y2="187.4" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="182" y1="152.4" x2="182" y2="82.4" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="75.6" y1="158" x2="138.6" y2="187.4" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="75.6" y1="158" x2="75.6" y2="88" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="119" y1="53" x2="182" y2="82.4" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="119" y1="53" x2="75.6" y2="88" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="138.6" y1="187.4" x2="138.6" y2="117.4" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="182" y1="82.4" x2="138.6" y2="117.4" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="75.6" y1="88" x2="138.6" y2="117.4" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="85.92,90.97 179.03,86.07 141.05,177.95" fill="#edb4b4" stroke="#D14343" stroke-width="1.1" fill-opacity="0.45" stroke-dasharray="4 3"/>
+<polygon points="107.1,102.7 160.3,99.9 138.6,152.4" fill="#D14343" stroke="#9d3232" stroke-width="1.4" fill-opacity="0.85"/>
+<circle cx="107.1" cy="102.7" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="160.3" cy="99.9" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="138.6" cy="152.4" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="135.33" cy="118.33" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="52" y1="222" x2="135.33" y2="118.33" stroke="#D14343" stroke-width="1" stroke-linecap="round"/>
+<text x="52" y="223.95" text-anchor="middle" font-size="13" fill="#D14343"><tspan >截面</tspan></text>
+<text x="129.33" y="260.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >平面与几何体表面的交线</tspan></text>
+<text x="129.33" y="278.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >围成的平面图形叫做截面</tspan></text>
+<text x="129.33" y="307.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >切一刀，把内部结构暴露在平面上</tspan></text></g></g>
+<g clip-path="url(#k2dd921_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >过六条棱的中点截正方体</tspan></text>
+<polygon points="121,52 175,77.2 137.8,107.2 83.8,82" fill="#c1d4f1" stroke="none" stroke-width="1.2" fill-opacity="0.8"/>
+<polygon points="175,137.2 137.8,167.2 137.8,107.2 175,77.2" fill="#e0e9f8" stroke="none" stroke-width="1.2" fill-opacity="0.8"/>
+<polygon points="83.8,142 137.8,167.2 137.8,107.2 83.8,82" fill="#f5f8fd" stroke="none" stroke-width="1.2" fill-opacity="0.8"/>
+<line x1="121" y1="112" x2="175" y2="137.2" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="121" y1="112" x2="83.8" y2="142" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="121" y1="112" x2="121" y2="52" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="175" y1="137.2" x2="137.8" y2="167.2" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="175" y1="137.2" x2="175" y2="77.2" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="83.8" y1="142" x2="137.8" y2="167.2" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="83.8" y1="142" x2="83.8" y2="82" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="121" y1="52" x2="175" y2="77.2" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="121" y1="52" x2="83.8" y2="82" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="137.8" y1="167.2" x2="137.8" y2="107.2" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="175" y1="77.2" x2="137.8" y2="107.2" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="83.8" y1="82" x2="137.8" y2="107.2" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="148,64.6 102.4,67 83.8,112 110.8,154.6 156.4,152.2 175,107.2" fill="#e69898" stroke="#D14343" stroke-width="1.6" fill-opacity="0.9"/>
+<circle cx="148" cy="64.6" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="102.4" cy="67" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="83.8" cy="112" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="110.8" cy="154.6" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="156.4" cy="152.2" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="175" cy="107.2" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="212" y="56.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan >正六边形</tspan></text>
+<polygon points="40,197 25.28,222.5 54.72,222.5" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+<text x="40" y="249.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >3 条边</tspan></text>
+<polygon points="100,197 83,214 100,231 117,214" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+<text x="100" y="249.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >4 条边</tspan></text>
+<polygon points="160,197 143.83,208.75 150.01,227.75 169.99,227.75 176.17,208.75" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+<text x="160" y="249.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >5 条边</tspan></text>
+<polygon points="220,197 205.28,205.5 205.28,222.5 220,231 234.72,222.5 234.72,205.5" fill="#f1c7c7" stroke="#D14343" stroke-width="1.2"/>
+<text x="220" y="249.46" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600"><tspan >6 条边</tspan></text>
+<text x="129.33" y="278.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >多面体的截面是多边形</tspan></text>
+<text x="129.33" y="296.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >边数不超过多面体的面数（正方体 ≤ 6）</tspan></text></g></g>
+<g clip-path="url(#k2dd921_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >球的任何截面都是圆</tspan></text>
+<circle cx="96" cy="92" r="52" fill="#e4dcf2" stroke="#5c3b8f" stroke-width="1.3"/>
+<line x1="50.97" y1="66" x2="141.03" y2="66" stroke="#D14343" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="96" cy="92" r="2.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="96" cy="66" r="2.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<line x1="96" y1="92" x2="96" y2="66" stroke="#2E9E5B" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="96" y1="66" x2="141.03" y2="66" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="96" y1="92" x2="135.83" y2="58.58" stroke="#7A4FBF" stroke-width="1.5" stroke-linecap="round"/>
+<text x="87" y="80.8" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan></text>
+<text x="118.52" y="58.8" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan></text>
+<text x="134" y="150.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan></text>
+<polyline points="96,85 101.87,81.19 101.87,88.19" fill="none" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="196" y="79.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >球心到截面</tspan></text>
+<text x="196" y="95.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >距离为 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan></text>
+<text x="129.33" y="179.76" text-anchor="middle" font-size="16" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'=√(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²)</tspan></text>
+<polygon points="40,206 88,206 88,250 40.15,250.78 40.6,251.56 41.35,252.31 42.38,253.04 43.68,253.72 45.24,254.36 47.03,254.95 49.04,255.47 51.23,255.93 53.59,256.31 56.07,256.61 58.66,256.82 61.31,256.96 64,257 66.69,256.96 69.34,256.82 71.93,256.61 74.41,256.31 76.77,255.93 78.96,255.47 80.97,254.95 82.76,254.36 84.32,253.72 85.62,253.04 86.65,252.31 87.4,251.56 87.85,250.78 88,250 40,250" fill="#c5d7f2" stroke="none" stroke-width="1.2"/>
+<polyline points="40,250 40.15,250.78 40.6,251.56 41.35,252.31 42.38,253.04 43.68,253.72 45.24,254.36 47.03,254.95 49.04,255.47 51.23,255.93 53.59,256.31 56.07,256.61 58.66,256.82 61.31,256.96 64,257 66.69,256.96 69.34,256.82 71.93,256.61 74.41,256.31 76.77,255.93 78.96,255.47 80.97,254.95 82.76,254.36 84.32,253.72 85.62,253.04 86.65,252.31 87.4,251.56 87.85,250.78 88,250" fill="none" stroke="#23539c" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="40" y1="206" x2="40" y2="250" stroke="#23539c" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="88" y1="206" x2="88" y2="250" stroke="#23539c" stroke-width="1.3" stroke-linecap="round"/>
+<ellipse cx="64" cy="206" rx="24" ry="7" fill="#86abe4" stroke="#23539c" stroke-width="1.3"/>
+<polygon points="40,206 88,206 88,250 40,250" fill="#e8a1a1" stroke="#D14343" stroke-width="1.4" fill-opacity="0.55"/>
+<text x="64" y="285.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >圆柱轴截面</tspan></text>
+<text x="64" y="302.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan >矩形</tspan></text>
+<polygon points="196,200 170,250 170.16,250.78 170.65,251.56 171.46,252.31 172.57,253.04 173.99,253.72 175.67,254.36 177.62,254.95 179.79,255.47 182.17,255.93 184.72,256.31 187.41,256.61 190.21,256.82 193.09,256.96 196,257 198.91,256.96 201.79,256.82 204.59,256.61 207.28,256.31 209.83,255.93 212.21,255.47 214.38,254.95 216.33,254.36 218.01,253.72 219.43,253.04 220.54,252.31 221.35,251.56 221.84,250.78 222,250" fill="#f6dac0" stroke="none" stroke-width="1.2"/>
+<polyline points="170,250 196,200 222,250" fill="none" stroke="#a85c17" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="170,250 170.16,250.78 170.65,251.56 171.46,252.31 172.57,253.04 173.99,253.72 175.67,254.36 177.62,254.95 179.79,255.47 182.17,255.93 184.72,256.31 187.41,256.61 190.21,256.82 193.09,256.96 196,257 198.91,256.96 201.79,256.82 204.59,256.61 207.28,256.31 209.83,255.93 212.21,255.47 214.38,254.95 216.33,254.36 218.01,253.72 219.43,253.04 220.54,252.31 221.35,251.56 221.84,250.78 222,250" fill="none" stroke="#a85c17" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="196,200 170,250 222,250" fill="#e8a1a1" stroke="#D14343" stroke-width="1.4" fill-opacity="0.55"/>
+<text x="196" y="285.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >圆锥轴截面</tspan></text>
+<text x="196" y="302.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan >等腰三角形</tspan></text></g></g>
+</svg>

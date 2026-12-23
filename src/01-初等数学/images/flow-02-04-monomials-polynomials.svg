@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 438" width="880" height="438" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>代数式的分类</title>
+<defs>
+<clipPath id="k46eb5f_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k46eb5f_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k46eb5f_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">代数式的分类</text>
+<rect x="14" y="56" width="274.67" height="368.5" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：常数 × 变量的非负整数次幂</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="368.5" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：系数与次数</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="368.5" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构造：若干单项式之和</tspan></text>
+<g clip-path="url(#k46eb5f_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >常数 × 变量的非负整数次幂</tspan></text>
+<rect x="15.18" y="27" width="25.64" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="28" y="41.95" text-anchor="middle" font-size="13" fill="#2659a6" font-weight="600"><tspan >3</tspan></text>
+<text x="54" y="42.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >×</tspan></text>
+<rect x="70.35" y="27" width="31.31" height="26" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="86" y="41.95" text-anchor="middle" font-size="13" fill="#257e49" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="9.1" dy="-5.46">2</tspan></text>
+<line x1="104" y1="40" x2="144" y2="40" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="150,40 142.5,36.62 142.5,43.38" fill="#6B7280"/>
+<text x="127" y="30.73" text-anchor="middle" font-size="11.5" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >相乘</tspan></text>
+<rect x="164" y="25" width="72" height="30" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="200" y="42.25" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="10.5" dy="-6.3">2</tspan></text>
+<rect x="4.82" y="75" width="34.37" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="22" y="89.95" text-anchor="middle" font-size="13" fill="#2659a6" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-2</tspan></text>
+<text x="52" y="90.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >×</tspan></text>
+<rect x="61.38" y="75" width="25.23" height="26" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="74" y="89.95" text-anchor="middle" font-size="13" fill="#257e49" font-weight="600"><tspan >a</tspan></text>
+<text x="99" y="90.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >×</tspan></text>
+<rect x="112.35" y="75" width="31.31" height="26" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="128" y="89.95" text-anchor="middle" font-size="13" fill="#257e49" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="9.1" dy="-5.46">3</tspan></text>
+<line x1="148" y1="88" x2="161.2" y2="88" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="166,88 160,85.3 160,90.7" fill="#6B7280"/>
+<rect x="170" y="73" width="80" height="30" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="210" y="90.25" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ab</tspan><tspan font-size="10.5" dy="-6.3">3</tspan></text>
+<text x="129.33" y="134.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >整体是一个「积」</tspan></text>
+<text x="129.33" y="164.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan >✗ 这些不是单项式</tspan></text>
+<text x="46" y="183.88" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.75" dy="-5.25">-1</tspan></text>
+<text x="150" y="183.8" text-anchor="start" font-size="12" fill="#6B7280"><tspan >指数是 −1</tspan></text>
+<text x="46" y="213.88" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">√</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.75" dy="-5.25">1/2</tspan></text>
+<text x="150" y="213.8" text-anchor="start" font-size="12" fill="#6B7280"><tspan >指数是 1/2</tspan></text>
+<text x="46" y="243.88" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="8.75" dy="-5.25">x</tspan></text>
+<text x="150" y="243.8" text-anchor="start" font-size="12" fill="#6B7280"><tspan >变量跑到指数上</tspan></text>
+<text x="129.33" y="286.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >常数 −5、单独的字母 x 也是单项式</tspan></text></g></g>
+<g clip-path="url(#k46eb5f_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >以 3x²y 为例</tspan></text>
+<text x="129.33" y="58.08" text-anchor="middle" font-size="28" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="19.6" dy="-11.76">2</tspan><tspan dy="11.76" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan></text>
+<line x1="59.75" y1="88" x2="104" y2="62" stroke="#2F6FD0" stroke-width="1" stroke-linecap="round"/>
+<circle cx="104" cy="62" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="46" y="99.88" text-anchor="middle" font-size="12.5" fill="#2F6FD0"><tspan >系数 3</tspan></text>
+<line x1="186.96" y1="38" x2="137" y2="48" stroke="#E07B1F" stroke-width="1" stroke-linecap="round"/>
+<circle cx="137" cy="48" r="2.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="200" y="29.8" text-anchor="middle" font-size="12" fill="#E07B1F"><tspan >指数 2</tspan></text>
+<line x1="208.96" y1="88" x2="153" y2="62" stroke="#E07B1F" stroke-width="1" stroke-linecap="round"/>
+<circle cx="153" cy="62" r="2.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="222" y="99.8" text-anchor="middle" font-size="12" fill="#E07B1F"><tspan >指数 1</tspan></text>
+<text x="129.33" y="144.04" text-anchor="middle" font-size="14" fill="#E07B1F" font-weight="600"><tspan >次数 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2+1=3</tspan></text>
+<text x="129.33" y="168.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >所有变量指数之和叫次数</tspan></text>
+<rect x="12.33" y="190" width="234" height="24" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="59.33" y="203.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >单项式</tspan></text>
+<text x="141.33" y="203.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >系数</tspan></text>
+<text x="211.33" y="203.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >次数</tspan></text>
+<text x="59.33" y="227.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan></text>
+<text x="141.33" y="227.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >3</tspan></text>
+<text x="211.33" y="227.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >3</tspan></text>
+<text x="59.33" y="251.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ab</tspan><tspan font-size="8.75" dy="-5.25">3</tspan></text>
+<text x="141.33" y="251.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >−2</tspan></text>
+<text x="211.33" y="251.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >4</tspan></text>
+<text x="59.33" y="275.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >x</tspan></text>
+<text x="141.33" y="275.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="211.33" y="275.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="59.33" y="299.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >−5</tspan></text>
+<text x="141.33" y="299.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >−5</tspan></text>
+<text x="211.33" y="299.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="12.33" y1="190" x2="12.33" y2="310" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="106.33" y1="190" x2="106.33" y2="310" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="176.33" y1="190" x2="176.33" y2="310" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="246.33" y1="190" x2="246.33" y2="310" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12.33" y1="190" x2="246.33" y2="190" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12.33" y1="214" x2="246.33" y2="214" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12.33" y1="238" x2="246.33" y2="238" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12.33" y1="262" x2="246.33" y2="262" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12.33" y1="286" x2="246.33" y2="286" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12.33" y1="310" x2="246.33" y2="310" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/></g></g>
+<g clip-path="url(#k46eb5f_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >若干个单项式相加</tspan></text>
+<rect x="25.32" y="28" width="33.36" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="42" y="46.25" text-anchor="middle" font-size="15" fill="#2659a6" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="10.5" dy="-6.3">2</tspan></text>
+<text x="80" y="46.4" text-anchor="middle" font-size="16" fill="#1F2933"><tspan >+</tspan></text>
+<rect x="101.56" y="28" width="36.88" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="120" y="46.25" text-anchor="middle" font-size="15" fill="#257e49" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<text x="158" y="46.4" text-anchor="middle" font-size="16" fill="#1F2933"><tspan >+</tspan></text>
+<rect x="181.56" y="28" width="36.88" height="32" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="200" y="46.25" text-anchor="middle" font-size="15" fill="#b36219" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-3</tspan></text>
+<text x="42" y="84.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >二次项</tspan></text>
+<text x="120" y="84.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >一次项</tspan></text>
+<text x="200" y="84.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >常数项</tspan></text>
+<path d="M24 86 Q24 91 29 91 L116 91 Q121 91 121 96 Q121 91 126 91 L213 91 Q218 91 218 86" fill="none" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="121" y="111.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >三个单项式，叫做三项</tspan></text>
+<line x1="129" y1="126" x2="129" y2="141.2" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129,146 131.7,140 126.3,140" fill="#6B7280"/>
+<rect x="70" y="152" width="118" height="36" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="172.4" text-anchor="middle" font-size="16" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="11.2" dy="-6.72">2</tspan><tspan dy="6.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-3</tspan></text>
+<text x="129.33" y="214.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >多项式的次数 = 最高次项的次数</tspan></text>
+<text x="129.33" y="244.04" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="9.8" dy="-5.88">3</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="9.8" dy="-5.88">2</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-5</tspan></text>
+<rect x="87.19" y="250" width="83.62" height="24" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="129" y="263.88" text-anchor="middle" font-size="12.5" fill="#b36219" font-weight="600"><tspan >三次多项式</tspan></text>
+<rect x="40" y="286" width="178" height="40" rx="8" fill="#f2edf9" stroke="#7A4FBF" stroke-width="1.2"/>
+<text x="129" y="307.88" text-anchor="middle" font-size="12.5" fill="#5c3b8f" font-weight="600"><tspan >整式 = 单项式 + 多项式</tspan></text></g></g>
+</svg>
