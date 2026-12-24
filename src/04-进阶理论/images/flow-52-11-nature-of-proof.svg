@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 361" width="880" height="361" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>数学证明的本质</title>
+<defs>
+<clipPath id="k829f6b_0"><rect x="22" y="86.5" width="258.67" height="261.04" rx="4"/></clipPath>
+<clipPath id="k829f6b_1"><rect x="310.67" y="86.5" width="258.67" height="261.04" rx="4"/></clipPath>
+<clipPath id="k829f6b_2"><rect x="599.33" y="86.5" width="258.67" height="261.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">数学证明的本质</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Nature of Mathematical Proof</text>
+<rect x="14" y="56" width="274.67" height="291.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：公理到结论的链条</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="291.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对比：形式 vs 非形式证明</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="291.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >挑战：四色定理与机器证明</tspan></text>
+<g clip-path="url(#k829f6b_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >从公理出发，按规则推到结论</tspan></text>
+<rect x="6" y="52" width="43.56" height="46" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="27.78" y="76.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >公理</tspan></text>
+<line x1="49.56" y1="75" x2="102.76" y2="75" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="107.56,75 101.56,72.3 101.56,77.7" fill="#1F2933"/>
+<text x="78.56" y="58.28" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >逻辑规则</tspan></text>
+<rect x="107.56" y="52" width="43.56" height="46" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129.33" y="76.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >推导</tspan></text>
+<line x1="151.11" y1="75" x2="204.31" y2="75" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="209.11,75 203.11,72.3 203.11,77.7" fill="#1F2933"/>
+<text x="180.11" y="58.28" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >逻辑规则</tspan></text>
+<rect x="209.11" y="52" width="43.56" height="46" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="230.89" y="76.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >结论</tspan></text>
+<rect x="56" y="118" width="146.67" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="140.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >公理 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊢</tspan><tspan > 结论</tspan></text>
+<text x="129.33" y="186.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >每一步都可被公开检验</tspan></text>
+<text x="129.33" y="214.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >证明是一条逻辑链条</tspan></text>
+<text x="129.33" y="242.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >例：由 Peano 公理推出 1+1=2</tspan></text></g></g>
+<g clip-path="url(#k829f6b_1)"><g transform="translate(310.67 86.5)"><rect x="7.33" y="14" width="244" height="30" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="29.33" y="30.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"></text>
+<text x="99.33" y="30.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >形式证明</tspan></text>
+<text x="199.33" y="30.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >非形式证明</tspan></text>
+<text x="29.33" y="60.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >表述</tspan></text>
+<text x="99.33" y="60.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >符号序列</tspan></text>
+<text x="199.33" y="60.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >自然语言</tspan></text>
+<text x="29.33" y="90.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >验证</tspan></text>
+<text x="99.33" y="90.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >机器校验</tspan></text>
+<text x="199.33" y="90.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >读者理解</tspan></text>
+<text x="29.33" y="120.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >细节</tspan></text>
+<text x="99.33" y="120.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >逐步列全</tspan></text>
+<text x="199.33" y="120.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >省略跳步</tspan></text>
+<text x="29.33" y="150.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >例</tspan></text>
+<text x="99.33" y="150.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >形式化推导</tspan></text>
+<text x="199.33" y="150.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >教科书证明</tspan></text>
+<line x1="7.33" y1="14" x2="7.33" y2="164" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="51.33" y1="14" x2="51.33" y2="164" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="147.33" y1="14" x2="147.33" y2="164" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="251.33" y1="14" x2="251.33" y2="164" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="7.33" y1="14" x2="251.33" y2="14" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="7.33" y1="44" x2="251.33" y2="44" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="7.33" y1="74" x2="251.33" y2="74" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="7.33" y1="104" x2="251.33" y2="104" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="7.33" y1="134" x2="251.33" y2="134" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="7.33" y1="164" x2="251.33" y2="164" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="192.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >形式化 ↔ 严格，非形式 ↔ 可读</tspan></text>
+<text x="129.33" y="220.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >二者都是证明，只是风格不同</tspan></text></g></g>
+<g clip-path="url(#k829f6b_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >四色定理：4 色足够染平面地图</tspan></text>
+<rect x="30" y="32" width="69" height="130" rx="2" fill="#a1beea" stroke="#1F2933" stroke-width="1.2"/>
+<rect x="99" y="32" width="129" height="42" rx="2" fill="#a1d3b5" stroke="#1F2933" stroke-width="1.2"/>
+<rect x="99" y="74" width="129" height="44" rx="2" fill="#f1c49a" stroke="#1F2933" stroke-width="1.2"/>
+<rect x="99" y="118" width="129" height="44" rx="2" fill="#c3b0e2" stroke="#1F2933" stroke-width="1.2"/>
+<text x="129.33" y="186.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >相邻两块颜色不同，4 色够用</tspan></text>
+<text x="129.33" y="214.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan >1976 Appel   Haken：计算机证完</tspan></text>
+<text x="129.33" y="242.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >争论：机器验证算不算证明？</tspan></text></g></g>
+</svg>

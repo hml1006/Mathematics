@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 406" width="880" height="406" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Monge-Ampère 方程</title>
+<defs>
+<clipPath id="kc5514b4_1"><rect x="36" y="28" width="208" height="108"/></clipPath>
+<clipPath id="k5514b4_0"><rect x="22" y="86.5" width="258.67" height="306.33" rx="4"/></clipPath>
+<clipPath id="k5514b4_1"><rect x="310.67" y="86.5" width="258.67" height="306.33" rx="4"/></clipPath>
+<clipPath id="k5514b4_2"><rect x="599.33" y="86.5" width="258.67" height="306.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Monge-Ampère 方程</text>
+<rect x="14" y="56" width="274.67" height="336.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：平方代价与凸势梯度</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="336.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >方程：密度比等于 Jacobian</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="336.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：接上 PDE 与凸几何</tspan></text>
+<g clip-path="url(#k5514b4_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan >代价 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/2</tspan></text>
+<line x1="75" y1="28" x2="75" y2="136" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="140" y1="28" x2="140" y2="136" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="205" y1="28" x2="205" y2="136" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="36" y1="90.53" x2="244" y2="90.53" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="36" y1="62.11" x2="244" y2="62.11" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="36" y1="33.68" x2="244" y2="33.68" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="36" y1="118.95" x2="244" y2="118.95" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="140" y1="136" x2="140" y2="28" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="244,118.95 237,115.8 237,122.1" fill="#1F2933"/>
+<polygon points="140,28 136.85,35 143.15,35" fill="#1F2933"/>
+<line x1="75" y1="115.95" x2="75" y2="121.95" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="75" y="133.41" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >-1</tspan></text>
+<text x="135" y="132.41" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="205" y1="115.95" x2="205" y2="121.95" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="205" y="133.41" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="137" y1="90.53" x2="143" y2="90.53" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="135" y="92.18" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="137" y1="62.11" x2="143" y2="62.11" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="135" y="63.76" text-anchor="end" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="137" y1="33.68" x2="143" y2="33.68" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="135" y="35.33" text-anchor="end" font-size="11" fill="#1F2933"><tspan >1.5</tspan></text>
+<g clip-path="url(#kc5514b4_1)">
+<polyline points="36,38.91 36.87,40.24 37.73,41.56 38.6,42.87 39.47,44.16 40.33,45.44 41.2,46.72 42.07,47.98 42.93,49.23 43.8,50.47 44.67,51.7 45.53,52.91 46.4,54.12 47.27,55.32 48.13,56.5 49,57.67 49.87,58.83 50.73,59.98 51.6,61.12 52.47,62.25 53.33,63.37 54.2,64.47 55.07,65.57 55.93,66.65 56.8,67.73 57.67,68.79 58.53,69.84 59.4,70.88 60.27,71.91 61.13,72.92 62,73.93 62.87,74.92 63.73,75.91 64.6,76.88 65.47,77.84 66.33,78.79 67.2,79.73 68.07,80.66 68.93,81.58 69.8,82.48 70.67,83.38 71.53,84.26 72.4,85.13 73.27,85.99 74.13,86.84 75,87.68 75.87,88.51 76.73,89.33 77.6,90.14 78.47,90.93 79.33,91.71 80.2,92.49 81.07,93.25 81.93,94 82.8,94.74 83.67,95.47 84.53,96.18 85.4,96.89 86.27,97.58 87.13,98.27 88,98.94 88.87,99.6 89.73,100.25 90.6,100.89 91.47,101.52 92.33,102.13 93.2,102.74 94.07,103.34 94.93,103.92 95.8,104.49 96.67,105.05 97.53,105.6 98.4,106.14 99.27,106.67 100.13,107.19 101,107.69 101.87,108.19 102.73,108.67 103.6,109.14 104.47,109.6 105.33,110.05 106.2,110.49 107.07,110.92 107.93,111.34 108.8,111.74 109.67,112.14 110.53,112.52 111.4,112.89 112.27,113.26 113.13,113.61 114,113.95 114.87,114.27 115.73,114.59 116.6,114.9 117.47,115.19 118.33,115.47 119.2,115.75 120.07,116.01 120.93,116.26 121.8,116.5 122.67,116.72 123.53,116.94 124.4,117.15 125.27,117.34 126.13,117.52 127,117.7 127.87,117.86 128.73,118.01 129.6,118.15 130.47,118.27 131.33,118.39 132.2,118.5 133.07,118.59 133.93,118.68 134.8,118.75 135.67,118.81 136.53,118.86 137.4,118.9 138.27,118.93 139.13,118.94 140,118.95 140.87,118.94 141.73,118.93 142.6,118.9 143.47,118.86 144.33,118.81 145.2,118.75 146.07,118.68 146.93,118.59 147.8,118.5 148.67,118.39 149.53,118.27 150.4,118.15 151.27,118.01 152.13,117.86 153,117.7 153.87,117.52 154.73,117.34 155.6,117.15 156.47,116.94 157.33,116.72 158.2,116.5 159.07,116.26 159.93,116.01 160.8,115.75 161.67,115.47 162.53,115.19 163.4,114.9 164.27,114.59 165.13,114.27 166,113.95 166.87,113.61 167.73,113.26 168.6,112.89 169.47,112.52 170.33,112.14 171.2,111.74 172.07,111.34 172.93,110.92 173.8,110.49 174.67,110.05 175.53,109.6 176.4,109.14 177.27,108.67 178.13,108.19 179,107.69 179.87,107.19 180.73,106.67 181.6,106.14 182.47,105.6 183.33,105.05 184.2,104.49 185.07,103.92 185.93,103.34 186.8,102.74 187.67,102.13 188.53,101.52 189.4,100.89 190.27,100.25 191.13,99.6 192,98.94 192.87,98.27 193.73,97.58 194.6,96.89 195.47,96.18 196.33,95.47 197.2,94.74 198.07,94 198.93,93.25 199.8,92.49 200.67,91.71 201.53,90.93 202.4,90.14 203.27,89.33 204.13,88.51 205,87.68 205.87,86.84 206.73,85.99 207.6,85.13 208.47,84.26 209.33,83.38 210.2,82.48 211.07,81.58 211.93,80.66 212.8,79.73 213.67,78.79 214.53,77.84 215.4,76.88 216.27,75.91 217.13,74.92 218,73.93 218.87,72.92 219.73,71.91 220.6,70.88 221.47,69.84 222.33,68.79 223.2,67.73 224.07,66.65 224.93,65.57 225.8,64.47 226.67,63.37 227.53,62.25 228.4,61.12 229.27,59.98 230.13,58.83 231,57.67 231.87,56.5 232.73,55.32 233.6,54.12 234.47,52.91 235.33,51.7 236.2,50.47 237.07,49.23 237.93,47.98 238.8,46.72 239.67,45.44 240.53,44.16 241.4,42.87 242.27,41.56 243.13,40.24 244,38.91" fill="none" stroke="#2F6FD0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<line x1="146.5" y1="126.45" x2="206.3" y2="91.93" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="211.5,88.93 203.32,89.76 206.69,95.61" fill="#E07B1F"/>
+<text x="173" y="99.17" text-anchor="middle" font-size="12.5" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∇ϕ</tspan></text>
+<circle cx="179" cy="107.69" r="3.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="84.75" y="69.15" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >φ 凸</tspan></text>
+<text x="129.33" y="210.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∇ϕ</tspan><tspan >：最优映射是凸势梯度</tspan></text>
+<text x="129.33" y="237.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >切线的斜率就是该点的像</tspan></text>
+<rect x="14" y="252" width="230" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="271.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan > 凸 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇔ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ϕ⪰0</tspan></text></g></g>
+<g clip-path="url(#k5514b4_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >推前条件 T#μ=ν 的换元写法</tspan></text>
+<text x="101.62" y="50.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="8.75" dy="2.5">xx</tspan></text>
+<text x="101.62" y="72.5" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="8.75" dy="2.5">yx</tspan></text>
+<text x="132.88" y="50.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="8.75" dy="2.5">xy</tspan></text>
+<text x="132.88" y="72.5" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="8.75" dy="2.5">yy</tspan></text>
+<path d="M85 38 L79 38 L79 81.5 L85 81.5" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M149.5 38 L155.5 38 L155.5 81.5 L149.5 81.5" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 86.5 Q86 91.5 91 91.5 L112.25 91.5 Q117.25 91.5 117.25 96.5 Q117.25 91.5 122.25 91.5 L143.5 91.5 Q148.5 91.5 148.5 86.5" fill="none" stroke="#7A4FBF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="117.25" y="110.39" text-anchor="middle" font-size="11.5" fill="#7A4FBF"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">det</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan > = Jacobian</tspan></text>
+<text x="52" y="138.03" text-anchor="middle" font-size="13.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">det</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-size="9.45" dy="-5.67">2</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ϕ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))=</tspan></text>
+<text x="184" y="132.22" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ρ</tspan><tspan font-size="8.4" dy="2.4">μ</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="184" y="148.42" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ρ</tspan><tspan font-size="8.4" dy="2.4">ν</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(∇ϕ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))</tspan></text>
+<line x1="152.47" y1="135.94" x2="215.53" y2="135.94" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<text x="129.33" y="177.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >左端：Hessian 行列式（体积伸缩）</tspan></text>
+<text x="129.33" y="203.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >右端：源密度 ÷ 像点处目标密度</tspan></text>
+<rect x="12" y="222" width="234" height="40" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="243.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >二阶 Monge–Ampère 方程</tspan></text>
+<text x="129.33" y="287.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >φ 凸 ⇒ D²φ 正定、行列式 &gt; 0</tspan></text></g></g>
+<g clip-path="url(#k5514b4_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >接到 PDE 与凸几何</tspan></text>
+<rect x="4" y="26" width="118" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="63" y="46.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >最优传输 T=∇φ</tspan></text>
+<rect x="136" y="26" width="118" height="38" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="195" y="46.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >偏微分方程 / 凸几何</tspan></text>
+<line x1="63" y1="64" x2="96.22" y2="83.75" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="100,86 96.54,81.06 94.01,85.32" fill="#6B7280"/>
+<line x1="195" y1="64" x2="161.78" y2="83.75" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="158,86 163.99,85.32 161.46,81.06" fill="#6B7280"/>
+<rect x="52" y="88" width="154" height="38" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="108.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >Monge–Ampère 方程</tspan></text>
+<line x1="129" y1="126" x2="47.85" y2="148.91" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="44,150 49.42,150.81 48.2,146.48" fill="#6B7280"/>
+<rect x="8" y="152" width="72" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="44" y="170.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >数值 PDE</tspan></text>
+<line x1="129" y1="126" x2="128.17" y2="146" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="128,150 130.46,145.1 125.96,144.91" fill="#6B7280"/>
+<rect x="92" y="152" width="72" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="128" y="170.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >凹包</tspan></text>
+<line x1="129" y1="126" x2="208.16" y2="148.89" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="212,150 207.82,146.45 206.57,150.77" fill="#6B7280"/>
+<rect x="176" y="152" width="72" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="212" y="170.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Newton 法</tspan></text>
+<text x="129.33" y="218.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >解出 φ ⇒ 得到 T=∇φ</tspan></text>
+<text x="129.33" y="243.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >没有方程难有显式解</tspan></text>
+<text x="129.33" y="269.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >有了方程可借数值方法求 φ</tspan></text></g></g>
+</svg>

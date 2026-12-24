@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 413" width="880" height="413" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Smale 马蹄 (Smale Horseshoe) 与符号动力学</title>
+<defs>
+<clipPath id="k3fe1fd_0"><rect x="20" y="62" width="840" height="337.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Smale 马蹄 (Smale Horseshoe) 与符号动力学</text>
+<rect x="14" y="56" width="852" height="343.75" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4"/>
+<g clip-path="url(#k3fe1fd_0)"><g transform="translate(20 62)"><circle cx="18" cy="18" r="10" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="18" y="19.88" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700"><tspan >1</tspan></text>
+<text x="34" y="22.04" text-anchor="start" font-size="14" fill="#1F2933" font-weight="600"><tspan >拉伸—压缩—折叠</tspan></text>
+<rect x="18" y="46" width="76" height="76" rx="0" fill="#f0f1f2" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="48" y="50" width="14" height="68" rx="0" fill="#6d9ade" stroke="#2F6FD0" stroke-width="1"/>
+<text x="56" y="138.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan >S</tspan></text>
+<line x1="98" y1="84" x2="118.4" y2="84" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="124,84 117,80.85 117,87.15" fill="#6B7280"/>
+<text x="111" y="76.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >拉伸</tspan></text>
+<rect x="128" y="76" width="58" height="16" rx="0" fill="#6d9ade" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="157" y="110.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >拉伸 + 压缩</tspan></text>
+<line x1="190" y1="84" x2="210.4" y2="84" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="216,84 209,80.85 209,87.15" fill="#6B7280"/>
+<text x="203" y="76.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >折叠</tspan></text>
+<rect x="220" y="46" width="78" height="76" rx="0" fill="#f0f1f2" stroke="#1F2933" stroke-width="1.5"/>
+<polyline points="236,50 236,92 243,106 275,106 282,92 282,50" fill="none" stroke="#D14343" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="259" y="138.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >折叠回 S（马蹄）</tspan></text>
+<text x="158" y="169.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >先水平拉伸、垂直压缩，再折叠成马蹄形落入方形 S</tspan></text>
+<text x="158" y="196.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >方形里的薄条被拉长后又折回 S</tspan></text>
+<text x="158" y="222.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >反复迭代 ⇒ 拉伸、折叠、混合</tspan></text>
+<line x1="312" y1="10" x2="312" y2="250" stroke="#E5E7EB" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="334" cy="18" r="10" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="334" y="19.88" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700"><tspan >2</tspan></text>
+<text x="350" y="22.04" text-anchor="start" font-size="14" fill="#1F2933" font-weight="600"><tspan >符号编码：左臂 0，右臂 1</tspan></text>
+<rect x="338" y="40" width="84" height="80" rx="0" fill="#f0f1f2" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="348" y="44" width="22" height="72" rx="0" fill="#78a1e0" stroke="#2F6FD0" stroke-width="1.2"/>
+<rect x="390" y="44" width="22" height="72" rx="0" fill="#eba96d" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="359" y="134.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >左臂 0</tspan></text>
+<text x="401" y="134.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >右臂 1</tspan></text>
+<line x1="424" y1="80" x2="440.8" y2="80" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="446,80 439.5,77.08 439.5,82.92" fill="#6B7280"/>
+<text x="435" y="72.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan></text>
+<text x="452" y="68.32" text-anchor="start" font-size="12" fill="#6B7280"><tspan >落点记一位</tspan></text>
+<text x="452" y="90.32" text-anchor="start" font-size="12" fill="#6B7280"><tspan >左臂 0 / 右臂 1</tspan></text>
+<text x="441" y="156.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >双无穷 0/1 序列记录轨道一生</tspan></text>
+<rect x="338" y="168" width="26" height="26" rx="5" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="351" y="182.95" text-anchor="middle" font-size="13" fill="#565b66" font-weight="700"><tspan >…</tspan></text>
+<rect x="368" y="168" width="26" height="26" rx="5" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="381" y="182.95" text-anchor="middle" font-size="13" fill="#2659a6" font-weight="700"><tspan >0</tspan></text>
+<rect x="398" y="168" width="26" height="26" rx="5" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="411" y="182.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >1</tspan></text>
+<rect x="428" y="168" width="26" height="26" rx="5" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="441" y="182.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >1</tspan></text>
+<rect x="458" y="168" width="26" height="26" rx="5" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="471" y="182.95" text-anchor="middle" font-size="13" fill="#2659a6" font-weight="700"><tspan >0</tspan></text>
+<rect x="488" y="168" width="26" height="26" rx="5" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="501" y="182.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >1</tspan></text>
+<rect x="518" y="168" width="26" height="26" rx="5" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="531" y="182.95" text-anchor="middle" font-size="13" fill="#565b66" font-weight="700"><tspan >…</tspan></text>
+<text x="441" y="216.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >T 把点送往左臂记 0、右臂记 1</tspan></text>
+<text x="441" y="242.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >几何的确定性 = 符号的移位</tspan></text>
+<line x1="598" y1="10" x2="598" y2="250" stroke="#E5E7EB" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="620" cy="18" r="10" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="620" y="19.88" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700"><tspan >3</tspan></text>
+<text x="636" y="22.04" text-anchor="start" font-size="14" fill="#1F2933" font-weight="600"><tspan >移位共轭：Λ 上 T ≅ 左移 σ</tspan></text>
+<rect x="624" y="46" width="28" height="28" rx="5" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="638" y="61.95" text-anchor="middle" font-size="13" fill="#2659a6" font-weight="700"><tspan >0</tspan></text>
+<rect x="657" y="46" width="28" height="28" rx="5" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="671" y="61.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >1</tspan></text>
+<rect x="690" y="46" width="28" height="28" rx="5" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="704" y="61.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >1</tspan></text>
+<rect x="723" y="46" width="28" height="28" rx="5" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="737" y="61.95" text-anchor="middle" font-size="13" fill="#2659a6" font-weight="700"><tspan >0</tspan></text>
+<rect x="756" y="46" width="28" height="28" rx="5" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="770" y="61.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >1</tspan></text>
+<text x="610" y="59.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan></text>
+<line x1="624" y1="92" x2="624" y2="98.8" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="624,104 626.92,97.5 621.08,97.5" fill="#E07B1F"/>
+<text x="634" y="93.8" text-anchor="start" font-size="12" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">σ</tspan><tspan >：左移一位</tspan></text>
+<rect x="624" y="120" width="28" height="28" rx="5" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="638" y="135.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >1</tspan></text>
+<rect x="657" y="120" width="28" height="28" rx="5" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="671" y="135.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >1</tspan></text>
+<rect x="690" y="120" width="28" height="28" rx="5" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="704" y="135.95" text-anchor="middle" font-size="13" fill="#2659a6" font-weight="700"><tspan >0</tspan></text>
+<rect x="723" y="120" width="28" height="28" rx="5" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="737" y="135.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >1</tspan></text>
+<rect x="756" y="120" width="28" height="28" rx="5" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="770" y="135.95" text-anchor="middle" font-size="13" fill="#565b66" font-weight="700"><tspan >?</tspan></text>
+<text x="610" y="133.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">σ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="612" y="172" width="88" height="40" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="656" y="194.25" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Λ</tspan></text>
+<rect x="746" y="172" width="82" height="40" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="787" y="194.25" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Σ</tspan><tspan font-size="10.5" dy="3">2</tspan></text>
+<line x1="703" y1="184" x2="738.2" y2="184" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="743,184 737,181.3 737,186.7" fill="#1F2933"/>
+<text x="723" y="171" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="700"><tspan >h</tspan></text>
+<line x1="743" y1="200" x2="707.8" y2="200" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="703,200 709,202.7 709,197.3" fill="#1F2933"/>
+<text x="723" y="214.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-size="8.75" dy="-5.25">-1</tspan></text>
+<text x="690" y="240.32" text-anchor="middle" font-size="12" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-size="8.4" dy="2.4">Λ</tspan><tspan dy="-2.4">（Cantor 不变集）</tspan></text>
+<text x="724" y="266.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >T 与双移位 σ 拓扑共轭</tspan></text>
+<text x="722" y="292.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >⇒ 周期点稠密、传递、敏感</tspan></text>
+<text x="722" y="318.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan >马蹄是严格意义下的混沌</tspan></text></g></g>
+</svg>

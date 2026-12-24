@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 364" width="880" height="364" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Krull 定理</title>
+<defs>
+<clipPath id="k19a5fb_0"><rect x="22" y="86.5" width="258.67" height="264.05" rx="4"/></clipPath>
+<clipPath id="k19a5fb_1"><rect x="310.67" y="86.5" width="258.67" height="264.05" rx="4"/></clipPath>
+<clipPath id="k19a5fb_2"><rect x="599.33" y="86.5" width="258.67" height="264.05" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Krull 定理</text>
+<rect x="14" y="56" width="274.67" height="294.55" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >陈述：闭子群与中间域一一对应</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="294.55" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >有限性：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan > 有限 ⟺ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan > 为开子群</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="294.55" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >注意：非闭子群不对应任何中间域</tspan></text>
+<g clip-path="url(#k19a5fb_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >G 配 Krull 拓扑</tspan></text>
+<rect x="79" y="26" width="100" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="39.28" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >闭子群</tspan></text>
+<text x="129" y="56.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan></text>
+<line x1="105" y1="68" x2="105" y2="136" stroke="#2F6FD0" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="105,142 108.38,134.5 101.62,134.5" fill="#2F6FD0"/>
+<text x="97" y="106.8" text-anchor="end" font-size="12" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="8.4" dy="-5.04">H</tspan></text>
+<line x1="153" y1="142" x2="153" y2="74" stroke="#E07B1F" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="153,68 149.62,75.5 156.38,75.5" fill="#E07B1F"/>
+<text x="161" y="106.77" text-anchor="start" font-size="11.8" fill="#E07B1F" font-weight="600"><tspan >Gal</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="79" y="144" width="100" height="40" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="157.28" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >中间域</tspan></text>
+<text x="129" y="174.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="8.4" dy="-5.04">H</tspan></text>
+<text x="129.33" y="210.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >一一对应：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">↔ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="8.4" dy="-5.04">H</tspan></text>
+<text x="129.33" y="235.72" text-anchor="middle" font-size="11.3" fill="#6B7280"><tspan >逆映射 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">↦</tspan><tspan >Gal</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text></g></g>
+<g clip-path="url(#k19a5fb_1)"><g transform="translate(310.67 86.5)"><rect x="4" y="24" width="78" height="46" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="43" y="40.56" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan></text>
+<text x="43" y="56.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >有限</tspan></text>
+<text x="91" y="49.25" text-anchor="middle" font-size="15" fill="#7A4FBF" font-weight="700"><tspan >⟺</tspan></text>
+<rect x="100" y="24" width="62" height="46" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="131" y="40.56" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan></text>
+<text x="131" y="56.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >开子群</tspan></text>
+<text x="174" y="49.25" text-anchor="middle" font-size="15" fill="#7A4FBF" font-weight="700"><tspan >⟺</tspan></text>
+<rect x="186" y="24" width="68" height="46" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="220" y="40.56" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan></text>
+<text x="220" y="56.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >有限</tspan></text>
+<rect x="10" y="112" width="238" height="82" rx="8" fill="#f3f6fc" stroke="#2F6FD0" stroke-width="1.5"/>
+<text x="20" y="126.75" text-anchor="start" font-size="12.5" fill="#2F6FD0" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan></text>
+<rect x="36" y="128" width="196" height="56" rx="6" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="44" y="143.72" text-anchor="start" font-size="11.3" fill="#2E9E5B" font-weight="600"><tspan >H 开</tspan></text>
+<rect x="64" y="156" width="142" height="26" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="135" y="170.69" text-anchor="middle" font-size="11.3" fill="#1F2933" font-weight="600"><tspan >Gal</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="213.63" text-anchor="middle" font-size="11.2" fill="#6B7280"><tspan >H 开 ⇒ 含某 Gal(L/F)，F/K 有限</tspan></text>
+<text x="129.33" y="240.15" text-anchor="middle" font-size="11.8" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]&lt;∞⟺ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan > 有限</tspan></text></g></g>
+<g clip-path="url(#k19a5fb_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.15" text-anchor="middle" font-size="11.8" fill="#2F6FD0" font-weight="600"><tspan >例：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan >Gal</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(ℚ</tspan><tspan font-size="8.26" dy="-4.96">alg</tspan><tspan dy="4.96" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/ℚ)</tspan></text>
+<ellipse cx="80" cy="94" rx="68" ry="48" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.5" fill-opacity="0.5"/>
+<text x="80" y="59.95" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan></text>
+<circle cx="54" cy="102" r="20" fill="#d9eee1" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="54" y="103.73" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >闭</tspan></text>
+<circle cx="110" cy="98" r="20" fill="#FFFFFF" stroke="#D14343" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="110" y="99.55" text-anchor="middle" font-size="10.3" fill="#D14343" font-weight="600"><tspan >非闭</tspan></text>
+<line x1="146" y1="78" x2="170" y2="78" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="176,78 168.5,74.62 168.5,81.38" fill="#2E9E5B"/>
+<rect x="180" y="58" width="74" height="38" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="217" y="78.58" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan >有中间域</tspan></text>
+<line x1="148" y1="120" x2="172" y2="120" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="178,120 170.5,116.62 170.5,123.38" fill="#D14343"/>
+<line x1="158" y1="115" x2="168" y2="125" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="158" y1="125" x2="168" y2="115" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="180" y="101" width="74" height="38" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="217" y="121.58" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan >无中间域</tspan></text>
+<text x="129.33" y="167.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >闭子群 ↔ 中间域，一一对应</tspan></text>
+<text x="129.33" y="193.89" text-anchor="middle" font-size="11.5" fill="#D14343" font-weight="600"><tspan >非闭子群不对应任何中间域</tspan></text>
+<text x="129.33" y="219.46" text-anchor="middle" font-size="11" fill="#7A4FBF" font-weight="600"><tspan >Gal</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(ℚ</tspan><tspan font-size="7.7" dy="-4.62">alg</tspan><tspan dy="4.62" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/ℚ)</tspan><tspan > 中有大量非闭子群</tspan></text>
+<text x="129.33" y="245.72" text-anchor="middle" font-size="11.3" fill="#6B7280"><tspan >无穷情形必须只取闭子群</tspan></text></g></g>
+</svg>

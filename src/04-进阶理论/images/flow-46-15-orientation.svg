@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 370" width="880" height="370" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定向流形</title>
+<defs>
+<clipPath id="kc29e5d_0"><rect x="22" y="86.5" width="258.67" height="270.33" rx="4"/></clipPath>
+<clipPath id="kc29e5d_1"><rect x="310.67" y="86.5" width="258.67" height="270.33" rx="4"/></clipPath>
+<clipPath id="kc29e5d_2"><rect x="599.33" y="86.5" width="258.67" height="270.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定向流形</text>
+<rect x="14" y="56" width="274.67" height="300.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：存在处处非零的 n-形式</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="300.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >等价：转移映射 Jacobi 行列式大于零</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="300.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >例子：可定向与不可定向流形</tspan></text>
+<g clip-path="url(#kc29e5d_0)"><g transform="translate(22 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan > 上存在处处非零的 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan >-形式 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan></text>
+<path d="M233 104 C233 112.33 227.73 121.78 219.07 129 C210.4 136.22 196.01 143.13 181 147.3 C165.99 151.47 146.33 154 129 154 C111.67 154 92.01 151.47 77 147.3 C61.99 143.13 47.6 136.22 38.93 129 C30.27 121.78 25 112.33 25 104 C25 95.67 30.27 86.22 38.93 79 C47.6 71.78 61.99 64.87 77 60.7 C92.01 56.53 111.67 54 129 54 C146.33 54 165.99 56.53 181 60.7 C196.01 64.87 210.4 71.78 219.07 79 C227.73 86.22 233 95.67 233 104 Z" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="68" cy="98" r="16" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.8" fill-opacity="0.7"/>
+<path d="M54.14 106 A16 16 0 1 0 76 84.14" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="76,84.14 81.13,91.26 84.73,85.03" fill="#E07B1F"/>
+<circle cx="130" cy="84" r="16" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.8" fill-opacity="0.7"/>
+<path d="M116.14 92 A16 16 0 1 0 138 70.14" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="138,70.14 143.13,77.26 146.73,71.03" fill="#E07B1F"/>
+<circle cx="184" cy="110" r="16" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.8" fill-opacity="0.7"/>
+<path d="M170.14 118 A16 16 0 1 0 192 96.14" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="192,96.14 197.13,103.26 200.73,97.03" fill="#E07B1F"/>
+<text x="130" y="85.8" text-anchor="middle" font-size="12" fill="#a85c17"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan></text>
+<text x="129.33" y="178.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >每点都有一个非零的 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan >-形式</tspan></text>
+<rect x="20" y="190" width="218" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="210.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >选定 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan > 即指定一个定向</tspan></text>
+<text x="129.33" y="251.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >处处不为零 ⇒ 流形可定向</tspan></text></g></g>
+<g clip-path="url(#kc29e5d_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >坐标图册：转移映射保向</tspan></text>
+<ellipse cx="94" cy="92" rx="58" ry="42" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.6" fill-opacity="0.72"/>
+<ellipse cx="164" cy="92" rx="58" ry="42" fill="#d5ecde" stroke="#2E9E5B" stroke-width="1.6" fill-opacity="0.72"/>
+<line x1="66" y1="92" x2="80" y2="92" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="84,92 79,89.75 79,94.25" fill="#2F6FD0"/>
+<line x1="66" y1="92" x2="66" y2="78" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="66,74 63.75,79 68.25,79" fill="#2F6FD0"/>
+<line x1="186" y1="92" x2="200" y2="92" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="204,92 199,89.75 199,94.25" fill="#2F6FD0"/>
+<line x1="186" y1="92" x2="186" y2="78" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="186,74 183.75,79 188.25,79" fill="#2F6FD0"/>
+<text x="58" y="65.89" text-anchor="middle" font-size="11.5" fill="#a85c17"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="8.05" dy="2.3">α</tspan></text>
+<text x="200" y="65.89" text-anchor="middle" font-size="11.5" fill="#227644"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="8.05" dy="2.3">β</tspan></text>
+<circle cx="128" cy="96" r="4" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<text x="128" y="117.03" text-anchor="middle" font-size="10.5" fill="#7A4FBF"><tspan >重叠区</tspan></text>
+<rect x="8" y="146" width="242" height="40" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="167.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">det</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(φ</tspan><tspan font-size="8.75" dy="2.5">β</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∘φ</tspan><tspan font-size="8.75" dy="2.5">α</tspan><tspan font-size="8.75" dy="-7.75">-1</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)&gt;0</tspan></text>
+<text x="129.33" y="205.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >所有转移映射方向一致</tspan></text>
+<text x="129.33" y="227.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >于是全局定向可以拼接</tspan></text>
+<text x="129.33" y="249.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">det</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">J</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&gt;0⟺</tspan><tspan > 两图定向相同</tspan></text></g></g>
+<g clip-path="url(#kc29e5d_2)"><g transform="translate(599.33 86.5)"><rect x="24" y="38" width="44" height="44" rx="0" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.5"/>
+<line x1="24" y1="38" x2="24" y2="82" stroke="#acc5ec" stroke-width="1" stroke-linecap="round"/>
+<line x1="35" y1="38" x2="35" y2="82" stroke="#acc5ec" stroke-width="1" stroke-linecap="round"/>
+<line x1="46" y1="38" x2="46" y2="82" stroke="#acc5ec" stroke-width="1" stroke-linecap="round"/>
+<line x1="57" y1="38" x2="57" y2="82" stroke="#acc5ec" stroke-width="1" stroke-linecap="round"/>
+<line x1="68" y1="38" x2="68" y2="82" stroke="#acc5ec" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="38" x2="68" y2="38" stroke="#acc5ec" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="49" x2="68" y2="49" stroke="#acc5ec" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="60" x2="68" y2="60" stroke="#acc5ec" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="71" x2="68" y2="71" stroke="#acc5ec" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="82" x2="68" y2="82" stroke="#acc5ec" stroke-width="1" stroke-linecap="round"/>
+<circle cx="46" cy="60" r="15" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<path d="M34.51 69.64 A15 15 0 1 0 54.6 47.71" fill="none" stroke="#E07B1F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="54.6,47.71 59.09,55.25 63.22,49.35" fill="#E07B1F"/>
+<circle cx="129" cy="60" r="21" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.5"/>
+<ellipse cx="129" cy="60" rx="21" ry="6" fill="none" stroke="#227644" stroke-width="1.1"/>
+<circle cx="129" cy="60" r="26" fill="none" stroke="#E07B1F" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="212" cy="60" rx="24" ry="14" fill="#efeaf7" stroke="#7A4FBF" stroke-width="1.5"/>
+<ellipse cx="212" cy="55" rx="10" ry="5" fill="#FFFFFF" stroke="#7A4FBF" stroke-width="1.2"/>
+<path d="M195.37 83.76 A29 29 0 0 0 226.5 85.11" fill="none" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="226.5,85.11 217.77,86 221.37,92.23" fill="#E07B1F"/>
+<text x="46" y="104.75" text-anchor="middle" font-size="12.5" fill="#23539c" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℝ</tspan><tspan font-size="8.75" dy="-5.25">2</tspan></text>
+<text x="129" y="104.75" text-anchor="middle" font-size="12.5" fill="#227644" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="8.75" dy="-5.25">2</tspan></text>
+<text x="212" y="104.75" text-anchor="middle" font-size="12.5" fill="#5c3b8f" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-size="8.75" dy="-5.25">2</tspan></text>
+<text x="129.33" y="130.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >三者可定向 ✓</tspan></text>
+<rect x="40" y="140" width="84" height="32" rx="0" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.5"/>
+<line x1="40" y1="170" x2="40" y2="146.8" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="40,142 37.3,148 42.7,148" fill="#2E9E5B"/>
+<line x1="124" y1="142" x2="124" y2="165.2" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="124,170 126.7,164 121.3,164" fill="#D14343"/>
+<path d="M124 138 Q82 150 44.62 139.32" fill="none" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="40,138 45.03,142.24 46.51,137.05" fill="#6B7280"/>
+<text x="82" y="197.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Möbius 带</tspan></text>
+<circle cx="198" cy="156" r="26" fill="#ebe5f5" stroke="#7A4FBF" stroke-width="1.5"/>
+<circle cx="172" cy="156" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="224" cy="156" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="172" y1="156" x2="224" y2="156" stroke="#D14343" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="198" y="199.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℝℙ</tspan><tspan font-size="8.05" dy="-4.83">2</tspan></text>
+<text x="129.33" y="223.89" text-anchor="middle" font-size="11.5" fill="#D14343"><tspan >Möbius 带与 RP² 不可定向 ✗</tspan></text></g></g>
+</svg>

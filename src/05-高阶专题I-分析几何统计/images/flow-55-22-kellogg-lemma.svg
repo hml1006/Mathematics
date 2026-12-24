@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 431" width="880" height="431" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Kellogg 引理</title>
+<defs>
+<clipPath id="ke54055_0"><rect x="22" y="86.5" width="258.67" height="331.04" rx="4"/></clipPath>
+<clipPath id="ke54055_1"><rect x="310.67" y="86.5" width="258.67" height="331.04" rx="4"/></clipPath>
+<clipPath id="ke54055_2"><rect x="599.33" y="86.5" width="258.67" height="331.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Kellogg 引理</text>
+<rect x="14" y="56" width="274.67" height="361.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：非正则点集是极集</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="361.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >证明：非正则点使 Wiener 级数收敛</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="361.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：Cap</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan><tspan >，几乎处处贴边</tspan></text>
+<g clip-path="url(#ke54055_0)"><g transform="translate(22 86.5)"><text x="129" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ω</tspan><tspan > 有界开集，边界分两类点</tspan></text>
+<ellipse cx="129" cy="102" rx="88" ry="58" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.7"/>
+<circle cx="211.69" cy="82.16" r="4.6" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="179.47" cy="54.49" r="4.6" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="129" cy="44" r="4.6" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="78.53" cy="54.49" r="4.6" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="46.31" cy="82.16" r="4.6" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="173" cy="152.23" r="4.6" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="208.76" cy="126.51" r="4.6" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="91.81" cy="154.57" r="4.6" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="129" cy="160" r="4.6" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="41.86" cy="110.07" r="5.2" fill="#D14343" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="46.31" cy="121.84" r="5.2" fill="#D14343" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="54.37" cy="132.74" r="5.2" fill="#D14343" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="46.31" cy="121.84" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="196" y1="164" x2="46.31" y2="121.84" stroke="#D14343" stroke-width="1" stroke-linecap="round"/>
+<text x="196" y="165.73" text-anchor="start" font-size="11.5" fill="#D14343"><tspan >非正则点</tspan></text>
+<text x="64" y="175.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >正则点</tspan></text>
+<text x="129" y="200.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂Ω</tspan><tspan > 中的非正则点构成极集</tspan></text>
+<text x="129" y="232.47" text-anchor="middle" font-size="14.5" fill="#D14343" font-weight="700"><tspan >Cap</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=0</tspan></text>
+<text x="129" y="260.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >点可以很多，容量却是零</tspan></text>
+<text x="129" y="288.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >Kellogg 引理：Dirichlet 问题的初值</tspan></text></g></g>
+<g clip-path="url(#ke54055_1)"><g transform="translate(310.67 86.5)"><text x="129" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >非正则点 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="8.75" dy="2.5">0</tspan><tspan dy="-2.5">：Wiener 级数收敛</tspan></text>
+<circle cx="88" cy="106" r="68" fill="none" stroke="#2F6FD0" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="88" cy="106" r="48" fill="none" stroke="#2E9E5B" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="88" cy="106" r="32" fill="none" stroke="#E07B1F" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="88" cy="106" r="21" fill="none" stroke="#7A4FBF" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="88" cy="106" r="12" fill="none" stroke="#14919B" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="88" cy="106" r="6" fill="none" stroke="#D14343" stroke-width="1.4" stroke-dasharray="4 3"/>
+<path d="M155.63 98.89 A68 68 0 0 0 150.12 78.34 L88 106 Z" fill="#e18585" stroke="#D14343" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="88" cy="106" r="4.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="80" y="126.75" text-anchor="end" font-size="12.5" fill="#D14343" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="8.75" dy="2.5">0</tspan></text>
+<text x="170" y="84.32" text-anchor="start" font-size="12" fill="#D14343" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ω</tspan><tspan font-size="8.4" dy="-5.04">c</tspan></text>
+<text x="129" y="198.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="8.75" dy="2.5">k</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="8.75" dy="2.5">0</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,2</tspan><tspan font-size="8.75" dy="-5.25">-k</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)∖Ω</tspan></text>
+<text x="129" y="227.18" text-anchor="middle" font-size="13" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∑</tspan><tspan font-size="9.1" dy="2.6">k</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 2</tspan><tspan font-size="9.1" dy="-5.46">k(n-2)</tspan><tspan dy="5.46">Cap</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="9.1" dy="2.6">k</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)&lt;∞</tspan></text>
+<text x="129" y="256.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >y₀ 非正则 ⇒ 该级数收敛</tspan></text>
+<text x="129" y="286.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >每层割集的容量按几何速度缩小</tspan></text></g></g>
+<g clip-path="url(#ke54055_2)"><g transform="translate(599.33 86.5)"><text x="129" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >级数收敛 ⇒ 非正则点集容量为零</tspan></text>
+<rect x="24.8" y="46" width="34.01" height="70" rx="2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="41.8" y="37.12" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0.5</tspan></text>
+<text x="41.8" y="129.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >k=1</tspan></text>
+<rect x="68.4" y="81" width="34.01" height="35" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="85.4" y="72.12" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0.25</tspan></text>
+<text x="85.4" y="129.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >k=2</tspan></text>
+<rect x="112" y="98.5" width="34.01" height="17.5" rx="2" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<text x="129" y="89.62" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0.125</tspan></text>
+<text x="129" y="129.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >k=3</tspan></text>
+<rect x="155.6" y="107.25" width="34.01" height="8.75" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="172.6" y="98.37" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0.0625</tspan></text>
+<text x="172.6" y="129.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >k=4</tspan></text>
+<rect x="199.2" y="111.62" width="34.01" height="4.38" rx="2" fill="#14919B" stroke="none" stroke-width="1.2"/>
+<text x="216.2" y="102.75" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0.03125</tspan></text>
+<text x="216.2" y="129.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >k=5</tspan></text>
+<text x="129" y="160.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >各项之和 ≈ 0.97 &lt; ∞</tspan></text>
+<line x1="28" y1="206" x2="238" y2="206" stroke="#1F2933" stroke-width="1.6" stroke-linecap="round"/>
+<text x="240" y="207.89" text-anchor="end" font-size="11.5" fill="#6B7280"><tspan >∂Ω</tspan></text>
+<circle cx="58" cy="206" r="4.4" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="96" cy="206" r="4.4" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="164" cy="206" r="4.4" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="202" cy="206" r="4.4" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="124" cy="206" r="4.6" fill="#D14343" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="132" cy="206" r="4.6" fill="#D14343" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="34,236 50,224 58,214 80,212 100,213 118,212 124,226 129,230 136,212 160,213 180,212 202,214 230,224" fill="none" stroke="#2F6FD0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="188.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >u(x)</tspan></text>
+<text x="129" y="260.32" text-anchor="middle" font-size="12" fill="#2E9E5B"><tspan >正则点处 u → f（绿点）</tspan></text>
+<text x="129" y="287.89" text-anchor="middle" font-size="11.5" fill="#D14343"><tspan >极集上不贴边（红点，Cap=0）</tspan></text>
+<text x="129" y="312.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >Perron 解几乎处处贴住边界</tspan></text></g></g>
+</svg>

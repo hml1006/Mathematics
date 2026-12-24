@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 409" width="880" height="409" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>同痕、同伦在微分拓扑中的角色</title>
+<defs>
+<clipPath id="kc9032dd_1"><rect x="30" y="30" width="210" height="122"/></clipPath>
+<clipPath id="k9032dd_0"><rect x="22" y="86.5" width="258.67" height="309.05" rx="4"/></clipPath>
+<clipPath id="k9032dd_1"><rect x="310.67" y="86.5" width="258.67" height="309.05" rx="4"/></clipPath>
+<clipPath id="k9032dd_2"><rect x="599.33" y="86.5" width="258.67" height="309.05" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">同痕、同伦在微分拓扑中的角色</text>
+<rect x="14" y="56" width="274.67" height="339.55" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >临界正则：df 降秩为界，其余正则</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="339.55" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Sard：临界值测度为零</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="339.55" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >后果：正则值普遍 ⇒ 横截与一般位置</tspan></text>
+<g clip-path="url(#k9032dd_0)"><g transform="translate(22 86.5)"><text x="129.33" y="11.63" text-anchor="middle" font-size="11.2" fill="#1F2933" font-weight="600"><tspan >临界点：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">df</tspan><tspan font-size="7.84" dy="2.24">p</tspan><tspan dy="-2.24"> 降秩；其像为临界值</tspan></text>
+<line x1="30" y1="91" x2="240" y2="91" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="135" y1="152" x2="135" y2="30" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="240,91 233,87.85 233,94.15" fill="#1F2933"/>
+<polygon points="135,30 131.85,37 138.15,37" fill="#1F2933"/>
+<line x1="39.55" y1="88" x2="39.55" y2="94" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="39.55" y="105.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >-2</tspan></text>
+<line x1="87.27" y1="88" x2="87.27" y2="94" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="87.27" y="105.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >-1</tspan></text>
+<text x="130" y="104.46" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="182.73" y1="88" x2="182.73" y2="94" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="182.73" y="105.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="230.45" y1="88" x2="230.45" y2="94" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="230.45" y="105.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="132" y1="129.12" x2="138" y2="129.12" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="130" y="130.78" text-anchor="end" font-size="11" fill="#1F2933"><tspan >-2</tspan></text>
+<line x1="132" y1="52.88" x2="138" y2="52.88" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="130" y="54.52" text-anchor="end" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<g clip-path="url(#kc9032dd_1)">
+<polyline points="30,168.17 30.88,164.18 31.75,160.28 32.63,156.46 33.5,152.73 34.38,149.08 35.25,145.51 36.12,142.01 37,138.6 37.88,135.27 38.75,132.02 39.62,128.84 40.5,125.74 41.38,122.72 42.25,119.77 43.12,116.89 44,114.09 44.88,111.37 45.75,108.71 46.62,106.13 47.5,103.62 48.38,101.18 49.25,98.81 50.12,96.51 51,94.27 51.88,92.11 52.75,90.01 53.62,87.98 54.5,86.01 55.38,84.11 56.25,82.27 57.12,80.5 58,78.79 58.88,77.14 59.75,75.55 60.62,74.02 61.5,72.55 62.37,71.14 63.25,69.79 64.12,68.5 65,67.27 65.88,66.09 66.75,64.96 67.62,63.9 68.5,62.88 69.38,61.92 70.25,61.01 71.12,60.16 72,59.36 72.88,58.6 73.75,57.9 74.62,57.25 75.5,56.64 76.38,56.08 77.25,55.57 78.12,55.11 79,54.69 79.88,54.32 80.75,53.99 81.62,53.71 82.5,53.47 83.38,53.27 84.25,53.11 85.12,52.99 86,52.92 86.88,52.88 87.75,52.88 88.62,52.92 89.5,53 90.38,53.11 91.25,53.26 92.12,53.45 93,53.67 93.88,53.92 94.75,54.21 95.62,54.52 96.5,54.87 97.38,55.26 98.25,55.67 99.12,56.11 100,56.58 100.88,57.08 101.75,57.6 102.63,58.16 103.5,58.74 104.38,59.34 105.25,59.97 106.12,60.62 107,61.3 107.88,62 108.75,62.72 109.62,63.46 110.5,64.22 111.38,65 112.25,65.81 113.13,66.62 114,67.46 114.87,68.32 115.75,69.19 116.62,70.07 117.5,70.97 118.38,71.89 119.25,72.81 120.12,73.75 121,74.71 121.88,75.67 122.75,76.64 123.62,77.63 124.5,78.62 125.38,79.62 126.25,80.63 127.12,81.65 128,82.67 128.88,83.7 129.75,84.73 130.62,85.77 131.5,86.81 132.38,87.86 133.25,88.9 134.12,89.95 135,91 135.88,92.05 136.75,93.1 137.62,94.14 138.5,95.19 139.38,96.23 140.25,97.27 141.12,98.3 142,99.33 142.88,100.35 143.75,101.37 144.62,102.38 145.5,103.38 146.38,104.37 147.25,105.36 148.12,106.33 149,107.29 149.88,108.25 150.75,109.19 151.62,110.11 152.5,111.03 153.38,111.93 154.25,112.81 155.12,113.68 156,114.54 156.88,115.38 157.75,116.19 158.62,117 159.5,117.78 160.38,118.54 161.25,119.28 162.12,120 163,120.7 163.88,121.38 164.75,122.03 165.62,122.66 166.5,123.26 167.38,123.84 168.25,124.4 169.12,124.92 170,125.42 170.88,125.89 171.75,126.33 172.62,126.74 173.5,127.13 174.38,127.48 175.25,127.79 176.12,128.08 177,128.33 177.88,128.55 178.75,128.74 179.62,128.89 180.5,129 181.38,129.08 182.25,129.12 183.13,129.12 184,129.08 184.88,129.01 185.75,128.89 186.62,128.73 187.5,128.53 188.38,128.29 189.25,128.01 190.12,127.68 191,127.31 191.88,126.89 192.75,126.43 193.62,125.92 194.5,125.36 195.38,124.75 196.25,124.1 197.12,123.4 198,122.64 198.88,121.84 199.75,120.99 200.63,120.08 201.5,119.12 202.38,118.1 203.25,117.04 204.12,115.91 205,114.73 205.88,113.5 206.75,112.21 207.62,110.86 208.5,109.45 209.38,107.98 210.25,106.45 211.12,104.86 212,103.21 212.87,101.5 213.75,99.73 214.62,97.89 215.5,95.99 216.38,94.02 217.25,91.99 218.12,89.89 219,87.73 219.88,85.49 220.75,83.19 221.62,80.82 222.5,78.38 223.38,75.87 224.25,73.29 225.12,70.63 226,67.91 226.88,65.11 227.75,62.23 228.62,59.28 229.5,56.26 230.38,53.16 231.25,49.98 232.12,46.73 233,43.4 233.87,39.99 234.75,36.49 235.62,32.92 236.5,29.27 237.38,25.54 238.25,21.72 239.12,17.82 240,13.83" fill="none" stroke="#2F6FD0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<line x1="30" y1="91" x2="240" y2="91" stroke="#2E9E5B" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="87.27" cy="52.88" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="182.73" cy="129.12" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="52.33" cy="91" r="4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="135" cy="91" r="4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="217.67" cy="91" r="4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="83.27" cy="49.88" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="56" y1="44" x2="83.27" y2="49.88" stroke="#D14343" stroke-width="1" stroke-linecap="round"/>
+<text x="56" y="45.53" text-anchor="middle" font-size="10.2" fill="#D14343"><tspan >临界点</tspan></text>
+<text x="129.33" y="177.46" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600"><tspan >临界点 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=±1</tspan><tspan >，临界值 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">±2</tspan></text>
+<text x="129.33" y="203.46" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="600"><tspan >正则值 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan><tspan > 有 3 个原像</tspan></text>
+<rect x="10" y="220" width="238" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="238.68" text-anchor="middle" font-size="11.2" fill="#1F2933" font-weight="600"><tspan >临界值稀少 ⇒ 其余都是正则值</tspan></text></g></g>
+<g clip-path="url(#k9032dd_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="11.29" text-anchor="middle" font-size="10.8" fill="#1F2933" font-weight="600"><tspan >Sard：临界值集的 Lebesgue 测度为 0</tspan></text>
+<rect x="16" y="78" width="226" height="22" rx="4" fill="#d1dff5" stroke="#2F6FD0" stroke-width="1.2"/>
+<rect x="78" y="74" width="6" height="30" rx="0" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<rect x="146" y="74" width="6" height="30" rx="0" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<rect x="196" y="74" width="6" height="30" rx="0" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="24" y="61.12" text-anchor="start" font-size="10.6" fill="#2F6FD0" font-weight="600"><tspan >正则值（占满几乎全部）</tspan></text>
+<circle cx="149" cy="102" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="196" y1="128" x2="149" y2="102" stroke="#D14343" stroke-width="1" stroke-linecap="round"/>
+<text x="196" y="129.56" text-anchor="middle" font-size="10.4" fill="#D14343"><tspan >临界值：测度 0</tspan></text>
+<rect x="10" y="158" width="238" height="38" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="129" y="178.83" text-anchor="middle" font-size="12.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">η(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">CritVal</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=0</tspan></text>
+<text x="129.33" y="221.12" text-anchor="middle" font-size="10.6" fill="#6B7280"><tspan >临界在 Lebesgue 意义下极端稀少</tspan></text>
+<text x="129.33" y="247.8" text-anchor="middle" font-size="11.4" fill="#7A4FBF" font-weight="600"><tspan >Sard 定理（1942）</tspan></text>
+<text x="129.33" y="272.94" text-anchor="middle" font-size="10.4" fill="#6B7280"><tspan >对光滑映射 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan > 成立</tspan></text></g></g>
+<g clip-path="url(#k9032dd_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="12.15" text-anchor="middle" font-size="11.8" fill="#1F2933" font-weight="600"><tspan >正则值普遍 ⇒ 一般位置可达</tspan></text>
+<ellipse cx="129" cy="82" rx="104" ry="44" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.3"/>
+<circle cx="48" cy="62" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="76" cy="98" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="104" cy="52" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="136" cy="88" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="162" cy="58" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="196" cy="96" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="218" cy="66" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="90" cy="74" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="150" cy="108" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="186" cy="74" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<line x1="115.5" y1="67.5" x2="124.5" y2="76.5" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="115.5" y1="76.5" x2="124.5" y2="67.5" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="171.5" y1="99.5" x2="180.5" y2="108.5" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="171.5" y1="108.5" x2="180.5" y2="99.5" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="61.5" y1="81.5" x2="70.5" y2="90.5" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="61.5" y1="90.5" x2="70.5" y2="81.5" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="46" cy="140" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="54" y="141.56" text-anchor="start" font-size="10.4" fill="#2E9E5B" font-weight="600"><tspan >正则值</tspan></text>
+<line x1="135.5" y1="135.5" x2="144.5" y2="144.5" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="135.5" y1="144.5" x2="144.5" y2="135.5" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<text x="150" y="141.56" text-anchor="start" font-size="10.4" fill="#D14343" font-weight="600"><tspan >临界值</tspan></text>
+<rect x="12" y="164" width="234" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="182.71" text-anchor="middle" font-size="11.4" fill="#1F2933" font-weight="600"><tspan >正则值稠密，可任意逼近</tspan></text>
+<line x1="129" y1="202" x2="49.82" y2="226.8" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="46,228 51.44,228.65 50.1,224.36" fill="#6B7280"/>
+<line x1="129" y1="202" x2="129" y2="224" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129,228 131.25,223 126.75,223" fill="#6B7280"/>
+<line x1="129" y1="202" x2="208.18" y2="226.8" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="212,228 207.9,224.36 206.56,228.65" fill="#6B7280"/>
+<rect x="6" y="232" width="78" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="45" y="249.62" text-anchor="middle" font-size="10.8" fill="#1F2933" font-weight="600"><tspan >横截性</tspan></text>
+<rect x="90" y="232" width="78" height="32" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="249.62" text-anchor="middle" font-size="10.8" fill="#1F2933" font-weight="600"><tspan >精度逼近</tspan></text>
+<rect x="174" y="232" width="78" height="32" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="213" y="249.62" text-anchor="middle" font-size="10.8" fill="#1F2933" font-weight="600"><tspan >一般位置</tspan></text>
+<text x="129.33" y="291.12" text-anchor="middle" font-size="10.6" fill="#6B7280"><tspan >一般位置可连续接近</tspan></text></g></g>
+</svg>

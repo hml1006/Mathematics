@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 369" width="880" height="369" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>混沌</title>
+<defs>
+<clipPath id="kccac98b_1"><rect x="32" y="28" width="210" height="130"/></clipPath>
+<clipPath id="kccac98b_2"><rect x="32" y="26" width="208" height="140"/></clipPath>
+<clipPath id="kcac98b_0"><rect x="22" y="86.5" width="258.67" height="269.04" rx="4"/></clipPath>
+<clipPath id="kcac98b_1"><rect x="310.67" y="86.5" width="258.67" height="269.04" rx="4"/></clipPath>
+<clipPath id="kcac98b_2"><rect x="599.33" y="86.5" width="258.67" height="269.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">混沌</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Chaos</text>
+<rect x="14" y="56" width="274.67" height="299.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >敏感依赖：任意近也会被分开</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="299.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >拓扑传递：fⁿ(U) 必碰到 V</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="299.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >周期点稠密：确定性中的随机</tspan></text>
+<g clip-path="url(#kcac98b_0)"><g transform="translate(22 86.5)"><text x="75.33" y="14.32" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="2.4">0</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0.30</tspan></text>
+<text x="187.33" y="14.32" text-anchor="middle" font-size="12" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="2.4">0</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0.302</tspan></text>
+<line x1="32" y1="28" x2="32" y2="158" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="79.73" y1="28" x2="79.73" y2="158" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="127.45" y1="28" x2="127.45" y2="158" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="175.18" y1="28" x2="175.18" y2="158" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="222.91" y1="28" x2="222.91" y2="158" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="158" x2="242" y2="158" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="93" x2="242" y2="93" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="28" x2="242" y2="28" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="158" x2="242" y2="158" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="32" y1="158" x2="32" y2="28" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="242,158 235,154.85 235,161.15" fill="#1F2933"/>
+<polygon points="32,28 28.85,35 35.15,35" fill="#1F2933"/>
+<line x1="32" y1="155" x2="32" y2="161" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="32" y="172.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="79.73" y1="155" x2="79.73" y2="161" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="79.73" y="172.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >5</tspan></text>
+<line x1="127.45" y1="155" x2="127.45" y2="161" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="127.45" y="172.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >10</tspan></text>
+<line x1="175.18" y1="155" x2="175.18" y2="161" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="175.18" y="172.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >15</tspan></text>
+<line x1="222.91" y1="155" x2="222.91" y2="161" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="222.91" y="172.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >20</tspan></text>
+<line x1="29" y1="93" x2="35" y2="93" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="27" y="94.65" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="29" y1="28" x2="35" y2="28" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="27" y="29.65" text-anchor="end" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<polyline points="32,119 41.55,48.8 51.09,88.11 60.64,28.74 70.18,155.08 79.73,146.57 89.27,116.29 98.82,44.69 108.36,99.81 117.91,29.43 127.45,152.36 137,136.4 146.55,85.96 156.09,29.53 165.64,151.97 175.18,135 184.73,82.27 194.27,31.54 203.82,144.21 213.36,108.68 222.91,35.57 232.45,129.49 242,68.97" fill="none" stroke="#2F6FD0" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="32,118.74 41.55,48.39 51.09,89.24 60.64,28.43 70.18,156.27 79.73,151.17 89.27,132.1 98.82,75.05 108.36,37.91 117.91,121.37 127.45,52.77 137,77.8 146.55,35.11 156.09,131.11 165.64,72.68 175.18,40.7 184.73,112.16 194.27,39.3 203.82,116.74 213.36,45.33 222.91,97.91 232.45,28.74 242,155.05" fill="none" stroke="#D14343" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="32" cy="119" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="41.55" cy="48.8" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="51.09" cy="88.11" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="60.64" cy="28.74" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="70.18" cy="155.08" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="79.73" cy="146.57" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="89.27" cy="116.29" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="98.82" cy="44.69" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="108.36" cy="99.81" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="117.91" cy="29.43" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="127.45" cy="152.36" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="137" cy="136.4" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="146.55" cy="85.96" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="156.09" cy="29.53" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="165.64" cy="151.97" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="175.18" cy="135" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="184.73" cy="82.27" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="194.27" cy="31.54" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="203.82" cy="144.21" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="213.36" cy="108.68" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="222.91" cy="35.57" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="232.45" cy="129.49" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="242" cy="68.97" r="1.8" fill="#2F6FD0" stroke="none" stroke-width="1"/>
+<circle cx="32" cy="118.74" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="41.55" cy="48.39" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="51.09" cy="89.24" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="60.64" cy="28.43" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="70.18" cy="156.27" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="79.73" cy="151.17" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="89.27" cy="132.1" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="98.82" cy="75.05" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="108.36" cy="37.91" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="117.91" cy="121.37" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="127.45" cy="52.77" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="137" cy="77.8" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="146.55" cy="35.11" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="156.09" cy="131.11" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="165.64" cy="72.68" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="175.18" cy="40.7" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="184.73" cy="112.16" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="194.27" cy="39.3" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="203.82" cy="116.74" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="213.36" cy="45.33" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="222.91" cy="97.91" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="232.45" cy="28.74" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="242" cy="155.05" r="1.8" fill="#D14343" stroke="none" stroke-width="1"/>
+<text x="129.33" y="190.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >初值只差 0.002</tspan></text>
+<text x="129.33" y="214.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan >n=10 时相距 0.77</tspan></text>
+<text x="129.33" y="240.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >存在 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">δ&gt;0</tspan><tspan >：再近也会被分开</tspan></text></g></g>
+<g clip-path="url(#kcac98b_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan >任意非空开集 U、V</tspan></text>
+<rect x="16" y="46" width="226" height="22" rx="4" fill="#f0f1f2" stroke="#6B7280" stroke-width="1.2"/>
+<rect x="43.12" y="46" width="27.12" height="22" rx="4" fill="#82a9e3" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="169.68" y="46" width="27.12" height="22" rx="4" fill="#ecb079" stroke="#E07B1F" stroke-width="1.4"/>
+<text x="56.68" y="44.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="700"><tspan >U</tspan></text>
+<text x="183.24" y="44.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="700"><tspan >V</tspan></text>
+<line x1="96" y1="74" x2="96" y2="98.4" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="96,104 99.15,97 92.85,97" fill="#6B7280"/>
+<text x="104" y="89.95" text-anchor="start" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="9.1" dy="-5.46">n</tspan></text>
+<rect x="16" y="110" width="226" height="22" rx="4" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="1.2"/>
+<rect x="169.68" y="110" width="27.12" height="22" rx="4" fill="#8ccaa5" stroke="#2E9E5B" stroke-width="1.6"/>
+<text x="18" y="147.32" text-anchor="start" font-size="12" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="8.4" dy="-5.04">n</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 横跨整段，必与 V 相交</tspan></text>
+<text x="129.33" y="176.47" text-anchor="middle" font-size="14.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="10.15" dy="-6.09">n</tspan><tspan dy="6.09" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)∩ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≠∅</tspan></text>
+<text x="129.33" y="202.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >存在 n&gt;0，使像与 V 相交</tspan></text>
+<text x="129.33" y="228.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >轨道迟早会闯进任何角落</tspan></text></g></g>
+<g clip-path="url(#kcac98b_2)"><g transform="translate(599.33 86.5)"><text x="77.33" y="14.32" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan >（蓝）</tspan></text>
+<text x="181.33" y="14.32" text-anchor="middle" font-size="12" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04">（橙）</tspan></text>
+<line x1="37.89" y1="26" x2="37.89" y2="166" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="136" y1="26" x2="136" y2="166" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="234.11" y1="26" x2="234.11" y2="166" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="162.11" x2="240" y2="162.11" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="97.3" x2="240" y2="97.3" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="32.48" x2="240" y2="32.48" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="162.11" x2="240" y2="162.11" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="37.89" y1="166" x2="37.89" y2="26" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="240,162.11 233,158.96 233,165.26" fill="#1F2933"/>
+<polygon points="37.89,26 34.74,33 41.04,33" fill="#1F2933"/>
+<text x="32.89" y="175.57" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="136" y1="159.11" x2="136" y2="165.11" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="136" y="176.57" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="234.11" y1="159.11" x2="234.11" y2="165.11" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="234.11" y="176.57" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="34.89" y1="97.3" x2="40.89" y2="97.3" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="32.89" y="98.95" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="34.89" y1="32.48" x2="40.89" y2="32.48" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="32.89" y="34.13" text-anchor="end" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<g clip-path="url(#kccac98b_2)">
+<polyline points="32,166 32.87,165.43 33.73,164.85 34.6,164.28 35.47,163.71 36.33,163.14 37.2,162.56 38.07,161.99 38.93,161.42 39.8,160.85 40.67,160.27 41.53,159.7 42.4,159.13 43.27,158.56 44.13,157.98 45,157.41 45.87,156.84 46.73,156.27 47.6,155.69 48.47,155.12 49.33,154.55 50.2,153.98 51.07,153.4 51.93,152.83 52.8,152.26 53.67,151.69 54.53,151.11 55.4,150.54 56.27,149.97 57.13,149.4 58,148.82 58.87,148.25 59.73,147.68 60.6,147.11 61.47,146.53 62.33,145.96 63.2,145.39 64.07,144.82 64.93,144.24 65.8,143.67 66.67,143.1 67.53,142.53 68.4,141.95 69.27,141.38 70.13,140.81 71,140.24 71.87,139.66 72.73,139.09 73.6,138.52 74.47,137.95 75.33,137.37 76.2,136.8 77.07,136.23 77.93,135.66 78.8,135.08 79.67,134.51 80.53,133.94 81.4,133.37 82.27,132.79 83.13,132.22 84,131.65 84.87,131.08 85.73,130.5 86.6,129.93 87.47,129.36 88.33,128.79 89.2,128.21 90.07,127.64 90.93,127.07 91.8,126.5 92.67,125.92 93.53,125.35 94.4,124.78 95.27,124.21 96.13,123.63 97,123.06 97.87,122.49 98.73,121.92 99.6,121.34 100.47,120.77 101.33,120.2 102.2,119.62 103.07,119.05 103.93,118.48 104.8,117.91 105.67,117.33 106.53,116.76 107.4,116.19 108.27,115.62 109.13,115.04 110,114.47 110.87,113.9 111.73,113.33 112.6,112.75 113.47,112.18 114.33,111.61 115.2,111.04 116.07,110.46 116.93,109.89 117.8,109.32 118.67,108.75 119.53,108.17 120.4,107.6 121.27,107.03 122.13,106.46 123,105.88 123.87,105.31 124.73,104.74 125.6,104.17 126.47,103.59 127.33,103.02 128.2,102.45 129.07,101.88 129.93,101.3 130.8,100.73 131.67,100.16 132.53,99.59 133.4,99.01 134.27,98.44 135.13,97.87 136,97.3 136.87,96.72 137.73,96.15 138.6,95.58 139.47,95.01 140.33,94.43 141.2,93.86 142.07,93.29 142.93,92.72 143.8,92.14 144.67,91.57 145.53,91 146.4,90.43 147.27,89.85 148.13,89.28 149,88.71 149.87,88.14 150.73,87.56 151.6,86.99 152.47,86.42 153.33,85.85 154.2,85.27 155.07,84.7 155.93,84.13 156.8,83.56 157.67,82.98 158.53,82.41 159.4,81.84 160.27,81.27 161.13,80.69 162,80.12 162.87,79.55 163.73,78.98 164.6,78.4 165.47,77.83 166.33,77.26 167.2,76.69 168.07,76.11 168.93,75.54 169.8,74.97 170.67,74.4 171.53,73.82 172.4,73.25 173.27,72.68 174.13,72.1 175,71.53 175.87,70.96 176.73,70.39 177.6,69.81 178.47,69.24 179.33,68.67 180.2,68.1 181.07,67.52 181.93,66.95 182.8,66.38 183.67,65.81 184.53,65.23 185.4,64.66 186.27,64.09 187.13,63.52 188,62.94 188.87,62.37 189.73,61.8 190.6,61.23 191.47,60.65 192.33,60.08 193.2,59.51 194.07,58.94 194.93,58.36 195.8,57.79 196.67,57.22 197.53,56.65 198.4,56.07 199.27,55.5 200.13,54.93 201,54.36 201.87,53.78 202.73,53.21 203.6,52.64 204.47,52.07 205.33,51.49 206.2,50.92 207.07,50.35 207.93,49.78 208.8,49.2 209.67,48.63 210.53,48.06 211.4,47.49 212.27,46.91 213.13,46.34 214,45.77 214.87,45.2 215.73,44.62 216.6,44.05 217.47,43.48 218.33,42.91 219.2,42.33 220.07,41.76 220.93,41.19 221.8,40.62 222.67,40.04 223.53,39.47 224.4,38.9 225.27,38.33 226.13,37.75 227,37.18 227.87,36.61 228.73,36.04 229.6,35.46 230.47,34.89 231.33,34.32 232.2,33.75 233.07,33.17 233.93,32.6 234.8,32.03 235.67,31.46 236.53,30.88 237.4,30.31 238.27,29.74 239.13,29.17 240,28.59" fill="none" stroke="#6B7280" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+</g>
+<polyline points="37.89,162.11 136,32.48 234.11,162.11" fill="none" stroke="#2F6FD0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="37.89,162.11 86.94,32.48 136,162.11" fill="none" stroke="#E07B1F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="136,162.11 185.06,32.48 234.11,162.11" fill="none" stroke="#E07B1F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="37.89" cy="162.11" r="3.6" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="116.38" cy="110.26" r="3.6" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="168.7" cy="75.69" r="3.6" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="194.87" cy="58.41" r="3.6" fill="#D14343" stroke="none" stroke-width="1"/>
+<text x="129.33" y="198.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-size="8.75" dy="-5.25">n</tspan><tspan dy="5.25"> 与对角线有 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="8.75" dy="-5.25">n</tspan><tspan dy="5.25"> 个交点</tspan></text>
+<text x="129.33" y="224.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan >周期点处处稠密</tspan></text>
+<text x="129.33" y="250.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >三条件合起来：内在随机性</tspan></text></g></g>
+</svg>

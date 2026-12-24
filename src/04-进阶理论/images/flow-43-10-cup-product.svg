@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 356" width="880" height="356" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>杯积</title>
+<defs>
+<clipPath id="k3e8464_0"><rect x="22" y="86.5" width="258.67" height="256.33" rx="4"/></clipPath>
+<clipPath id="k3e8464_1"><rect x="310.67" y="86.5" width="258.67" height="256.33" rx="4"/></clipPath>
+<clipPath id="k3e8464_2"><rect x="599.33" y="86.5" width="258.67" height="256.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">杯积</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Cup Product</text>
+<rect x="14" y="56" width="274.67" height="286.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：读前后半程相乘</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="286.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >良定义：带符号 Leibniz 法则</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="286.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >上同调环：T² 上 α⌣β≠0</tspan></text>
+<g clip-path="url(#k3e8464_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >φ 读前半程，ψ 读后半程</tspan></text>
+<polygon points="34,106 129,58 222,106" fill="#6393dc" stroke="#6B7280" stroke-width="1.5"/>
+<line x1="48.25" y1="98.8" x2="109.75" y2="67.73" stroke="#2F6FD0" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="114.75,65.2 107.08,65.55 109.92,71.17" fill="#2F6FD0"/>
+<line x1="142.95" y1="65.2" x2="203.07" y2="96.23" stroke="#E07B1F" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="208.05,98.8 203.27,92.79 200.38,98.39" fill="#E07B1F"/>
+<line x1="175" y1="106" x2="85.8" y2="106" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="81,106 87,108.7 87,103.3" fill="#6B7280"/>
+<text x="34" y="121.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >v₀</tspan></text>
+<text x="129" y="51.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >v₁</tspan></text>
+<text x="222" y="121.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >v₂</tspan></text>
+<text x="60" y="77.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">φ</tspan></text>
+<text x="198" y="77.18" text-anchor="middle" font-size="13" fill="#E07B1F" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ψ</tspan></text>
+<text x="129.33" y="152.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(φ⌣ψ)(σ)=φ(</tspan><tspan >前段</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)·ψ(</tspan><tspan >后段</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="179.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >取值相乘 = a·b，得 k+ℓ 次新上链</tspan></text>
+<text x="129.33" y="206.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="8.75" dy="-5.25">k</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">× </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="8.75" dy="-5.25">ℓ</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="8.75" dy="-5.25">k+ℓ</tspan></text>
+<text x="129.33" y="231.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >维度相加是杯积的核心</tspan></text></g></g>
+<g clip-path="url(#k3e8464_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >良定义：换代表不改变乘积</tspan></text>
+<rect x="8" y="28" width="110" height="28" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="63" y="43.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="8.05" dy="-4.83">k</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">× </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="8.05" dy="-4.83">ℓ</tspan></text>
+<rect x="142" y="28" width="108" height="28" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="196" y="43.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="8.05" dy="-4.83">k+ℓ</tspan></text>
+<line x1="118" y1="42" x2="138" y2="42" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="142,42 137,39.75 137,44.25" fill="#6B7280"/>
+<rect x="8" y="84" width="110" height="28" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="63" y="99.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.05" dy="-4.83">k</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">× </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.05" dy="-4.83">ℓ</tspan></text>
+<rect x="142" y="84" width="108" height="28" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="196" y="99.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.05" dy="-4.83">k+ℓ</tspan></text>
+<line x1="118" y1="98" x2="138" y2="98" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="142,98 137,95.75 137,100.25" fill="#6B7280"/>
+<line x1="63" y1="56" x2="63" y2="80" stroke="#7A4FBF" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 2"/>
+<polygon points="63,84 65.25,79 60.75,79" fill="#7A4FBF"/>
+<line x1="196" y1="56" x2="196" y2="80" stroke="#7A4FBF" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 2"/>
+<polygon points="196,84 198.25,79 193.75,79" fill="#7A4FBF"/>
+<text x="129.33" y="71.58" text-anchor="middle" font-size="10.5" fill="#7A4FBF"><tspan >取商</tspan></text>
+<text x="129.33" y="137.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">δ(φ⌣ψ)=δφ⌣ψ+(-1)</tspan><tspan font-size="8.05" dy="-4.83">k</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">φ⌣δψ</tspan></text>
+<text x="129.33" y="170.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >带符号的 Leibniz 法则</tspan></text>
+<text x="129.33" y="195.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >闭上链乘闭上链仍闭 ⇒ 乘积良定义</tspan></text>
+<text x="129.33" y="219.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >与代表的选取无关</tspan></text></g></g>
+<g clip-path="url(#k3e8464_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >环面上的两个绕圈方向</tspan></text>
+<ellipse cx="129" cy="64" rx="78" ry="38" fill="#faebdd" stroke="#E07B1F" stroke-width="1.8"/>
+<ellipse cx="129" cy="64" rx="28" ry="14" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.6"/>
+<ellipse cx="129" cy="64" rx="64" ry="30" fill="none" stroke="#7A4FBF" stroke-width="1.6"/>
+<path d="M79.97 44.72 A64 30 0 0 1 178.03 44.72" fill="none" stroke="#7A4FBF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="178.03,44.72 172.8,37.67 169.29,43.96" fill="#7A4FBF"/>
+<ellipse cx="77" cy="64" rx="13" ry="17" fill="none" stroke="#2F6FD0" stroke-width="2"/>
+<path d="M73.12 46.61 A15 18 0 0 1 91.1 57.84" fill="none" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="91.1,57.84 92.22,49.14 85.33,51.23" fill="#2F6FD0"/>
+<circle cx="77" cy="47" r="3" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="77" y="65.65" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="700"><tspan >α</tspan></text>
+<text x="212" y="52.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="700"><tspan >β</tspan></text>
+<text x="129.33" y="128.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">α∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.4" dy="-5.04">1</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">), β∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.4" dy="-5.04">1</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="158.9" text-anchor="middle" font-size="15" fill="#D14343" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">α⌣β≠0</tspan></text>
+<text x="129.33" y="188.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.75" dy="-5.25">*</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=⨁ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.75" dy="-5.25">n</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="216.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >杯积下成为分次环</tspan></text>
+<text x="129.33" y="237.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >分次交换：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">α⌣β=(-1)</tspan><tspan font-size="8.05" dy="-4.83">kℓ</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">β⌣α</tspan></text></g></g>
+</svg>

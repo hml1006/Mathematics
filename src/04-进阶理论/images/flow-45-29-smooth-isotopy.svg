@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 394" width="880" height="394" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>光滑同痕</title>
+<defs>
+<clipPath id="k190341_0"><rect x="22" y="86.5" width="258.67" height="294" rx="4"/></clipPath>
+<clipPath id="k190341_1"><rect x="310.67" y="86.5" width="258.67" height="294" rx="4"/></clipPath>
+<clipPath id="k190341_2"><rect x="599.33" y="86.5" width="258.67" height="294" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">光滑同痕</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">smooth isotopy</text>
+<rect x="14" y="56" width="274.67" height="324.5" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >嵌入：把抽象流形放进 ℝᴺ 里看得见</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="324.5" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >强 Whitney：n 维流形嵌入 ℝ²ⁿ</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="324.5" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >浸入 vs 嵌入：切单射 + 整体单射</tspan></text>
+<g clip-path="url(#k190341_0)"><g transform="translate(22 86.5)"><text x="129.33" y="12.15" text-anchor="middle" font-size="11.8" fill="#1F2933" font-weight="600"><tspan >把抽象流形嵌入到 ℝᴺ 中</tspan></text>
+<path d="M20 100 C23 90.67 30.67 75 40 68 C49.33 61 65 56.33 76 58 C87 59.67 100 68.33 106 78 C112 87.67 115.67 105 112 116 C108.33 127 95.33 140.33 84 144 C72.67 147.67 54.33 141.33 44 138 C33.67 134.67 26 130.33 22 124 C18 117.67 17 109.33 20 100 Z" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="102.1" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan></text>
+<text x="66" y="167.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >抽象流形</tspan></text>
+<line x1="118" y1="100" x2="150.4" y2="100" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="156,100 149,96.85 149,103.15" fill="#6B7280"/>
+<text x="137" y="93.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ι</tspan></text>
+<rect x="160" y="50" width="86" height="104" rx="6" fill="#e6f3eb" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="168" y="65.46" text-anchor="start" font-size="11" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℝ</tspan><tspan font-size="7.7" dy="-4.62">N</tspan></text>
+<path d="M170 120 C172.33 115 179 90.67 184 90 C189 89.33 194.67 117.33 200 116 C205.33 114.67 210 84.67 216 82 C222 79.33 232.67 97 236 100" fill="none" stroke="#2E9E5B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="203" y="169.03" text-anchor="middle" font-size="10.5" fill="#2E9E5B" font-weight="600"><tspan >无自交</tspan></text>
+<rect x="14" y="186" width="230" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="205.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >嵌入 ⇒ 看得见、算得出</tspan></text>
+<text x="129.33" y="245.12" text-anchor="middle" font-size="10.6" fill="#6B7280"><tspan >浸入与嵌入是刻画有形变的第一步</tspan></text></g></g>
+<g clip-path="url(#k190341_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="11.29" text-anchor="middle" font-size="10.8" fill="#1F2933" font-weight="600"><tspan >强 Whitney：任意 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > 维光滑流形可嵌入</tspan></text>
+<text x="129.33" y="35.89" text-anchor="middle" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >维度翻倍就够了</tspan></text>
+<rect x="18" y="50" width="218" height="30" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="32" y="66.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >n</tspan></text>
+<text x="96" y="66.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >嵌入空间</tspan></text>
+<text x="191" y="66.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >例子</tspan></text>
+<text x="32" y="96.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<text x="96" y="96.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℝ</tspan><tspan font-size="7.7" dy="-4.62">2</tspan></text>
+<text x="191" y="96.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="7.7" dy="-4.62">1</tspan><tspan dy="4.62">（圆）</tspan></text>
+<text x="32" y="126.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<text x="96" y="126.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℝ</tspan><tspan font-size="7.7" dy="-4.62">4</tspan></text>
+<text x="191" y="126.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-size="7.7" dy="-4.62">2</tspan></text>
+<text x="32" y="156.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >3</tspan></text>
+<text x="96" y="156.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℝ</tspan><tspan font-size="7.7" dy="-4.62">6</tspan></text>
+<text x="191" y="156.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="7.7" dy="-4.62">3</tspan></text>
+<line x1="18" y1="50" x2="18" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="46" y1="50" x2="46" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="146" y1="50" x2="146" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="236" y1="50" x2="236" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="18" y1="50" x2="236" y2="50" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="18" y1="80" x2="236" y2="80" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="18" y1="110" x2="236" y2="110" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="18" y1="140" x2="236" y2="140" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="18" y1="170" x2="236" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="198.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ι:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.75" dy="-5.25">n</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">↪ℝ</tspan><tspan font-size="8.75" dy="-5.25">2n</tspan></text>
+<rect x="14" y="216" width="230" height="38" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="236.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >比弱形式 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1</tspan><tspan > 省掉一维</tspan></text>
+<text x="129.33" y="275.12" text-anchor="middle" font-size="10.6" fill="#6B7280"><tspan >任意 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > 维皆如此，与流形形状无关</tspan></text></g></g>
+<g clip-path="url(#k190341_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="12.66" text-anchor="middle" font-size="12.4" fill="#1F2933" font-weight="600"><tspan >浸入与嵌入的区别</tspan></text>
+<path d="M110 72 C112.67 74.17 120.88 81.25 126.05 85 C131.21 88.75 136.37 92.35 141 94.52 C145.63 96.68 150.06 98 153.84 98 C157.62 98 161.02 96.68 163.69 94.52 C166.37 92.35 168.5 88.75 169.89 85 C171.27 81.25 172 76.33 172 72 C172 67.67 171.27 62.75 169.89 59 C168.5 55.25 166.37 51.65 163.69 49.48 C161.02 47.32 157.62 46 153.84 46 C150.06 46 145.63 47.32 141 49.48 C136.37 51.65 131.21 55.25 126.05 59 C120.88 62.75 115.35 67.67 110 72 C104.65 76.33 99.12 81.25 93.95 85 C88.79 88.75 83.63 92.35 79 94.52 C74.37 96.68 69.94 98 66.16 98 C62.38 98 58.98 96.68 56.31 94.52 C53.63 92.35 51.5 88.75 50.11 85 C48.73 81.25 48 76.33 48 72 C48 67.67 48.73 62.75 50.11 59 C51.5 55.25 53.63 51.65 56.31 49.48 C58.98 47.32 62.38 46 66.16 46 C69.94 46 74.37 47.32 79 49.48 C83.63 51.65 88.79 55.25 93.95 59 C99.12 62.75 107.33 69.83 110 72 C112.67 74.17 107.33 69.83 110 72 Z" fill="none" stroke="#E07B1F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="110" cy="72" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="110" y="112.43" text-anchor="middle" font-size="9.8" fill="#D14343"><tspan >自交点</tspan></text>
+<text x="180" y="61.89" text-anchor="start" font-size="11.5" fill="#E07B1F" font-weight="700"><tspan >浸入 ✓</tspan></text>
+<text x="180" y="80.6" text-anchor="start" font-size="10" fill="#6B7280"><tspan >切映射单射</tspan></text>
+<text x="180" y="98.6" text-anchor="start" font-size="10" fill="#6B7280"><tspan >允许自交</tspan></text>
+<circle cx="110" cy="196" r="42" fill="#d5ecde" stroke="#2E9E5B" stroke-width="1.8"/>
+<text x="110" y="197.88" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="8.75" dy="-5.25">1</tspan></text>
+<line x1="94" y1="154" x2="121.2" y2="154" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="126,154 120,151.3 120,156.7" fill="#E07B1F"/>
+<text x="180" y="187.89" text-anchor="start" font-size="11.5" fill="#2E9E5B" font-weight="700"><tspan >嵌入 ✓</tspan></text>
+<text x="180" y="206.6" text-anchor="start" font-size="10" fill="#6B7280"><tspan >切映射单射</tspan></text>
+<text x="180" y="224.6" text-anchor="start" font-size="10" fill="#6B7280"><tspan >+ 整体单射</tspan></text>
+<rect x="8" y="248" width="242" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129" y="266.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >嵌入 = 浸入 + 单射</tspan></text></g></g>
+</svg>

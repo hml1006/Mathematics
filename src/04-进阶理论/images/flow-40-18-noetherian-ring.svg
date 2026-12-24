@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 408" width="880" height="408" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Noetherian 环</title>
+<defs>
+<clipPath id="k61179f_0"><rect x="22" y="86.5" width="258.67" height="308.47" rx="4"/></clipPath>
+<clipPath id="k61179f_1"><rect x="310.67" y="86.5" width="258.67" height="308.47" rx="4"/></clipPath>
+<clipPath id="k61179f_2"><rect x="599.33" y="86.5" width="258.67" height="308.47" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Noetherian 环</text>
+<rect x="14" y="56" width="274.67" height="338.97" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：理想升链最终稳定</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="338.97" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >等价：有限生成、有极大元</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="338.97" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >例子：域、ℤ、k[x]、k[x₁,…,xₙ]</tspan></text>
+<g clip-path="url(#k61179f_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >升链 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="8.4" dy="2.4">1</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊆ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="8.4" dy="2.4">2</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊆⋯</tspan><tspan > 最终稳定</tspan></text>
+<rect x="12" y="104" width="38" height="24" rx="3" fill="#c5d7f2" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="31" y="141.72" text-anchor="middle" font-size="11.3" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="7.91" dy="2.26">1</tspan></text>
+<rect x="60" y="88" width="38" height="40" rx="3" fill="#c5d7f2" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="79" y="141.72" text-anchor="middle" font-size="11.3" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="7.91" dy="2.26">2</tspan></text>
+<rect x="108" y="72" width="38" height="56" rx="3" fill="#c5d7f2" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="127" y="141.72" text-anchor="middle" font-size="11.3" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="7.91" dy="2.26">3</tspan></text>
+<rect x="156" y="58" width="38" height="70" rx="3" fill="#c4e4d1" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="175" y="141.72" text-anchor="middle" font-size="11.3" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="7.91" dy="2.26">4</tspan></text>
+<rect x="204" y="58" width="38" height="70" rx="3" fill="#c4e4d1" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="223" y="141.72" text-anchor="middle" font-size="11.3" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="7.91" dy="2.26">5</tspan></text>
+<line x1="150" y1="58" x2="248" y2="58" stroke="#2E9E5B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="212" y="47.84" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="600"><tspan >从此稳定</tspan></text>
+<text x="129.33" y="166.49" text-anchor="middle" font-size="12.2" fill="#1F2933"><tspan >链中每个理想都包含前一个</tspan></text>
+<text x="129.33" y="192.49" text-anchor="middle" font-size="12.2" fill="#6B7280"><tspan >最终不再严格变大</tspan></text>
+<text x="129.33" y="217.98" text-anchor="middle" font-size="11.6" fill="#1F2933"><tspan >例：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℤ</tspan><tspan > 中 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(30)⊆(15)⊆(5)⊆(1)</tspan></text>
+<text x="129.33" y="243.98" text-anchor="middle" font-size="11.6" fill="#6B7280"><tspan >三步后到 (1) 并稳定</tspan></text></g></g>
+<g clip-path="url(#k61179f_1)"><g transform="translate(310.67 86.5)"><rect x="34" y="30" width="190" height="44" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.28" text-anchor="middle" font-size="12" fill="#285eb1" font-weight="600"><tspan >每个理想升链</tspan></text>
+<text x="129" y="62.32" text-anchor="middle" font-size="12" fill="#285eb1" font-weight="600"><tspan >最终稳定</tspan></text>
+<rect x="8" y="120" width="104" height="46" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="60" y="136.28" text-anchor="middle" font-size="12" fill="#27864d" font-weight="600"><tspan >每个理想</tspan></text>
+<text x="60" y="153.32" text-anchor="middle" font-size="12" fill="#27864d" font-weight="600"><tspan >有限生成</tspan></text>
+<rect x="146" y="120" width="104" height="46" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="198" y="136.39" text-anchor="middle" font-size="11.8" fill="#be691a" font-weight="600"><tspan >非空理想集</tspan></text>
+<text x="198" y="153.15" text-anchor="middle" font-size="11.8" fill="#be691a" font-weight="600"><tspan >有极大元</tspan></text>
+<line x1="96" y1="78" x2="70.52" y2="114.4" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="68,118 73.18,114.91 69.13,112.07" fill="#6B7280"/>
+<line x1="96" y1="78" x2="93.48" y2="81.6" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="96,78 90.82,81.09 94.87,83.93" fill="#6B7280"/>
+<line x1="162" y1="78" x2="187.48" y2="114.4" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="190,118 188.87,112.07 184.82,114.91" fill="#6B7280"/>
+<line x1="162" y1="78" x2="164.52" y2="81.6" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="162,78 163.13,83.93 167.18,81.09" fill="#6B7280"/>
+<line x1="114" y1="143" x2="139.6" y2="143" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="144,143 138.5,140.53 138.5,145.47" fill="#6B7280"/>
+<line x1="114" y1="143" x2="118.4" y2="143" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="114,143 119.5,145.47 119.5,140.53" fill="#6B7280"/>
+<text x="82" y="97.95" text-anchor="middle" font-size="13" fill="#6B7280" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇔</tspan></text>
+<text x="174" y="97.95" text-anchor="middle" font-size="13" fill="#6B7280" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇔</tspan></text>
+<text x="129" y="131.95" text-anchor="middle" font-size="13" fill="#6B7280" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇔</tspan></text>
+<text x="129.33" y="194.49" text-anchor="middle" font-size="12.2" fill="#1F2933" font-weight="600"><tspan >三者对 Noether 环互相等价</tspan></text>
+<text x="129.33" y="220.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >理想不会被无限严格放大</tspan></text>
+<text x="129.33" y="245.98" text-anchor="middle" font-size="11.6" fill="#6B7280"><tspan >有限生成与极大元判据常用</tspan></text></g></g>
+<g clip-path="url(#k61179f_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="15.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >常见的 Noetherian 环</tspan></text>
+<rect x="8" y="34" width="98" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="57" y="51.77" text-anchor="middle" font-size="11.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan >（域）</tspan></text>
+<text x="116" y="51.74" text-anchor="start" font-size="11.6" fill="#285eb1"><tspan >理想只有 (0) 与 k</tspan></text>
+<rect x="8" y="76" width="98" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="57" y="93.77" text-anchor="middle" font-size="11.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℤ</tspan></text>
+<text x="116" y="93.74" text-anchor="start" font-size="11.6" fill="#27864d"><tspan >理想都是 (n)</tspan></text>
+<rect x="8" y="118" width="98" height="32" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="57" y="135.77" text-anchor="middle" font-size="11.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan></text>
+<text x="116" y="135.74" text-anchor="start" font-size="11.6" fill="#be691a"><tspan >Hilbert 基定理</tspan></text>
+<rect x="8" y="160" width="98" height="32" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="57" y="177.77" text-anchor="middle" font-size="11.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.26" dy="2.36">1</tspan><tspan dy="-2.36" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.26" dy="2.36">n</tspan><tspan dy="-2.36" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan></text>
+<text x="116" y="177.74" text-anchor="start" font-size="11.6" fill="#6843a2"><tspan >反复迭代 R[x]</tspan></text>
+<rect x="8" y="208" width="242" height="38" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3" stroke-dasharray="5 3"/>
+<text x="129" y="228.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >反例：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="2.4">1</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="2.4">2</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…]</tspan></text>
+<text x="129.33" y="263.98" text-anchor="middle" font-size="11.6" fill="#D14343"><tspan >理想 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.12" dy="2.32">1</tspan><tspan dy="-2.32" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.12" dy="2.32">2</tspan><tspan dy="-2.32" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…)</tspan><tspan > 不能有限生成</tspan></text>
+<text x="129.33" y="289.98" text-anchor="middle" font-size="11.6" fill="#6B7280"><tspan >故它不是 Noetherian 环</tspan></text></g></g>
+</svg>

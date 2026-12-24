@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 366" width="880" height="366" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Whitehead 定理</title>
+<defs>
+<clipPath id="k84e670_0"><rect x="22" y="86.5" width="258.67" height="266.33" rx="4"/></clipPath>
+<clipPath id="k84e670_1"><rect x="310.67" y="86.5" width="258.67" height="266.33" rx="4"/></clipPath>
+<clipPath id="k84e670_2"><rect x="599.33" y="86.5" width="258.67" height="266.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Whitehead 定理</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Whitehead Theorem</text>
+<rect x="14" y="56" width="274.67" height="296.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >条件：每个 πₙ 上都是同构</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="296.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：f 是同伦等价</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="296.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：CW 复形逐维决定同伦型</tspan></text>
+<g clip-path="url(#k84e670_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >X, Y 连通 CW 复形，每个 πₙ 都同构</tspan></text>
+<circle cx="44" cy="62" r="20" fill="#6393dc" stroke="#2F6FD0" stroke-width="2"/>
+<circle cx="212" cy="62" r="20" fill="#62b684" stroke="#2E9E5B" stroke-width="2"/>
+<text x="44" y="63.95" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="700"><tspan >X</tspan></text>
+<text x="212" y="63.95" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="700"><tspan >Y</tspan></text>
+<line x1="68" y1="62" x2="182.4" y2="62" stroke="#E07B1F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="188,62 181,58.85 181,65.15" fill="#E07B1F"/>
+<text x="128" y="53.95" text-anchor="middle" font-size="13" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan></text>
+<rect x="47.33" y="106" width="164" height="25" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="58.33" y="120.23" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >n</tspan></text>
+<text x="98.33" y="120.23" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="8.05" dy="2.3">n</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="140.33" y="120.23" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"></text>
+<text x="182.33" y="120.23" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="8.05" dy="2.3">n</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="58.33" y="145.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="98.33" y="145.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="127.33" y="131" width="26" height="25" rx="0" fill="#ebe5f5" stroke="none" stroke-width="1.2"/>
+<text x="140.33" y="145.23" text-anchor="middle" font-size="11.5" fill="#7A4FBF"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≅</tspan></text>
+<text x="182.33" y="145.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="58.33" y="170.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >2</tspan></text>
+<text x="98.33" y="170.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="8.05" dy="2.3">2</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="127.33" y="156" width="26" height="25" rx="0" fill="#ebe5f5" stroke="none" stroke-width="1.2"/>
+<text x="140.33" y="170.23" text-anchor="middle" font-size="11.5" fill="#7A4FBF"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≅</tspan></text>
+<text x="182.33" y="170.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="8.05" dy="2.3">2</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="58.33" y="195.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >3</tspan></text>
+<text x="98.33" y="195.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="8.05" dy="2.3">3</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="127.33" y="181" width="26" height="25" rx="0" fill="#ebe5f5" stroke="none" stroke-width="1.2"/>
+<text x="140.33" y="195.23" text-anchor="middle" font-size="11.5" fill="#7A4FBF"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≅</tspan></text>
+<text x="182.33" y="195.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="8.05" dy="2.3">3</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="47.33" y1="106" x2="47.33" y2="206" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="69.33" y1="106" x2="69.33" y2="206" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="127.33" y1="106" x2="127.33" y2="206" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="153.33" y1="106" x2="153.33" y2="206" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="211.33" y1="106" x2="211.33" y2="206" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="47.33" y1="106" x2="211.33" y2="106" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="47.33" y1="131" x2="211.33" y2="131" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="47.33" y1="156" x2="211.33" y2="156" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="47.33" y1="181" x2="211.33" y2="181" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="47.33" y1="206" x2="211.33" y2="206" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="225.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >对一切 n ≥ 1 都是同构</tspan></text></g></g>
+<g clip-path="url(#k84e670_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#6B7280" font-weight="600"><tspan >结论：f 是同伦等价</tspan></text>
+<circle cx="46" cy="74" r="20" fill="#6393dc" stroke="#2F6FD0" stroke-width="2"/>
+<circle cx="212" cy="74" r="20" fill="#62b684" stroke="#2E9E5B" stroke-width="2"/>
+<text x="46" y="75.95" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="700"><tspan >X</tspan></text>
+<text x="212" y="75.95" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="700"><tspan >Y</tspan></text>
+<path d="M68 62 Q129 50 185.29 61.07" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="190,62 184.63,58.19 183.59,63.49" fill="#E07B1F"/>
+<text x="129" y="53.18" text-anchor="middle" font-size="13" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan></text>
+<path d="M190 86 Q129 98 72.71 86.93" fill="none" stroke="#7A4FBF" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="68,86 73.37,89.81 74.41,84.51" fill="#7A4FBF"/>
+<text x="129" y="117.18" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan></text>
+<rect x="14" y="124" width="230" height="54" rx="8" fill="#f2edf9" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="142.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∘ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≃</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">id</tspan><tspan >（X 上）</tspan></text>
+<text x="129.33" y="164.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∘ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≃</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">id</tspan><tspan >（Y 上）</tspan></text>
+<text x="129.33" y="209.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >反过来：同伦等价显然诱导所有 πₙ 同构</tspan></text>
+<text x="129.33" y="235.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >CW 复形上：逐群同构 ⇔ 同伦等价</tspan></text></g></g>
+<g clip-path="url(#k84e670_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >意义：CW 复形逐维决定同伦型</tspan></text>
+<rect x="14" y="154" width="92" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="60" y="167.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >X⁰</tspan></text>
+<rect x="152" y="154" width="92" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="198" y="167.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >Y⁰</tspan></text>
+<line x1="106" y1="166" x2="147.2" y2="166" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="152,166 146,163.3 146,168.7" fill="#E07B1F"/>
+<line x1="60" y1="154" x2="60" y2="142" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="60,138 57.75,143 62.25,143" fill="#6B7280"/>
+<line x1="198" y1="154" x2="198" y2="142" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="198,138 195.75,143 200.25,143" fill="#6B7280"/>
+<rect x="14" y="114" width="92" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="60" y="127.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >X¹</tspan></text>
+<rect x="152" y="114" width="92" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="198" y="127.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >Y¹</tspan></text>
+<line x1="106" y1="126" x2="147.2" y2="126" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="152,126 146,123.3 146,128.7" fill="#E07B1F"/>
+<line x1="60" y1="114" x2="60" y2="102" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="60,98 57.75,103 62.25,103" fill="#6B7280"/>
+<line x1="198" y1="114" x2="198" y2="102" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="198,98 195.75,103 200.25,103" fill="#6B7280"/>
+<rect x="14" y="74" width="92" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="60" y="87.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >X²</tspan></text>
+<rect x="152" y="74" width="92" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="198" y="87.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >Y²</tspan></text>
+<line x1="106" y1="86" x2="147.2" y2="86" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="152,86 146,83.3 146,88.7" fill="#E07B1F"/>
+<line x1="60" y1="74" x2="60" y2="62" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="60,58 57.75,63 62.25,63" fill="#6B7280"/>
+<line x1="198" y1="74" x2="198" y2="62" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="198,58 195.75,63 200.25,63" fill="#6B7280"/>
+<rect x="14" y="34" width="92" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="60" y="47.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >X³</tspan></text>
+<rect x="152" y="34" width="92" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="198" y="47.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >Y³</tspan></text>
+<line x1="106" y1="46" x2="147.2" y2="46" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="152,46 146,43.3 146,48.7" fill="#E07B1F"/>
+<text x="129" y="35.84" text-anchor="middle" font-size="11" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan></text>
+<text x="60" y="195.46" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="600"><tspan >X 的骨架</tspan></text>
+<text x="198" y="195.46" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="600"><tspan >Y 的骨架</tspan></text>
+<text x="129.33" y="221.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >证明：胞腔逼近逐维构造同伦逆</tspan></text>
+<text x="129.33" y="247.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >逐维同构足以决定整体同伦型</tspan></text></g></g>
+</svg>

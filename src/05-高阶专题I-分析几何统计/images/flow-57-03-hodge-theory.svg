@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 412" width="880" height="412" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Hodge 理论</title>
+<defs>
+<clipPath id="kc67b306_1"><rect x="34" y="38" width="206" height="130"/></clipPath>
+<clipPath id="k67b306_0"><rect x="22" y="86.5" width="258.67" height="311.75" rx="4"/></clipPath>
+<clipPath id="k67b306_1"><rect x="310.67" y="86.5" width="258.67" height="311.75" rx="4"/></clipPath>
+<clipPath id="k67b306_2"><rect x="599.33" y="86.5" width="258.67" height="311.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Hodge 理论</text>
+<rect x="14" y="56" width="274.67" height="342.25" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >问题：上同调类里闭形式太多</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="342.25" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构造：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Δ=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">δ+δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="342.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >调和：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Δω=0⟺ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ω=δω=0</tspan></text>
+<g clip-path="url(#k67b306_0)"><g transform="translate(22 86.5)"><text x="129" y="16.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >同一上同调类 [ω]：全差一个 dα</tspan></text>
+<line x1="43.36" y1="38" x2="43.36" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="90.18" y1="38" x2="90.18" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="137" y1="38" x2="137" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="183.82" y1="38" x2="183.82" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="230.64" y1="38" x2="230.64" y2="168" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="34" y1="155" x2="240" y2="155" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="137" y1="168" x2="137" y2="38" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="240,155 233,151.85 233,158.15" fill="#1F2933"/>
+<polygon points="137,38 133.85,45 140.15,45" fill="#1F2933"/>
+<line x1="43.36" y1="152" x2="43.36" y2="158" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="43.36" y="169.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >-2</tspan></text>
+<line x1="90.18" y1="152" x2="90.18" y2="158" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="90.18" y="169.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >-1</tspan></text>
+<text x="132" y="168.46" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="183.82" y1="152" x2="183.82" y2="158" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="183.82" y="169.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="230.64" y1="152" x2="230.64" y2="158" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="230.64" y="169.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<g clip-path="url(#kc67b306_1)">
+<polyline points="34,16.88 34.86,18.66 35.72,20.42 36.58,22.18 37.43,23.92 38.29,25.65 39.15,27.36 40.01,29.07 40.87,30.76 41.73,32.43 42.58,34.09 43.44,35.74 44.3,37.38 45.16,39 46.02,40.62 46.87,42.21 47.73,43.8 48.59,45.37 49.45,46.93 50.31,48.47 51.17,50 52.02,51.52 52.88,53.03 53.74,54.52 54.6,56 55.46,57.47 56.32,58.92 57.18,60.36 58.03,61.79 58.89,63.2 59.75,64.6 60.61,65.99 61.47,67.36 62.32,68.73 63.18,70.07 64.04,71.41 64.9,72.73 65.76,74.04 66.62,75.34 67.47,76.62 68.33,77.89 69.19,79.14 70.05,80.39 70.91,81.62 71.77,82.84 72.62,84.04 73.48,85.23 74.34,86.41 75.2,87.57 76.06,88.73 76.92,89.86 77.78,90.99 78.63,92.1 79.49,93.2 80.35,94.29 81.21,95.36 82.07,96.42 82.93,97.47 83.78,98.5 84.64,99.52 85.5,100.53 86.36,101.52 87.22,102.51 88.08,103.47 88.93,104.43 89.79,105.37 90.65,106.3 91.51,107.22 92.37,108.12 93.22,109.01 94.08,109.88 94.94,110.75 95.8,111.6 96.66,112.44 97.52,113.26 98.38,114.07 99.23,114.87 100.09,115.65 100.95,116.42 101.81,117.18 102.67,117.93 103.53,118.66 104.38,119.38 105.24,120.09 106.1,120.78 106.96,121.46 107.82,122.13 108.67,122.78 109.53,123.42 110.39,124.05 111.25,124.66 112.11,125.26 112.97,125.85 113.83,126.43 114.68,126.99 115.54,127.54 116.4,128.07 117.26,128.59 118.12,129.1 118.97,129.6 119.83,130.08 120.69,130.55 121.55,131.01 122.41,131.45 123.27,131.89 124.12,132.3 124.98,132.71 125.84,133.1 126.7,133.48 127.56,133.84 128.42,134.19 129.28,134.53 130.13,134.86 130.99,135.17 131.85,135.47 132.71,135.76 133.57,136.03 134.43,136.29 135.28,136.54 136.14,136.77 137,137 137.86,137.2 138.72,137.4 139.58,137.58 140.43,137.75 141.29,137.9 142.15,138.05 143.01,138.18 143.87,138.29 144.72,138.39 145.58,138.48 146.44,138.56 147.3,138.63 148.16,138.68 149.02,138.71 149.88,138.74 150.73,138.75 151.59,138.75 152.45,138.73 153.31,138.7 154.17,138.66 155.03,138.61 155.88,138.54 156.74,138.46 157.6,138.37 158.46,138.26 159.32,138.14 160.18,138.01 161.03,137.86 161.89,137.7 162.75,137.53 163.61,137.35 164.47,137.15 165.32,136.94 166.18,136.71 167.04,136.47 167.9,136.22 168.76,135.96 169.62,135.68 170.47,135.39 171.33,135.09 172.19,134.77 173.05,134.44 173.91,134.1 174.77,133.74 175.62,133.38 176.48,132.99 177.34,132.6 178.2,132.19 179.06,131.77 179.92,131.33 180.78,130.89 181.63,130.43 182.49,129.95 183.35,129.47 184.21,128.97 185.07,128.45 185.92,127.93 186.78,127.39 187.64,126.84 188.5,126.27 189.36,125.69 190.22,125.1 191.07,124.5 191.93,123.88 192.79,123.25 193.65,122.6 194.51,121.94 195.37,121.27 196.22,120.59 197.08,119.89 197.94,119.18 198.8,118.46 199.66,117.73 200.52,116.98 201.38,116.22 202.23,115.44 203.09,114.65 203.95,113.85 204.81,113.04 205.67,112.21 206.53,111.37 207.38,110.51 208.24,109.65 209.1,108.77 209.96,107.87 210.82,106.97 211.68,106.05 212.53,105.12 213.39,104.17 214.25,103.21 215.11,102.24 215.97,101.25 216.82,100.26 217.68,99.25 218.54,98.22 219.4,97.18 220.26,96.13 221.12,95.07 221.97,93.99 222.83,92.9 223.69,91.8 224.55,90.68 225.41,89.56 226.27,88.41 227.13,87.26 227.98,86.09 228.84,84.91 229.7,83.71 230.56,82.51 231.42,81.28 232.28,80.05 233.13,78.8 233.99,77.54 234.85,76.27 235.71,74.98 236.57,73.68 237.43,72.37 238.28,71.05 239.14,69.71 240,68.36" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="62.09" cy="68.36" r="4.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="94.86" cy="110.67" r="4.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="179.14" cy="131.73" r="4.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="211.91" cy="105.79" r="4.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="151.05" cy="138.75" r="5.5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="161.05" y="138.64" text-anchor="start" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >规范代表</tspan></text>
+<text x="66.77" y="77.57" text-anchor="middle" font-size="12" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖ω+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">α‖</tspan><tspan font-size="8.4" dy="-5.04">2</tspan></text>
+<text x="129" y="198.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(ω+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">α)=0</tspan><tspan >：仍然闭</tspan></text>
+<text x="129" y="226.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >闭形式很多，类里只差一个 dα</tspan></text>
+<text x="129" y="254.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >需要挑出唯一规范代表</tspan></text>
+<text x="129" y="282.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >Hodge：范数最小的那一个</tspan></text></g></g>
+<g clip-path="url(#k67b306_1)"><g transform="translate(310.67 86.5)"><text x="129" y="18.47" text-anchor="middle" font-size="14.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Δω=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">δ+δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)ω</tspan></text>
+<rect x="6" y="64" width="62" height="34" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="37" y="82.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ω</tspan><tspan font-size="8.4" dy="-5.04">k-1</tspan></text>
+<rect x="98" y="64" width="62" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="82.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ω</tspan><tspan font-size="8.4" dy="-5.04">k</tspan></text>
+<rect x="190" y="64" width="62" height="34" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="221" y="82.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ω</tspan><tspan font-size="8.4" dy="-5.04">k+1</tspan></text>
+<line x1="70" y1="74" x2="91.2" y2="74" stroke="#2E9E5B" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="96,74 90,71.3 90,76.7" fill="#2E9E5B"/>
+<text x="83" y="63.8" text-anchor="middle" font-size="12" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >d</tspan></text>
+<line x1="192" y1="74" x2="166.8" y2="74" stroke="#2E9E5B" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="162,74 168,76.7 168,71.3" fill="#2E9E5B"/>
+<text x="177" y="63.8" text-anchor="middle" font-size="12" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >d</tspan></text>
+<line x1="96" y1="90" x2="74.8" y2="90" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="70,90 76,92.7 76,87.3" fill="#E07B1F"/>
+<text x="83" y="104.8" text-anchor="middle" font-size="12" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">δ</tspan></text>
+<line x1="162" y1="90" x2="185.2" y2="90" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="190,90 184,87.3 184,92.7" fill="#E07B1F"/>
+<text x="176" y="104.8" text-anchor="middle" font-size="12" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">δ</tspan></text>
+<path d="M148 62 Q129 38 113.48 57.61" fill="none" stroke="#7A4FBF" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="110,62 116.81,58.47 111.88,54.56" fill="#7A4FBF"/>
+<text x="129" y="42.05" text-anchor="middle" font-size="13" fill="#7A4FBF" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Δ</tspan></text>
+<text x="129" y="140.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >d 升阶，δ 降阶，Δ 保阶</tspan></text>
+<text x="129" y="168.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >Δ 是 k-形式空间上的二阶椭圆算子</tspan></text>
+<text x="129" y="201.61" text-anchor="middle" font-size="13.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟨ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">α,β⟩=⟨α,δβ⟩</tspan></text>
+<text x="129" y="228.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >d 与 δ 恰是一对伴随</tspan></text>
+<text x="129" y="258.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Δ:Ω</tspan><tspan font-size="8.75" dy="-5.25">k</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→Ω</tspan><tspan font-size="8.75" dy="-5.25">k</tspan><tspan dy="5.25"> 自伴非负</tspan></text>
+<text x="129" y="285.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >每个 k 阶都有自己的 Hodge Laplacian</tspan></text></g></g>
+<g clip-path="url(#k67b306_2)"><g transform="translate(599.33 86.5)"><text x="129" y="16.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Δω=0⟺ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ω=0</tspan><tspan > 且 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">δω=0</tspan></text>
+<circle cx="95.33" cy="118" r="60" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.6" fill-opacity="0.32"/>
+<circle cx="163.33" cy="118" r="60" fill="#E07B1F" stroke="#E07B1F" stroke-width="1.6" fill-opacity="0.32"/>
+<text x="93.33" y="49.8" text-anchor="middle" font-size="12" fill="#2659a6" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ω=0</tspan></text>
+<text x="165.33" y="49.8" text-anchor="middle" font-size="12" fill="#b36219" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">δω=0</tspan></text>
+<text x="129.33" y="119.8" text-anchor="middle" font-size="12" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℋ</tspan><tspan font-size="8.4" dy="-5.04">k</tspan></text>
+<text x="129" y="208.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >调和形式：既闭又余闭</tspan></text>
+<text x="129" y="236.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟨Δω,ω⟩=‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ω‖</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+‖δω‖</tspan><tspan font-size="8.4" dy="-5.04">2</tspan></text>
+<text x="129" y="264.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >两项非负，和为 0 只能各为 0</tspan></text>
+<text x="129" y="292.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >每个上同调类 ⇒ 唯一调和代表</tspan></text></g></g>
+</svg>

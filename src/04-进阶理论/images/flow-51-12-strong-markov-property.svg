@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 361" width="880" height="361" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>强 Markov 性</title>
+<defs>
+<clipPath id="kc175efb_1"><rect x="30" y="38" width="208" height="92"/></clipPath>
+<clipPath id="k175efb_0"><rect x="22" y="86.5" width="258.67" height="261.04" rx="4"/></clipPath>
+<clipPath id="k175efb_1"><rect x="310.67" y="86.5" width="258.67" height="261.04" rx="4"/></clipPath>
+<clipPath id="k175efb_2"><rect x="599.33" y="86.5" width="258.67" height="261.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">强 Markov 性</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Strong Markov Property</text>
+<rect x="14" y="56" width="274.67" height="291.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：停时 τ 处重置仍按 Pⁿ</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="291.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >直观：随机停下仍只看当下</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="291.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >首次返回：τᵢ 后与独立副本同分布</tspan></text>
+<g clip-path="url(#k175efb_0)"><g transform="translate(22 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >随机停时之后，只依赖当前状态 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.4" dy="2.4">τ</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan></text>
+<rect x="8" y="74" width="30" height="24" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="23" y="87.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.4" dy="2.4">0</tspan></text>
+<line x1="39" y1="86" x2="43" y2="86" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="47,86 42,83.75 42,88.25" fill="#6B7280"/>
+<rect x="48" y="74" width="30" height="24" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="63" y="87.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.4" dy="2.4">1</tspan></text>
+<text x="91" y="88.1" text-anchor="middle" font-size="14" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⋯</tspan></text>
+<rect x="102" y="74" width="28" height="24" rx="6" fill="#f7dec7" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="116" y="87.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan></text>
+<line x1="146" y1="54" x2="146" y2="116" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="150" y="58.75" text-anchor="start" font-size="12.5" fill="#D14343" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">τ</tspan></text>
+<line x1="131" y1="86" x2="152.2" y2="86" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="157,86 151,83.3 151,88.7" fill="#E07B1F"/>
+<rect x="160" y="74" width="46" height="24" rx="6" fill="#d5ecde" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="183" y="87.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="8.75" dy="-5.25">n</tspan></text>
+<line x1="208" y1="86" x2="216.2" y2="86" stroke="#2E9E5B" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="221,86 215,83.3 215,88.7" fill="#2E9E5B"/>
+<rect x="224" y="74" width="26" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="237" y="87.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">j</tspan></text>
+<text x="129.33" y="132.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℱ</tspan><tspan font-size="8.4" dy="2.4">τ</tspan><tspan dy="-2.4"> 只含过去已发生的信息</tspan></text>
+<text x="129.33" y="156.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >停下的那一刻只指定 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.4" dy="2.4">τ</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan></text>
+<rect x="12" y="172" width="234" height="34" rx="6" fill="#e6f3eb" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℙ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.75" dy="2.5">τ+n</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">j</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ℱ</tspan><tspan font-size="8.75" dy="2.5">τ</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.75" dy="2.5">τ</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="8.75" dy="2.5">ij</tspan><tspan font-size="8.75" dy="-7.75">n</tspan></text>
+<text x="129.33" y="232.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >= 从 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan > 独立重新出发的 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > 步概率</tspan></text></g></g>
+<g clip-path="url(#k175efb_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >随机停下 vs 固定时刻：未来分布相同</tspan></text>
+<text x="10" y="34.32" text-anchor="start" font-size="12" fill="#1F2933" font-weight="600"><tspan >固定 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan >：</tspan></text>
+<rect x="80" y="24" width="26" height="22" rx="6" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="93" y="36.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.4" dy="2.4">0</tspan></text>
+<rect x="110" y="24" width="26" height="22" rx="6" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="123" y="36.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.4" dy="2.4">1</tspan></text>
+<rect x="140" y="24" width="26" height="22" rx="6" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="153" y="36.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.4" dy="2.4">2</tspan></text>
+<rect x="170" y="24" width="26" height="22" rx="6" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.8"/>
+<text x="183" y="36.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.4" dy="2.4">3</tspan></text>
+<text x="10" y="68.32" text-anchor="start" font-size="12" fill="#1F2933" font-weight="600"><tspan >随机 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">τ</tspan><tspan >：</tspan></text>
+<rect x="80" y="58" width="26" height="22" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="93" y="70.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.4" dy="2.4">0</tspan></text>
+<rect x="110" y="58" width="26" height="22" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="123" y="70.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.4" dy="2.4">1</tspan></text>
+<rect x="146" y="58" width="30" height="22" rx="6" fill="#f4d0d0" stroke="#D14343" stroke-width="1.8"/>
+<text x="161" y="70.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">τ</tspan></text>
+<path d="M187 48 Q171.93 67.42 171.99 87.2" fill="none" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="172,92 174.68,85.99 169.28,86.01" fill="#2F6FD0"/>
+<path d="M161 81 Q157.05 91.34 150.79 91.71" fill="none" stroke="#D14343" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="146,92 152.15,94.34 151.83,88.95" fill="#D14343"/>
+<rect x="22" y="94" width="214" height="108" rx="6" fill="#f6f3fb" stroke="#7A4FBF" stroke-width="1.4"/>
+<text x="129.33" y="110.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >下一步分布 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="8.4" dy="2.4">ij</tspan><tspan dy="-2.4"> 完全相同</tspan></text>
+<rect x="56" y="126" width="30" height="50" rx="2" fill="#acc5ec" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="71" y="170.32" text-anchor="middle" font-size="12" fill="#23539c" font-weight="600"><tspan >0.5</tspan></text>
+<rect x="104" y="136" width="30" height="40" rx="2" fill="#abd8bd" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="119" y="170.32" text-anchor="middle" font-size="12" fill="#227644" font-weight="600"><tspan >0.4</tspan></text>
+<rect x="152" y="146" width="30" height="30" rx="2" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="167" y="170.32" text-anchor="middle" font-size="12" fill="#a85c17" font-weight="600"><tspan >0.3</tspan></text>
+<text x="71" y="190.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >1</tspan></text>
+<text x="119" y="190.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >2</tspan></text>
+<text x="167" y="190.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >3</tspan></text>
+<text x="129.33" y="220.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >无论何时停，之后仍按同一个 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan > 前进</tspan></text></g></g>
+<g clip-path="url(#k175efb_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >首次返回 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">τ</tspan><tspan font-size="8.4" dy="2.4">i</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">inf</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥1:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="8.4" dy="2.4">n</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan >} 后重置</tspan></text>
+<line x1="30" y1="130" x2="238" y2="130" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="30" y1="130" x2="30" y2="38" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="238,130 231,126.85 231,133.15" fill="#1F2933"/>
+<polygon points="30,38 26.85,45 33.15,45" fill="#1F2933"/>
+<line x1="30" y1="127" x2="30" y2="133" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="30" y="144.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="97.1" y1="127" x2="97.1" y2="133" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="97.1" y="144.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="164.19" y1="127" x2="164.19" y2="133" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="164.19" y="144.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >8</tspan></text>
+<line x1="231.29" y1="127" x2="231.29" y2="133" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="231.29" y="144.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >12</tspan></text>
+<line x1="30" y1="108.35" x2="236.32" y2="108.35" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="24" y="110.15" text-anchor="end" font-size="12" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan></text>
+<line x1="97.1" y1="40.71" x2="97.1" y2="124.59" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="130.65" y1="40.71" x2="130.65" y2="124.59" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="231.29" y1="40.71" x2="231.29" y2="124.59" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<polyline points="30,108.35 46.77,81.29 63.55,54.24 80.32,81.29 97.1,108.35" fill="none" stroke="#2F6FD0" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="97.1,108.35 113.87,81.29 130.65,108.35" fill="none" stroke="#2E9E5B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130.65,108.35 147.42,81.29 164.19,54.24 180.97,81.29 197.74,54.24 214.52,81.29 231.29,108.35" fill="none" stroke="#E07B1F" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="97.1" cy="108.35" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="130.65" cy="108.35" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="231.29" cy="108.35" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="168.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >每段从 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan > 出发、首次回到 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan > 的时长</tspan></text>
+<text x="129.33" y="192.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >各段独立同分布，都与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">τ</tspan><tspan font-size="8.4" dy="2.4">i</tspan><tspan dy="-2.4"> 同分布</tspan></text>
+<text x="129.33" y="216.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">τ</tspan><tspan font-size="8.75" dy="2.5">i</tspan><tspan dy="-2.5"> 之后 = 从 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan > 独立重新出发的副本</tspan></text>
+<text x="129.33" y="242.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >每次返回都把时钟拨回 0</tspan></text></g></g>
+</svg>

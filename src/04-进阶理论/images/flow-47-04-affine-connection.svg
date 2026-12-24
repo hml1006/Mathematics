@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 361" width="880" height="361" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>仿射联络</title>
+<defs>
+<clipPath id="k1b4818_0"><rect x="22" y="86.5" width="258.67" height="261.04" rx="4"/></clipPath>
+<clipPath id="k1b4818_1"><rect x="310.67" y="86.5" width="258.67" height="261.04" rx="4"/></clipPath>
+<clipPath id="k1b4818_2"><rect x="599.33" y="86.5" width="258.67" height="261.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">仿射联络</text>
+<rect x="14" y="56" width="274.67" height="291.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：对 X 线性，对 Y 满足 Leibniz</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="291.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >局部系数：Christoffel 符号 Γ</tspan><tspan font-size="9.1" dy="-5.46">k</tspan><tspan font-size="9.1" dy="8.06">i</tspan><tspan dy="-2.6">j</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="291.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：沿曲线求导与平行移动</tspan></text>
+<g clip-path="url(#k1b4818_0)"><g transform="translate(22 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >对向量场 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan > 与函数 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan >：</tspan></text>
+<rect x="8" y="28" width="242" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="48.02" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∇</tspan><tspan font-size="9.45" dy="2.7">fX</tspan><tspan dy="-2.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> ∇</tspan><tspan font-size="9.45" dy="2.7">X</tspan><tspan dy="-2.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan></text>
+<text x="129.33" y="79.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="7.7" dy="-4.62">∞</tspan><tspan dy="4.62">-线性：标量可从 X 中提出</tspan></text>
+<rect x="8" y="90" width="242" height="36" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="109.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∇</tspan><tspan font-size="8.4" dy="2.4">X</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">fY</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">) </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> ∇</tspan><tspan font-size="8.4" dy="2.4">X</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan></text>
+<text x="129.33" y="139.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >Leibniz 法则：乘上的函数求导多一项</tspan></text>
+<line x1="22" y1="168" x2="53.2" y2="168" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="58,168 52,165.3 52,170.7" fill="#2F6FD0"/>
+<line x1="22" y1="196" x2="89.2" y2="196" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="94,196 88,193.3 88,198.7" fill="#2F6FD0"/>
+<line x1="160" y1="168" x2="195.2" y2="168" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="200,168 194,165.3 194,170.7" fill="#2E9E5B"/>
+<line x1="160" y1="196" x2="235.2" y2="196" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="240,196 234,193.3 234,198.7" fill="#2E9E5B"/>
+<text x="40" y="159.46" text-anchor="middle" font-size="11" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan></text>
+<text x="58" y="211.46" text-anchor="middle" font-size="11" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">fX</tspan></text>
+<text x="180" y="159.46" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∇</tspan><tspan font-size="7.7" dy="2.2">X</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan></text>
+<text x="200" y="211.46" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∇</tspan><tspan font-size="7.7" dy="2.2">X</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan></text>
+<text x="129.33" y="235.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >X 放大成 fX，输出也同倍放大</tspan></text></g></g>
+<g clip-path="url(#k1b4818_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="12.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∇</tspan><tspan font-size="8.75" dy="2.5">∂ᵢ</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂</tspan><tspan font-size="8.75" dy="2.5">j</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=Γ</tspan><tspan font-size="8.75" dy="-5.25">k</tspan><tspan font-size="8.75" dy="7.75">ij</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> ∂</tspan><tspan font-size="8.75" dy="2.5">k</tspan></text>
+<path d="M30 44 C39.33 42.67 66 36 86 36 C106 36 126.33 44.33 150 44 C173.67 43.67 215 35.67 228 34" fill="none" stroke="#8db0e5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 72 C39.33 70.67 66 64 86 64 C106 64 126.33 72.33 150 72 C173.67 71.67 215 63.67 228 62" fill="none" stroke="#8db0e5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 100 C39.33 98.67 66 92 86 92 C106 92 126.33 100.33 150 100 C173.67 99.67 215 91.67 228 90" fill="none" stroke="#8db0e5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 128 C39.33 126.67 66 120 86 120 C106 120 126.33 128.33 150 128 C173.67 127.67 215 119.67 228 118" fill="none" stroke="#8db0e5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 30 C48.67 38 40.67 61 42 78 C43.33 95 55.33 123 58 132" fill="none" stroke="#8db0e5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M104 30 C102.67 38 94.67 61 96 78 C97.33 95 109.33 123 112 132" fill="none" stroke="#8db0e5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M158 30 C156.67 38 148.67 61 150 78 C151.33 95 163.33 123 166 132" fill="none" stroke="#8db0e5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M212 30 C210.67 38 202.67 61 204 78 C205.33 95 217.33 123 220 132" fill="none" stroke="#8db0e5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="84" cy="106" r="4.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="74" y="127.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan></text>
+<line x1="84" y1="106" x2="124.4" y2="106" stroke="#2F6FD0" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="130,106 123,102.85 123,109.15" fill="#2F6FD0"/>
+<line x1="84" y1="106" x2="85.71" y2="73.59" stroke="#E07B1F" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="86,68 82.49,74.82 88.78,75.16" fill="#E07B1F"/>
+<text x="134" y="119.46" text-anchor="start" font-size="11" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂</tspan><tspan font-size="7.7" dy="2.2">i</tspan></text>
+<text x="70" y="69.46" text-anchor="middle" font-size="11" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂</tspan><tspan font-size="7.7" dy="2.2">j</tspan></text>
+<circle cx="164" cy="94" r="4.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<line x1="164" y1="94" x2="202.45" y2="88.76" stroke="#2E9E5B" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="208,88 200.64,85.82 201.49,92.07" fill="#2E9E5B"/>
+<text x="210" y="89.46" text-anchor="start" font-size="11" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂</tspan><tspan font-size="7.7" dy="2.2">k</tspan></text>
+<circle cx="178" cy="88" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="206" y1="56" x2="178" y2="88" stroke="#D14343" stroke-width="1" stroke-linecap="round"/>
+<text x="206" y="57.73" text-anchor="middle" font-size="11.5" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Γ</tspan><tspan font-size="8.05" dy="-4.83">k</tspan><tspan font-size="8.05" dy="7.13">ij</tspan></text>
+<text x="129.33" y="157.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >基向量沿坐标线移动时会偏转</tspan></text>
+<rect x="8" y="170" width="242" height="38" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="190.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Γ</tspan><tspan font-size="8.05" dy="-4.83">k</tspan><tspan font-size="8.05" dy="7.13">ij</tspan><tspan dy="-2.3">：测量基 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂</tspan><tspan font-size="8.05" dy="2.3">j</tspan><tspan dy="-2.3"> 沿 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂</tspan><tspan font-size="8.05" dy="2.3">i</tspan><tspan dy="-2.3"> 的漂移</tspan></text>
+<text x="129.33" y="233.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >让协变导数在换坐标下不变</tspan></text></g></g>
+<g clip-path="url(#k1b4818_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >有了联络，才能把向量沿曲线搬动</tspan></text>
+<path d="M233 92 C233 100 227.73 109.07 219.07 116 C210.4 122.93 196.01 129.57 181 133.57 C165.99 137.57 146.33 140 129 140 C111.67 140 92.01 137.57 77 133.57 C61.99 129.57 47.6 122.93 38.93 116 C30.27 109.07 25 100 25 92 C25 84 30.27 74.93 38.93 68 C47.6 61.07 61.99 54.43 77 50.43 C92.01 46.43 111.67 44 129 44 C146.33 44 165.99 46.43 181 50.43 C196.01 54.43 210.4 61.07 219.07 68 C227.73 74.93 233 84 233 92 Z" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 120 C47.67 115.33 67.67 98.33 86 92 C104.33 85.67 129 78.67 150 82 C171 85.33 201.67 107 212 112" fill="none" stroke="#E07B1F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="68" cy="104" r="4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="186" cy="96" r="4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="58" y="123.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan></text>
+<text x="192" y="99.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan></text>
+<line x1="68" y1="104" x2="84.41" y2="84.3" stroke="#2F6FD0" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="88,80 81.1,83.36 85.94,87.39" fill="#2F6FD0"/>
+<line x1="186" y1="96" x2="197.35" y2="74.93" stroke="#2E9E5B" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="200,70 193.91,74.67 199.45,77.66" fill="#2E9E5B"/>
+<text x="94" y="85.46" text-anchor="start" font-size="11" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan></text>
+<text x="206" y="73.46" text-anchor="start" font-size="11" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan></text>
+<text x="129.33" y="163.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >沿曲线求导，比较相邻点的向量</tspan></text>
+<rect x="22" y="178" width="214" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="200.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">DV</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dt</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∇</tspan><tspan font-size="9.8" dy="2.8">γ'</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan></text>
+<text x="129.33" y="242.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >这就是沿曲线的平行移动</tspan></text></g></g>
+</svg>

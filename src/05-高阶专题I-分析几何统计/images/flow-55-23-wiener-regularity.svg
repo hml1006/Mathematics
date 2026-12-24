@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 432" width="880" height="432" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Wiener 正则性准则</title>
+<defs>
+<clipPath id="kc1e24c9_1"><rect x="30" y="32" width="216" height="106"/></clipPath>
+<clipPath id="k1e24c9_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k1e24c9_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k1e24c9_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Wiener 正则性准则</text>
+<rect x="14" y="56" width="274.67" height="362.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：正则 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇔</tspan><tspan > 级数发散</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="362.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >必要：障函数推出级数发散</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="362.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >充分：加权平衡测度求和造障函数</tspan></text>
+<g clip-path="url(#k1e24c9_0)"><g transform="translate(22 86.5)"><text x="129" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥3</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.75" dy="2.5">0</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈∂Ω</tspan></text>
+<circle cx="64" cy="112" r="40" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.6"/>
+<path d="M82.78 147.32 A40 40 0 0 0 82.78 76.68 L64 112 Z" fill="#f1c49a" stroke="#E07B1F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="112" r="20" fill="none" stroke="#6B7280" stroke-width="1.1" stroke-dasharray="3 3"/>
+<circle cx="64" cy="112" r="10" fill="none" stroke="#6B7280" stroke-width="1.1" stroke-dasharray="3 3"/>
+<circle cx="64" cy="72" r="4.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="64" y="40.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="700"><tspan >正则</tspan></text>
+<text x="58" y="67.89" text-anchor="end" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.05" dy="2.3">0</tspan></text>
+<circle cx="192" cy="112" r="40" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.6"/>
+<path d="M231.39 118.95 A40 40 0 0 0 231.39 105.05 L192 112 Z" fill="#f6d7bc" stroke="#E07B1F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="192" cy="112" r="20" fill="none" stroke="#6B7280" stroke-width="1.1" stroke-dasharray="3 3"/>
+<circle cx="192" cy="112" r="10" fill="none" stroke="#6B7280" stroke-width="1.1" stroke-dasharray="3 3"/>
+<circle cx="192" cy="72" r="4.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="192" y="40.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="700"><tspan >非正则</tspan></text>
+<text x="186" y="67.89" text-anchor="end" font-size="11.5" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.05" dy="2.3">0</tspan></text>
+<text x="129" y="178.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >割集够大 ⇒ 级数发散 ⇒ 正则</tspan></text>
+<text x="129" y="204.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >割集细尖 ⇒ 级数收敛 ⇒ 非正则</tspan></text>
+<text x="129" y="235.18" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∑</tspan><tspan font-size="9.1" dy="2.6">k</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 2</tspan><tspan font-size="9.1" dy="-5.46">k(n-2)</tspan><tspan dy="5.46">Cap</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="9.1" dy="2.6">k</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=∞</tspan></text>
+<text x="129" y="265.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇔ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="9.1" dy="2.6">0</tspan><tspan dy="-2.6"> 是正则边界点</tspan></text>
+<text x="129" y="294.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="8.4" dy="2.4">k</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="2.4">0</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,2</tspan><tspan font-size="8.4" dy="-5.04">-k</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)∖Ω</tspan></text></g></g>
+<g clip-path="url(#k1e24c9_1)"><g transform="translate(310.67 86.5)"><text x="129" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >正则 ⇒ 存在障函数 w</tspan></text>
+<line x1="30" y1="138" x2="246" y2="138" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="30" y1="138" x2="30" y2="32" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="246,138 239,134.85 239,141.15" fill="#1F2933"/>
+<polygon points="30,32 26.85,39 33.15,39" fill="#1F2933"/>
+<line x1="138" y1="135" x2="138" y2="141" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="138" y="152.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="246" y1="135" x2="246" y2="141" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="246" y="152.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="27" y1="89.82" x2="33" y2="89.82" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="25" y="91.47" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="27" y1="41.64" x2="33" y2="41.64" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="25" y="43.29" text-anchor="end" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<g clip-path="url(#kc1e24c9_1)">
+<polyline points="30,41.64 30.9,41.78 31.8,41.92 32.7,42.06 33.6,42.2 34.5,42.34 35.4,42.49 36.3,42.63 37.2,42.77 38.1,42.92 39,43.06 39.9,43.21 40.8,43.35 41.7,43.5 42.6,43.64 43.5,43.79 44.4,43.94 45.3,44.08 46.2,44.23 47.1,44.38 48,44.53 48.9,44.68 49.8,44.83 50.7,44.97 51.6,45.13 52.5,45.28 53.4,45.43 54.3,45.58 55.2,45.73 56.1,45.88 57,46.04 57.9,46.19 58.8,46.34 59.7,46.5 60.6,46.65 61.5,46.81 62.4,46.96 63.3,47.12 64.2,47.28 65.1,47.44 66,47.59 66.9,47.75 67.8,47.91 68.7,48.07 69.6,48.23 70.5,48.39 71.4,48.55 72.3,48.71 73.2,48.88 74.1,49.04 75,49.2 75.9,49.37 76.8,49.53 77.7,49.7 78.6,49.86 79.5,50.03 80.4,50.19 81.3,50.36 82.2,50.53 83.1,50.7 84,50.87 84.9,51.04 85.8,51.21 86.7,51.38 87.6,51.55 88.5,51.72 89.4,51.89 90.3,52.07 91.2,52.24 92.1,52.42 93,52.59 93.9,52.77 94.8,52.95 95.7,53.12 96.6,53.3 97.5,53.48 98.4,53.66 99.3,53.84 100.2,54.02 101.1,54.2 102,54.39 102.9,54.57 103.8,54.75 104.7,54.94 105.6,55.12 106.5,55.31 107.4,55.5 108.3,55.68 109.2,55.87 110.1,56.06 111,56.25 111.9,56.44 112.8,56.64 113.7,56.83 114.6,57.02 115.5,57.22 116.4,57.41 117.3,57.61 118.2,57.81 119.1,58 120,58.2 120.9,58.4 121.8,58.6 122.7,58.81 123.6,59.01 124.5,59.21 125.4,59.42 126.3,59.62 127.2,59.83 128.1,60.04 129,60.25 129.9,60.46 130.8,60.67 131.7,60.88 132.6,61.09 133.5,61.31 134.4,61.52 135.3,61.74 136.2,61.96 137.1,62.17 138,62.39 138.9,62.62 139.8,62.84 140.7,63.06 141.6,63.29 142.5,63.51 143.4,63.74 144.3,63.97 145.2,64.2 146.1,64.43 147,64.66 147.9,64.9 148.8,65.13 149.7,65.37 150.6,65.61 151.5,65.85 152.4,66.09 153.3,66.33 154.2,66.58 155.1,66.82 156,67.07 156.9,67.32 157.8,67.57 158.7,67.82 159.6,68.07 160.5,68.33 161.4,68.59 162.3,68.85 163.2,69.11 164.1,69.37 165,69.64 165.9,69.9 166.8,70.17 167.7,70.44 168.6,70.72 169.5,70.99 170.4,71.27 171.3,71.55 172.2,71.83 173.1,72.11 174,72.4 174.9,72.69 175.8,72.98 176.7,73.27 177.6,73.56 178.5,73.86 179.4,74.16 180.3,74.47 181.2,74.77 182.1,75.08 183,75.39 183.9,75.71 184.8,76.02 185.7,76.35 186.6,76.67 187.5,77 188.4,77.33 189.3,77.66 190.2,78 191.1,78.34 192,78.68 192.9,79.03 193.8,79.38 194.7,79.74 195.6,80.1 196.5,80.46 197.4,80.83 198.3,81.2 199.2,81.58 200.1,81.96 201,82.35 201.9,82.74 202.8,83.14 203.7,83.54 204.6,83.95 205.5,84.36 206.4,84.78 207.3,85.21 208.2,85.64 209.1,86.08 210,86.53 210.9,86.98 211.8,87.45 212.7,87.91 213.6,88.39 214.5,88.88 215.4,89.38 216.3,89.88 217.2,90.4 218.1,90.92 219,91.46 219.9,92.01 220.8,92.57 221.7,93.14 222.6,93.73 223.5,94.34 224.4,94.96 225.3,95.59 226.2,96.25 227.1,96.92 228,97.62 228.9,98.34 229.8,99.08 230.7,99.85 231.6,100.65 232.5,101.49 233.4,102.36 234.3,103.27 235.2,104.23 236.1,105.24 237,106.32 237.9,107.46 238.8,108.7 239.7,110.03 240.6,111.5 241.5,113.14 242.4,115.01 243.3,117.21 244.2,119.96 245.1,123.85 246,138" fill="none" stroke="#2F6FD0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="246" cy="138" r="4.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="242" y="161.89" text-anchor="end" font-size="11.5" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.05" dy="2.3">0</tspan></text>
+<text x="64.56" y="61.59" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">w</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&gt;0</tspan></text>
+<text x="129" y="178.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">w</tspan><tspan > 在 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ω</tspan><tspan > 内正调和，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">w</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="2.4">0</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=0</tspan></text>
+<rect x="10" y="198" width="238" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="218.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">w</tspan><tspan > 在 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="2.4">0</tspan><tspan dy="-2.4"> 附近衰减得足够慢</tspan></text>
+<line x1="129" y1="236" x2="129" y2="249.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129,254 131.7,248 126.3,248" fill="#6B7280"/>
+<rect x="30" y="254" width="198" height="36" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="273.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒</tspan><tspan > Wiener 级数发散</tspan></text>
+<text x="129" y="313.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >障函数是正则性的直接证据</tspan></text></g></g>
+<g clip-path="url(#k1e24c9_2)"><g transform="translate(599.33 86.5)"><text x="129" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >取 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="8.4" dy="2.4">k</tspan><tspan dy="-2.4"> 上平衡测度 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">μ</tspan><tspan font-size="8.4" dy="2.4">k</tspan></text>
+<circle cx="129" cy="96" r="64" fill="none" stroke="#2F6FD0" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="129" cy="96" r="40" fill="none" stroke="#2E9E5B" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="129" cy="96" r="20" fill="none" stroke="#E07B1F" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="190.82" cy="79.44" r="3.4" fill="#2F6FD0" stroke="#FFFFFF" stroke-width="0.8"/>
+<circle cx="181.43" cy="59.29" r="3.4" fill="#2F6FD0" stroke="#FFFFFF" stroke-width="0.8"/>
+<circle cx="165.71" cy="43.57" r="3.4" fill="#2F6FD0" stroke="#FFFFFF" stroke-width="0.8"/>
+<text x="201" y="73.46" text-anchor="start" font-size="11" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">μ</tspan><tspan font-size="7.7" dy="2.2">1</tspan></text>
+<circle cx="167.64" cy="85.65" r="3.4" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="0.8"/>
+<circle cx="161.77" cy="73.06" r="3.4" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="0.8"/>
+<circle cx="151.94" cy="63.23" r="3.4" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="0.8"/>
+<text x="177" y="85.46" text-anchor="start" font-size="11" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">μ</tspan><tspan font-size="7.7" dy="2.2">2</tspan></text>
+<circle cx="148.32" cy="90.82" r="3.4" fill="#E07B1F" stroke="#FFFFFF" stroke-width="0.8"/>
+<circle cx="145.38" cy="84.53" r="3.4" fill="#E07B1F" stroke="#FFFFFF" stroke-width="0.8"/>
+<circle cx="140.47" cy="79.62" r="3.4" fill="#E07B1F" stroke="#FFFFFF" stroke-width="0.8"/>
+<text x="157" y="95.46" text-anchor="start" font-size="11" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">μ</tspan><tspan font-size="7.7" dy="2.2">3</tspan></text>
+<circle cx="129" cy="96" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="121" y="113.89" text-anchor="end" font-size="11.5" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.05" dy="2.3">0</tspan></text>
+<text x="129" y="187.61" text-anchor="middle" font-size="13.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">w</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∑</tspan><tspan font-size="9.45" dy="2.7">k</tspan><tspan dy="-2.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> α</tspan><tspan font-size="9.45" dy="2.7">k</tspan><tspan dy="-2.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="9.45" dy="-5.67">μₖ</tspan></text>
+<text x="129" y="216.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >选权重 α</tspan><tspan font-size="8.4" dy="2.4">k</tspan><tspan dy="-2.4"> 使每层贡献匹配</tspan></text>
+<text x="129" y="244.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >w 即为障函数 ⇒ x₀ 正则</tspan></text>
+<text x="129" y="272.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >级数发散提供了足够的质量</tspan></text>
+<text x="129" y="300.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >充分性与必要性合拢</tspan></text></g></g>
+</svg>

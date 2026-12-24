@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 413" width="880" height="413" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>可构造正多边形</title>
+<defs>
+<clipPath id="k90ba6b_0"><rect x="22" y="105" width="258.67" height="294.05" rx="4"/></clipPath>
+<clipPath id="k90ba6b_1"><rect x="310.67" y="86.5" width="258.67" height="312.55" rx="4"/></clipPath>
+<clipPath id="k90ba6b_2"><rect x="599.33" y="105" width="258.67" height="294.05" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">可构造正多边形</text>
+<rect x="14" y="56" width="274.67" height="343.05" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="49" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >等</tspan><tspan >价</tspan><tspan >：</tspan><tspan >正</tspan><tspan > </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > </tspan><tspan >边</tspan><tspan >形</tspan><tspan >可</tspan><tspan >作</tspan><tspan > </tspan><tspan >⟺</tspan><tspan > </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2π</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > </tspan><tspan >可</tspan></text>
+<text x="48" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >构</tspan><tspan >造</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="343.05" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >判据：分圆域次数 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">φ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 须为 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="9.1" dy="-5.46">k</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="343.05" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="49" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结</tspan><tspan >论</tspan><tspan >：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > </tspan><tspan >为</tspan><tspan > </tspan><tspan >2</tspan><tspan > </tspan><tspan >的</tspan><tspan >幂</tspan><tspan >乘</tspan><tspan >不</tspan><tspan >同</tspan><tspan > </tspan><tspan >Fermat</tspan><tspan > </tspan><tspan >素</tspan></text>
+<text x="625.33" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >数</tspan></text>
+<g clip-path="url(#k90ba6b_0)"><g transform="translate(22 105)"><text x="129.33" y="13.72" text-anchor="middle" font-size="11.3" fill="#6B7280"><tspan >以正五边形为例：单位圆上的顶点</tspan></text>
+<circle cx="129" cy="122" r="84" fill="none" stroke="#6B7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<polygon points="213,122 154.96,42.11 61.04,72.63 61.04,171.37 154.96,201.89" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.6" fill-opacity="0.22"/>
+<line x1="129" y1="122" x2="213" y2="122" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129" y1="122" x2="154.96" y2="42.11" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="154.96" y1="42.11" x2="154.96" y2="122" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M157 122 A28 28 0 0 0 137.65 95.37" fill="none" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="129" cy="122" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="174" y="93.7" text-anchor="middle" font-size="11.3" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2π/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan></text>
+<path d="M129 132 Q129 137 134 137 L136.98 137 Q141.98 137 141.98 142 Q141.98 137 146.98 137 L149.96 137 Q154.96 137 154.96 132" fill="none" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="141.98" y="155.86" text-anchor="middle" font-size="10.3" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 2π/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan></text>
+<text x="129.33" y="223.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >顶点 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 2π/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 2π/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="250.58" text-anchor="middle" font-size="12.3" fill="#E07B1F" font-weight="600"><tspan >横坐标即 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(2π/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="275.72" text-anchor="middle" font-size="11.3" fill="#6B7280"><tspan >能作出这个角 ⟺ 正 n 边形可作</tspan></text></g></g>
+<g clip-path="url(#k90ba6b_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >分圆域是 ℚ 的伽罗瓦扩张</tspan></text>
+<rect x="66" y="26" width="126" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℚ(ζ</tspan><tspan font-size="9.8" dy="2.8">n</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="104" y1="62" x2="104" y2="110" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="104,116 107.38,108.5 100.62,108.5" fill="#6B7280"/>
+<line x1="104" y1="62" x2="104" y2="68" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="104,62 100.62,69.5 107.38,69.5" fill="#6B7280"/>
+<text x="112" y="90.7" text-anchor="start" font-size="11.3" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[ℚ(ζ</tspan><tspan font-size="7.91" dy="2.26">n</tspan><tspan dy="-2.26" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">):ℚ]=φ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="66" y="120" width="126" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="139.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℚ</tspan></text>
+<rect x="13" y="180" width="235" height="22.62" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="34" y="192.96" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >n</tspan></text>
+<text x="68.5" y="192.96" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >3</tspan></text>
+<text x="95.5" y="192.96" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >4</tspan></text>
+<text x="122.5" y="192.96" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >5</tspan></text>
+<text x="149.5" y="192.96" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >6</tspan></text>
+<rect x="163" y="180" width="27" height="22.62" rx="0" fill="#f9e5e5" stroke="none" stroke-width="1.2"/>
+<text x="176.5" y="192.96" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >7</tspan></text>
+<text x="203.5" y="192.96" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >8</tspan></text>
+<text x="232.5" y="192.96" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >17</tspan></text>
+<text x="34" y="215.58" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >φ(n)</tspan></text>
+<text x="68.5" y="215.58" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<text x="95.5" y="215.58" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<text x="122.5" y="215.58" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >4</tspan></text>
+<text x="149.5" y="215.58" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<rect x="163" y="202.62" width="27" height="22.62" rx="0" fill="#f9e5e5" stroke="none" stroke-width="1.2"/>
+<text x="176.5" y="215.58" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >6</tspan></text>
+<text x="203.5" y="215.58" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >4</tspan></text>
+<text x="232.5" y="215.58" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >16</tspan></text>
+<text x="34" y="238.2" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >可作?</tspan></text>
+<text x="68.5" y="238.2" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan >✓</tspan></text>
+<text x="95.5" y="238.2" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan >✓</tspan></text>
+<text x="122.5" y="238.2" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan >✓</tspan></text>
+<text x="149.5" y="238.2" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan >✓</tspan></text>
+<rect x="163" y="225.24" width="27" height="22.62" rx="0" fill="#f9e5e5" stroke="none" stroke-width="1.2"/>
+<text x="176.5" y="238.2" text-anchor="middle" font-size="11" fill="#D14343"><tspan >✗</tspan></text>
+<text x="203.5" y="238.2" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan >✓</tspan></text>
+<text x="232.5" y="238.2" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan >✓</tspan></text>
+<line x1="13" y1="180" x2="13" y2="247.86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="55" y1="180" x2="55" y2="247.86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="82" y1="180" x2="82" y2="247.86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="109" y1="180" x2="109" y2="247.86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="136" y1="180" x2="136" y2="247.86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="163" y1="180" x2="163" y2="247.86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="190" y1="180" x2="190" y2="247.86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="217" y1="180" x2="217" y2="247.86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="248" y1="180" x2="248" y2="247.86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="13" y1="180" x2="248" y2="180" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="13" y1="202.62" x2="248" y2="202.62" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="13" y1="225.24" x2="248" y2="225.24" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="13" y1="247.86" x2="248" y2="247.86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="268.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">φ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=2</tspan><tspan font-size="8.4" dy="-5.04">k</tspan><tspan dy="5.04"> 才可作</tspan></text></g></g>
+<g clip-path="url(#k90ba6b_2)"><g transform="translate(599.33 105)"><text x="129.33" y="15.61" text-anchor="middle" font-size="13.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2</tspan><tspan font-size="9.45" dy="-5.67">k</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="9.45" dy="2.7">1</tspan><tspan dy="-2.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⋯ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="9.45" dy="2.7">m</tspan></text>
+<text x="129.33" y="35.72" text-anchor="middle" font-size="11.3" fill="#6B7280"><tspan >p</tspan><tspan font-size="7.91" dy="2.26">i</tspan><tspan dy="-2.26"> 为互不相同的 Fermat 素数</tspan></text>
+<polygon points="68,62 50.66,65.24 35.66,74.53 25.03,88.6 20.2,105.57 21.83,123.14 29.7,138.93 42.73,150.81 59.18,157.18 76.82,157.18 93.27,150.81 106.3,138.93 114.17,123.14 115.8,105.57 110.97,88.6 100.34,74.53 85.34,65.24" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.5" fill-opacity="0.26"/>
+<circle cx="68" cy="110" r="48" fill="none" stroke="#E5E7EB" stroke-width="1.1"/>
+<polygon points="190,62 152.47,80.07 143.2,120.68 169.17,153.25 210.83,153.25 236.8,120.68 227.53,80.07" fill="#f9e5e5" stroke="#D14343" stroke-width="1.7" fill-opacity="0.26"/>
+<circle cx="190" cy="110" r="48" fill="none" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="68" y="176.15" text-anchor="middle" font-size="11.8" fill="#2E9E5B" font-weight="600"><tspan >正 17 边形</tspan></text>
+<text x="68" y="195.63" text-anchor="middle" font-size="11.2" fill="#2E9E5B"><tspan >可尺规作图 ✓</tspan></text>
+<text x="190" y="176.15" text-anchor="middle" font-size="11.8" fill="#D14343" font-weight="600"><tspan >正 7 边形</tspan></text>
+<text x="190" y="195.63" text-anchor="middle" font-size="11.2" fill="#D14343"><tspan >不可尺规作图 ✗</tspan></text>
+<text x="129.33" y="223.72" text-anchor="middle" font-size="11.3" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">φ(17)=16=2</tspan><tspan font-size="7.91" dy="-4.75">4</tspan><tspan dy="4.75">：可作</tspan></text>
+<text x="129.33" y="247.72" text-anchor="middle" font-size="11.3" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">φ(7)=6</tspan><tspan > 非 2 的幂：不可作</tspan></text>
+<text x="129.33" y="271.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >Fermat 素数：3, 5, 17, 257, 65537, …</tspan></text></g></g>
+</svg>

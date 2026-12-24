@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>同伦正合序列</title>
+<defs>
+<clipPath id="ka84147_0"><rect x="202" y="64" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="ka84147_1"><rect x="202" y="192" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="ka84147_2"><rect x="202" y="320" width="656" height="98" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">同伦正合序列</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Homotopy Exact Sequence</text>
+<rect x="14" y="56" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="75.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >纤维化：F, E, B</tspan></text>
+<rect x="14" y="184" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<circle cx="33" cy="203" r="10" fill="#2E9E5B"/>
+<text x="33" y="207.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="48" y="203.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >长正合序列：im = ker</tspan></text>
+<rect x="14" y="312" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<circle cx="33" cy="331" r="10" fill="#E07B1F"/>
+<text x="33" y="335.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="331.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >连接同态：抬升后切圈</tspan></text>
+<g clip-path="url(#ka84147_0)"><g transform="translate(202 64)"><rect x="16" y="8" width="460" height="32" rx="6" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="16" y="58" width="460" height="32" rx="6" fill="#d9eee1" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="28" y="25.8" text-anchor="start" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >E（全空间）</tspan></text>
+<text x="28" y="75.8" text-anchor="start" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >B（底空间）</tspan></text>
+<line x1="150" y1="42" x2="150" y2="52" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="150,56 152.25,51 147.75,51" fill="#6B7280"/>
+<text x="158" y="50.73" text-anchor="start" font-size="11.5" fill="#6B7280" font-weight="600"><tspan >p</tspan></text>
+<ellipse cx="220" cy="49" rx="10" ry="7" fill="#f0bd8f" stroke="#E07B1F" stroke-width="1.4"/>
+<ellipse cx="300" cy="49" rx="10" ry="7" fill="#f0bd8f" stroke="#E07B1F" stroke-width="1.4"/>
+<ellipse cx="380" cy="49" rx="10" ry="7" fill="#f0bd8f" stroke="#E07B1F" stroke-width="1.4"/>
+<line x1="442" y1="49" x2="492" y2="49" stroke="#E07B1F" stroke-width="1.1" stroke-linecap="round"/>
+<text x="498" y="50.95" text-anchor="start" font-size="13" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="9.1" dy="-5.46">-1</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="9.1" dy="2.6">0</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="638" y="27.89" text-anchor="end" font-size="11.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">: </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan > 是纤维化</tspan></text>
+<text x="638" y="87.46" text-anchor="end" font-size="11" fill="#6B7280"><tspan >纤维是基点上方的一层</tspan></text></g></g>
+<g clip-path="url(#ka84147_1)"><g transform="translate(202 192)"><text x="328" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >长正合序列：每一处 im = ker</tspan></text>
+<text x="20" y="53.25" text-anchor="middle" font-size="15" fill="#6B7280"><tspan >⋯</tspan></text>
+<rect x="40" y="34" width="120" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="100" y="53.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="9.8" dy="2.8">n</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="160" y1="51" x2="187.2" y2="51" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="192,51 186,48.3 186,53.7" fill="#6B7280"/>
+<text x="176" y="38.56" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan font-size="8.05" dy="2.3">*</tspan></text>
+<rect x="192" y="34" width="120" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="252" y="53.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="9.8" dy="2.8">n</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="312" y1="51" x2="339.2" y2="51" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="344,51 338,48.3 338,53.7" fill="#6B7280"/>
+<text x="328" y="38.56" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="8.05" dy="2.3">*</tspan></text>
+<rect x="344" y="34" width="120" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="404" y="53.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="9.8" dy="2.8">n</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="464" y1="51" x2="491.2" y2="51" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="496,51 490,48.3 490,53.7" fill="#6B7280"/>
+<text x="480" y="38.56" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂</tspan></text>
+<rect x="496" y="34" width="120" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="556" y="53.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="9.8" dy="2.8">n-1</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="636" y="53.25" text-anchor="middle" font-size="15" fill="#6B7280"><tspan >⋯</tspan></text>
+<text x="328" y="91.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >纤维、全空间、底空间的同伦群被串成一条链</tspan></text></g></g>
+<g clip-path="url(#ka84147_2)"><g transform="translate(202 320)"><rect x="12" y="4" width="250" height="60" rx="8" fill="#f3f6fc" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="20" y="18.32" text-anchor="start" font-size="12" fill="#2F6FD0" font-weight="700"><tspan >E</tspan></text>
+<ellipse cx="110" cy="34" rx="14" ry="23" fill="#e79850" stroke="#E07B1F" stroke-width="1.5"/>
+<circle cx="110" cy="18" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="110" cy="52" r="3" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="102" y="17.5" text-anchor="end" font-size="10" fill="#1F2933"><tspan >e₀</tspan></text>
+<text x="102" y="55.5" text-anchor="end" font-size="10" fill="#D14343"><tspan >e₀′</tspan></text>
+<path d="M110 18 C103 18.33 78.33 17.33 68 20 C57.67 22.67 48 29 48 34 C48 39 58 47 68 50 C78 53 101.33 51.67 108 52" fill="none" stroke="#E07B1F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="40.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >γ̃</tspan></text>
+<path d="M110 49 Q100 35.5 107.14 25.86" fill="none" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<polygon points="110,22 104.26,25.21 108.6,28.43" fill="#D14343"/>
+<text x="128" y="24.32" text-anchor="start" font-size="12" fill="#E07B1F" font-weight="700"><tspan >F</tspan></text>
+<text x="128" y="48.32" text-anchor="start" font-size="12" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂α</tspan></text>
+<line x1="14" y1="94" x2="326" y2="94" stroke="#2E9E5B" stroke-width="2" stroke-linecap="round"/>
+<circle cx="60" cy="80" r="14" fill="none" stroke="#2E9E5B" stroke-width="2"/>
+<path d="M46.84 84.79 A14 14 0 0 1 57.57 66.21" fill="none" stroke="#2E9E5B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="57.57,66.21 49.07,64.06 50.32,71.15" fill="#2E9E5B"/>
+<circle cx="60" cy="94" r="3.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="68" y="89.03" text-anchor="start" font-size="10.5" fill="#D14343"><tspan >b₀</tspan></text>
+<text x="24" y="90.32" text-anchor="start" font-size="12" fill="#2E9E5B" font-weight="700"><tspan >B</tspan></text>
+<text x="340" y="23.61" text-anchor="start" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂:π</tspan><tspan font-size="9.45" dy="2.7">n</tspan><tspan dy="-2.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)→π</tspan><tspan font-size="9.45" dy="2.7">n-1</tspan><tspan dy="-2.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="340" y="45.89" text-anchor="start" font-size="11.5" fill="#1F2933"><tspan >把 B 中绕的一圈提升到 E，落点 e₀′</tspan></text>
+<text x="340" y="65.89" text-anchor="start" font-size="11.5" fill="#1F2933"><tspan >起终点 e₀、e₀′ 都在纤维 F 中</tspan></text>
+<text x="340" y="85.89" text-anchor="start" font-size="11.5" fill="#1F2933"><tspan >在 F 内接成 (n−1) 维圈，即 ∂α</tspan></text></g></g>
+</svg>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 347" width="880" height="347" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>正则曲线与弧长</title>
+<defs>
+<clipPath id="k5ebe71_0"><rect x="22" y="86.5" width="258.67" height="247.04" rx="4"/></clipPath>
+<clipPath id="k5ebe71_1"><rect x="310.67" y="86.5" width="258.67" height="247.04" rx="4"/></clipPath>
+<clipPath id="k5ebe71_2"><rect x="599.33" y="86.5" width="258.67" height="247.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">正则曲线与弧长</text>
+<rect x="14" y="56" width="274.67" height="277.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >正则曲线：速度处处非零</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="277.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >弧长：只计路程</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="277.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >自然参数：切向量是单位长</tspan></text>
+<g clip-path="url(#k5ebe71_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.49" text-anchor="middle" font-size="12.2" fill="#6B7280"><tspan >正则曲线：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">γ'(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≠0</tspan><tspan > 处处成立</tspan></text>
+<path d="M14 112 C15.18 111.33 18.73 109.3 21.1 107.96 C23.46 106.62 25.83 105.28 28.19 103.96 C30.56 102.64 32.92 101.32 35.29 100.03 C37.66 98.73 40.02 97.45 42.39 96.2 C44.75 94.95 47.12 93.72 49.48 92.52 C51.85 91.32 54.22 90.14 56.58 89.01 C58.95 87.87 61.31 86.76 63.68 85.7 C66.04 84.63 68.41 83.6 70.77 82.62 C73.14 81.63 75.51 80.69 77.87 79.79 C80.24 78.9 82.6 78.05 84.97 77.25 C87.33 76.45 89.7 75.7 92.06 75 C94.43 74.3 96.8 73.65 99.16 73.06 C101.53 72.47 103.89 71.93 106.26 71.45 C108.62 70.97 110.99 70.54 113.35 70.17 C115.72 69.81 118.09 69.49 120.45 69.24 C122.82 68.98 125.18 68.78 127.55 68.64 C129.91 68.49 132.28 68.41 134.65 68.37 C137.01 68.34 139.38 68.37 141.74 68.44 C144.11 68.52 146.47 68.65 148.84 68.83 C151.2 69.01 153.57 69.24 155.94 69.52 C158.3 69.8 160.67 70.13 163.03 70.5 C165.4 70.87 167.76 71.29 170.13 71.75 C172.49 72.21 174.86 72.71 177.23 73.24 C179.59 73.78 181.96 74.35 184.32 74.95 C186.69 75.55 189.05 76.19 191.42 76.85 C193.78 77.51 196.15 78.2 198.52 78.9 C200.88 79.61 203.25 80.34 205.61 81.08 C207.98 81.82 210.34 82.58 212.71 83.35 C215.08 84.11 217.44 84.89 219.81 85.67 C222.17 86.45 224.54 87.23 226.9 88.01 C229.27 88.79 232.82 89.95 234 90.33" fill="none" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="58" y1="88.33" x2="78.95" y2="78.36" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="83.29,76.3 76.71,76.44 79.03,81.32" fill="#D14343"/>
+<circle cx="58" cy="88.33" r="3.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="124" y1="68.89" x2="147.12" y2="66.94" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="151.9,66.54 145.7,64.35 146.15,69.73" fill="#D14343"/>
+<circle cx="124" cy="68.89" r="3.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="190" y1="76.46" x2="212.37" y2="82.6" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="217,83.87 211.93,79.68 210.5,84.88" fill="#D14343"/>
+<circle cx="190" cy="76.46" r="3.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="158.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >每点切向量非零 ⇒ 有确定切线</tspan></text>
+<text x="129.33" y="188.47" text-anchor="middle" font-size="14.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">γ'(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≠0</tspan></text>
+<text x="129.33" y="213.29" text-anchor="middle" font-size="10.8" fill="#6B7280"><tspan >反过来若某点速度为零，切线可能不存在</tspan></text></g></g>
+<g clip-path="url(#k5ebe71_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="15.61" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=∫</tspan><tspan font-size="9.45" dy="2.7">t₀</tspan><tspan font-size="9.45" dy="-8.37">t</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖γ'(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)‖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">du</tspan></text>
+<path d="M20 46.78 C21.19 46.42 24.76 45.33 27.13 44.65 C29.51 43.97 31.89 43.33 34.27 42.72 C36.64 42.1 39.02 41.53 41.4 40.98 C43.78 40.43 46.16 39.91 48.53 39.43 C50.91 38.95 53.29 38.5 55.67 38.08 C58.04 37.66 60.42 37.27 62.8 36.92 C65.18 36.57 67.56 36.24 69.93 35.95 C72.31 35.66 74.69 35.41 77.07 35.18 C79.44 34.96 81.82 34.76 84.2 34.6 C86.58 34.44 88.96 34.31 91.33 34.22 C93.71 34.12 96.09 34.06 98.47 34.02 C100.84 33.99 103.22 33.99 105.6 34.02 C107.98 34.06 110.36 34.12 112.73 34.22 C115.11 34.32 117.49 34.45 119.87 34.61 C122.24 34.77 124.62 34.96 127 35.19 C129.38 35.41 131.76 35.67 134.13 35.96 C136.51 36.25 138.89 36.57 141.27 36.93 C143.64 37.28 146.02 37.67 148.4 38.09 C150.78 38.51 153.16 38.96 155.53 39.45 C157.91 39.93 160.29 40.44 162.67 40.99 C165.04 41.54 167.42 42.12 169.8 42.73 C172.18 43.35 174.56 43.99 176.93 44.67 C179.31 45.35 181.69 46.05 184.07 46.8 C186.44 47.54 188.82 48.31 191.2 49.12 C193.58 49.92 195.96 50.76 198.33 51.63 C200.71 52.5 203.09 53.41 205.47 54.34 C207.84 55.28 210.22 56.24 212.6 57.24 C214.98 58.24 217.36 59.27 219.73 60.34 C222.11 61.4 224.49 62.5 226.87 63.62 C229.24 64.75 232.81 66.53 234 67.11" fill="none" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="25.49" y1="38.88" x2="28.78" y2="50.42" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="47.34" y1="33.55" x2="49.73" y2="45.31" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="76.5" y1="29.21" x2="77.63" y2="41.15" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="105.68" y1="28.03" x2="105.52" y2="40.02" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="134.86" y1="30.01" x2="133.41" y2="41.92" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="164.01" y1="35.15" x2="161.32" y2="46.84" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="185.85" y1="41.07" x2="182.28" y2="52.52" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="214.92" y1="51.71" x2="210.28" y2="62.77" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="236.69" y1="61.74" x2="231.31" y2="72.47" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="20" cy="46.78" r="3.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="234" cy="67.11" r="3.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="14" y="49.89" text-anchor="end" font-size="11.5" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-size="8.05" dy="2.3">0</tspan></text>
+<path d="M20 86 Q20 91 25 91 L122 91 Q127 91 127 96 Q127 91 132 91 L229 91 Q234 91 234 86" fill="none" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="127" y="111.32" text-anchor="middle" font-size="12" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan >：只计路程</tspan></text>
+<text x="129.33" y="144.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >沿曲线等弧长分段，每段一样长</tspan></text>
+<text x="129.33" y="172.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">↦ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 单调递增</tspan></text>
+<text x="129.33" y="200.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >与参数快慢无关</tspan></text></g></g>
+<g clip-path="url(#k5ebe71_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.49" text-anchor="middle" font-size="12.2" fill="#6B7280"><tspan >以弧长 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan > 为参数：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖γ'(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)‖=1</tspan></text>
+<path d="M16 88 C16.93 88.71 19.73 90.86 21.6 92.26 C23.47 93.66 25.33 95.07 27.2 96.41 C29.07 97.76 30.93 99.08 32.8 100.33 C34.67 101.58 36.53 102.79 38.4 103.92 C40.27 105.04 42.13 106.11 44 107.07 C45.87 108.04 47.73 108.93 49.6 109.71 C51.47 110.49 53.33 111.19 55.2 111.76 C57.07 112.34 58.93 112.82 60.8 113.17 C62.67 113.53 64.53 113.77 66.4 113.9 C68.27 114.02 70.13 114.03 72 113.92 C73.87 113.82 75.73 113.59 77.6 113.25 C79.47 112.91 81.33 112.45 83.2 111.89 C85.07 111.33 86.93 110.65 88.8 109.88 C90.67 109.12 92.53 108.24 94.4 107.29 C96.27 106.33 98.13 105.28 100 104.17 C101.87 103.05 103.73 101.85 105.6 100.61 C107.47 99.37 109.33 98.05 111.2 96.71 C113.07 95.37 114.93 93.97 116.8 92.58 C118.67 91.18 120.53 89.74 122.4 88.32 C124.27 86.9 126.13 85.45 128 84.05 C129.87 82.65 131.73 81.24 133.6 79.89 C135.47 78.54 137.33 77.21 139.2 75.95 C141.07 74.69 142.93 73.47 144.8 72.33 C146.67 71.2 148.53 70.12 150.4 69.14 C152.27 68.17 154.13 67.26 156 66.46 C157.87 65.67 159.73 64.96 161.6 64.37 C163.47 63.77 165.33 63.28 167.2 62.91 C169.07 62.54 170.93 62.27 172.8 62.13 C174.67 61.99 176.53 61.96 178.4 62.05 C180.27 62.14 182.13 62.36 184 62.68 C185.87 63 187.73 63.44 189.6 63.99 C191.47 64.53 193.33 65.19 195.2 65.95 C197.07 66.7 198.93 67.56 200.8 68.5 C202.67 69.44 204.53 70.48 206.4 71.59 C208.27 72.69 210.13 73.88 212 75.12 C213.87 76.35 215.73 77.66 217.6 78.99 C219.47 80.33 221.33 81.72 223.2 83.11 C225.07 84.51 226.93 85.95 228.8 87.37 C230.67 88.79 232.53 90.23 234.4 91.64 C236.27 93.04 239.07 95.11 240 95.81" fill="none" stroke="#2E9E5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="48" y1="109.01" x2="69.15" y2="118.54" stroke="#D14343" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="73.53,120.51 69.17,115.59 66.95,120.51" fill="#D14343"/>
+<circle cx="48" cy="109.01" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<line x1="96" y1="106.44" x2="116.42" y2="95.44" stroke="#D14343" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="120.65,93.16 114.09,93.63 116.65,98.38" fill="#D14343"/>
+<circle cx="96" cy="106.44" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<line x1="144" y1="72.83" x2="163.71" y2="60.59" stroke="#D14343" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="167.79,58.06 161.27,58.93 164.11,63.51" fill="#D14343"/>
+<circle cx="144" cy="72.83" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<line x1="192" y1="64.75" x2="213.95" y2="72.26" stroke="#D14343" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="218.49,73.82 213.69,69.32 211.94,74.43" fill="#D14343"/>
+<circle cx="192" cy="64.75" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<line x1="230" y1="88.28" x2="248.43" y2="102.38" stroke="#D14343" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="252.24,105.29 249.12,99.5 245.84,103.79" fill="#D14343"/>
+<circle cx="230" cy="88.28" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="158.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >每点切向量长度都相同</tspan></text>
+<rect x="26" y="170" width="204" height="32" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="128" y="187.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=γ'(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 是单位切向量</tspan></text>
+<text x="129.33" y="228.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >几何量只依赖曲线形状</tspan></text></g></g>
+</svg>

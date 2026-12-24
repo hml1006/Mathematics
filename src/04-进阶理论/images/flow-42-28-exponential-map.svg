@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 343" width="880" height="343" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>指数映射</title>
+<defs>
+<clipPath id="ka90d51_0"><rect x="22" y="86.5" width="258.67" height="243.04" rx="4"/></clipPath>
+<clipPath id="ka90d51_1"><rect x="310.67" y="86.5" width="258.67" height="243.04" rx="4"/></clipPath>
+<clipPath id="ka90d51_2"><rect x="599.33" y="86.5" width="258.67" height="243.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">指数映射</text>
+<rect x="14" y="56" width="274.67" height="273.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：exp</tspan><tspan font-size="9.1" dy="2.6">p</tspan><tspan dy="-2.6">(v)=γ</tspan><tspan font-size="9.1" dy="2.6">v</tspan><tspan dy="-2.6">(1)</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="273.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >0 处局部微分同胚</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="273.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >法邻域：开球映到 U</tspan></text>
+<g clip-path="url(#ka90d51_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >切空间 T</tspan><tspan font-size="8.4" dy="2.4">p</tspan><tspan dy="-2.4">M</tspan></text>
+<rect x="20" y="26" width="218" height="52" rx="8" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="230" y="41.89" text-anchor="end" font-size="11.5" fill="#2F6FD0"><tspan >T</tspan><tspan font-size="8.05" dy="2.3">p</tspan><tspan dy="-2.3">M</tspan></text>
+<circle cx="48" cy="60" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="40" y="71.89" text-anchor="end" font-size="11.5" fill="#D14343"><tspan >p</tspan></text>
+<line x1="48" y1="60" x2="158.04" y2="46.72" stroke="#7A4FBF" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="164,46 156.15,43.55 156.96,50.25" fill="#7A4FBF"/>
+<text x="104.92" y="45.86" text-anchor="middle" font-size="12" fill="#7A4FBF" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >v</tspan></text>
+<line x1="129.33" y1="80" x2="129.33" y2="100" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="129.33,106 132.71,98.5 125.96,98.5" fill="#6B7280"/>
+<text x="139.33" y="94.73" text-anchor="middle" font-size="11.5" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >exp</tspan><tspan font-size="8.05" dy="2.3">p</tspan></text>
+<path d="M16 170 C25 167 51.17 156.33 70 152 C88.83 147.67 109 144 129 144 C149 144 171.17 147.67 190 152 C208.83 156.33 233.33 167 242 170" fill="none" stroke="#2F6FD0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="52" cy="159" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="40" y="179.89" text-anchor="end" font-size="11.5" fill="#D14343"><tspan >p</tspan></text>
+<path d="M52 159 C60 157.17 84.5 150.67 100 148 C115.5 145.33 130 143 145 143 C160 143 182.5 147.17 190 148" fill="none" stroke="#E07B1F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="190" cy="148" r="4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="198" y="148.32" text-anchor="start" font-size="12" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">exp</tspan><tspan font-size="8.4" dy="2.4">p</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="198.9" text-anchor="middle" font-size="15" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">exp</tspan><tspan font-size="10.5" dy="3">p</tspan><tspan dy="-3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=γ</tspan><tspan font-size="10.5" dy="3">v</tspan><tspan dy="-3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1)</tspan></text>
+<text x="129.33" y="224.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">γ</tspan><tspan font-size="8.4" dy="2.4">v</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(0)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,   γ</tspan><tspan font-size="8.4" dy="2.4">v</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'(0)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan></text></g></g>
+<g clip-path="url(#ka90d51_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >在 0 处局部可逆</tspan></text>
+<circle cx="66" cy="66" r="40" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.8"/>
+<line x1="77" y1="66" x2="96" y2="66" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="100,66 95,63.75 95,68.25" fill="#2F6FD0"/>
+<line x1="66" y1="55" x2="66" y2="36" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="66,32 63.75,37 68.25,37" fill="#2F6FD0"/>
+<line x1="55" y1="66" x2="36" y2="66" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="32,66 37,68.25 37,63.75" fill="#2F6FD0"/>
+<line x1="66" y1="77" x2="66" y2="96" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="66,100 68.25,95 63.75,95" fill="#2F6FD0"/>
+<text x="66" y="67.8" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="700"><tspan >0</tspan></text>
+<circle cx="192" cy="66" r="40" fill="#e6f3eb" stroke="#2E9E5B" stroke-width="1.8"/>
+<line x1="203" y1="66" x2="222" y2="66" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="226,66 221,63.75 221,68.25" fill="#2E9E5B"/>
+<line x1="192" y1="55" x2="192" y2="36" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="192,32 189.75,37 194.25,37" fill="#2E9E5B"/>
+<line x1="181" y1="66" x2="162" y2="66" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="158,66 163,68.25 163,63.75" fill="#2E9E5B"/>
+<line x1="192" y1="77" x2="192" y2="96" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="192,100 194.25,95 189.75,95" fill="#2E9E5B"/>
+<text x="192" y="67.8" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="700"><tspan >p</tspan></text>
+<line x1="109" y1="66" x2="144.2" y2="66" stroke="#7A4FBF" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="149,66 143,63.3 143,68.7" fill="#7A4FBF"/>
+<text x="129" y="57.46" text-anchor="middle" font-size="11" fill="#7A4FBF"><tspan >exp</tspan><tspan font-size="7.7" dy="2.2">p</tspan></text>
+<text x="66" y="121.46" text-anchor="middle" font-size="11" fill="#2F6FD0"><tspan >T</tspan><tspan font-size="7.7" dy="2.2">p</tspan><tspan dy="-2.2">M 在 0 附近</tspan></text>
+<text x="192" y="121.46" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan >M 在 p 附近</tspan></text>
+<text x="129.33" y="150.9" text-anchor="middle" font-size="15" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">exp</tspan><tspan font-size="10.5" dy="3">p</tspan><tspan dy="-3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="10.5" dy="3">0</tspan><tspan dy="-3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">id</tspan></text>
+<text x="129.33" y="178.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >原点处切映射是恒等</tspan></text>
+<text x="129.33" y="200.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >由逆映射定理：exp</tspan><tspan font-size="8.4" dy="2.4">p</tspan><tspan dy="-2.4"> 在 0 处</tspan></text>
+<text x="129.33" y="222.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >是局部微分同胚</tspan></text></g></g>
+<g clip-path="url(#ka90d51_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >法邻域：开球 → 邻域 U</tspan></text>
+<circle cx="64" cy="66" r="42" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.8"/>
+<circle cx="64" cy="66" r="22" fill="none" stroke="#2F6FD0" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="72" y1="66" x2="106" y2="66" stroke="#6d9ade" stroke-width="1" stroke-linecap="round"/>
+<line x1="69.66" y1="60.34" x2="93.7" y2="36.3" stroke="#6d9ade" stroke-width="1" stroke-linecap="round"/>
+<line x1="64" y1="58" x2="64" y2="24" stroke="#6d9ade" stroke-width="1" stroke-linecap="round"/>
+<line x1="58.34" y1="60.34" x2="34.3" y2="36.3" stroke="#6d9ade" stroke-width="1" stroke-linecap="round"/>
+<line x1="56" y1="66" x2="22" y2="66" stroke="#6d9ade" stroke-width="1" stroke-linecap="round"/>
+<line x1="58.34" y1="71.66" x2="34.3" y2="95.7" stroke="#6d9ade" stroke-width="1" stroke-linecap="round"/>
+<line x1="64" y1="74" x2="64" y2="108" stroke="#6d9ade" stroke-width="1" stroke-linecap="round"/>
+<line x1="69.66" y1="71.66" x2="93.7" y2="95.7" stroke="#6d9ade" stroke-width="1" stroke-linecap="round"/>
+<text x="64" y="67.8" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-size="8.4" dy="2.4">r</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(0)</tspan></text>
+<circle cx="194" cy="66" r="42" fill="#e6f3eb" stroke="#2E9E5B" stroke-width="1.8"/>
+<circle cx="194" cy="66" r="22" fill="none" stroke="#2E9E5B" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="194" y="67.95" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="700"><tspan >U</tspan></text>
+<line x1="110" y1="66" x2="143.2" y2="66" stroke="#7A4FBF" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="148,66 142,63.3 142,68.7" fill="#7A4FBF"/>
+<text x="129" y="57.46" text-anchor="middle" font-size="11" fill="#7A4FBF"><tspan >exp</tspan><tspan font-size="7.7" dy="2.2">p</tspan></text>
+<text x="129" y="91.03" text-anchor="middle" font-size="10.5" fill="#7A4FBF"><tspan >微分同胚</tspan></text>
+<text x="129.33" y="138.04" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">exp</tspan><tspan font-size="9.8" dy="2.8">p</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">: </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-size="9.8" dy="2.8">r</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(0)→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan></text>
+<text x="129.33" y="164.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >把 T</tspan><tspan font-size="8.4" dy="2.4">p</tspan><tspan dy="-2.4">M 中的开球微分同胚地</tspan></text>
+<text x="129.33" y="184.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >映到 p 的法邻域 U</tspan></text>
+<text x="129.33" y="209.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >U 上可用以 p 为中心的极坐标</tspan></text></g></g>
+</svg>

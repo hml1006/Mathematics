@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>可和性</title>
+<defs>
+<clipPath id="kcb85da4_1"><rect x="38" y="24" width="206" height="122"/></clipPath>
+<clipPath id="kcb85da4_2"><rect x="38" y="26" width="206" height="108"/></clipPath>
+<clipPath id="kb85da4_0"><rect x="22" y="86.5" width="258.67" height="300" rx="4"/></clipPath>
+<clipPath id="kb85da4_1"><rect x="310.67" y="86.5" width="258.67" height="300" rx="4"/></clipPath>
+<clipPath id="kb85da4_2"><rect x="599.33" y="86.5" width="258.67" height="300" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">可和性</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Summability</text>
+<rect x="14" y="56" width="274.67" height="330.5" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >问题：发散级数的「和」</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="330.5" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >变换：系数除以 n! 变收敛</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="330.5" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >还原：积分给出 Borel 和</tspan></text>
+<g clip-path="url(#kb85da4_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >发散级数也需要一个「和」</tspan></text>
+<line x1="76.62" y1="24" x2="76.62" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="128.12" y1="24" x2="128.12" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="179.62" y1="24" x2="179.62" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="231.12" y1="24" x2="231.12" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="38" y1="125.67" x2="244" y2="125.67" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="38" y1="85" x2="244" y2="85" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="38" y1="44.33" x2="244" y2="44.33" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="38" y1="125.67" x2="244" y2="125.67" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="38" y1="146" x2="38" y2="24" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="244,125.67 237,122.52 237,128.82" fill="#1F2933"/>
+<polygon points="38,24 34.85,31 41.15,31" fill="#1F2933"/>
+<line x1="76.62" y1="122.67" x2="76.62" y2="128.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="76.62" y="140.13" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="128.12" y1="122.67" x2="128.12" y2="128.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="128.12" y="140.13" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="179.62" y1="122.67" x2="179.62" y2="128.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="179.62" y="140.13" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >6</tspan></text>
+<line x1="231.12" y1="122.67" x2="231.12" y2="128.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="231.12" y="140.13" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >8</tspan></text>
+<line x1="35" y1="85" x2="41" y2="85" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="33" y="86.65" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="35" y1="44.33" x2="41" y2="44.33" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="33" y="45.98" text-anchor="end" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<polyline points="50.88,44.33 76.62,125.67 102.38,44.33 128.12,125.67 153.88,44.33 179.62,125.67 205.38,44.33 231.12,125.67" fill="none" stroke="#2F6FD0" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="50.88" cy="44.33" r="3.4" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="76.62" cy="125.67" r="3.4" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="102.38" cy="44.33" r="3.4" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="128.12" cy="125.67" r="3.4" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="153.88" cy="44.33" r="3.4" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="179.62" cy="125.67" r="3.4" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="205.38" cy="44.33" r="3.4" fill="#D14343" stroke="none" stroke-width="1"/>
+<circle cx="231.12" cy="125.67" r="3.4" fill="#D14343" stroke="none" stroke-width="1"/>
+<line x1="38" y1="85" x2="244" y2="85" stroke="#2E9E5B" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="238.85" y="87.52" text-anchor="end" font-size="10.5" fill="#2E9E5B" font-weight="600"><tspan >和 = 1/2</tspan></text>
+<text x="129.33" y="171.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1-1+1-1+⋯</tspan><tspan > 部分和在 0 与 1 间跳动</tspan></text>
+<text x="129.33" y="197.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Euler 赋和 1/2，Borel 也给出 1/2</tspan></text>
+<text x="129.33" y="223.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >可和性：解析延拓框架下赋值</tspan></text>
+<rect x="10" y="242" width="238" height="38" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="262.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >给发散级数一个合法的「和」</tspan></text></g></g>
+<g clip-path="url(#kb85da4_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=∑</tspan><tspan font-size="8.05" dy="2.3">n=0</tspan><tspan font-size="8.05" dy="-7.13">∞</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">!)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-size="8.05" dy="-4.83">n</tspan><tspan dy="4.83">：系数除以 n!</tspan></text>
+<text x="68" y="37.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >原系数 aₙ=n!</tspan></text>
+<text x="196" y="37.03" text-anchor="middle" font-size="10.5" fill="#2E9E5B" font-weight="600"><tspan >除以 n! 后全为 1</tspan></text>
+<rect x="24.11" y="127" width="14.98" height="3" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="31.6" y="118.68" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="31.6" y="142.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >0</tspan></text>
+<rect x="43.31" y="127" width="14.98" height="3" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="50.8" y="118.68" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="50.8" y="142.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="62.51" y="124" width="14.98" height="6" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="70" y="115.68" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<text x="70" y="142.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<rect x="81.71" y="112" width="14.98" height="18" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="89.2" y="103.68" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >6</tspan></text>
+<text x="89.2" y="142.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >3</tspan></text>
+<rect x="100.91" y="58" width="14.98" height="72" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="108.4" y="49.68" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >24</tspan></text>
+<text x="108.4" y="142.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >4</tspan></text>
+<rect x="154.02" y="72.4" width="14.35" height="57.6" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="161.2" y="64.08" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="161.2" y="142.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >0</tspan></text>
+<rect x="172.42" y="72.4" width="14.35" height="57.6" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="179.6" y="64.08" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="179.6" y="142.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="190.82" y="72.4" width="14.35" height="57.6" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="198" y="64.08" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="198" y="142.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<rect x="209.22" y="72.4" width="14.35" height="57.6" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="216.4" y="64.08" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="216.4" y="142.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >3</tspan></text>
+<rect x="227.62" y="72.4" width="14.35" height="57.6" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="234.8" y="64.08" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="234.8" y="142.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >4</tspan></text>
+<text x="129.33" y="159.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >原级数 Σ n! zⁿ 发散：系数增长过快</tspan></text>
+<text x="129.33" y="185.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="8.05" dy="2.3">n</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">!=1</tspan><tspan > 有界 ⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 收敛</tspan></text>
+<text x="129.33" y="212.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=∑ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-size="8.4" dy="-5.04">n</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/(1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="239.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >在扇形 |t|&lt;1 内收敛，可解析延拓</tspan></text>
+<rect x="10" y="254" width="238" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129" y="272.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >Borel 变换：系数统一除以 n!</tspan></text></g></g>
+<g clip-path="url(#kb85da4_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="15.61" text-anchor="middle" font-size="13.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫</tspan><tspan font-size="9.45" dy="2.7">0</tspan><tspan font-size="9.45" dy="-8.37">∞</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="9.45" dy="-5.67">-t</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">zt</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">) </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dt</tspan></text>
+<line x1="72.33" y1="26" x2="72.33" y2="134" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="106.67" y1="26" x2="106.67" y2="134" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="141" y1="26" x2="141" y2="134" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="175.33" y1="26" x2="175.33" y2="134" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="209.67" y1="26" x2="209.67" y2="134" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="244" y1="26" x2="244" y2="134" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="38" y1="87.04" x2="244" y2="87.04" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="38" y1="40.09" x2="244" y2="40.09" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="38" y1="134" x2="244" y2="134" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="38" y1="134" x2="38" y2="26" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="244,134 237,130.85 237,137.15" fill="#1F2933"/>
+<polygon points="38,26 34.85,33 41.15,33" fill="#1F2933"/>
+<line x1="72.33" y1="131" x2="72.33" y2="137" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="72.33" y="148.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="106.67" y1="131" x2="106.67" y2="137" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="106.67" y="148.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="141" y1="131" x2="141" y2="137" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="141" y="148.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="175.33" y1="131" x2="175.33" y2="137" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="175.33" y="148.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="209.67" y1="131" x2="209.67" y2="137" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="209.67" y="148.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >5</tspan></text>
+<line x1="244" y1="131" x2="244" y2="137" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="244" y="148.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >6</tspan></text>
+<line x1="35" y1="87.04" x2="41" y2="87.04" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="33" y="88.69" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="35" y1="40.09" x2="41" y2="40.09" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="33" y="41.74" text-anchor="end" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<g clip-path="url(#kcb85da4_2)">
+<polygon points="38,40.09 38.86,42.29 39.72,44.44 40.58,46.54 41.43,48.6 42.29,50.6 43.15,52.56 44.01,54.47 44.87,56.33 45.73,58.16 46.58,59.93 47.44,61.67 48.3,63.37 49.16,65.02 50.02,66.64 50.88,68.22 51.73,69.76 52.59,71.27 53.45,72.74 54.31,74.18 55.17,75.58 56.03,76.95 56.88,78.28 57.74,79.59 58.6,80.87 59.46,82.11 60.32,83.33 61.17,84.51 62.03,85.67 62.89,86.8 63.75,87.91 64.61,88.99 65.47,90.04 66.32,91.07 67.18,92.08 68.04,93.06 68.9,94.02 69.76,94.95 70.62,95.87 71.47,96.76 72.33,97.63 73.19,98.48 74.05,99.32 74.91,100.13 75.77,100.92 76.62,101.69 77.48,102.45 78.34,103.19 79.2,103.91 80.06,104.61 80.92,105.3 81.78,105.97 82.63,106.63 83.49,107.27 84.35,107.89 85.21,108.5 86.07,109.1 86.93,109.68 87.78,110.25 88.64,110.8 89.5,111.35 90.36,111.88 91.22,112.39 92.08,112.9 92.93,113.39 93.79,113.87 94.65,114.34 95.51,114.8 96.37,115.25 97.23,115.69 98.08,116.12 98.94,116.53 99.8,116.94 100.66,117.34 101.52,117.73 102.38,118.11 103.23,118.48 104.09,118.84 104.95,119.2 105.81,119.54 106.67,119.88 107.52,120.21 108.38,120.53 109.24,120.84 110.1,121.15 110.96,121.45 111.82,121.74 112.67,122.03 113.53,122.31 114.39,122.58 115.25,122.85 116.11,123.11 116.97,123.36 117.83,123.61 118.68,123.85 119.54,124.09 120.4,124.32 121.26,124.54 122.12,124.76 122.98,124.98 123.83,125.19 124.69,125.4 125.55,125.6 126.41,125.79 127.27,125.98 128.12,126.17 128.98,126.35 129.84,126.53 130.7,126.7 131.56,126.87 132.42,127.04 133.27,127.2 134.13,127.36 134.99,127.51 135.85,127.66 136.71,127.81 137.57,127.96 138.43,128.1 139.28,128.23 140.14,128.37 141,128.5 141.86,128.63 142.72,128.75 143.58,128.87 144.43,128.99 145.29,129.11 146.15,129.22 147.01,129.33 147.87,129.44 148.72,129.55 149.58,129.65 150.44,129.75 151.3,129.85 152.16,129.95 153.02,130.04 153.88,130.13 154.73,130.22 155.59,130.31 156.45,130.4 157.31,130.48 158.17,130.56 159.03,130.64 159.88,130.72 160.74,130.8 161.6,130.87 162.46,130.94 163.32,131.01 164.17,131.08 165.03,131.15 165.89,131.22 166.75,131.28 167.61,131.34 168.47,131.41 169.33,131.47 170.18,131.53 171.04,131.58 171.9,131.64 172.76,131.69 173.62,131.75 174.47,131.8 175.33,131.85 176.19,131.9 177.05,131.95 177.91,132 178.77,132.04 179.62,132.09 180.48,132.13 181.34,132.18 182.2,132.22 183.06,132.26 183.92,132.3 184.78,132.34 185.63,132.38 186.49,132.41 187.35,132.45 188.21,132.49 189.07,132.52 189.92,132.56 190.78,132.59 191.64,132.62 192.5,132.65 193.36,132.68 194.22,132.72 195.08,132.75 195.93,132.77 196.79,132.8 197.65,132.83 198.51,132.86 199.37,132.88 200.22,132.91 201.08,132.93 201.94,132.96 202.8,132.98 203.66,133.01 204.52,133.03 205.38,133.05 206.23,133.07 207.09,133.1 207.95,133.12 208.81,133.14 209.67,133.16 210.53,133.18 211.38,133.19 212.24,133.21 213.1,133.23 213.96,133.25 214.82,133.27 215.67,133.28 216.53,133.3 217.39,133.32 218.25,133.33 219.11,133.35 219.97,133.36 220.83,133.38 221.68,133.39 222.54,133.41 223.4,133.42 224.26,133.43 225.12,133.45 225.97,133.46 226.83,133.47 227.69,133.48 228.55,133.49 229.41,133.51 230.27,133.52 231.12,133.53 231.98,133.54 232.84,133.55 233.7,133.56 234.56,133.57 235.42,133.58 236.28,133.59 237.13,133.6 237.99,133.61 238.85,133.62 239.71,133.63 240.57,133.64 241.42,133.64 242.28,133.65 243.14,133.66 244,133.67 244,134 38,134" fill="#2E9E5B" stroke="none" stroke-width="1.2" fill-opacity="0.25"/>
+<polyline points="38,40.09 38.86,42.29 39.72,44.44 40.58,46.54 41.43,48.6 42.29,50.6 43.15,52.56 44.01,54.47 44.87,56.33 45.73,58.16 46.58,59.93 47.44,61.67 48.3,63.37 49.16,65.02 50.02,66.64 50.88,68.22 51.73,69.76 52.59,71.27 53.45,72.74 54.31,74.18 55.17,75.58 56.03,76.95 56.88,78.28 57.74,79.59 58.6,80.87 59.46,82.11 60.32,83.33 61.17,84.51 62.03,85.67 62.89,86.8 63.75,87.91 64.61,88.99 65.47,90.04 66.32,91.07 67.18,92.08 68.04,93.06 68.9,94.02 69.76,94.95 70.62,95.87 71.47,96.76 72.33,97.63 73.19,98.48 74.05,99.32 74.91,100.13 75.77,100.92 76.62,101.69 77.48,102.45 78.34,103.19 79.2,103.91 80.06,104.61 80.92,105.3 81.78,105.97 82.63,106.63 83.49,107.27 84.35,107.89 85.21,108.5 86.07,109.1 86.93,109.68 87.78,110.25 88.64,110.8 89.5,111.35 90.36,111.88 91.22,112.39 92.08,112.9 92.93,113.39 93.79,113.87 94.65,114.34 95.51,114.8 96.37,115.25 97.23,115.69 98.08,116.12 98.94,116.53 99.8,116.94 100.66,117.34 101.52,117.73 102.38,118.11 103.23,118.48 104.09,118.84 104.95,119.2 105.81,119.54 106.67,119.88 107.52,120.21 108.38,120.53 109.24,120.84 110.1,121.15 110.96,121.45 111.82,121.74 112.67,122.03 113.53,122.31 114.39,122.58 115.25,122.85 116.11,123.11 116.97,123.36 117.83,123.61 118.68,123.85 119.54,124.09 120.4,124.32 121.26,124.54 122.12,124.76 122.98,124.98 123.83,125.19 124.69,125.4 125.55,125.6 126.41,125.79 127.27,125.98 128.12,126.17 128.98,126.35 129.84,126.53 130.7,126.7 131.56,126.87 132.42,127.04 133.27,127.2 134.13,127.36 134.99,127.51 135.85,127.66 136.71,127.81 137.57,127.96 138.43,128.1 139.28,128.23 140.14,128.37 141,128.5 141.86,128.63 142.72,128.75 143.58,128.87 144.43,128.99 145.29,129.11 146.15,129.22 147.01,129.33 147.87,129.44 148.72,129.55 149.58,129.65 150.44,129.75 151.3,129.85 152.16,129.95 153.02,130.04 153.88,130.13 154.73,130.22 155.59,130.31 156.45,130.4 157.31,130.48 158.17,130.56 159.03,130.64 159.88,130.72 160.74,130.8 161.6,130.87 162.46,130.94 163.32,131.01 164.17,131.08 165.03,131.15 165.89,131.22 166.75,131.28 167.61,131.34 168.47,131.41 169.33,131.47 170.18,131.53 171.04,131.58 171.9,131.64 172.76,131.69 173.62,131.75 174.47,131.8 175.33,131.85 176.19,131.9 177.05,131.95 177.91,132 178.77,132.04 179.62,132.09 180.48,132.13 181.34,132.18 182.2,132.22 183.06,132.26 183.92,132.3 184.78,132.34 185.63,132.38 186.49,132.41 187.35,132.45 188.21,132.49 189.07,132.52 189.92,132.56 190.78,132.59 191.64,132.62 192.5,132.65 193.36,132.68 194.22,132.72 195.08,132.75 195.93,132.77 196.79,132.8 197.65,132.83 198.51,132.86 199.37,132.88 200.22,132.91 201.08,132.93 201.94,132.96 202.8,132.98 203.66,133.01 204.52,133.03 205.38,133.05 206.23,133.07 207.09,133.1 207.95,133.12 208.81,133.14 209.67,133.16 210.53,133.18 211.38,133.19 212.24,133.21 213.1,133.23 213.96,133.25 214.82,133.27 215.67,133.28 216.53,133.3 217.39,133.32 218.25,133.33 219.11,133.35 219.97,133.36 220.83,133.38 221.68,133.39 222.54,133.41 223.4,133.42 224.26,133.43 225.12,133.45 225.97,133.46 226.83,133.47 227.69,133.48 228.55,133.49 229.41,133.51 230.27,133.52 231.12,133.53 231.98,133.54 232.84,133.55 233.7,133.56 234.56,133.57 235.42,133.58 236.28,133.59 237.13,133.6 237.99,133.61 238.85,133.62 239.71,133.63 240.57,133.64 241.42,133.64 242.28,133.65 243.14,133.66 244,133.67" fill="none" stroke="#2E9E5B" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="130.7" y="75.41" text-anchor="middle" font-size="10.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="7.35" dy="-4.41">-t</tspan><tspan dy="4.41" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(0.05</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="176.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >z=0.05：阴影面积 ≈ 1.056</tspan></text>
+<text x="129.33" y="201.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫</tspan><tspan font-size="8.05" dy="2.3">0</tspan><tspan font-size="8.05" dy="-7.13">∞</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="8.05" dy="-4.83">-t</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-size="8.05" dy="-4.83">n</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dt</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">!</tspan><tspan >：把 n! 乘回</tspan></text>
+<text x="129.33" y="227.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >发散级数 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∑ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">!</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-size="8.05" dy="-4.83">n</tspan><tspan dy="4.83"> 也有合法值</tspan></text>
+<text x="129.33" y="253.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >A 可解析延拓 ⇒ 积分给出 Borel 和</tspan></text>
+<text x="129.33" y="279.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >收敛级数的 Borel 和等于通常和</tspan></text></g></g>
+</svg>

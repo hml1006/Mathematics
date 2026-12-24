@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 364" width="880" height="364" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>层上同调</title>
+<defs>
+<clipPath id="kfe6b27_0"><rect x="22" y="86.5" width="258.67" height="264.33" rx="4"/></clipPath>
+<clipPath id="kfe6b27_1"><rect x="310.67" y="86.5" width="258.67" height="264.33" rx="4"/></clipPath>
+<clipPath id="kfe6b27_2"><rect x="599.33" y="86.5" width="258.67" height="264.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">层上同调</text>
+<rect x="14" y="56" width="274.67" height="294.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >黏合：交集上相符的局部片拼成整体</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="294.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：Hⁿ(X,F)=RⁿΓ，Γ 取整体截面</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="294.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Čech：覆盖足够细时逼近层上同调</tspan></text>
+<g clip-path="url(#kfe6b27_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >层：局部片在交集上相符</tspan></text>
+<ellipse cx="129.33" cy="60" rx="112" ry="42" fill="#eaebed" stroke="#6B7280" stroke-width="1.4"/>
+<ellipse cx="94" cy="60" rx="56" ry="30" fill="#c5d7f2" stroke="#2F6FD0" stroke-width="1.4"/>
+<ellipse cx="164" cy="60" rx="56" ry="30" fill="#a1d3b5" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="54" y="52.32" text-anchor="middle" font-size="12" fill="#285eb1" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="8.4" dy="2.4">1</tspan></text>
+<text x="204" y="52.32" text-anchor="middle" font-size="12" fill="#257e49" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="8.4" dy="2.4">2</tspan></text>
+<text x="72" y="83.46" text-anchor="middle" font-size="11" fill="#285eb1"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan font-size="7.7" dy="2.2">1</tspan></text>
+<text x="186" y="83.46" text-anchor="middle" font-size="11" fill="#257e49"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan font-size="7.7" dy="2.2">2</tspan></text>
+<text x="129.33" y="61.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∩</tspan></text>
+<line x1="129.33" y1="92" x2="129.33" y2="105.6" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,110 131.81,104.5 126.86,104.5" fill="#6B7280"/>
+<rect x="14" y="112" width="230" height="30" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129" y="128.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan font-size="8.4" dy="2.4">1</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-size="8.4" dy="2.4">U₁∩ U₂</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan font-size="8.4" dy="2.4">2</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-size="8.4" dy="2.4">U₁∩ U₂</tspan></text>
+<line x1="129.33" y1="144" x2="129.33" y2="155.6" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,160 131.81,154.5 126.86,154.5" fill="#6B7280"/>
+<rect x="32" y="162" width="194" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="180.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >存在唯一 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℱ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="220.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >局部相符 ⇒ 能拼成整体</tspan></text>
+<text x="129.33" y="245.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >黏合公理把层与预层分开</tspan></text></g></g>
+<g clip-path="url(#kfe6b27_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.75" dy="-5.25">n</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,ℱ)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-size="8.75" dy="-5.25">n</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Γ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,ℱ)</tspan></text>
+<rect x="18" y="32" width="58" height="28" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="47" y="47.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℱ</tspan></text>
+<line x1="76" y1="46" x2="90" y2="46" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="94,46 89,43.75 89,48.25" fill="#6B7280"/>
+<rect x="94" y="32" width="58" height="28" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="123" y="47.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="8.75" dy="-5.25">0</tspan></text>
+<line x1="152" y1="46" x2="166" y2="46" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="170,46 165,43.75 165,48.25" fill="#6B7280"/>
+<rect x="170" y="32" width="58" height="28" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="199" y="47.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="8.75" dy="-5.25">1</tspan></text>
+<line x1="228" y1="46" x2="242" y2="46" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="246,46 241,43.75 241,48.25" fill="#6B7280"/>
+<text x="82" y="86.32" text-anchor="start" font-size="12" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Γ</tspan></text>
+<line x1="47" y1="62" x2="47" y2="85.6" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="47,90 49.48,84.5 44.52,84.5" fill="#2E9E5B"/>
+<line x1="123" y1="62" x2="123" y2="85.6" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="123,90 125.47,84.5 120.53,84.5" fill="#2E9E5B"/>
+<line x1="199" y1="62" x2="199" y2="85.6" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="199,90 201.47,84.5 196.53,84.5" fill="#2E9E5B"/>
+<rect x="18" y="92" width="58" height="28" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="47" y="107.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Γ(ℱ)</tspan></text>
+<line x1="76" y1="106" x2="90" y2="106" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="94,106 89,103.75 89,108.25" fill="#6B7280"/>
+<rect x="94" y="92" width="58" height="28" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="123" y="107.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Γ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="7.7" dy="-4.62">0</tspan><tspan dy="4.62" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="152" y1="106" x2="166" y2="106" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="170,106 165,103.75 165,108.25" fill="#6B7280"/>
+<rect x="170" y="92" width="58" height="28" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="199" y="107.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Γ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="7.7" dy="-4.62">1</tspan><tspan dy="4.62" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="228" y1="106" x2="242" y2="106" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="246,106 241,103.75 241,108.25" fill="#6B7280"/>
+<text x="129.33" y="148.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Γ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,ℱ)=ℱ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="176.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Γ</tspan><tspan > 左正合，故需右导出</tspan></text>
+<text x="129.33" y="201.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >H⁰ 看整体截面，n≥1 记黏合障碍</tspan></text>
+<text x="129.33" y="228.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >测量局部拼成整体的障碍</tspan></text></g></g>
+<g clip-path="url(#kfe6b27_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >Čech 上链：只用手算的开覆盖</tspan></text>
+<rect x="14" y="38" width="86" height="28" rx="8" fill="#b0c8ed" stroke="#2F6FD0" stroke-width="1.3" fill-opacity="0.62"/>
+<text x="57" y="29.46" text-anchor="middle" font-size="11" fill="#285eb1" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="7.7" dy="2.2">1</tspan></text>
+<rect x="72" y="38" width="86" height="28" rx="8" fill="#b0dac1" stroke="#2E9E5B" stroke-width="1.3" fill-opacity="0.62"/>
+<text x="115" y="29.46" text-anchor="middle" font-size="11" fill="#27864d" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="7.7" dy="2.2">2</tspan></text>
+<rect x="130" y="38" width="86" height="28" rx="8" fill="#f3cdaa" stroke="#E07B1F" stroke-width="1.3" fill-opacity="0.62"/>
+<text x="173" y="29.46" text-anchor="middle" font-size="11" fill="#be691a" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="7.7" dy="2.2">3</tspan></text>
+<line x1="74" y1="52" x2="96" y2="52" stroke="#D14343" stroke-width="3" stroke-linecap="round"/>
+<line x1="132" y1="52" x2="154" y2="52" stroke="#D14343" stroke-width="3" stroke-linecap="round"/>
+<rect x="10" y="88" width="108" height="30" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="64" y="104.58" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="7.35" dy="-4.41">0</tspan><tspan dy="4.41" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∏</tspan><tspan font-size="7.35" dy="2.1">i</tspan><tspan dy="-2.1" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℱ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="7.35" dy="2.1">i</tspan><tspan dy="-2.1" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="120" y1="103" x2="135.6" y2="103" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="140,103 134.5,100.53 134.5,105.47" fill="#6B7280"/>
+<text x="130" y="95.65" text-anchor="middle" font-size="11" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan></text>
+<rect x="142" y="88" width="110" height="30" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="197" y="104.5" text-anchor="middle" font-size="10" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="7" dy="-4.2">1</tspan><tspan dy="4.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∏</tspan><tspan font-size="7" dy="2">i&lt;j</tspan><tspan dy="-2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℱ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="7" dy="2">ij</tspan><tspan dy="-2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="143.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >d 量出局部片在交集上的差</tspan></text>
+<rect x="12" y="156" width="52" height="12" rx="6" fill="#8fb1e6" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="50" y="156" width="52" height="12" rx="6" fill="#8fb1e6" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="88" y="156" width="52" height="12" rx="6" fill="#8fb1e6" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="126" y="156" width="52" height="12" rx="6" fill="#8fb1e6" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="164" y="156" width="52" height="12" rx="6" fill="#8fb1e6" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="202" y="156" width="52" height="12" rx="6" fill="#8fb1e6" stroke="#2F6FD0" stroke-width="0.8"/>
+<text x="129.33" y="191.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >覆盖越细，Čech 上同调越接近</tspan></text>
+<text x="129.33" y="218.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̌</tspan><tspan font-size="8.4" dy="-5.04">n</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(𝒰,ℱ)→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.4" dy="-5.04">n</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,ℱ)</tspan></text>
+<text x="129.33" y="245.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >定理 6.10：覆盖足够细时极限同构</tspan></text></g></g>
+</svg>

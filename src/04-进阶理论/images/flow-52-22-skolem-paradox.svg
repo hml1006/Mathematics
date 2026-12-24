@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 379" width="880" height="379" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Skolem 悖论的哲学意义</title>
+<defs>
+<clipPath id="k7457f5_0"><rect x="22" y="86.5" width="258.67" height="279.04" rx="4"/></clipPath>
+<clipPath id="k7457f5_1"><rect x="310.67" y="86.5" width="258.67" height="279.04" rx="4"/></clipPath>
+<clipPath id="k7457f5_2"><rect x="599.33" y="86.5" width="258.67" height="279.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Skolem 悖论的哲学意义</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Skolem's Paradox</text>
+<rect x="14" y="56" width="274.67" height="309.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：存在可数模型</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="309.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >悖论：内外基数不同</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="309.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >含义：「可数」相对于模型</tspan></text>
+<g clip-path="url(#k7457f5_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >Löwenheim-Skolem 定理</tspan></text>
+<rect x="20" y="32" width="218.67" height="44" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="55.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >一阶理论 T 有模型</tspan></text>
+<line x1="129.33" y1="80" x2="129.33" y2="98" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="129.33,104 132.71,96.5 125.96,96.5" fill="#6B7280"/>
+<rect x="20" y="106" width="218.67" height="54" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129.33" y="126" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >则存在可数模型 M₀</tspan></text>
+<text x="129.33" y="143.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >基数 |M₀| = ℵ₀</tspan></text>
+<circle cx="68" cy="196" r="7" fill="#82c59d" stroke="#2E9E5B" stroke-width="1.3"/>
+<circle cx="98" cy="196" r="7" fill="#82c59d" stroke="#2E9E5B" stroke-width="1.3"/>
+<circle cx="128" cy="196" r="7" fill="#82c59d" stroke="#2E9E5B" stroke-width="1.3"/>
+<circle cx="158" cy="196" r="7" fill="#82c59d" stroke="#2E9E5B" stroke-width="1.3"/>
+<circle cx="188" cy="196" r="7" fill="#82c59d" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129.33" y="234.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >元素可以一个个数出来</tspan></text></g></g>
+<g clip-path="url(#k7457f5_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >ZFC 的模型里外视角不同</tspan></text>
+<rect x="12" y="30" width="234.67" height="176" rx="8" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="129.33" y="48.32" text-anchor="middle" font-size="12" fill="#227644" font-weight="600"><tspan >模型外部：A 只是可数集</tspan></text>
+<rect x="30" y="72" width="198.67" height="114" rx="6" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.5"/>
+<text x="129.33" y="90.32" text-anchor="middle" font-size="12" fill="#23539c" font-weight="600"><tspan >模型 M 内部（ZFC）</tspan></text>
+<text x="129.33" y="116.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >认为 A 不可数</tspan></text>
+<circle cx="60" cy="144" r="6" fill="#e9a362" stroke="#E07B1F" stroke-width="1.2"/>
+<circle cx="86" cy="144" r="6" fill="#e9a362" stroke="#E07B1F" stroke-width="1.2"/>
+<circle cx="112" cy="144" r="6" fill="#e9a362" stroke="#E07B1F" stroke-width="1.2"/>
+<circle cx="138" cy="144" r="6" fill="#e9a362" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="162" y="146.25" text-anchor="middle" font-size="15" fill="#E07B1F" font-weight="600"><tspan >…</tspan></text>
+<text x="129.33" y="176.32" text-anchor="middle" font-size="12" fill="#E07B1F"><tspan >A 的元素：数不完</tspan></text>
+<text x="129.33" y="232.32" text-anchor="middle" font-size="12" fill="#D14343"><tspan >同一个集合 A：内不可数，外可数</tspan></text>
+<text x="129.33" y="260.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >「不可数」只是相对于模型而言</tspan></text></g></g>
+<g clip-path="url(#k7457f5_2)"><g transform="translate(599.33 86.5)"><rect x="36.21" y="32" width="186.24" height="42.67" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="55.21" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >一阶理论 ZFC</tspan></text>
+<line x1="129.33" y1="74.67" x2="129.33" y2="87.87" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,92.67 132.03,86.67 126.63,86.67" fill="#1F2933"/>
+<rect x="36.21" y="92.67" width="186.24" height="42.67" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129.33" y="115.87" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >多种基数的模型</tspan></text>
+<line x1="129.33" y1="135.33" x2="129.33" y2="148.53" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,153.33 132.03,147.33 126.63,147.33" fill="#1F2933"/>
+<rect x="36.21" y="153.33" width="186.24" height="42.67" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="176.54" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >基数不被唯一确定</tspan></text>
+<text x="129.33" y="228.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan >Putnam：据此质疑数学实在论</tspan></text></g></g>
+</svg>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 415" width="880" height="415" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>T(1) 定理</title>
+<defs>
+<clipPath id="kb23441_0"><rect x="22" y="105" width="258.67" height="296.33" rx="4"/></clipPath>
+<clipPath id="kb23441_1"><rect x="310.67" y="86.5" width="258.67" height="314.83" rx="4"/></clipPath>
+<clipPath id="kb23441_2"><rect x="599.33" y="105" width="258.67" height="296.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">T(1) 定理</text>
+<rect x="14" y="56" width="274.67" height="345.33" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="49" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >设</tspan><tspan >定</tspan><tspan >：</tspan><tspan >T</tspan><tspan > </tspan><tspan >L</tspan><tspan >²</tspan><tspan > </tspan><tspan >有</tspan><tspan >界</tspan><tspan > </tspan><tspan >⇔</tspan><tspan > </tspan><tspan >T</tspan><tspan >(</tspan><tspan >1</tspan><tspan >)</tspan><tspan >,</tspan><tspan > </tspan><tspan >T</tspan><tspan >*</tspan><tspan >(</tspan><tspan >1</tspan><tspan >)</tspan><tspan > </tspan><tspan >∈</tspan><tspan > </tspan></text>
+<text x="48" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >BMO</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="345.33" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >必要：L² 有界推出 T(1) ∈ BMO</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="345.33" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="49" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >充</tspan><tspan >分</tspan><tspan >：</tspan><tspan >Littlewood-Paley</tspan><tspan > </tspan><tspan >+</tspan><tspan > </tspan></text>
+<text x="625.33" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >Cotlar-Stein</tspan></text>
+<g clip-path="url(#kb23441_0)"><g transform="translate(22 105)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >T 具有 CZ 核时的等价刻画</tspan></text>
+<rect x="4" y="22" width="108" height="48" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="58" y="47.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >T 在 L² 上有界</tspan></text>
+<rect x="146.67" y="22" width="108" height="48" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="200.67" y="47.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1),</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-size="8.05" dy="-4.83">*</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1)∈</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">BMO</tspan></text>
+<line x1="114" y1="34" x2="140.67" y2="34" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="144.67,34 139.67,31.75 139.67,36.25" fill="#E07B1F"/>
+<line x1="114" y1="34" x2="118" y2="34" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="114,34 119,36.25 119,31.75" fill="#E07B1F"/>
+<line x1="144.67" y1="58" x2="118" y2="58" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="114,58 119,60.25 119,55.75" fill="#E07B1F"/>
+<line x1="144.67" y1="58" x2="140.67" y2="58" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="144.67,58 139.67,55.75 139.67,60.25" fill="#E07B1F"/>
+<line x1="18" y1="142" x2="114" y2="142" stroke="#E5E7EB" stroke-width="1.2" stroke-linecap="round"/>
+<polyline points="18,129.63 21.2,129.09 24.4,128.49 27.6,127.83 30.8,127.08 34,126.23 37.2,125.26 40.4,124.15 43.6,122.86 46.8,121.33 50,119.51 53.2,117.3 56.4,114.55 59.6,111.03 62.8,106.4 66,100 69.2,106.4 72.4,111.03 75.6,114.55 78.8,117.3 82,119.51 85.2,121.33 88.4,122.86 91.6,124.15 94.8,125.26 98,126.23 101.2,127.08 104.4,127.83 107.6,128.49 110.8,129.09 114,129.63" fill="none" stroke="#2F6FD0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="66" y="159.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan >CZ 核：衰减</tspan></text>
+<rect x="146" y="92" width="100" height="48" rx="4" fill="#efeaf7" stroke="#7A4FBF" stroke-width="1.3"/>
+<line x1="152" y1="116" x2="240" y2="116" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<polyline points="152,116 154.93,113.22 157.87,110.71 160.8,108.72 163.73,107.44 166.67,107 169.6,107.44 172.53,108.72 175.47,110.71 178.4,113.22 181.33,116 184.27,118.78 187.2,121.29 190.13,123.28 193.07,124.56 196,125 198.93,124.56 201.87,123.28 204.8,121.29 207.73,118.78 210.67,116 213.6,113.22 216.53,110.71 219.47,108.72 222.4,107.44 225.33,107 228.27,107.44 231.2,108.72 234.13,110.71 237.07,113.22 240,116" fill="none" stroke="#7A4FBF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="196" y="159.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF"><tspan >BMO：振荡有界</tspan></text>
+<text x="129.33" y="192.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >当且仅当：两个 BMO 条件同时成立</tspan></text>
+<text x="129.33" y="220.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >只检验两个函数，而非全部输入</tspan></text></g></g>
+<g clip-path="url(#kb23441_1)"><g transform="translate(310.67 86.5)"><rect x="36.21" y="8" width="186.24" height="48.67" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="34.21" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >T 在 L² 上有界</tspan></text>
+<line x1="129.33" y1="56.67" x2="129.33" y2="65.87" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,70.67 132.03,64.67 126.63,64.67" fill="#1F2933"/>
+<rect x="36.21" y="70.67" width="186.24" height="48.67" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="129.33" y="96.87" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >方体 Q 上振荡 ≤ C‖T(1)‖</tspan></text>
+<line x1="129.33" y1="119.33" x2="129.33" y2="128.53" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,133.33 132.03,127.33 126.63,127.33" fill="#1F2933"/>
+<rect x="36.21" y="133.33" width="186.24" height="48.67" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="159.54" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1)∈</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">BMO</tspan></text>
+<rect x="30" y="196" width="198.67" height="60" rx="4" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="40" y="209.89" text-anchor="start" font-size="11.5" fill="#2F6FD0"><tspan >Q</tspan></text>
+<line x1="40" y1="228" x2="218.67" y2="228" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<polyline points="42,228 47.82,220.36 53.64,215.64 59.47,215.64 65.29,220.36 71.11,228 76.93,235.64 82.76,240.36 88.58,240.36 94.4,235.64 100.22,228 106.04,220.36 111.87,215.64 117.69,215.64 123.51,220.36 129.33,228 135.16,235.64 140.98,240.36 146.8,240.36 152.62,235.64 158.44,228 164.27,220.36 170.09,215.64 175.91,215.64 181.73,220.36 187.56,228 193.38,235.64 199.2,240.36 205.02,240.36 210.84,235.64 216.67,228" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="129.33" y="275.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >由 L² 有界性 + BMO 定义直接推出</tspan></text></g></g>
+<g clip-path="url(#kb23441_2)"><g transform="translate(599.33 105)"><text x="129.33" y="12.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >充分性：Littlewood-Paley 分解</tspan></text>
+<rect x="20.33" y="26" width="218" height="26" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="53.33" y="40.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >项</tspan></text>
+<text x="162.33" y="40.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >控制手段</tspan></text>
+<rect x="20.33" y="52" width="218" height="26" rx="0" fill="#d5e2f6" stroke="none" stroke-width="1.2"/>
+<rect x="20.33" y="52" width="66" height="26" rx="0" fill="#d5e2f6" stroke="none" stroke-width="1.2"/>
+<text x="53.33" y="66.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >对角项</tspan></text>
+<text x="162.33" y="66.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >CZ 核控制</tspan></text>
+<rect x="20.33" y="78" width="218" height="26" rx="0" fill="#f9e5d2" stroke="none" stroke-width="1.2"/>
+<rect x="20.33" y="78" width="66" height="26" rx="0" fill="#f9e5d2" stroke="none" stroke-width="1.2"/>
+<text x="53.33" y="92.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >非对角项</tspan></text>
+<text x="162.33" y="92.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >几乎正交估计</tspan></text>
+<line x1="20.33" y1="26" x2="20.33" y2="104" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="86.33" y1="26" x2="86.33" y2="104" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="238.33" y1="26" x2="238.33" y2="104" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="20.33" y1="26" x2="238.33" y2="26" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="20.33" y1="52" x2="238.33" y2="52" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="20.33" y1="78" x2="238.33" y2="78" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="20.33" y1="104" x2="238.33" y2="104" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<rect x="8" y="114" width="242.67" height="44" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="137.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Cotlar–Stein 引理：合并得 L² 有界</tspan></text>
+<line x1="20" y1="206" x2="242.67" y2="206" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="26" y="184" width="34" height="22" rx="3" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="43" y="221.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan >Δ₀</tspan></text>
+<rect x="64" y="184" width="40" height="22" rx="3" fill="#95ced2" stroke="#14919B" stroke-width="1.3"/>
+<text x="84" y="221.89" text-anchor="middle" font-size="11.5" fill="#14919B"><tspan >Δ₁</tspan></text>
+<rect x="112" y="184" width="48" height="22" rx="3" fill="#f1c49a" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="136" y="221.89" text-anchor="middle" font-size="11.5" fill="#E07B1F"><tspan >Δ₂</tspan></text>
+<rect x="170" y="184" width="58" height="22" rx="3" fill="#c3b0e2" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="199" y="221.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF"><tspan >Δ₃</tspan></text>
+<text x="129.33" y="254.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >T = Σ T</tspan><tspan font-size="8.4" dy="2.4">j</tspan><tspan dy="-2.4">：不同频段块几乎正交</tspan></text>
+<text x="129.33" y="277.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >非对角项 j≠k 由几乎正交性压住</tspan></text></g></g>
+</svg>

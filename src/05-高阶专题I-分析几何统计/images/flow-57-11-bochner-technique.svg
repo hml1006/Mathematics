@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 433" width="880" height="433" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Bochner 技巧与消失定理</title>
+<defs>
+<clipPath id="kec6b2f_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kec6b2f_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kec6b2f_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Bochner 技巧与消失定理</text>
+<rect x="14" y="56" width="274.67" height="363.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >公式：三项能量账</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="363.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >积分：调和 1-形式的两项非负</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="363.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：正 Ricci ⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="9.1" dy="2.6">1</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=0</tspan></text>
+<g clip-path="url(#kec6b2f_0)"><g transform="translate(22 86.5)"><text x="129" y="18.9" text-anchor="middle" font-size="15" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1/2Δ|∇ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-size="10.5" dy="-6.3">2</tspan></text>
+<text x="129" y="47.48" text-anchor="middle" font-size="18" fill="#6B7280" font-weight="700"><tspan >=</tspan></text>
+<rect x="20" y="62" width="218" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="80.03" text-anchor="middle" font-size="13.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|∇</tspan><tspan font-size="9.45" dy="-5.67">2</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-size="9.45" dy="-5.67">2</tspan></text>
+<text x="129" y="108.04" text-anchor="middle" font-size="14" fill="#6B7280" font-weight="600"><tspan >+</tspan></text>
+<rect x="20" y="118" width="218" height="32" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="136.03" text-anchor="middle" font-size="13.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟨∇ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,∇Δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟩</tspan></text>
+<text x="129" y="164.04" text-anchor="middle" font-size="14" fill="#6B7280" font-weight="600"><tspan >+</tspan></text>
+<rect x="20" y="174" width="218" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="192.02" text-anchor="middle" font-size="13.5" fill="#1F2933"><tspan >Ric</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(∇ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,∇ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129" y="231.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >三项：Hess 平方、梯度–Laplacian 耦合、Ricci</tspan></text>
+<text x="129" y="259.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >积分并分部：第二项换号，Ricci 项保号</tspan></text>
+<text x="129" y="288.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >正 Ricci 让第三项非负</tspan></text></g></g>
+<g clip-path="url(#kec6b2f_1)"><g transform="translate(310.67 86.5)"><text x="129" y="16.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >对调和 1-形式 ω 积分</tspan></text>
+<rect x="8" y="32" width="242" height="54" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="60.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">0=∫</tspan><tspan font-size="8.75" dy="2.5">M</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|∇ω|</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+∫</tspan><tspan font-size="8.75" dy="2.5">M</tspan><tspan dy="-2.5">Ric</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(ω</tspan><tspan font-size="8.75" dy="-5.25">sharp</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,ω</tspan><tspan font-size="8.75" dy="-5.25">sharp</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<ellipse cx="129" cy="140" rx="104" ry="44" fill="#f0f5fc" stroke="#2F6FD0" stroke-width="1.5"/>
+<line x1="46" y1="122" x2="116.01" y2="118.22" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="120,118 114.89,116.02 115.13,120.52" fill="#2F6FD0"/>
+<line x1="52" y1="134" x2="120.01" y2="130.22" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="124,130 118.88,128.03 119.13,132.52" fill="#2F6FD0"/>
+<line x1="58" y1="146" x2="124.01" y2="142.23" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="128,142 122.88,140.04 123.14,144.53" fill="#2F6FD0"/>
+<line x1="64" y1="158" x2="128.01" y2="154.23" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="132,154 126.88,152.05 127.14,156.54" fill="#2F6FD0"/>
+<path d="M150 160 Q176.06 132.32 210.01 130.24" fill="none" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="214,130 208.87,128.06 209.15,132.55" fill="#2F6FD0"/>
+<text x="210" y="123.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan></text>
+<rect x="8" y="198" width="108" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="62" y="216.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫|∇ω|</tspan><tspan font-size="7.7" dy="-4.62">2</tspan><tspan dy="4.62" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥0</tspan></text>
+<rect x="142" y="198" width="108" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="196" y="216.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫</tspan><tspan >Ric</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥0</tspan></text>
+<text x="129" y="254.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >两项都非负，加起来却等于 0</tspan></text>
+<text x="129" y="282.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan >⇒ 每一项都必须为 0</tspan></text></g></g>
+<g clip-path="url(#kec6b2f_2)"><g transform="translate(599.33 86.5)"><text x="129" y="16.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >正 Ricci 下调和形式消失</tspan></text>
+<rect x="36.21" y="32" width="186.24" height="29.2" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129.33" y="48.33" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Ric</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&gt;0</tspan></text>
+<line x1="129.33" y1="61.2" x2="129.33" y2="68.4" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,73.2 132.03,67.2 126.63,67.2" fill="#1F2933"/>
+<rect x="36.21" y="73.2" width="186.24" height="29.2" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="89.52" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫|∇ω|</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0, ∫</tspan><tspan >Ric</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan></text>
+<line x1="129.33" y1="102.4" x2="129.33" y2="109.6" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,114.4 132.03,108.4 126.63,108.4" fill="#1F2933"/>
+<rect x="36.21" y="114.4" width="186.24" height="29.2" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129.33" y="130.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ω=0</tspan></text>
+<line x1="129.33" y1="143.6" x2="129.33" y2="150.8" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,155.6 132.03,149.6 126.63,149.6" fill="#1F2933"/>
+<rect x="36.21" y="155.6" width="186.24" height="29.2" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="171.93" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℋ</tspan><tspan font-size="8.05" dy="-4.83">1</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">0</tspan><tspan >}</tspan></text>
+<line x1="129.33" y1="184.8" x2="129.33" y2="192" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,196.8 132.03,190.8 126.63,190.8" fill="#1F2933"/>
+<rect x="36.21" y="196.8" width="186.24" height="29.2" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="129.33" y="213.12" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=0</tspan></text>
+<text x="129" y="258.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >排除了所有非零调和 1-形式</tspan></text>
+<text x="129" y="286.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >拓扑推论：第一 Betti 数为 0</tspan></text>
+<text x="129" y="314.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >Bochner 技巧：曲率 ⇒ 消失定理</tspan></text></g></g>
+</svg>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 366" width="880" height="366" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>分布与对合性</title>
+<defs>
+<clipPath id="k947895_0"><rect x="22" y="86.5" width="258.67" height="266.33" rx="4"/></clipPath>
+<clipPath id="k947895_1"><rect x="310.67" y="86.5" width="258.67" height="266.33" rx="4"/></clipPath>
+<clipPath id="k947895_2"><rect x="599.33" y="86.5" width="258.67" height="266.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">分布与对合性</text>
+<rect x="14" y="56" width="274.67" height="296.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >分布：每点指定 k 维子空间</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="296.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对合：交换子仍在分布内</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="296.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Frobenius：可积 ⇔ 对合，得叶片</tspan></text>
+<g clip-path="url(#k947895_0)"><g transform="translate(22 86.5)"><text x="129.33" y="12.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan > 维分布 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">𝒟⊆ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">TM</tspan></text>
+<path d="M233 96 C233 104 227.73 113.07 219.07 120 C210.4 126.93 196.01 133.57 181 137.57 C165.99 141.57 146.33 144 129 144 C111.67 144 92.01 141.57 77 137.57 C61.99 133.57 47.6 126.93 38.93 120 C30.27 113.07 25 104 25 96 C25 88 30.27 78.93 38.93 72 C47.6 65.07 61.99 58.43 77 54.43 C92.01 50.43 111.67 48 129 48 C146.33 48 165.99 50.43 181 54.43 C196.01 58.43 210.4 65.07 219.07 72 C227.73 78.93 233 88 233 96 Z" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="45" y1="96" x2="61.29" y2="89.49" stroke="#14919B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="65,88 59.52,87.77 61.19,91.95" fill="#14919B"/>
+<line x1="75" y1="104" x2="91.29" y2="97.49" stroke="#14919B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="95,96 89.52,95.77 91.19,99.95" fill="#14919B"/>
+<line x1="105" y1="94" x2="121.29" y2="87.49" stroke="#14919B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="125,86 119.52,85.77 121.19,89.95" fill="#14919B"/>
+<line x1="135" y1="104" x2="151.29" y2="97.49" stroke="#14919B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="155,96 149.52,95.77 151.19,99.95" fill="#14919B"/>
+<line x1="165" y1="94" x2="181.29" y2="87.49" stroke="#14919B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="185,86 179.52,85.77 181.19,89.95" fill="#14919B"/>
+<line x1="61" y1="122" x2="77.29" y2="115.49" stroke="#14919B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="81,114 75.52,113.77 77.19,117.95" fill="#14919B"/>
+<line x1="91" y1="124" x2="107.29" y2="117.49" stroke="#14919B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="111,116 105.52,115.77 107.19,119.95" fill="#14919B"/>
+<line x1="125" y1="118" x2="141.29" y2="111.49" stroke="#14919B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="145,110 139.52,109.77 141.19,113.95" fill="#14919B"/>
+<line x1="157" y1="124" x2="173.29" y2="117.49" stroke="#14919B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="177,116 171.52,115.77 173.19,119.95" fill="#14919B"/>
+<line x1="187" y1="112" x2="203.29" y2="105.49" stroke="#14919B" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="207,104 201.52,103.77 203.19,107.95" fill="#14919B"/>
+<circle cx="108" cy="104" r="4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<line x1="108" y1="104" x2="144.77" y2="89.99" stroke="#D14343" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="150,88 142.34,87.55 144.58,93.44" fill="#D14343"/>
+<text x="94" y="125.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan></text>
+<text x="156" y="92.32" text-anchor="start" font-size="12" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">𝒟</tspan><tspan font-size="8.4" dy="2.4">p</tspan></text>
+<text x="129.33" y="169.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1</tspan><tspan > 时就是每点给一个方向</tspan></text>
+<rect x="14" y="184" width="230" height="38" rx="6" fill="#def0f1" stroke="#14919B" stroke-width="1.3"/>
+<text x="129" y="204.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">𝒟</tspan><tspan font-size="8.75" dy="2.5">p</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊆ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-size="8.75" dy="2.5">p</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">𝒟</tspan><tspan font-size="8.75" dy="2.5">p</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan></text>
+<text x="129.33" y="247.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >k 维子丛，光滑地随点变化</tspan></text></g></g>
+<g clip-path="url(#k947895_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >任意截面 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈Γ(𝒟)</tspan></text>
+<rect x="26" y="26" width="206" height="112" rx="6" fill="#FAFAFA" stroke="#E5E7EB" stroke-width="1.2"/>
+<line x1="26" y1="26" x2="26" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="77.5" y1="26" x2="77.5" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="129" y1="26" x2="129" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="180.5" y1="26" x2="180.5" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="232" y1="26" x2="232" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="26" y1="26" x2="232" y2="26" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="26" y1="82" x2="232" y2="82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="26" y1="138" x2="232" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="58" y1="122" x2="109.21" y2="118.34" stroke="#2F6FD0" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="114,118 107.82,115.73 108.21,121.12" fill="#2F6FD0"/>
+<line x1="114" y1="118" x2="105.06" y2="78.68" stroke="#E07B1F" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="104,74 102.7,80.45 107.96,79.25" fill="#E07B1F"/>
+<line x1="58" y1="122" x2="43.78" y2="86.46" stroke="#E07B1F" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="42,82 41.72,88.57 46.74,86.57" fill="#E07B1F"/>
+<line x1="42" y1="82" x2="89.23" y2="76.55" stroke="#2F6FD0" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="94,76 87.73,74.01 88.35,79.37" fill="#2F6FD0"/>
+<line x1="94" y1="76" x2="101.34" y2="74.16" stroke="#D14343" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="3 2"/>
+<polygon points="106,73 99.52,71.84 100.83,77.07" fill="#D14343"/>
+<text x="88" y="137.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan></text>
+<text x="120" y="105.89" text-anchor="middle" font-size="11.5" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan></text>
+<text x="36" y="115.89" text-anchor="middle" font-size="11.5" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan></text>
+<text x="68" y="73.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan></text>
+<text x="112" y="71.89" text-anchor="middle" font-size="11.5" fill="#D14343" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan></text>
+<text x="129.33" y="161.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >两条路径终点之差就是 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan></text>
+<rect x="6" y="176" width="246" height="36" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="195.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]∈Γ(𝒟)</tspan><tspan > ⇒ 对合</tspan></text>
+<text x="129.33" y="236.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >交换子不跑出分布，称为对合</tspan></text></g></g>
+<g clip-path="url(#k947895_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >Frobenius 定理：可积 ⇔ 对合</tspan></text>
+<path d="M233 92 C233 100 227.73 109.07 219.07 116 C210.4 122.93 196.01 129.57 181 133.57 C165.99 137.57 146.33 140 129 140 C111.67 140 92.01 137.57 77 133.57 C61.99 129.57 47.6 122.93 38.93 116 C30.27 109.07 25 100 25 92 C25 84 30.27 74.93 38.93 68 C47.6 61.07 61.99 54.43 77 50.43 C92.01 46.43 111.67 44 129 44 C146.33 44 165.99 46.43 181 50.43 C196.01 54.43 210.4 61.07 219.07 68 C227.73 74.93 233 84 233 92 Z" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="34,86 84,78 138,86 192,78 224,84 224,108 192,102 138,110 84,102 34,110" fill="#a1d3b5" stroke="none" stroke-width="1.2"/>
+<path d="M34 62 C42.33 60.67 66.67 54 84 54 C101.33 54 120 62 138 62 C156 62 177.67 54.33 192 54 C206.33 53.67 218.67 59 224 60" fill="none" stroke="#14919B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 86 C42.33 84.67 66.67 78 84 78 C101.33 78 120 86 138 86 C156 86 177.67 78.33 192 78 C206.33 77.67 218.67 83 224 84" fill="none" stroke="#14919B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 110 C42.33 108.67 66.67 102 84 102 C101.33 102 120 110 138 110 C156 110 177.67 102.33 192 102 C206.33 101.67 218.67 107 224 108" fill="none" stroke="#14919B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 134 C42.33 132.67 66.67 126 84 126 C101.33 126 120 134 138 134 C156 134 177.67 126.33 192 126 C206.33 125.67 218.67 131 224 132" fill="none" stroke="#14919B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="126" cy="100" r="4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="134" y="101.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan></text>
+<text x="198" y="103.89" text-anchor="middle" font-size="11.5" fill="#227644" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan></text>
+<text x="129.33" y="163.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >积分流形叶片层层铺满流形</tspan></text>
+<rect x="8" y="178" width="242" height="38" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">𝒟</tspan><tspan > 可积 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟺</tspan><tspan > </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">𝒟</tspan><tspan > 对合</tspan></text>
+<text x="129.33" y="242.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >过每点存在唯一极大积分流形</tspan></text></g></g>
+</svg>

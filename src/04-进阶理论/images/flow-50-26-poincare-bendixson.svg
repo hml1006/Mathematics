@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 371" width="880" height="371" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Poincaré-Bendixson 定理</title>
+<defs>
+<clipPath id="kc401e9_0"><rect x="22" y="86.5" width="258.67" height="271.04" rx="4"/></clipPath>
+<clipPath id="kc401e9_1"><rect x="310.67" y="86.5" width="258.67" height="271.04" rx="4"/></clipPath>
+<clipPath id="kc401e9_2"><rect x="599.33" y="86.5" width="258.67" height="271.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Poincaré-Bendixson 定理</text>
+<rect x="14" y="56" width="274.67" height="301.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >前提：平面 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="9.1" dy="-5.46">1</tspan><tspan dy="5.46"> 向量场，轨道有界</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="301.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >三种归宿：点、环、连接轨</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="301.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >推论：二维连续系统无混沌</tspan></text>
+<g clip-path="url(#kc401e9_0)"><g transform="translate(22 86.5)"><ellipse cx="129" cy="106" rx="104" ry="66" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="212.98,137.18 216.18,132.93 218.81,128.54 220.86,124.04 222.32,119.46 223.2,114.85 223.48,110.24 223.18,105.66 222.31,101.15 220.88,96.73 218.91,92.45 216.42,88.32 213.44,84.39 209.99,80.67 206.12,77.19 201.85,73.98 197.22,71.05 192.28,68.42 187.06,66.11 181.6,64.13 175.96,62.48 170.18,61.19 164.29,60.24 158.36,59.65 152.42,59.41 146.52,59.52 140.7,59.98 135,60.76 129.47,61.87 124.15,63.29 119.07,65 114.26,66.99 109.76,69.23 105.6,71.71 101.8,74.4 98.38,77.28 95.37,80.32 92.78,83.5 90.63,86.79 88.91,90.17 87.65,93.6 86.83,97.07 86.46,100.53 86.53,103.98 87.04,107.38 87.96,110.7 89.3,113.93 91.02,117.03 93.11,120 95.55,122.8 98.31,125.42 101.37,127.84 104.69,130.06 108.24,132.05 112,133.8 115.92,135.31 119.98,136.58 124.15,137.58 128.38,138.33 132.64,138.82 136.91,139.05 141.14,139.03 145.31,138.76 149.38,138.26 153.32,137.52 157.12,136.56 160.73,135.39 164.14,134.03 167.33,132.5 170.27,130.79 172.95,128.95 175.35,126.97 177.47,124.89 179.28,122.71 180.79,120.47 181.99,118.17 182.88,115.84 183.45,113.5 183.72,111.16 183.68,108.85 183.35,106.58 182.74,104.37 181.86,102.23 180.72,100.19 179.34,98.25 177.74,96.43 175.93,94.73 173.94,93.17 171.79,91.77 169.5,90.51 167.1,89.42 164.6,88.49 162.03,87.72 159.42,87.13 156.78,86.7 154.14,86.44 151.53,86.34 148.96,86.4 146.45,86.61 144.02,86.97 141.7,87.47 139.49,88.09 137.41,88.83 135.48,89.68 133.71,90.63 132.1,91.66 130.66,92.76 129.41,93.92 128.34,95.13 127.46,96.37 126.76,97.63" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="129.41" y1="93.92" x2="129.78" y2="93.4" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="126.76,97.63 132.92,94.04 128.15,90.64" fill="#E07B1F"/>
+<circle cx="212.98" cy="137.18" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="140.98" y="159.5" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="2.4">0</tspan></text>
+<circle cx="96" cy="88" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="172" cy="122" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="96" y="82.32" text-anchor="middle" font-size="12" fill="#D14343"><tspan >p</tspan></text>
+<text x="172" y="144.32" text-anchor="middle" font-size="12" fill="#D14343"><tspan >q</tspan></text>
+<text x="42" y="63.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="600"><tspan >D</tspan></text>
+<text x="129.33" y="200.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̇=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℝ</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25"> 上 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="8.75" dy="-5.25">1</tspan><tspan dy="5.25"> 向量场</tspan></text>
+<text x="129.33" y="226.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >正向轨道闭包紧，只含有限个不动点</tspan></text>
+<text x="129.33" y="252.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >轨道长期被限制在紧集 D 内</tspan></text></g></g>
+<g clip-path="url(#kc401e9_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="16.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan >-极限集只能是下列之一</tspan></text>
+<circle cx="48" cy="72" r="34" fill="none" stroke="#E5E7EB" stroke-width="1.4" stroke-dasharray="3 3"/>
+<polyline points="72.25,58 70.69,55.97 68.97,54.11 67.1,52.43 65.09,50.93 62.98,49.64 60.77,48.56 58.49,47.69 56.16,47.05 53.8,46.62 51.43,46.41 49.07,46.42 46.74,46.65 44.47,47.09 42.26,47.72 40.14,48.56 38.12,49.57 36.22,50.76 34.45,52.1 32.83,53.59 31.37,55.21 30.07,56.94 28.95,58.76 28.01,60.66 27.26,62.62 26.69,64.63 26.32,66.65 26.14,68.69 26.15,70.71 26.34,72.7 26.71,74.65 27.25,76.53 27.96,78.34 28.83,80.06 29.83,81.67 30.97,83.17 32.24,84.54 33.6,85.78 35.06,86.87 36.6,87.81 38.21,88.6 39.85,89.23 41.54,89.69 43.23,90 44.93,90.14 46.62,90.13 48.27,89.96 49.89,89.64 51.45,89.18 52.94,88.59 54.35,87.87 55.67,87.03 56.9,86.08 58.01,85.04 59.01,83.91 59.89,82.71 60.64,81.45 61.27,80.14 61.76,78.8 62.12,77.43 62.34,76.06 62.44,74.7 62.41,73.35 62.25,72.03 61.98,70.75 61.59,69.51 61.1,68.34 60.51,67.24 59.82,66.21 59.06,65.27 58.22,64.42 57.33,63.67 56.38,63.01 55.39,62.45 54.37,62 53.33,61.66 52.28,61.42 51.24,61.28 50.2,61.24 49.19,61.3 48.2,61.46 47.25,61.7 46.35,62.03 45.5,62.43 44.71,62.9 43.99,63.44 43.34,64.03 42.75,64.66 42.25,65.34 41.82,66.04 41.48,66.77 41.21,67.51 41.02,68.25 40.9,68.99 40.87,69.71 40.9,70.42 41,71.1 41.17,71.75 41.39,72.37 41.67,72.93 41.99,73.46 42.36,73.93 42.76,74.35 43.18,74.71 43.63,75.01 44.09,75.26 44.56,75.45 45.03,75.58 45.49,75.66 45.94,75.68 46.37,75.65" fill="none" stroke="#2F6FD0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="45.03" y1="75.58" x2="41.98" y2="75.41" stroke="#2F6FD0" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="46.37,75.65 41.02,72.88 40.75,77.83" fill="#2F6FD0"/>
+<circle cx="48" cy="72" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="48" y="124.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >① 不动点</tspan></text>
+<circle cx="129" cy="72" r="34" fill="none" stroke="#E5E7EB" stroke-width="1.4" stroke-dasharray="3 3"/>
+<circle cx="129" cy="72" r="21" fill="none" stroke="#2E9E5B" stroke-width="2"/>
+<polyline points="157.19,61.74 156.43,60.02 155.57,58.35 154.6,56.74 153.54,55.19 152.39,53.73 151.15,52.34 149.83,51.03 148.43,49.81 146.95,48.69 145.42,47.66 143.83,46.73 142.18,45.9 140.49,45.19 138.76,44.58 137.01,44.08 135.22,43.69 133.42,43.42 131.62,43.26 129.8,43.22 128,43.29 126.2,43.47 124.43,43.77 122.68,44.17 120.96,44.69 119.28,45.3 117.65,46.03 116.07,46.85 114.55,47.76 113.09,48.77 111.71,49.86 110.39,51.04 109.16,52.3 108.01,53.62 106.95,55.02 105.98,56.47 105.1,57.98 104.32,59.54 103.65,61.13 103.08,62.77 102.61,64.43 102.25,66.12 101.99,67.82 101.85,69.53 101.81,71.24 101.88,72.95 102.06,74.64 102.34,76.32 102.72,77.97 103.21,79.59 103.8,81.17 104.48,82.71 105.26,84.2 106.13,85.63 107.08,87.01 108.12,88.32 109.23,89.55 110.42,90.71 111.67,91.8 112.99,92.79 114.36,93.71 115.78,94.53 117.25,95.26 118.76,95.89 120.3,96.42 121.87,96.86 123.46,97.2 125.06,97.43 126.67,97.57 128.28,97.6 129.89,97.53 131.49,97.36 133.06,97.09 134.62,96.72 136.14,96.26 137.63,95.71 139.07,95.06 140.47,94.32 141.82,93.51 143.11,92.61 144.34,91.63 145.5,90.58 146.58,89.46 147.6,88.28 148.53,87.04 149.39,85.75 150.16,84.41 150.84,83.03 151.43,81.61 151.93,80.16 152.33,78.69 152.64,77.2 152.86,75.69 152.98,74.18 153.01,72.67 152.94,71.16 152.78,69.67 152.52,68.19 152.17,66.74 151.74,65.31 151.21,63.92 150.6,62.56 149.91,61.25 149.14,59.99 148.29,58.79 147.37,57.64 146.39,56.56 145.34,55.54 144.23,54.6 143.07,53.73 141.86,52.93" fill="none" stroke="#2F6FD0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="145.34" y1="55.54" x2="145.38" y2="55.57" stroke="#2F6FD0" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="141.86,52.93 144.77,58.21 147.75,54.25" fill="#2F6FD0"/>
+<text x="129" y="124.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >② 周期轨道</tspan></text>
+<circle cx="210" cy="72" r="34" fill="none" stroke="#E5E7EB" stroke-width="1.4" stroke-dasharray="3 3"/>
+<path d="M200 74 C203.33 70.33 213.33 54.67 220 52 C226.67 49.33 236.67 53 240 58 C243.33 63 243 76.67 240 82 C237 87.33 228.17 90.67 222 90 C215.83 89.33 206.17 80 203 78" fill="none" stroke="#D14343" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="236" y1="84" x2="235.11" y2="84.89" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="232,88 237.64,85.86 234.14,82.36" fill="#D14343"/>
+<circle cx="198" cy="73" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="182" y1="64" x2="196" y2="71" stroke="#D14343" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="196" y1="76" x2="182" y2="84" stroke="#D14343" stroke-width="1.3" stroke-linecap="round"/>
+<text x="210" y="124.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan >③ 同宿/异宿</tspan></text>
+<text x="129.33" y="162.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >有界轨道的 ω-极限集只有这三类</tspan></text>
+<text x="129.33" y="188.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >① 一个不动点　② 一条周期轨道</tspan></text>
+<text x="129.33" y="214.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >③ 不动点 + 连接它们的同宿/异宿轨</tspan></text>
+<text x="129.33" y="240.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >轨道被紧集困住，不能更复杂</tspan></text></g></g>
+<g clip-path="url(#kc401e9_2)"><g transform="translate(599.33 86.5)"><rect x="10" y="28" width="104" height="44" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="62" y="51.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >有界轨道 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">γ</tspan><tspan font-size="9.1" dy="-5.46">+</tspan></text>
+<rect x="150" y="10" width="94" height="36" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="197" y="29.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >不动点</tspan></text>
+<rect x="150" y="58" width="94" height="36" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="197" y="77.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >周期轨道</tspan></text>
+<line x1="114" y1="42" x2="143.1" y2="31.73" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="148,30 140.9,29.41 142.84,34.92" fill="#6B7280"/>
+<line x1="114" y1="58" x2="143.19" y2="70.02" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="148,72 143.1,66.82 140.88,72.23" fill="#6B7280"/>
+<rect x="78" y="118" width="104" height="38" rx="6" fill="#faecec" stroke="#D14343" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="129" y="138.95" text-anchor="middle" font-size="13" fill="#D14343" font-weight="600"><tspan >混沌 ✗</tspan></text>
+<line x1="75" y1="115" x2="85" y2="125" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="75" y1="125" x2="85" y2="115" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="30" y1="108" x2="228" y2="108" stroke="#E5E7EB" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129.33" y="187.18" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="600"><tspan >有界轨道非点即环</tspan></text>
+<text x="129.33" y="212.75" text-anchor="middle" font-size="12.5" fill="#D14343"><tspan >二维连续系统里没有真正混沌</tspan></text>
+<text x="129.33" y="238.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >混沌至少需要三维（如 Lorenz）</tspan></text></g></g>
+</svg>

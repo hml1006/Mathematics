@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 358" width="880" height="358" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>形变收缩</title>
+<defs>
+<clipPath id="k6d52d6_0"><rect x="22" y="86.5" width="258.67" height="258.33" rx="4"/></clipPath>
+<clipPath id="k6d52d6_1"><rect x="310.67" y="86.5" width="258.67" height="258.33" rx="4"/></clipPath>
+<clipPath id="k6d52d6_2"><rect x="599.33" y="86.5" width="258.67" height="258.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">形变收缩</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Deformation Retraction</text>
+<rect x="14" y="56" width="274.67" height="288.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：r: X → A，A 上原地不动</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="288.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >同伦：全程把 A 钉住不动</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="288.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >例：Sⁿ⁻¹ 是 ℝⁿ∖0 的收缩核</tspan></text>
+<g clip-path="url(#k6d52d6_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >r: X → A，且 A 上的点不动</tspan></text>
+<circle cx="129.33" cy="88" r="56" fill="#6d9ade" stroke="#2F6FD0" stroke-width="1.6"/>
+<circle cx="129.33" cy="88" r="22" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="2.6"/>
+<text x="129.33" y="89.95" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="700"><tspan >A</tspan></text>
+<circle cx="88" cy="103" r="4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="80" y="109.65" text-anchor="end" font-size="11" fill="#1F2933"><tspan >x</tspan></text>
+<line x1="92" y1="101" x2="101.27" y2="97.44" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="105,96 99.53,95.69 101.14,99.89" fill="#D14343"/>
+<circle cx="108.6" cy="95.5" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="116" y="105.58" text-anchor="start" font-size="10.5" fill="#D14343"><tspan >r(x)</tspan></text>
+<circle cx="129.33" cy="66" r="3.8" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="135.33" y="67.03" text-anchor="start" font-size="10.5" fill="#2E9E5B"><tspan >a ↦ a</tspan></text>
+<text x="129.33" y="158.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="700"><tspan >X</tspan></text>
+<text x="129.33" y="182.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >r 在 A 上等于恒等映射 id</tspan></text>
+<text x="129.33" y="205.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >r 把整个 X 压进子集 A</tspan></text>
+<text x="129.33" y="230.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >A 称为形变收缩核</tspan></text></g></g>
+<g clip-path="url(#k6d52d6_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >还需同伦 H: X×[0,1] → X</tspan></text>
+<text x="129.33" y="35.03" text-anchor="middle" font-size="10.5" fill="#2E9E5B"><tspan >a 全程钉住</tspan></text>
+<circle cx="48" cy="68" r="34" fill="#5086d8" stroke="#2F6FD0" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="48" cy="68" r="16" fill="none" stroke="#2E9E5B" stroke-width="2.4"/>
+<text x="48" y="119.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >t=0</tspan></text>
+<circle cx="48" cy="52" r="3" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="129" cy="68" r="25" fill="#5086d8" stroke="#2F6FD0" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="129" cy="68" r="16" fill="none" stroke="#2E9E5B" stroke-width="2.4"/>
+<text x="129" y="119.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >t=½</tspan></text>
+<circle cx="129" cy="52" r="3" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="210" cy="68" r="16" fill="#5086d8" stroke="#2F6FD0" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="210" cy="68" r="16" fill="none" stroke="#2E9E5B" stroke-width="2.4"/>
+<text x="210" y="119.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >t=1</tspan></text>
+<circle cx="210" cy="52" r="3" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<line x1="84" y1="68" x2="97.2" y2="68" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="102,68 96,65.3 96,70.7" fill="#6B7280"/>
+<line x1="156" y1="68" x2="187.2" y2="68" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="192,68 186,65.3 186,70.7" fill="#6B7280"/>
+<text x="129.33" y="146.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,0)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,1)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="171.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >对任意 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan >、</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈[0,1]</tspan><tspan > 恒有 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan></text>
+<text x="129.33" y="197.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >A 被钉住，整体渐渐向 A 收紧</tspan></text></g></g>
+<g clip-path="url(#k6d52d6_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >例：Sⁿ⁻¹ 是 ℝⁿ∖0 的形变收缩核</tspan></text>
+<rect x="10" y="28" width="238" height="112" rx="6" fill="#eef3fb" stroke="#6B7280" stroke-width="1.1"/>
+<circle cx="129.33" cy="86" r="12" fill="#FFFFFF" stroke="#D14343" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="129.33" y="87.65" text-anchor="middle" font-size="11" fill="#D14343"><tspan >0</tspan></text>
+<circle cx="129.33" cy="86" r="40" fill="none" stroke="#2E9E5B" stroke-width="2.2"/>
+<text x="168" y="49.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >Sⁿ⁻¹</tspan></text>
+<line x1="139.33" y1="80.5" x2="195" y2="48" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="191" y1="51" x2="170.19" y2="62.65" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="166,65 172.55,64.42 169.92,59.71" fill="#D14343"/>
+<circle cx="176.1" cy="59" r="4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="182" y="63.46" text-anchor="start" font-size="11" fill="#1F2933" font-weight="600"><tspan >x</tspan></text>
+<circle cx="163.9" cy="66" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="157" y="67.03" text-anchor="end" font-size="10.5" fill="#D14343"><tspan >r(x)</tspan></text>
+<text x="129.33" y="166.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan></text>
+<text x="129.33" y="190.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=(1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan></text>
+<text x="129.33" y="215.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >沿半径方向把每个点拉回球面</tspan></text>
+<text x="129.33" y="239.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >ℝⁿ∖0 与 Sⁿ⁻¹ 同伦等价</tspan></text></g></g>
+</svg>

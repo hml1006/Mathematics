@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 389" width="880" height="389" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>仿射组合与仿射独立</title>
+<defs>
+<clipPath id="k6c4595_0"><rect x="22" y="86.5" width="258.67" height="289.04" rx="4"/></clipPath>
+<clipPath id="k6c4595_1"><rect x="310.67" y="86.5" width="258.67" height="289.04" rx="4"/></clipPath>
+<clipPath id="k6c4595_2"><rect x="599.33" y="86.5" width="258.67" height="289.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">仿射组合与仿射独立</text>
+<rect x="14" y="56" width="274.67" height="319.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：中点与分点系数和都为 1</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="319.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：系数和为 1 的仿射组合</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="319.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >判定：仿射无关 ⇔ 位移向量线性无关</tspan></text>
+<g clip-path="url(#k6c4595_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1/2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">tB</tspan></text>
+<line x1="30" y1="168" x2="232" y2="78" stroke="#1F2933" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="30" cy="168" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="232" cy="78" r="5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="131" cy="123" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="95" cy="139" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="22" y="188.32" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan >A</tspan></text>
+<text x="228" y="76.32" text-anchor="middle" font-size="12" fill="#2E9E5B"><tspan >B</tspan></text>
+<text x="142" y="142.32" text-anchor="middle" font-size="12" fill="#E07B1F"><tspan >M</tspan></text>
+<text x="82" y="160.32" text-anchor="middle" font-size="12" fill="#D14343"><tspan >P</tspan></text>
+<text x="129.33" y="214.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >中点：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1/2+1/2=1</tspan></text>
+<text x="129.33" y="242.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >分点：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1</tspan></text>
+<text x="129.33" y="270.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >系数之和恒等于 1</tspan></text></g></g>
+<g clip-path="url(#k6c4595_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∑</tspan><tspan font-size="9.1" dy="2.6">i=1</tspan><tspan font-size="9.1" dy="-8.06">k</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">λ</tspan><tspan font-size="9.1" dy="2.6">i</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="9.1" dy="2.6">i</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">, ∑λ</tspan><tspan font-size="9.1" dy="2.6">i</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1</tspan></text>
+<polygon points="54,166 218,146 130,44" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.4"/>
+<line x1="54" y1="166" x2="118.4" y2="135.6" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="218" y1="146" x2="118.4" y2="135.6" stroke="#2E9E5B" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="130" y1="44" x2="118.4" y2="135.6" stroke="#7A4FBF" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="54" cy="166" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="218" cy="146" r="4.5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="130" cy="44" r="4.5" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<circle cx="118.4" cy="135.6" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="42" y="184.32" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan >A</tspan></text>
+<text x="228" y="162.32" text-anchor="middle" font-size="12" fill="#2E9E5B"><tspan >B</tspan></text>
+<text x="130" y="40.32" text-anchor="middle" font-size="12" fill="#7A4FBF"><tspan >C</tspan></text>
+<text x="102" y="124.32" text-anchor="middle" font-size="12" fill="#D14343"><tspan >P</tspan></text>
+<text x="56" y="195.46" text-anchor="middle" font-size="11" fill="#2F6FD0"><tspan >0.5</tspan></text>
+<text x="196" y="175.46" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan >0.3</tspan></text>
+<text x="96" y="53.46" text-anchor="middle" font-size="11" fill="#7A4FBF"><tspan >0.2</tspan></text>
+<text x="129.33" y="227.18" text-anchor="middle" font-size="13" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">0.5+0.3+0.2=1</tspan></text>
+<text x="129.33" y="253.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >平移 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan > 时 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∑λ</tspan><tspan font-size="8.05" dy="2.3">i</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan > 抵消</tspan></text></g></g>
+<g clip-path="url(#k6c4595_2)"><g transform="translate(599.33 86.5)"><text x="68" y="15.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >不共线</tspan></text>
+<text x="188" y="15.89" text-anchor="middle" font-size="11.5" fill="#D14343" font-weight="600"><tspan >共线</tspan></text>
+<line x1="26" y1="108" x2="107.32" y2="89.09" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="112,88 105.54,86.73 106.77,91.99" fill="#2F6FD0"/>
+<line x1="26" y1="108" x2="63.81" y2="34.27" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="66,30 60.86,34.11 65.66,36.57" fill="#E07B1F"/>
+<circle cx="26" cy="108" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="112" cy="88" r="4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="66" cy="30" r="4" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<text x="20" y="127.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0"><tspan >P₀</tspan></text>
+<text x="118" y="103.03" text-anchor="middle" font-size="10.5" fill="#2E9E5B"><tspan >P₁</tspan></text>
+<text x="76" y="35.03" text-anchor="middle" font-size="10.5" fill="#7A4FBF"><tspan >P₂</tspan></text>
+<line x1="138" y1="100" x2="232" y2="54" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="146" y1="96" x2="179.66" y2="80.05" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="184,78 177.42,78.13 179.73,83.01" fill="#2E9E5B"/>
+<line x1="146" y1="96" x2="219.68" y2="60.1" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="224,58 217.42,58.2 219.79,63.06" fill="#D14343"/>
+<circle cx="146" cy="96" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="184" cy="78" r="4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="224" cy="58" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="140" y="115.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0"><tspan >Q₀</tspan></text>
+<text x="180" y="99.03" text-anchor="middle" font-size="10.5" fill="#2E9E5B"><tspan >Q₁</tspan></text>
+<text x="226" y="75.03" text-anchor="middle" font-size="10.5" fill="#D14343"><tspan >Q₂</tspan></text>
+<text x="129.33" y="155.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >从 P₀ 出发的位移向量：</tspan></text>
+<text x="68" y="179.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B"><tspan >线性无关 ✓</tspan></text>
+<text x="188" y="179.89" text-anchor="middle" font-size="11.5" fill="#D14343"><tspan >线性相关 ✗</tspan></text>
+<rect x="14" y="194" width="230" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="212.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >平面上最多 3 点仿射独立</tspan></text>
+<text x="129.33" y="257.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >4 点必有 1 点被其余仿射拼出</tspan></text></g></g>
+</svg>

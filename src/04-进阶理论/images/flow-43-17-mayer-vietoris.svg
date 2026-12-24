@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 356" width="880" height="356" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Mayer-Vietoris 序列</title>
+<defs>
+<clipPath id="k94e912_0"><rect x="22" y="86.5" width="258.67" height="256.33" rx="4"/></clipPath>
+<clipPath id="k94e912_1"><rect x="310.67" y="86.5" width="258.67" height="256.33" rx="4"/></clipPath>
+<clipPath id="k94e912_2"><rect x="599.33" y="86.5" width="258.67" height="256.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Mayer-Vietoris 序列</text>
+<rect x="14" y="56" width="274.67" height="286.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >覆盖：X = A ∪ B，A、B 为开集</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="286.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >长正合序列把三块同调串成环</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="286.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >证明要点：细分使链落进 A 或 B</tspan></text>
+<g clip-path="url(#k94e912_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >X = A ∪ B（A、B 为开子集）</tspan></text>
+<ellipse cx="96" cy="86" rx="62" ry="46" fill="#78a1e0" stroke="#2F6FD0" stroke-width="1.8" fill-opacity="0.65"/>
+<ellipse cx="166" cy="86" rx="62" ry="46" fill="#77c094" stroke="#2E9E5B" stroke-width="1.8" fill-opacity="0.65"/>
+<text x="66" y="72.04" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="700"><tspan >A</tspan></text>
+<text x="198" y="72.04" text-anchor="middle" font-size="14" fill="#2E9E5B" font-weight="700"><tspan >B</tspan></text>
+<text x="232" y="38.32" text-anchor="middle" font-size="12" fill="#6B7280" font-weight="600"><tspan >X</tspan></text>
+<text x="131" y="87.88" text-anchor="middle" font-size="12.5" fill="#be691a" font-weight="700"><tspan >A∩B</tspan></text>
+<text x="129.33" y="157.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >两片都是开集，交叠成 A∩B</tspan></text>
+<text x="129.33" y="181.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >X 的同调由三块共同决定</tspan></text>
+<text x="129.33" y="205.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >交集、两片之和、整体 X 三块</tspan></text>
+<text x="129.33" y="229.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >Mayer–Vietoris 序列由此而生</tspan></text></g></g>
+<g clip-path="url(#k94e912_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >长正合序列：im = ker</tspan></text>
+<rect x="6" y="38" width="102" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="57" y="55.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.4" dy="2.4">n</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∩ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="150" y="38" width="104" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="202" y="55.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.05" dy="2.3">n</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)⊕ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.05" dy="2.3">n</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="150" y="108" width="104" height="32" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="202" y="125.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.75" dy="2.5">n</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="6" y="108" width="102" height="32" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="57" y="125.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.05" dy="2.3">n-1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∩ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="108" y1="54" x2="146" y2="54" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="150,54 145,51.75 145,56.25" fill="#6B7280"/>
+<text x="129" y="43.84" text-anchor="middle" font-size="11" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan font-size="7.7" dy="2.2">*</tspan></text>
+<line x1="202" y1="70" x2="202" y2="104" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="202,108 204.25,103 199.75,103" fill="#6B7280"/>
+<text x="210" y="90.65" text-anchor="start" font-size="11" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">j</tspan><tspan font-size="7.7" dy="2.2">*</tspan></text>
+<line x1="150" y1="124" x2="112" y2="124" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="108,124 113,126.25 113,121.75" fill="#6B7280"/>
+<text x="129" y="113.84" text-anchor="middle" font-size="11" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂</tspan><tspan font-size="7.7" dy="2.2">*</tspan></text>
+<line x1="57" y1="108" x2="57" y2="74" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="57,70 54.75,75 59.25,75" fill="#6B7280"/>
+<text x="49" y="90.65" text-anchor="end" font-size="11" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan font-size="7.7" dy="2.2">*</tspan></text>
+<text x="129" y="90.65" text-anchor="middle" font-size="11" fill="#7A4FBF" font-weight="600"><tspan >im = ker</tspan></text>
+<text x="129.33" y="169.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >连接同态 ∂* 把维度降一维</tspan></text>
+<text x="129.33" y="195.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >循环往复，可逐维推算</tspan></text>
+<text x="129.33" y="221.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >知道两块即可反推第三块</tspan></text></g></g>
+<g clip-path="url(#k94e912_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >细分：每条小链都落进 A 或 B 内</tspan></text>
+<rect x="8" y="28" width="148" height="100" rx="14" fill="#d1dff5" stroke="#2F6FD0" stroke-width="1.4" stroke-dasharray="5 3"/>
+<rect x="102" y="58" width="148" height="100" rx="14" fill="#c9e6d4" stroke="#2E9E5B" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="24" y="48.32" text-anchor="start" font-size="12" fill="#2F6FD0" font-weight="700"><tspan >A</tspan></text>
+<text x="238" y="152.32" text-anchor="end" font-size="12" fill="#2E9E5B" font-weight="700"><tspan >B</tspan></text>
+<line x1="28" y1="66" x2="62" y2="100" stroke="#2F6FD0" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="62" y1="100" x2="100" y2="72" stroke="#2F6FD0" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="100" y1="72" x2="134" y2="106" stroke="#E07B1F" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="134" y1="106" x2="170" y2="78" stroke="#E07B1F" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="170" y1="78" x2="204" y2="112" stroke="#2E9E5B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="204" y1="112" x2="236" y2="90" stroke="#2E9E5B" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="28" cy="66" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="62" cy="100" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="100" cy="72" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="134" cy="106" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="170" cy="78" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="204" cy="112" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="236" cy="90" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="185.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >链反复穿越边界，细分充分细后就拆开了</tspan></text>
+<text x="129.33" y="212.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="8.75" dy="2.5">k</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="8.75" dy="2.5">k</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)↪ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="8.75" dy="2.5">k</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="237.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >诱导同调同构（同调等价）</tspan></text></g></g>
+</svg>

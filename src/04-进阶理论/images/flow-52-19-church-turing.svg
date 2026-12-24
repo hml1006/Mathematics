@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 392" width="880" height="392" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Church-Turing 论题的哲学意义</title>
+<defs>
+<clipPath id="k8533c1_0"><rect x="22" y="86.5" width="258.67" height="291.75" rx="4"/></clipPath>
+<clipPath id="k8533c1_1"><rect x="310.67" y="86.5" width="258.67" height="291.75" rx="4"/></clipPath>
+<clipPath id="k8533c1_2"><rect x="599.33" y="86.5" width="258.67" height="291.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Church-Turing 论题的哲学意义</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Church-Turing Thesis</text>
+<rect x="14" y="56" width="274.67" height="322.25" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >论题：两种可计算刻画重合</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="322.25" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >判定：停机问题不可解</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="322.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：划定计算能力的界限</tspan></text>
+<g clip-path="url(#k8533c1_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >Church-Turing 论题</tspan></text>
+<circle cx="129.33" cy="86" r="50" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.6" fill-opacity="0.32"/>
+<circle cx="129.33" cy="138" r="50" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1.6" fill-opacity="0.32"/>
+<text x="43.33" y="87.8" text-anchor="middle" font-size="12" fill="#2659a6" font-weight="700"><tspan >直观可计算</tspan></text>
+<text x="215.33" y="139.8" text-anchor="middle" font-size="12" fill="#257e49" font-weight="700"><tspan >图灵机可计算</tspan></text>
+<text x="129.33" y="113.8" text-anchor="middle" font-size="12" fill="#7A4FBF"><tspan >同一类</tspan></text>
+<text x="129.33" y="218.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >「可计算」的两种刻画重合</tspan></text>
+<text x="129.33" y="246.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >直观能行计算的函数</tspan></text>
+<text x="129.33" y="272.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0"><tspan >⇔ Turing 机可计算</tspan></text></g></g>
+<g clip-path="url(#k8533c1_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="16.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan >Hilbert 判定问题不可解</tspan></text>
+<rect x="18" y="42" width="32" height="36" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="34" y="62.1" text-anchor="middle" font-size="14" fill="#1F2933"></text>
+<rect x="50" y="42" width="32" height="36" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="66" y="62.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="82" y="42" width="32" height="36" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="98" y="62.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >0</tspan></text>
+<rect x="114" y="42" width="32" height="36" rx="0" fill="#97b7e8" stroke="#1F2933" stroke-width="1.2"/>
+<text x="130" y="62.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="146" y="42" width="32" height="36" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="162" y="62.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="178" y="42" width="32" height="36" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="194" y="62.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >0</tspan></text>
+<rect x="210" y="42" width="32" height="36" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="226" y="62.1" text-anchor="middle" font-size="14" fill="#1F2933"></text>
+<polygon points="122,36 138,36 130,24" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="104.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >Turing 机：纸带上按规则改写符号</tspan></text>
+<rect x="22" y="122" width="214.67" height="38" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129.33" y="142.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >停机问题 H(P) 是否停机？</tspan></text>
+<text x="129.33" y="185.18" text-anchor="middle" font-size="13" fill="#D14343" font-weight="600"><tspan >✗ 不存在这样的判定器</tspan></text>
+<text x="129.33" y="214.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >Church 与 Turing 各自证明</tspan></text>
+<text x="129.33" y="238.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >判定问题原则上不可计算</tspan></text></g></g>
+<g clip-path="url(#k8533c1_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >论题划定计算的绝对边界</tspan></text>
+<rect x="16" y="28" width="226.67" height="148" rx="8" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.5"/>
+<text x="129.33" y="44.32" text-anchor="middle" font-size="12" fill="#23539c" font-weight="600"><tspan >可计算函数类（同一界限）</tspan></text>
+<rect x="28" y="60" width="202.67" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="77.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >经典 Turing 机</tspan></text>
+<text x="129.33" y="108.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >计算同一函数类</tspan></text>
+<rect x="28" y="122" width="202.67" height="32" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="139.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >量子 Turing 机</tspan></text>
+<rect x="36" y="192" width="186.67" height="36" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="129.33" y="211.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >停机问题：不可计算 ✗</tspan></text>
+<text x="129.33" y="260.32" text-anchor="middle" font-size="12" fill="#7A4FBF"><tspan >量子机只是效率不同</tspan></text></g></g>
+</svg>

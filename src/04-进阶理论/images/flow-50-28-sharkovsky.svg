@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Sharkovsky 定理</title>
+<defs>
+<clipPath id="k4a8e50_0"><rect x="202" y="64" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="k4a8e50_1"><rect x="202" y="192" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="k4a8e50_2"><rect x="202" y="320" width="656" height="98" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Sharkovsky 定理</text>
+<rect x="14" y="56" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="75.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >排</tspan><tspan >序</tspan><tspan >：</tspan><tspan >按</tspan><tspan > </tspan><tspan >Sharkovsky</tspan><tspan > </tspan><tspan >序</tspan></text>
+<text x="48" y="93.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >列</tspan><tspan >出</tspan><tspan >正</tspan><tspan >整</tspan><tspan >数</tspan></text>
+<rect x="14" y="184" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<circle cx="33" cy="203" r="10" fill="#2E9E5B"/>
+<text x="33" y="207.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="48" y="203.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >蕴</tspan><tspan >含</tspan><tspan >：</tspan><tspan >周</tspan><tspan >期</tspan><tspan > </tspan><tspan >m</tspan><tspan > </tspan><tspan >强</tspan><tspan >迫</tspan><tspan >其</tspan><tspan >后</tspan></text>
+<text x="48" y="221.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >所</tspan><tspan >有</tspan><tspan > </tspan><tspan >n</tspan></text>
+<rect x="14" y="312" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<circle cx="33" cy="331" r="10" fill="#E07B1F"/>
+<text x="33" y="335.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="331.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >推</tspan><tspan >论</tspan><tspan >：</tspan><tspan >周</tspan><tspan >期</tspan><tspan > </tspan><tspan >3</tspan><tspan > </tspan><tspan >蕴</tspan><tspan >含</tspan><tspan >一</tspan><tspan >切</tspan></text>
+<text x="48" y="349.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >周</tspan><tspan >期</tspan></text>
+<g clip-path="url(#k4a8e50_0)"><g transform="translate(202 64)"><text x="8" y="12.32" text-anchor="start" font-size="12" fill="#6B7280"><tspan >从左到右越来越弱：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">◁ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > 表示「</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan > 有周期 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan > 就必有周期 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan >」</tspan></text>
+<rect x="6" y="24" width="180" height="32" rx="6" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.5"/>
+<text x="96" y="41.8" text-anchor="middle" font-size="12" fill="#2659a6"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3◁5◁7◁⋯</tspan></text>
+<text x="96" y="70.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >大于 1 的奇数</tspan></text>
+<rect x="184" y="24" width="174" height="32" rx="6" fill="#d9eee1" stroke="#2E9E5B" stroke-width="1.5"/>
+<text x="271" y="41.8" text-anchor="middle" font-size="12" fill="#257e49"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2·3◁2·5◁⋯</tspan></text>
+<text x="271" y="70.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2×</tspan><tspan > 奇数</tspan></text>
+<rect x="362" y="24" width="138" height="32" rx="6" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.5"/>
+<text x="431" y="41.8" text-anchor="middle" font-size="12" fill="#b36219"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">·3◁2</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">·5◁⋯</tspan></text>
+<text x="431" y="70.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">×</tspan><tspan > 奇数</tspan></text>
+<rect x="504" y="24" width="146" height="32" rx="6" fill="#e7dff3" stroke="#7A4FBF" stroke-width="1.5"/>
+<text x="577" y="41.8" text-anchor="middle" font-size="12" fill="#623f99"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⋯◁8◁4◁2◁1</tspan></text>
+<text x="577" y="70.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan > 的幂（递减）</tspan></text></g></g>
+<g clip-path="url(#k4a8e50_1)"><g transform="translate(202 192)"><text x="8" y="12.32" text-anchor="start" font-size="12" fill="#6B7280"><tspan >设 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan > 连续，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊂ℝ</tspan><tspan > 为区间</tspan></text>
+<rect x="10" y="28" width="202.67" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="111.33" y="47.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan > 有周期 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan > 的点</tspan></text>
+<line x1="212.67" y1="45" x2="221.87" y2="45" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="226.67,45 220.67,42.3 220.67,47.7" fill="#1F2933"/>
+<rect x="226.67" y="28" width="202.67" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="328" y="47.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">◁ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan></text>
+<line x1="429.33" y1="45" x2="438.53" y2="45" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="443.33,45 437.33,42.3 437.33,47.7" fill="#1F2933"/>
+<rect x="443.33" y="28" width="202.67" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="544.67" y="47.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan > 也有周期 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > 的点</tspan></text>
+<text x="8" y="78.75" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan >例：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3◁5⇒</tspan><tspan > 只要存在周期 3 的点，就必然存在周期 5 的点</tspan></text></g></g>
+<g clip-path="url(#k4a8e50_2)"><g transform="translate(202 320)"><rect x="8" y="34" width="88" height="32" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="52" y="52.02" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan >周期 3</tspan></text>
+<rect x="132" y="4" width="162" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="213" y="17.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >奇周期 5, 7, 9, …</tspan></text>
+<line x1="98" y1="50" x2="124.82" y2="19.6" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="128,16 122.01,18.71 126.05,22.29" fill="#6B7280"/>
+<rect x="132" y="34" width="162" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="213" y="47.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >2 倍周期 6, 10, …</tspan></text>
+<line x1="98" y1="50" x2="123.24" y2="46.63" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="128,46 121.7,44.12 122.41,49.47" fill="#6B7280"/>
+<rect x="132" y="64" width="162" height="24" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="213" y="77.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >2 的幂 8, 4, 2, 1</tspan></text>
+<line x1="98" y1="50" x2="124.37" y2="72.86" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="128,76 125.23,70.03 121.7,74.11" fill="#6B7280"/>
+<line x1="304" y1="4" x2="304" y2="92" stroke="#E5E7EB" stroke-width="1.4" stroke-linecap="round"/>
+<text x="480" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >若 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan > 只有有限个周期点</tspan></text>
+<rect x="356" y="32" width="38" height="24" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="375" y="45.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="700"><tspan >1</tspan></text>
+<rect x="404" y="32" width="38" height="24" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="423" y="45.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="700"><tspan >2</tspan></text>
+<rect x="452" y="32" width="38" height="24" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="471" y="45.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="700"><tspan >4</tspan></text>
+<rect x="500" y="32" width="38" height="24" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="519" y="45.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="700"><tspan >8</tspan></text>
+<rect x="548" y="32" width="38" height="24" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="567" y="45.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⋯</tspan></text>
+<text x="480" y="74.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >则周期只能是 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan > 的幂：非 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan > 的幂会强迫无穷多周期</tspan></text></g></g>
+</svg>
