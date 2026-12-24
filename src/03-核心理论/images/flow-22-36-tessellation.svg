@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 387" width="880" height="387" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>铺砌：曲率给"几何花砖"上规矩</title>
+<defs>
+<clipPath id="kb8d02d_0"><rect x="22" y="86.5" width="258.67" height="286.91" rx="4"/></clipPath>
+<clipPath id="kb8d02d_1"><rect x="310.67" y="86.5" width="258.67" height="286.91" rx="4"/></clipPath>
+<clipPath id="kb8d02d_2"><rect x="599.33" y="86.5" width="258.67" height="286.91" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">铺砌：曲率给"几何花砖"上规矩</text>
+<rect x="14" y="56" width="274.67" height="317.41" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >设定：正 p 边形每顶点 q 个铺满</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="317.41" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >判据：比较 (p−2)/p·q 与 2π</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="317.41" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >计数：球面 5、欧氏 3、双曲无穷多</tspan></text>
+<g clip-path="url(#kb8d02d_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=6, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=3</tspan><tspan >：每顶点 3 个正六边形</tspan></text>
+<polygon points="129,104 149,138.64 189,138.64 209,104 189,69.36 149,69.36" fill="#d1dff5" stroke="#2F6FD0" stroke-width="1.5" fill-opacity="0.8"/>
+<polygon points="129,104 149,69.36 129,34.72 89,34.72 69,69.36 89,104" fill="#d1eadb" stroke="#2E9E5B" stroke-width="1.5" fill-opacity="0.8"/>
+<polygon points="129,104 89,104 69,138.64 89,173.28 129,173.28 149,138.64" fill="#f8e2ce" stroke="#E07B1F" stroke-width="1.5" fill-opacity="0.8"/>
+<circle cx="129" cy="104" r="3.8" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="121" y="105.03" text-anchor="end" font-size="10.5" fill="#1F2933" font-weight="700"><tspan >V</tspan></text>
+<text x="129.33" y="197.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >每角 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">((</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-2)π)/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=120</tspan><tspan font-size="8.05" dy="-4.83">∘</tspan></text>
+<text x="129.33" y="221.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B"><tspan >3 × 120° = 360°，恰好铺满</tspan></text>
+<text x="129.33" y="245.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >沿边无缝拼接，每顶点 q=3 块</tspan></text></g></g>
+<g clip-path="url(#kb8d02d_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >比较 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-2)/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">pq</tspan><tspan > 与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2π</tspan></text>
+<circle cx="42" cy="48" r="30" fill="none" stroke="#E5E7EB" stroke-width="1.1" stroke-dasharray="4 3"/>
+<polygon points="42,48 71,48 70.75,44.21 70.01,40.49 68.79,36.9 67.11,33.5 65.01,30.35 62.51,27.49 59.65,24.99 56.5,22.89 53.1,21.21 49.51,19.99 45.79,19.25 42,19" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.2" fill-opacity="0.45"/>
+<polygon points="42,48 42,77 45.79,76.75 49.51,76.01 53.1,74.79 56.5,73.11 59.65,71.01 62.51,68.51 65.01,65.65 67.11,62.5 68.79,59.1 70.01,55.51 70.75,51.79 71,48" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.2" fill-opacity="0.45"/>
+<polygon points="42,48 13,48 13.25,51.79 13.99,55.51 15.21,59.1 16.89,62.5 18.99,65.65 21.49,68.51 24.35,71.01 27.5,73.11 30.9,74.79 34.49,76.01 38.21,76.75 42,77" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.2" fill-opacity="0.45"/>
+<circle cx="42" cy="48" r="3.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="82" y="39.03" text-anchor="start" font-size="10.5" fill="#2a64bb" font-weight="600"><tspan >4,3：3×90°=270°</tspan></text>
+<text x="82" y="59.03" text-anchor="start" font-size="10.5" fill="#2F6FD0"><tspan >270° &lt; 360°</tspan></text>
+<text x="82" y="77.46" text-anchor="start" font-size="11" fill="#285eb1" font-weight="600"><tspan >球面铺砌</tspan></text>
+<circle cx="42" cy="114" r="30" fill="none" stroke="#E5E7EB" stroke-width="1.1" stroke-dasharray="4 3"/>
+<polygon points="42,114 71,114 70.75,110.21 70.01,106.49 68.79,102.9 67.11,99.5 65.01,96.35 62.51,93.49 59.65,90.99 56.5,88.89 53.1,87.21 49.51,85.99 45.79,85.25 42,85" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1.2" fill-opacity="0.45"/>
+<polygon points="42,114 42,143 45.79,142.75 49.51,142.01 53.1,140.79 56.5,139.11 59.65,137.01 62.51,134.51 65.01,131.65 67.11,128.5 68.79,125.1 70.01,121.51 70.75,117.79 71,114" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1.2" fill-opacity="0.45"/>
+<polygon points="42,114 13,114 13.25,117.79 13.99,121.51 15.21,125.1 16.89,128.5 18.99,131.65 21.49,134.51 24.35,137.01 27.5,139.11 30.9,140.79 34.49,142.01 38.21,142.75 42,143" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1.2" fill-opacity="0.45"/>
+<polygon points="42,114 42,85 38.21,85.25 34.49,85.99 30.9,87.21 27.5,88.89 24.35,90.99 21.49,93.49 18.99,96.35 16.89,99.5 15.21,102.9 13.99,106.49 13.25,110.21 13,114" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1.2" fill-opacity="0.45"/>
+<circle cx="42" cy="114" r="3.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="82" y="105.03" text-anchor="start" font-size="10.5" fill="#298e52" font-weight="600"><tspan >4,4：4×90°=360°</tspan></text>
+<text x="82" y="125.03" text-anchor="start" font-size="10.5" fill="#2E9E5B"><tspan >360° = 360° ✓</tspan></text>
+<text x="82" y="143.46" text-anchor="start" font-size="11" fill="#27864d" font-weight="600"><tspan >欧氏铺砌</tspan></text>
+<circle cx="42" cy="180" r="30" fill="none" stroke="#E5E7EB" stroke-width="1.1" stroke-dasharray="4 3"/>
+<polygon points="42,180 71,180 70.75,176.21 70.01,172.49 68.79,168.9 67.11,165.5 65.01,162.35 62.51,159.49 59.65,156.99 56.5,154.89 53.1,153.21 49.51,151.99 45.79,151.25 42,151" fill="#E07B1F" stroke="#E07B1F" stroke-width="1.2" fill-opacity="0.45"/>
+<polygon points="42,180 42,209 45.79,208.75 49.51,208.01 53.1,206.79 56.5,205.11 59.65,203.01 62.51,200.51 65.01,197.65 67.11,194.5 68.79,191.1 70.01,187.51 70.75,183.79 71,180" fill="#E07B1F" stroke="#E07B1F" stroke-width="1.2" fill-opacity="0.45"/>
+<polygon points="42,180 13,180 13.25,183.79 13.99,187.51 15.21,191.1 16.89,194.5 18.99,197.65 21.49,200.51 24.35,203.01 27.5,205.11 30.9,206.79 34.49,208.01 38.21,208.75 42,209" fill="#E07B1F" stroke="#E07B1F" stroke-width="1.2" fill-opacity="0.45"/>
+<polygon points="42,180 42,151 38.21,151.25 34.49,151.99 30.9,153.21 27.5,154.89 24.35,156.99 21.49,159.49 18.99,162.35 16.89,165.5 15.21,168.9 13.99,172.49 13.25,176.21 13,180" fill="#E07B1F" stroke="#E07B1F" stroke-width="1.2" fill-opacity="0.45"/>
+<polygon points="42,180 71,180 70.75,176.21 70.01,172.49 68.79,168.9 67.11,165.5 65.01,162.35 62.51,159.49 59.65,156.99 56.5,154.89 53.1,153.21 49.51,151.99 45.79,151.25 42,151" fill="#E07B1F" stroke="#E07B1F" stroke-width="1.2" fill-opacity="0.45"/>
+<circle cx="42" cy="180" r="3.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="82" y="171.03" text-anchor="start" font-size="10.5" fill="#ca6f1c" font-weight="600"><tspan >4,5：5×90°=450°</tspan></text>
+<text x="82" y="191.03" text-anchor="start" font-size="10.5" fill="#E07B1F"><tspan >450° &gt; 360°</tspan></text>
+<text x="82" y="209.46" text-anchor="start" font-size="11" fill="#be691a" font-weight="600"><tspan >双曲铺砌</tspan></text>
+<text x="129.33" y="223.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >判据：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-2)(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-2)</tspan><tspan > 与 4 比较</tspan></text>
+<text x="129.33" y="247.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >小于、等于、大于分别对应三种几何</tspan></text></g></g>
+<g clip-path="url(#kb8d02d_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >三种几何的铺砌数量</tspan></text>
+<circle cx="38" cy="58" r="20" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.4"/>
+<ellipse cx="38" cy="58" rx="20" ry="7" fill="none" stroke="#2F6FD0" stroke-width="1"/>
+<ellipse cx="38" cy="58" rx="8" ry="20" fill="none" stroke="#2F6FD0" stroke-width="1"/>
+<text x="68" y="44.32" text-anchor="start" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >球面：5 种</tspan></text>
+<text x="68" y="65.03" text-anchor="start" font-size="10.5" fill="#1F2933"><tspan >正多面体（柏拉图立体）</tspan></text>
+<rect x="24" y="112" width="16" height="16" rx="2" fill="#cbe7d6" stroke="#2E9E5B" stroke-width="1.1"/>
+<rect x="24" y="129" width="16" height="16" rx="2" fill="#cbe7d6" stroke="#2E9E5B" stroke-width="1.1"/>
+<rect x="41" y="112" width="16" height="16" rx="2" fill="#cbe7d6" stroke="#2E9E5B" stroke-width="1.1"/>
+<rect x="41" y="129" width="16" height="16" rx="2" fill="#cbe7d6" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="68" y="110.32" text-anchor="start" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >欧氏：3 种</tspan></text>
+<text x="68" y="131.03" text-anchor="start" font-size="10.5" fill="#1F2933"><tspan >3,6、4,4、6,3</tspan></text>
+<circle cx="38" cy="190" r="22" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.4"/>
+<line x1="38" y1="190" x2="60" y2="190" stroke="#E07B1F" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="38" y1="190" x2="53.56" y2="174.44" stroke="#E07B1F" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="38" y1="190" x2="38" y2="168" stroke="#E07B1F" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="38" y1="190" x2="22.44" y2="174.44" stroke="#E07B1F" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="38" y1="190" x2="16" y2="190" stroke="#E07B1F" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="38" y1="190" x2="22.44" y2="205.56" stroke="#E07B1F" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="38" y1="190" x2="38" y2="212" stroke="#E07B1F" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="38" y1="190" x2="53.56" y2="205.56" stroke="#E07B1F" stroke-width="0.9" stroke-linecap="round"/>
+<circle cx="38" cy="190" r="11" fill="none" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="68" y="178.32" text-anchor="start" font-size="12" fill="#E07B1F" font-weight="600"><tspan >双曲：无穷多种</tspan></text>
+<text x="68" y="199.03" text-anchor="start" font-size="10.5" fill="#1F2933"><tspan >7,3、5,4 等</tspan></text>
+<text x="68" y="218.6" text-anchor="start" font-size="10" fill="#6B7280"><tspan >负曲率最“百搭”</tspan></text>
+<text x="129.33" y="245.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >球面 5、欧氏 3、双曲 ∞</tspan></text>
+<text x="129.33" y="269.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >埃舍尔《圆极限》正是双曲铺砌</tspan></text></g></g>
+</svg>

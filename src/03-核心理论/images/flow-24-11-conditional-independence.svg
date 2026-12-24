@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 367" width="880" height="367" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>条件独立性</title>
+<defs>
+<clipPath id="k6507f2_0"><rect x="22" y="86.5" width="258.67" height="266.76" rx="4"/></clipPath>
+<clipPath id="k6507f2_1"><rect x="310.67" y="86.5" width="258.67" height="266.76" rx="4"/></clipPath>
+<clipPath id="k6507f2_2"><rect x="599.33" y="86.5" width="258.67" height="266.76" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">条件独立性</text>
+<rect x="14" y="56" width="274.67" height="297.26" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：给定 C 后的条件独立</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="297.26" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对比：共同病因下两症状同现</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="297.26" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：两种独立互不蕴含</tspan></text>
+<g clip-path="url(#k6507f2_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >在 C 内部重新看待 A 与 B</tspan></text>
+<rect x="14" y="26" width="230" height="108" rx="4" fill="#eaebed" stroke="#6B7280" stroke-width="1.2"/>
+<text x="24" y="42.32" text-anchor="start" font-size="12" fill="#6B7280"><tspan >Ω</tspan></text>
+<ellipse cx="129" cy="84" rx="92" ry="46" fill="#a1d3b5" stroke="#2E9E5B" stroke-width="1.8" fill-opacity="0.7"/>
+<circle cx="103" cy="84" r="30" fill="#97b7e8" stroke="#2F6FD0" stroke-width="1.5" fill-opacity="0.6"/>
+<circle cx="155" cy="84" r="30" fill="#f0bd8f" stroke="#E07B1F" stroke-width="1.5" fill-opacity="0.6"/>
+<text x="90" y="86.1" text-anchor="middle" font-size="14" fill="#2659a6" font-weight="700"><tspan >A</tspan></text>
+<text x="168" y="86.1" text-anchor="middle" font-size="14" fill="#b36219" font-weight="700"><tspan >B</tspan></text>
+<text x="129" y="42.1" text-anchor="middle" font-size="14" fill="#257e49" font-weight="700"><tspan >C</tspan></text>
+<text x="129.33" y="162.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)&gt;0</tspan><tspan >，给定 C 后</tspan></text>
+<text x="129.33" y="188.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∩ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">) </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="221.18" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="600"><tspan >称 A 与 B 条件独立</tspan></text>
+<text x="129.33" y="248.15" text-anchor="middle" font-size="11.8" fill="#6B7280"><tspan >关键：站在 C 这个前提里看</tspan></text></g></g>
+<g clip-path="url(#k6507f2_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >共同病因 C 导致两个症状同现</tspan></text>
+<rect x="92" y="28" width="74" height="36" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="129" y="48.4" text-anchor="middle" font-size="16" fill="#1F2933" font-weight="700"><tspan >C</tspan></text>
+<rect x="24" y="108" width="78" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="63" y="126.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >症状 A</tspan></text>
+<rect x="156" y="108" width="78" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="195" y="126.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >症状 B</tspan></text>
+<line x1="120" y1="64" x2="76.13" y2="104.22" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="72,108 79.29,105.59 75.03,100.95" fill="#6B7280"/>
+<line x1="138" y1="64" x2="181.87" y2="104.22" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="186,108 182.97,100.95 178.71,105.59" fill="#6B7280"/>
+<text x="88" y="91.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >导致</tspan></text>
+<text x="170" y="91.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >导致</tspan></text>
+<line x1="102" y1="125" x2="156" y2="125" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="123" y1="119" x2="135" y2="131" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="123" y1="131" x2="135" y2="119" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<text x="129.33" y="174.49" text-anchor="middle" font-size="12.2" fill="#1F2933"><tspan >没有 C：A、B 同现而相关</tspan></text>
+<text x="129.33" y="201.18" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="600"><tspan >给定 C：A ⊥ B | C</tspan></text>
+<text x="129.33" y="226.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >两者不再互相提供信息</tspan></text></g></g>
+<g clip-path="url(#k6507f2_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >两种独立互不蕴含</tspan></text>
+<rect x="6" y="38" width="104" height="58" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="58" y="60" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >条件独立</tspan></text>
+<text x="58" y="77.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊥ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan></text>
+<rect x="148" y="38" width="104" height="58" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="200" y="60" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >独立</tspan></text>
+<text x="200" y="77.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊥ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan></text>
+<line x1="116" y1="54" x2="137.2" y2="54" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="142,54 136,51.3 136,56.7" fill="#D14343"/>
+<line x1="124" y1="49" x2="134" y2="59" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="124" y1="59" x2="134" y2="49" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="142" y1="82" x2="120.8" y2="82" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="116,82 122,84.7 122,79.3" fill="#D14343"/>
+<line x1="124" y1="77" x2="134" y2="87" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="124" y1="87" x2="134" y2="77" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="20" y1="116" x2="238" y2="116" stroke="#E5E7EB" stroke-width="1.4" stroke-linecap="round"/>
+<text x="129.33" y="138.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >例：同场考试题目特别难</tspan></text>
+<text x="129.33" y="164.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >平时成绩独立，给定「题难」后</tspan></text>
+<text x="129.33" y="188.32" text-anchor="middle" font-size="12" fill="#E07B1F"><tspan >两人做对与否相关 → 条件不独立</tspan></text>
+<text x="129.33" y="223.18" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="600"><tspan >关键看站在哪个前提里看</tspan></text></g></g>
+</svg>

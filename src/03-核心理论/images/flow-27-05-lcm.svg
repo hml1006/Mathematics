@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 384" width="880" height="384" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>最小公倍数</title>
+<defs>
+<clipPath id="kbf4a8f_0"><rect x="22" y="86.5" width="258.67" height="284.46" rx="4"/></clipPath>
+<clipPath id="kbf4a8f_1"><rect x="310.67" y="86.5" width="258.67" height="284.46" rx="4"/></clipPath>
+<clipPath id="kbf4a8f_2"><rect x="599.33" y="86.5" width="258.67" height="284.46" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">最小公倍数</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Least Common Multiple</text>
+<rect x="14" y="56" width="274.67" height="314.96" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：最小公倍数</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="314.96" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >直观：两路公交同时发车</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="314.96" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：gcd 与 lcm 之积</tspan></text>
+<g clip-path="url(#kbf4a8f_0)"><g transform="translate(22 86.5)"><text x="12" y="14.32" text-anchor="start" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >4 的倍数</tspan></text>
+<line x1="10" y1="46" x2="248.67" y2="46" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="248.67,46 241.67,42.85 241.67,49.15" fill="#1F2933"/>
+<polygon points="10,46 17,49.15 17,42.85" fill="#1F2933"/>
+<line x1="20" y1="42" x2="20" y2="50" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="20" y="62.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="51.24" y1="42" x2="51.24" y2="50" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="51.24" y="62.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="82.48" y1="42" x2="82.48" y2="50" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="82.48" y="62.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="113.71" y1="42" x2="113.71" y2="50" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="113.71" y="62.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >6</tspan></text>
+<line x1="144.95" y1="42" x2="144.95" y2="50" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="144.95" y="62.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >8</tspan></text>
+<line x1="176.19" y1="42" x2="176.19" y2="50" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="176.19" y="62.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >10</tspan></text>
+<line x1="207.43" y1="42" x2="207.43" y2="50" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="207.43" y="62.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >12</tspan></text>
+<line x1="238.67" y1="42" x2="238.67" y2="50" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="238.67" y="62.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >14</tspan></text>
+<circle cx="82.48" cy="46" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="82.48" y="29.12" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >4</tspan></text>
+<circle cx="144.95" cy="46" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="144.95" y="29.12" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >8</tspan></text>
+<circle cx="207.43" cy="46" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="207.43" y="29.12" text-anchor="middle" font-size="10.5" fill="#D14343" font-weight="600"><tspan >12</tspan></text>
+<text x="12" y="100.32" text-anchor="start" font-size="12" fill="#E07B1F" font-weight="600"><tspan >6 的倍数</tspan></text>
+<line x1="10" y1="132" x2="248.67" y2="132" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="248.67,132 241.67,128.85 241.67,135.15" fill="#1F2933"/>
+<polygon points="10,132 17,135.15 17,128.85" fill="#1F2933"/>
+<line x1="20" y1="128" x2="20" y2="136" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="20" y="148.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="51.24" y1="128" x2="51.24" y2="136" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="51.24" y="148.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="82.48" y1="128" x2="82.48" y2="136" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="82.48" y="148.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="113.71" y1="128" x2="113.71" y2="136" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="113.71" y="148.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >6</tspan></text>
+<line x1="144.95" y1="128" x2="144.95" y2="136" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="144.95" y="148.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >8</tspan></text>
+<line x1="176.19" y1="128" x2="176.19" y2="136" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="176.19" y="148.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >10</tspan></text>
+<line x1="207.43" y1="128" x2="207.43" y2="136" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="207.43" y="148.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >12</tspan></text>
+<line x1="238.67" y1="128" x2="238.67" y2="136" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="238.67" y="148.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >14</tspan></text>
+<circle cx="113.71" cy="132" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="113.71" y="115.12" text-anchor="middle" font-size="10.5" fill="#E07B1F" font-weight="600"><tspan >6</tspan></text>
+<circle cx="207.43" cy="132" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="207.43" y="115.12" text-anchor="middle" font-size="10.5" fill="#D14343" font-weight="600"><tspan >12</tspan></text>
+<circle cx="207.43" cy="46" r="9" fill="none" stroke="#2E9E5B" stroke-width="2"/>
+<circle cx="207.43" cy="132" r="9" fill="none" stroke="#2E9E5B" stroke-width="2"/>
+<text x="129.33" y="185.76" text-anchor="middle" font-size="16" fill="#2E9E5B" font-weight="700"><tspan >lcm</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(4,6)=12</tspan></text>
+<text x="129.33" y="214.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >同时是 4 和 6 的倍数</tspan></text>
+<text x="129.33" y="236.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >其中最小的正整数是 12</tspan></text></g></g>
+<g clip-path="url(#kbf4a8f_1)"><g transform="translate(310.67 86.5)"><text x="14" y="24.32" text-anchor="start" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >甲车</tspan></text>
+<text x="62" y="24.32" text-anchor="start" font-size="12" fill="#6B7280"><tspan >每 4 分钟一班</tspan></text>
+<line x1="28" y1="58" x2="238" y2="58" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="28" cy="58" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="28" y="73.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >0</tspan></text>
+<circle cx="88" cy="58" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="88" y="73.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >4</tspan></text>
+<circle cx="148" cy="58" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="148" y="73.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >8</tspan></text>
+<circle cx="208" cy="58" r="5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="208" y="73.46" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan >12</tspan></text>
+<text x="14" y="102.32" text-anchor="start" font-size="12" fill="#E07B1F" font-weight="600"><tspan >乙车</tspan></text>
+<text x="62" y="102.32" text-anchor="start" font-size="12" fill="#6B7280"><tspan >每 6 分钟一班</tspan></text>
+<line x1="28" y1="136" x2="238" y2="136" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="28" cy="136" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="28" y="151.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >0</tspan></text>
+<circle cx="118" cy="136" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="118" y="151.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >6</tspan></text>
+<circle cx="208" cy="136" r="5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="208" y="151.46" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan >12</tspan></text>
+<line x1="208" y1="34" x2="208" y2="148" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="208" y="22.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >同时发车</tspan></text>
+<text x="129.33" y="182.32" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan >甲到站：4, 8, 12, …</tspan></text>
+<text x="129.33" y="204.32" text-anchor="middle" font-size="12" fill="#E07B1F"><tspan >乙到站：6, 12, …</tspan></text>
+<text x="129.33" y="230.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >最早再次同时发车：12 分钟后</tspan></text></g></g>
+<g clip-path="url(#kbf4a8f_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >以 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=12, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=18</tspan><tspan > 为例</tspan></text>
+<rect x="31" y="28" width="196" height="24.75" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="57" y="42.25" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"></text>
+<text x="119" y="42.25" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >2 的幂</tspan></text>
+<text x="191" y="42.25" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >3 的幂</tspan></text>
+<text x="57" y="67" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >12</tspan></text>
+<text x="119" y="67" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >2²</tspan></text>
+<text x="191" y="67" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >3¹</tspan></text>
+<text x="57" y="91.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >18</tspan></text>
+<text x="119" y="91.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >2¹</tspan></text>
+<text x="191" y="91.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >3²</tspan></text>
+<rect x="31" y="102.25" width="196" height="24.75" rx="0" fill="#fbede0" stroke="none" stroke-width="1.2"/>
+<rect x="31" y="102.25" width="52" height="24.75" rx="0" fill="#fbede0" stroke="none" stroke-width="1.2"/>
+<text x="57" y="116.5" text-anchor="middle" font-size="12.5" fill="#a85c17"><tspan >gcd</tspan></text>
+<rect x="83" y="102.25" width="72" height="24.75" rx="0" fill="#fbede0" stroke="none" stroke-width="1.2"/>
+<text x="119" y="116.5" text-anchor="middle" font-size="12.5" fill="#a85c17"><tspan >2¹</tspan></text>
+<rect x="155" y="102.25" width="72" height="24.75" rx="0" fill="#fbede0" stroke="none" stroke-width="1.2"/>
+<text x="191" y="116.5" text-anchor="middle" font-size="12.5" fill="#a85c17"><tspan >3¹</tspan></text>
+<rect x="31" y="127" width="196" height="24.75" rx="0" fill="#e2f1e8" stroke="none" stroke-width="1.2"/>
+<rect x="31" y="127" width="52" height="24.75" rx="0" fill="#e2f1e8" stroke="none" stroke-width="1.2"/>
+<text x="57" y="141.25" text-anchor="middle" font-size="12.5" fill="#227644"><tspan >lcm</tspan></text>
+<rect x="83" y="127" width="72" height="24.75" rx="0" fill="#e2f1e8" stroke="none" stroke-width="1.2"/>
+<text x="119" y="141.25" text-anchor="middle" font-size="12.5" fill="#227644"><tspan >2²</tspan></text>
+<rect x="155" y="127" width="72" height="24.75" rx="0" fill="#e2f1e8" stroke="none" stroke-width="1.2"/>
+<text x="191" y="141.25" text-anchor="middle" font-size="12.5" fill="#227644"><tspan >3²</tspan></text>
+<line x1="31" y1="28" x2="31" y2="151.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="83" y1="28" x2="83" y2="151.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="155" y1="28" x2="155" y2="151.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="227" y1="28" x2="227" y2="151.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="31" y1="28" x2="227" y2="28" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="31" y1="52.75" x2="227" y2="52.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="31" y1="77.5" x2="227" y2="77.5" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="31" y1="102.25" x2="227" y2="102.25" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="31" y1="127" x2="227" y2="127" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="31" y1="151.75" x2="227" y2="151.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="177.61" text-anchor="middle" font-size="13.5" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">gcd</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(12,18)=2×3=6</tspan></text>
+<text x="129.33" y="205.61" text-anchor="middle" font-size="13.5" fill="#2E9E5B" font-weight="600"><tspan >lcm</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(12,18)=2</tspan><tspan font-size="9.45" dy="-5.67">2</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">×3</tspan><tspan font-size="9.45" dy="-5.67">2</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=36</tspan></text>
+<text x="129.33" y="236.04" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">6×36=216=12×18</tspan></text>
+<text x="129.33" y="265.18" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">gcd</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)·</tspan><tspan >lcm</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ab</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan></text></g></g>
+</svg>

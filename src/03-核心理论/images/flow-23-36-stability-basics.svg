@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 363" width="880" height="363" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>基本概念</title>
+<defs>
+<clipPath id="kce2d6d0_1"><rect x="34" y="32" width="198" height="156"/></clipPath>
+<clipPath id="kce2d6d0_2"><rect x="20" y="28" width="194" height="148"/></clipPath>
+<clipPath id="kce2d6d0_3"><rect x="24" y="28" width="210" height="144"/></clipPath>
+<clipPath id="ke2d6d0_0"><rect x="22" y="86.5" width="258.67" height="263.04" rx="4"/></clipPath>
+<clipPath id="ke2d6d0_1"><rect x="310.67" y="86.5" width="258.67" height="263.04" rx="4"/></clipPath>
+<clipPath id="ke2d6d0_2"><rect x="599.33" y="86.5" width="258.67" height="263.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">基本概念</text>
+<rect x="14" y="56" width="274.67" height="293.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >平衡点：f(x*)=0 的点</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="293.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Lyapunov 稳定：留在 ε 邻域内</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="293.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >渐近稳定：t→∞ 回到 x*</tspan></text>
+<g clip-path="url(#ke2d6d0_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >，平衡点满足 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">*)=0</tspan></text>
+<line x1="34" y1="110" x2="232" y2="110" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="133" y1="188" x2="133" y2="32" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="232,110 225,106.85 225,113.15" fill="#1F2933"/>
+<polygon points="133,32 129.85,39 136.15,39" fill="#1F2933"/>
+<line x1="130" y1="158.75" x2="136" y2="158.75" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="128" y="160.4" text-anchor="end" font-size="11" fill="#1F2933"><tspan >-1</tspan></text>
+<line x1="130" y1="61.25" x2="136" y2="61.25" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="128" y="62.9" text-anchor="end" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="64.56" y1="177.66" x2="55.08" y2="162.72" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="52.94,159.34 53.72,164.77 57.52,162.36" fill="#818793"/>
+<line x1="62.86" y1="148.96" x2="56.2" y2="133.22" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="54.64,129.54 54.52,135.02 58.66,133.27" fill="#818793"/>
+<line x1="58.75" y1="120.24" x2="58.75" y2="103.76" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="58.75,99.76 56.5,104.76 61,104.76" fill="#818793"/>
+<line x1="49.56" y1="87.99" x2="64.8" y2="75.99" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="67.94,73.51 62.62,74.84 65.4,78.37" fill="#818793"/>
+<line x1="45.76" y1="51.5" x2="67.74" y2="51.5" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="71.74,51.5 66.74,49.25 66.74,53.75" fill="#818793"/>
+<line x1="103.08" y1="177.02" x2="91.25" y2="163.04" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="88.67,159.98 90.18,165.25 93.61,162.35" fill="#818793"/>
+<line x1="101.69" y1="148.41" x2="92.21" y2="133.47" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="90.06,130.09 90.84,135.52 94.64,133.11" fill="#818793"/>
+<line x1="95.88" y1="120.24" x2="95.88" y2="103.76" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="95.88,99.76 93.62,104.76 98.12,104.76" fill="#818793"/>
+<line x1="82.88" y1="80.75" x2="104.87" y2="80.75" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="108.87,80.75 103.87,78.5 103.87,83" fill="#818793"/>
+<line x1="84.25" y1="46.92" x2="103.78" y2="54.61" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="107.5,56.08 103.67,52.15 102.02,56.34" fill="#818793"/>
+<line x1="142.19" y1="175.74" x2="126.95" y2="163.74" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="123.81,161.26 126.35,166.12 129.13,162.59" fill="#818793"/>
+<line x1="142.19" y1="146.49" x2="126.95" y2="134.49" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="123.81,132.01 126.35,136.87 129.13,133.34" fill="#818793"/>
+<line x1="123.81" y1="73.51" x2="139.05" y2="85.51" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="142.19,87.99 139.65,83.13 136.87,86.66" fill="#818793"/>
+<line x1="123.81" y1="44.26" x2="139.05" y2="56.26" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="142.19,58.74 139.65,53.88 136.87,57.41" fill="#818793"/>
+<line x1="181.75" y1="173.08" x2="162.22" y2="165.39" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="158.5,163.92 162.33,167.85 163.98,163.66" fill="#818793"/>
+<line x1="183.12" y1="139.25" x2="161.13" y2="139.25" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="157.13,139.25 162.13,141.5 162.13,137" fill="#818793"/>
+<line x1="170.12" y1="99.76" x2="170.12" y2="116.24" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="170.12,120.24 172.38,115.24 167.88,115.24" fill="#818793"/>
+<line x1="164.31" y1="71.59" x2="173.79" y2="86.53" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="175.94,89.91 175.16,84.48 171.36,86.89" fill="#818793"/>
+<line x1="162.92" y1="42.98" x2="174.75" y2="56.96" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="177.33,60.02 175.82,54.75 172.39,57.65" fill="#818793"/>
+<line x1="220.24" y1="168.5" x2="198.26" y2="168.5" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="194.26,168.5 199.26,170.75 199.26,166.25" fill="#818793"/>
+<line x1="216.44" y1="132.01" x2="201.2" y2="144.01" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="198.06,146.49 203.38,145.16 200.6,141.63" fill="#818793"/>
+<line x1="207.25" y1="99.76" x2="207.25" y2="116.24" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="207.25,120.24 209.5,115.24 205,115.24" fill="#818793"/>
+<line x1="203.14" y1="71.04" x2="209.8" y2="86.78" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="211.36,90.46 211.48,84.98 207.34,86.73" fill="#818793"/>
+<line x1="201.44" y1="42.34" x2="210.92" y2="57.28" stroke="#818793" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="213.06,60.66 212.28,55.23 208.48,57.64" fill="#818793"/>
+<circle cx="133" cy="110" r="5.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="145" y="99.18" text-anchor="start" font-size="13" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">*</tspan></text>
+<text x="129.33" y="208.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >f(x*)=0 ⇒ 系统停在该点不动</tspan></text>
+<text x="129.33" y="232.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >箭头为相平面上的速度方向</tspan></text></g></g>
+<g clip-path="url(#ke2d6d0_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >Lyapunov 稳定：小扰动后不跑远</tspan></text>
+<line x1="20" y1="102" x2="214" y2="102" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="117" y1="176" x2="117" y2="28" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="214,102 207,98.85 207,105.15" fill="#1F2933"/>
+<polygon points="117,28 113.85,35 120.15,35" fill="#1F2933"/>
+<ellipse cx="117" cy="102" rx="67.9" ry="51.8" fill="none" stroke="#D14343" stroke-width="1.6" stroke-dasharray="5 3"/>
+<ellipse cx="117" cy="102" rx="25.87" ry="19.73" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.2" fill-opacity="0.18"/>
+<polyline points="135.11,102 135.01,100.56 134.71,99.13 134.22,97.73 133.54,96.38 132.68,95.09 131.65,93.88 130.46,92.76 129.12,91.73 127.64,90.82 126.05,90.04 124.36,89.38 122.6,88.86 120.76,88.49 118.89,88.26 117,88.19 115.11,88.26 113.24,88.49 111.4,88.86 109.64,89.38 107.95,90.04 106.36,90.82 104.88,91.73 103.54,92.76 102.35,93.88 101.32,95.09 100.46,96.38 99.78,97.73 99.29,99.13 98.99,100.56 98.89,102 98.99,103.44 99.29,104.87 99.78,106.27 100.46,107.62 101.32,108.91 102.35,110.12 103.54,111.24 104.88,112.27 106.36,113.18 107.95,113.96 109.64,114.62 111.4,115.14 113.24,115.51 115.11,115.74 117,115.81 118.89,115.74 120.76,115.51 122.6,115.14 124.36,114.62 126.05,113.96 127.64,113.18 129.12,112.27 130.46,111.24 131.65,110.12 132.68,108.91 133.54,107.62 134.22,106.27 134.71,104.87 135.01,103.44 135.11,102" fill="none" stroke="#2E9E5B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="135.11" cy="102" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="176.9" y="43.38" text-anchor="middle" font-size="13" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ε</tspan></text>
+<text x="83" y="82.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">δ</tspan></text>
+<text x="129.33" y="198.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∀ε&gt;0, ∃δ&gt;0</tspan><tspan >：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(0)-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">*|&lt;δ</tspan></text>
+<text x="129.33" y="220.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">*|&lt;ε, ∀ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥0</tspan></text>
+<text x="129.33" y="244.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >解始终留在 ε 圆内</tspan></text></g></g>
+<g clip-path="url(#ke2d6d0_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >渐近稳定：t 增大后回到 x*</tspan></text>
+<line x1="24" y1="100" x2="234" y2="100" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="129" y1="172" x2="129" y2="28" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="234,100 227,96.85 227,103.15" fill="#1F2933"/>
+<polygon points="129,28 125.85,35 132.15,35" fill="#1F2933"/>
+<ellipse cx="129" cy="100" rx="23.33" ry="16" fill="none" stroke="#D14343" stroke-width="1.3" stroke-dasharray="4 3"/>
+<polyline points="210.67,100 210.52,103.26 210.1,106.32 209.41,109.17 208.49,111.83 207.34,114.3 205.99,116.56 204.44,118.64 202.73,120.54 200.85,122.25 198.83,123.78 196.69,125.14 194.43,126.33 192.08,127.36 189.65,128.24 187.14,128.96 184.58,129.55 181.97,129.99 179.33,130.31 176.66,130.5 173.99,130.57 171.31,130.53 168.65,130.39 166,130.15 163.37,129.81 160.78,129.4 158.23,128.9 155.72,128.33 153.27,127.7 150.87,127.01 148.54,126.26 146.28,125.46 144.09,124.63 141.97,123.75 139.93,122.84 137.97,121.91 136.1,120.95 134.3,119.98 132.6,118.99 130.98,117.99 129.45,116.99 128.01,115.99 126.65,114.99 125.38,114 124.2,113.02 123.11,112.04 122.09,111.09 121.17,110.14 120.32,109.22 119.55,108.32 118.86,107.45 118.25,106.6 117.71,105.77 117.24,104.97 116.84,104.21 116.5,103.47 116.23,102.76 116.02,102.09 115.86,101.44 115.77,100.83 115.72,100.25 115.72,99.71 115.77,99.2 115.86,98.72 115.99,98.27 116.17,97.85 116.37,97.47 116.61,97.12 116.87,96.8 117.17,96.5 117.49,96.24" fill="none" stroke="#2E9E5B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="210.67" cy="100" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="116.87" y1="96.8" x2="114.23" y2="99.2" stroke="#2E9E5B" stroke-width="2" stroke-linecap="round"/>
+<polygon points="117.49,96.24 111.75,98.1 115.07,101.77" fill="#2E9E5B"/>
+<circle cx="129" cy="100" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="139" y="122.75" text-anchor="start" font-size="12.5" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">*</tspan></text>
+<text x="129.33" y="192.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >先满足 Lyapunov 稳定，再要求</tspan></text>
+<text x="129.33" y="218.04" text-anchor="middle" font-size="14" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">lim</tspan><tspan font-size="9.8" dy="2.8">t→∞</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">*</tspan></text>
+<text x="129.33" y="244.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >虚线为 ε 邻域，轨线最终缩进去</tspan></text></g></g>
+</svg>

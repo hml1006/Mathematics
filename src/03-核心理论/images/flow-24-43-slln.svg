@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 393" width="880" height="393" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>强大数定律</title>
+<defs>
+<clipPath id="kcb6543f_1"><rect x="32" y="26" width="210" height="104"/></clipPath>
+<clipPath id="kcb6543f_2"><rect x="32" y="26" width="210" height="102"/></clipPath>
+<clipPath id="kb6543f_0"><rect x="22" y="86.5" width="258.67" height="293.04" rx="4"/></clipPath>
+<clipPath id="kb6543f_1"><rect x="310.67" y="86.5" width="258.67" height="293.04" rx="4"/></clipPath>
+<clipPath id="kb6543f_2"><rect x="599.33" y="86.5" width="258.67" height="293.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">强大数定律</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Strong Law of Large Numbers, SLLN</text>
+<rect x="14" y="56" width="274.67" height="323.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：X̄ₙ → μ 几乎必然</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="323.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对比：几乎必然 ⇒ 依概率</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="323.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >示例：硬币频率 → 1/2</tspan></text>
+<g clip-path="url(#kb6543f_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.8" text-anchor="middle" font-size="11.4" fill="#6B7280"><tspan >4 条样本路径：几乎每条都收敛到 μ=0.5</tspan></text>
+<line x1="65.53" y1="26" x2="65.53" y2="130" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="100.82" y1="26" x2="100.82" y2="130" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="136.12" y1="26" x2="136.12" y2="130" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="171.41" y1="26" x2="171.41" y2="130" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="206.71" y1="26" x2="206.71" y2="130" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="242" y1="26" x2="242" y2="130" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="130" x2="242" y2="130" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="78" x2="242" y2="78" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="26" x2="242" y2="26" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="130" x2="242" y2="130" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="32" y1="130" x2="32" y2="26" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="242,130 235,126.85 235,133.15" fill="#1F2933"/>
+<polygon points="32,26 28.85,33 35.15,33" fill="#1F2933"/>
+<line x1="65.53" y1="127" x2="65.53" y2="133" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="65.53" y="143.77" text-anchor="middle" font-size="10.2" fill="#1F2933"><tspan >20</tspan></text>
+<line x1="100.82" y1="127" x2="100.82" y2="133" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="100.82" y="143.77" text-anchor="middle" font-size="10.2" fill="#1F2933"><tspan >40</tspan></text>
+<line x1="136.12" y1="127" x2="136.12" y2="133" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="136.12" y="143.77" text-anchor="middle" font-size="10.2" fill="#1F2933"><tspan >60</tspan></text>
+<line x1="171.41" y1="127" x2="171.41" y2="133" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="171.41" y="143.77" text-anchor="middle" font-size="10.2" fill="#1F2933"><tspan >80</tspan></text>
+<line x1="206.71" y1="127" x2="206.71" y2="133" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="206.71" y="143.77" text-anchor="middle" font-size="10.2" fill="#1F2933"><tspan >100</tspan></text>
+<line x1="242" y1="127" x2="242" y2="133" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="242" y="143.77" text-anchor="middle" font-size="10.2" fill="#1F2933"><tspan >120</tspan></text>
+<line x1="29" y1="78" x2="35" y2="78" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="27" y="79.53" text-anchor="end" font-size="10.2" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="29" y1="26" x2="35" y2="26" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="27" y="27.53" text-anchor="end" font-size="10.2" fill="#1F2933"><tspan >1</tspan></text>
+<polyline points="32,26 33.76,78 35.53,95.33 37.29,78 39.06,67.6 40.82,60.67 42.59,70.57 44.35,78 46.12,72.22 47.88,67.6 49.65,73.27 51.41,69.33 53.18,74 54.94,70.57 56.71,67.6 58.47,71.5 60.24,68.82 62,72.22 63.76,75.26 65.53,72.8 67.29,70.57 69.06,73.27 70.82,75.74 72.59,73.67 74.35,71.76 76.12,70 77.88,68.37 79.65,66.86 81.41,65.45 83.18,64.13 84.94,62.9 86.71,61.75 88.47,60.67 90.24,59.65 92,58.69 93.76,57.78 95.53,59.73 97.29,61.58 99.06,63.33 100.82,62.4 102.59,64.05 104.35,65.62 106.12,64.7 107.88,63.82 109.65,65.29 111.41,66.7 113.18,68.04 114.94,67.17 116.71,68.45 118.47,69.68 120.24,68.82 122,70 123.76,71.13 125.53,72.22 127.29,73.27 129.06,74.29 130.82,73.44 132.59,72.62 134.35,73.59 136.12,72.8 137.88,72.03 139.65,72.97 141.41,73.87 143.18,74.75 144.94,74 146.71,73.27 148.47,74.12 150.24,74.94 152,75.74 153.76,75.03 155.53,74.34 157.29,73.67 159.06,73.01 160.82,73.78 162.59,74.53 164.35,75.26 166.12,74.62 167.88,74 169.65,74.71 171.41,75.4 173.18,76.07 174.94,76.73 176.71,77.37 178.47,76.76 180.24,77.39 182,78 183.76,78.6 185.53,78 187.29,77.42 189.06,78 190.82,78.57 192.59,78 194.35,78.56 196.12,79.11 197.88,79.64 199.65,80.17 201.41,80.68 203.18,81.18 204.94,81.68 206.71,81.12 208.47,80.57 210.24,81.06 212,81.53 213.76,81 215.53,81.47 217.29,80.94 219.06,80.43 220.82,79.93 222.59,80.39 224.35,80.84 226.12,81.28 227.88,80.79 229.65,80.3 231.41,79.82 233.18,79.36 234.94,79.79 236.71,80.22 238.47,80.64 240.24,81.06 242,81.47" fill="none" stroke="#2F6FD0" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="32,130 33.76,130 35.53,95.33 37.29,78 39.06,88.4 40.82,95.33 42.59,100.29 44.35,91 46.12,95.33 47.88,98.8 49.65,101.64 51.41,95.33 53.18,90 54.94,85.43 56.71,88.4 58.47,91 60.24,93.29 62,95.33 63.76,91.68 65.53,88.4 67.29,85.43 69.06,82.73 70.82,80.26 72.59,78 74.35,75.92 76.12,78 77.88,79.93 79.65,81.71 81.41,79.79 83.18,78 84.94,76.32 86.71,74.75 88.47,76.42 90.24,78 92,79.49 93.76,78 95.53,79.41 97.29,80.74 99.06,82 100.82,83.2 102.59,84.34 104.35,85.43 106.12,84.05 107.88,85.09 109.65,86.09 111.41,84.78 113.18,85.74 114.94,86.67 116.71,85.43 118.47,86.32 120.24,85.14 122,86 123.76,86.83 125.53,87.63 127.29,86.51 129.06,87.29 130.82,88.04 132.59,86.97 134.35,87.69 136.12,88.4 137.88,89.08 139.65,88.06 141.41,87.08 143.18,86.12 144.94,86.8 146.71,85.88 148.47,86.54 150.24,85.65 152,86.29 153.76,85.43 155.53,86.06 157.29,86.67 159.06,87.26 160.82,87.84 162.59,88.4 164.35,88.95 166.12,88.13 167.88,87.33 169.65,87.87 171.41,88.4 173.18,88.91 174.94,88.15 176.71,88.65 178.47,89.14 180.24,89.62 182,88.88 183.76,89.36 185.53,88.64 187.29,89.1 189.06,88.4 190.82,87.71 192.59,88.17 194.35,87.51 196.12,87.96 197.88,88.4 199.65,87.75 201.41,87.11 203.18,87.55 204.94,86.93 206.71,87.36 208.47,86.75 210.24,86.16 212,85.57 213.76,86 215.53,85.43 217.29,85.85 219.06,85.29 220.82,85.7 222.59,85.16 224.35,84.62 226.12,85.03 227.88,84.5 229.65,83.98 231.41,84.39 233.18,83.88 234.94,83.38 236.71,83.78 238.47,83.29 240.24,82.81 242,82.33" fill="none" stroke="#2E9E5B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="32,26 33.76,78 35.53,60.67 37.29,78 39.06,88.4 40.82,78 42.59,70.57 44.35,78 46.12,72.22 47.88,67.6 49.65,73.27 51.41,69.33 53.18,74 54.94,70.57 56.71,74.53 58.47,71.5 60.24,74.94 62,78 63.76,80.74 65.53,83.2 67.29,85.43 69.06,82.73 70.82,84.78 72.59,86.67 74.35,84.24 76.12,82 77.88,83.78 79.65,81.71 81.41,83.38 83.18,84.93 84.94,86.39 86.71,87.75 88.47,85.88 90.24,87.18 92,85.43 93.76,86.67 95.53,87.84 97.29,86.21 99.06,84.67 100.82,83.2 102.59,84.34 104.35,82.95 106.12,84.05 107.88,82.73 109.65,83.78 111.41,82.52 113.18,81.32 114.94,82.33 116.71,83.31 118.47,84.24 120.24,85.14 122,86 123.76,86.83 125.53,87.63 127.29,88.4 129.06,87.29 130.82,88.04 132.59,88.76 134.35,89.46 136.12,90.13 137.88,90.79 139.65,89.74 141.41,90.38 143.18,91 144.94,90 146.71,89.03 148.47,89.64 150.24,90.24 152,89.3 153.76,89.89 155.53,88.99 157.29,88.11 159.06,87.26 160.82,87.84 162.59,88.4 164.35,87.58 166.12,88.13 167.88,87.33 169.65,87.87 171.41,87.1 173.18,87.63 174.94,88.15 176.71,88.65 178.47,89.14 180.24,88.4 182,87.67 183.76,88.16 185.53,87.45 187.29,86.76 189.06,86.09 190.82,86.57 192.59,85.91 194.35,85.27 196.12,85.74 197.88,85.12 199.65,85.58 201.41,86.04 203.18,85.43 204.94,84.83 206.71,85.28 208.47,85.72 210.24,86.16 212,86.58 213.76,87 215.53,87.41 217.29,87.81 219.06,87.23 220.82,87.63 222.59,87.06 224.35,86.51 226.12,86.9 227.88,87.29 229.65,87.66 231.41,87.12 233.18,86.59 234.94,86.97 236.71,86.44 238.47,86.81 240.24,87.18 242,86.67" fill="none" stroke="#E07B1F" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="32,26 33.76,26 35.53,26 37.29,26 39.06,26 40.82,26 42.59,40.86 44.35,52 46.12,60.67 47.88,57.2 49.65,63.82 51.41,60.67 53.18,58 54.94,55.71 56.71,53.73 58.47,58.5 60.24,62.71 62,66.44 63.76,69.79 65.53,67.6 67.29,65.62 69.06,68.55 70.82,71.22 72.59,73.67 74.35,75.92 76.12,74 77.88,76.07 79.65,78 81.41,79.79 83.18,78 84.94,76.32 86.71,74.75 88.47,76.42 90.24,78 92,79.49 93.76,78 95.53,79.41 97.29,80.74 99.06,82 100.82,83.2 102.59,84.34 104.35,82.95 106.12,84.05 107.88,82.73 109.65,81.47 111.41,80.26 113.18,81.32 114.94,80.17 116.71,79.06 118.47,80.08 120.24,79.02 122,80 123.76,78.98 125.53,78 127.29,78.95 129.06,78 130.82,77.09 132.59,76.21 134.35,77.12 136.12,76.27 137.88,75.44 139.65,76.32 141.41,75.52 143.18,76.38 144.94,77.2 146.71,76.42 148.47,75.67 150.24,74.94 152,75.74 153.76,76.51 155.53,75.8 157.29,75.11 159.06,74.44 160.82,73.78 162.59,73.15 164.35,73.89 166.12,74.62 167.88,75.33 169.65,76.03 171.41,76.7 173.18,76.07 174.94,75.46 176.71,76.12 178.47,76.76 180.24,76.16 182,76.79 183.76,77.4 185.53,78 187.29,77.42 189.06,76.84 190.82,76.29 192.59,75.74 194.35,75.2 196.12,75.79 197.88,75.26 199.65,74.75 201.41,74.25 203.18,73.76 204.94,74.32 206.71,73.84 208.47,73.37 210.24,72.9 212,73.46 213.76,73 215.53,72.55 217.29,72.11 219.06,71.68 220.82,71.26 222.59,71.8 224.35,71.38 226.12,70.97 227.88,70.57 229.65,70.18 231.41,70.7 233.18,70.31 234.94,70.83 236.71,71.33 238.47,70.95 240.24,71.45 242,71.07" fill="none" stroke="#7A4FBF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="32" y1="78" x2="242" y2="78" stroke="#D14343" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="44.35" y="69.63" text-anchor="start" font-size="11.2" fill="#D14343" font-weight="600"><tspan >μ=0.5</tspan></text>
+<text x="129.33" y="181.7" text-anchor="middle" font-size="13.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">lim</tspan><tspan font-size="9.52" dy="2.72">n→∞</tspan><tspan dy="-2.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄</tspan><tspan font-size="9.52" dy="2.72">n</tspan><tspan dy="-2.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=μ)=1</tspan></text>
+<text x="129.33" y="218.66" text-anchor="middle" font-size="12.4" fill="#1F2933"><tspan >记作 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄</tspan><tspan font-size="8.68" dy="2.48">n</tspan><tspan dy="-2.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→μ</tspan><tspan >（a.s.，几乎必然）</tspan></text>
+<text x="129.33" y="246.15" text-anchor="middle" font-size="11.8" fill="#6B7280"><tspan >允许零概率的例外路径，但几乎必然收敛</tspan></text></g></g>
+<g clip-path="url(#kb6543f_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.15" text-anchor="middle" font-size="11.8" fill="#6B7280"><tspan >几乎必然收敛 vs 依概率收敛</tspan></text>
+<rect x="24" y="26" width="220" height="54" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="134" y="46.39" text-anchor="middle" font-size="11.8" fill="#1F2933" font-weight="600"><tspan >强大数定律：X̄ₙ → μ 几乎必然</tspan></text>
+<text x="134" y="63.15" text-anchor="middle" font-size="11.8" fill="#1F2933" font-weight="600"><tspan >P(lim X̄ₙ = μ) = 1</tspan></text>
+<rect x="24" y="114" width="220" height="54" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="134" y="134.39" text-anchor="middle" font-size="11.8" fill="#1F2933" font-weight="600"><tspan >弱大数定律：X̄ₙ → μ 依概率</tspan></text>
+<text x="134" y="151.15" text-anchor="middle" font-size="11.8" fill="#1F2933" font-weight="600"><tspan >P(|X̄ₙ−μ| ≥ ε) → 0</tspan></text>
+<line x1="190" y1="82" x2="190" y2="104.4" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="190,110 193.15,103 186.85,103" fill="#2E9E5B"/>
+<text x="184" y="97.73" text-anchor="end" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >蕴含</tspan></text>
+<line x1="56" y1="114" x2="56" y2="89.6" stroke="#D14343" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="56,84 52.85,91 59.15,91" fill="#D14343"/>
+<line x1="51" y1="94" x2="61" y2="104" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="51" y1="104" x2="61" y2="94" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<text x="66" y="100.68" text-anchor="start" font-size="11.2" fill="#D14343" font-weight="600"><tspan >反之不成立 ✗</tspan></text>
+<text x="129.33" y="198.15" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan >a.s. 收敛的例外集概率为 0，更强</tspan></text>
+<text x="129.33" y="224.15" text-anchor="middle" font-size="11.8" fill="#6B7280"><tspan >依概率收敛不控制单条路径的例外</tspan></text>
+<text x="129.33" y="252.15" text-anchor="middle" font-size="11.8" fill="#7A4FBF" font-weight="600"><tspan >SLLN 比 WLLN 强：结论变成几乎必然</tspan></text></g></g>
+<g clip-path="url(#kb6543f_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.15" text-anchor="middle" font-size="11.8" fill="#6B7280"><tspan >抛硬币：正面频率随次数趋近 1/2</tspan></text>
+<line x1="83.71" y1="26" x2="83.71" y2="128" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="136.47" y1="26" x2="136.47" y2="128" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="189.24" y1="26" x2="189.24" y2="128" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="242" y1="26" x2="242" y2="128" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="111" x2="242" y2="111" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="77" x2="242" y2="77" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="43" x2="242" y2="43" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="128" x2="242" y2="128" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="32" y1="128" x2="32" y2="26" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="242,128 235,124.85 235,131.15" fill="#1F2933"/>
+<polygon points="32,26 28.85,33 35.15,33" fill="#1F2933"/>
+<line x1="83.71" y1="125" x2="83.71" y2="131" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="83.71" y="141.77" text-anchor="middle" font-size="10.2" fill="#1F2933"><tspan >50</tspan></text>
+<line x1="136.47" y1="125" x2="136.47" y2="131" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="136.47" y="141.77" text-anchor="middle" font-size="10.2" fill="#1F2933"><tspan >100</tspan></text>
+<line x1="189.24" y1="125" x2="189.24" y2="131" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="189.24" y="141.77" text-anchor="middle" font-size="10.2" fill="#1F2933"><tspan >150</tspan></text>
+<line x1="242" y1="125" x2="242" y2="131" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="242" y="141.77" text-anchor="middle" font-size="10.2" fill="#1F2933"><tspan >200</tspan></text>
+<line x1="29" y1="111" x2="35" y2="111" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="27" y="112.53" text-anchor="end" font-size="10.2" fill="#1F2933"><tspan >0.3</tspan></text>
+<line x1="29" y1="77" x2="35" y2="77" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="27" y="78.53" text-anchor="end" font-size="10.2" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="29" y1="43" x2="35" y2="43" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="27" y="44.53" text-anchor="end" font-size="10.2" fill="#1F2933"><tspan >0.7</tspan></text>
+<polyline points="32,-8 33.06,-8 34.11,48.67 35.17,34.5 36.22,60 37.28,48.67 38.33,40.57 39.39,55.75 40.44,48.67 41.5,43 42.55,38.36 43.61,34.5 44.66,31.23 45.72,40.57 46.77,37.33 47.83,34.5 48.88,42 49.94,48.67 50.99,54.63 52.05,51.5 53.11,56.76 54.16,53.82 55.22,58.52 56.27,55.75 57.33,53.2 58.38,50.85 59.44,48.67 60.49,52.71 61.55,50.62 62.6,54.33 63.66,57.81 64.71,55.75 65.77,58.97 66.82,57 67.88,55.14 68.93,53.39 69.99,56.32 71.05,54.63 72.1,53.03 73.16,55.75 74.21,54.2 75.27,52.71 76.32,55.26 77.38,57.68 78.43,56.22 79.49,58.52 80.54,60.72 81.6,62.83 82.65,64.86 83.71,63.4 84.76,65.33 85.82,63.92 86.87,62.57 87.93,64.41 88.98,63.09 90.04,61.82 91.1,60.6 92.15,62.34 93.21,64.03 94.26,65.67 95.32,67.25 96.37,66.03 97.43,67.56 98.48,69.03 99.54,70.46 100.59,69.27 101.65,70.66 102.7,72 103.76,70.84 104.81,72.14 105.87,71.01 106.92,72.28 107.98,73.51 109.04,74.7 110.09,75.87 111.15,74.76 112.2,73.69 113.26,74.82 114.31,73.77 115.37,72.75 116.42,71.75 117.48,70.78 118.53,69.83 119.59,70.93 120.64,70 121.7,69.09 122.75,68.21 123.81,69.27 124.86,68.4 125.92,67.56 126.97,68.59 128.03,69.61 129.09,70.6 130.14,71.57 131.2,70.74 132.25,69.92 133.31,69.11 134.36,70.06 135.42,70.99 136.47,70.2 137.53,69.43 138.58,68.67 139.64,67.92 140.69,67.19 141.75,68.1 142.8,67.38 143.86,66.67 144.91,65.98 145.97,65.3 147.03,66.18 148.08,67.05 149.14,67.89 150.19,68.73 151.25,69.54 152.3,70.35 153.36,69.67 154.41,70.46 155.47,71.24 156.52,72 157.58,72.75 158.63,72.08 159.69,71.43 160.74,70.78 161.8,71.52 162.85,70.88 163.91,70.25 164.96,69.64 166.02,69.03 167.08,68.43 168.13,67.85 169.19,67.27 170.24,66.7 171.3,66.14 172.35,65.58 173.41,65.04 174.46,65.75 175.52,66.45 176.57,65.91 177.63,65.38 178.68,64.86 179.74,64.34 180.79,63.83 181.85,64.52 182.9,65.19 183.96,64.69 185.02,64.19 186.07,63.7 187.13,63.22 188.18,62.74 189.24,62.27 190.29,62.93 191.35,62.46 192.4,62 193.46,62.65 194.51,63.29 195.57,62.83 196.62,63.46 197.68,63.01 198.73,63.64 199.79,64.25 200.84,64.86 201.9,65.46 202.95,65.01 204.01,64.56 205.07,64.12 206.12,64.71 207.18,65.29 208.23,65.87 209.29,65.43 210.34,65 211.4,65.57 212.45,66.13 213.51,66.68 214.56,67.23 215.62,67.77 216.67,68.31 217.73,67.88 218.78,68.4 219.84,67.98 220.89,67.56 221.95,67.14 223.01,66.73 224.06,66.32 225.12,66.84 226.17,67.35 227.23,66.95 228.28,67.45 229.34,67.96 230.39,68.46 231.45,68.05 232.5,67.65 233.56,67.26 234.61,66.87 235.67,66.48 236.72,66.97 237.78,67.46 238.83,67.94 239.89,67.56 240.94,68.03 242,68.5" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="32" y1="77" x2="242" y2="77" stroke="#D14343" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="242" cy="68.5" r="3.6" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<text x="237.78" y="59.96" text-anchor="end" font-size="11" fill="#7A4FBF" font-weight="600"><tspan >0.550</tspan></text>
+<text x="129.33" y="178.15" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan >每条样本路径的频率最终都贴近 1/2</tspan></text>
+<text x="129.33" y="205.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">lim</tspan><tspan font-size="9.1" dy="2.6">n→∞</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="9.1" dy="2.6">n</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/2)=1</tspan></text>
+<text x="129.33" y="248.15" text-anchor="middle" font-size="11.8" fill="#6B7280"><tspan >这正是强大数定律的经典体现</tspan></text>
+<text x="129.33" y="274.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >频率的最终归宿是概率</tspan></text></g></g>
+</svg>

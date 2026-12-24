@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Möbius 函数 μ(n)</title>
+<defs>
+<clipPath id="k444675_0"><rect x="22" y="86.5" width="258.67" height="279.75" rx="4"/></clipPath>
+<clipPath id="k444675_1"><rect x="310.67" y="86.5" width="258.67" height="279.75" rx="4"/></clipPath>
+<clipPath id="k444675_2"><rect x="599.33" y="86.5" width="258.67" height="279.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Möbius 函数 μ(n)</text>
+<rect x="14" y="56" width="274.67" height="310.25" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：μ(n) 的取值</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="310.25" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >性质：积性函数</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="310.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >恒等式：n&gt;1 时和为 0</tspan></text>
+<g clip-path="url(#k444675_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">μ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 的三条规则</tspan></text>
+<rect x="10" y="26" width="238" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="44.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1</tspan><tspan > ⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">μ(1)=1</tspan></text>
+<rect x="10" y="68" width="238" height="34" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="129" y="86.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > 含平方因子 ⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">μ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=0</tspan></text>
+<rect x="10" y="110" width="238" height="50" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="128.28" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="8.4" dy="2.4">1</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⋯ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="8.4" dy="2.4">k</tspan><tspan dy="-2.4">（不同素数）</tspan></text>
+<text x="129" y="145.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">μ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=(-1)</tspan><tspan font-size="8.4" dy="-5.04">k</tspan></text>
+<rect x="13" y="166" width="36" height="42" rx="5" fill="#e6f3eb" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="31" y="178.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >1</tspan></text>
+<text x="31" y="197.95" text-anchor="middle" font-size="13" fill="#257e49" font-weight="700"><tspan >+1</tspan></text>
+<rect x="52" y="166" width="36" height="42" rx="5" fill="#fbefe4" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="70" y="178.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >2</tspan></text>
+<text x="70" y="197.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >−1</tspan></text>
+<rect x="91" y="166" width="36" height="42" rx="5" fill="#fbefe4" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="109" y="178.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >3</tspan></text>
+<text x="109" y="197.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >−1</tspan></text>
+<rect x="130" y="166" width="36" height="42" rx="5" fill="#edeef0" stroke="#6B7280" stroke-width="1.2"/>
+<text x="148" y="178.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >4</tspan></text>
+<text x="148" y="197.95" text-anchor="middle" font-size="13" fill="#565b66" font-weight="700"><tspan >0</tspan></text>
+<rect x="169" y="166" width="36" height="42" rx="5" fill="#fbefe4" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="187" y="178.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >5</tspan></text>
+<text x="187" y="197.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >−1</tspan></text>
+<rect x="208" y="166" width="36" height="42" rx="5" fill="#e6f3eb" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="226" y="178.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >6</tspan></text>
+<text x="226" y="197.95" text-anchor="middle" font-size="13" fill="#257e49" font-weight="700"><tspan >+1</tspan></text>
+<rect x="13" y="212" width="36" height="42" rx="5" fill="#fbefe4" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="31" y="224.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >7</tspan></text>
+<text x="31" y="243.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >−1</tspan></text>
+<rect x="52" y="212" width="36" height="42" rx="5" fill="#edeef0" stroke="#6B7280" stroke-width="1.2"/>
+<text x="70" y="224.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >8</tspan></text>
+<text x="70" y="243.95" text-anchor="middle" font-size="13" fill="#565b66" font-weight="700"><tspan >0</tspan></text>
+<rect x="91" y="212" width="36" height="42" rx="5" fill="#edeef0" stroke="#6B7280" stroke-width="1.2"/>
+<text x="109" y="224.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >9</tspan></text>
+<text x="109" y="243.95" text-anchor="middle" font-size="13" fill="#565b66" font-weight="700"><tspan >0</tspan></text>
+<rect x="130" y="212" width="36" height="42" rx="5" fill="#e6f3eb" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="148" y="224.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >10</tspan></text>
+<text x="148" y="243.95" text-anchor="middle" font-size="13" fill="#257e49" font-weight="700"><tspan >+1</tspan></text>
+<rect x="169" y="212" width="36" height="42" rx="5" fill="#fbefe4" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="187" y="224.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >11</tspan></text>
+<text x="187" y="243.95" text-anchor="middle" font-size="13" fill="#b36219" font-weight="700"><tspan >−1</tspan></text>
+<rect x="208" y="212" width="36" height="42" rx="5" fill="#edeef0" stroke="#6B7280" stroke-width="1.2"/>
+<text x="226" y="224.03" text-anchor="middle" font-size="10.5" fill="#6B7280" font-weight="600"><tspan >12</tspan></text>
+<text x="226" y="243.95" text-anchor="middle" font-size="13" fill="#565b66" font-weight="700"><tspan >0</tspan></text></g></g>
+<g clip-path="url(#k444675_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">μ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">mn</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=μ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)μ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >（gcd(m,n)=1）</tspan></text>
+<line x1="14" y1="132" x2="14" y2="96" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="14" cy="96" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="14" y="183.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >1</tspan></text>
+<line x1="35" y1="132" x2="35" y2="168" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="35" cy="168" r="3.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="35" y="183.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >2</tspan></text>
+<line x1="56" y1="132" x2="56" y2="168" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="56" cy="168" r="3.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="56" y="183.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >3</tspan></text>
+<line x1="77" y1="132" x2="77" y2="132" stroke="#E5E7EB" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="77" cy="132" r="3.2" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4"/>
+<text x="77" y="183.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >4</tspan></text>
+<line x1="98" y1="132" x2="98" y2="168" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="98" cy="168" r="3.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="98" y="183.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >5</tspan></text>
+<line x1="119" y1="132" x2="119" y2="96" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="119" cy="96" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="119" y="183.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >6</tspan></text>
+<line x1="140" y1="132" x2="140" y2="168" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="140" cy="168" r="3.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="140" y="183.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >7</tspan></text>
+<line x1="161" y1="132" x2="161" y2="132" stroke="#E5E7EB" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="161" cy="132" r="3.2" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4"/>
+<text x="161" y="183.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >8</tspan></text>
+<line x1="182" y1="132" x2="182" y2="132" stroke="#E5E7EB" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="182" cy="132" r="3.2" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4"/>
+<text x="182" y="183.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >9</tspan></text>
+<line x1="203" y1="132" x2="203" y2="96" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="203" cy="96" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="203" y="183.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >10</tspan></text>
+<line x1="224" y1="132" x2="224" y2="168" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="224" cy="168" r="3.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="224" y="183.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >11</tspan></text>
+<line x1="245" y1="132" x2="245" y2="132" stroke="#E5E7EB" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="245" cy="132" r="3.2" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4"/>
+<text x="245" y="183.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >12</tspan></text>
+<line x1="8" y1="132" x2="250" y2="132" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129.33" y="213.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >绿=+1，橙=−1，空心=0</tspan></text>
+<text x="129.33" y="238.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >像筛子：只留下素因子</tspan></text>
+<text x="129.33" y="260.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >互不重叠的 n（μ≠0）</tspan></text></g></g>
+<g clip-path="url(#k444675_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >关键恒等式</tspan></text>
+<text x="129.33" y="41.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∑</tspan><tspan font-size="9.1" dy="2.6">d∣ n</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">μ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=1</tspan><tspan >（仅 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1</tspan><tspan >）</tspan></text>
+<text x="129.33" y="66.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan >其余 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&gt;1</tspan><tspan > 时恒为 0</tspan></text>
+<rect x="12" y="88" width="242" height="28" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="27" y="103.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >n</tspan></text>
+<text x="78" y="103.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >因数 d</tspan></text>
+<text x="162" y="103.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >μ(d)</tspan></text>
+<text x="232" y="103.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >∑μ(d)</tspan></text>
+<text x="27" y="131.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="78" y="131.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="162" y="131.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="210" y="116" width="44" height="28" rx="0" fill="#d5ecde" stroke="none" stroke-width="1.2"/>
+<text x="232" y="131.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="27" y="159.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >6</tspan></text>
+<text x="78" y="159.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1,2,3,6</tspan></text>
+<text x="162" y="159.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1,−1,−1,1</tspan></text>
+<rect x="210" y="144" width="44" height="28" rx="0" fill="#e9eaec" stroke="none" stroke-width="1.2"/>
+<text x="232" y="159.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >0</tspan></text>
+<text x="27" y="187.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >12</tspan></text>
+<text x="78" y="187.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1,2,3,4,6,12</tspan></text>
+<text x="162" y="187.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1,−1,−1,0,1,0</tspan></text>
+<rect x="210" y="172" width="44" height="28" rx="0" fill="#e9eaec" stroke="none" stroke-width="1.2"/>
+<text x="232" y="187.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >0</tspan></text>
+<line x1="12" y1="88" x2="12" y2="200" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="88" x2="42" y2="200" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="114" y1="88" x2="114" y2="200" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="210" y1="88" x2="210" y2="200" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="254" y1="88" x2="254" y2="200" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12" y1="88" x2="254" y2="88" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12" y1="116" x2="254" y2="116" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12" y1="144" x2="254" y2="144" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12" y1="172" x2="254" y2="172" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12" y1="200" x2="254" y2="200" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="224.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">pq</tspan><tspan >：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1-1)(1-1)=0</tspan></text>
+<text x="129.33" y="252.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >正负抵消，只剩 0</tspan></text></g></g>
+</svg>

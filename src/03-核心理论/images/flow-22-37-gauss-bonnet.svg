@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 399" width="880" height="399" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>与黎曼曲面、拓扑的联系：Gauss-Bonnet 的全局形态</title>
+<defs>
+<clipPath id="k1246e5_0"><rect x="22" y="86.5" width="258.67" height="298.91" rx="4"/></clipPath>
+<clipPath id="k1246e5_1"><rect x="310.67" y="86.5" width="258.67" height="298.91" rx="4"/></clipPath>
+<clipPath id="k1246e5_2"><rect x="599.33" y="86.5" width="258.67" height="298.91" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">与黎曼曲面、拓扑的联系：Gauss-Bonnet 的全局形态</text>
+<rect x="14" y="56" width="274.67" height="329.41" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >全局：∬</tspan><tspan font-size="9.1" dy="2.6">M</tspan><tspan dy="-2.6"> K dA = 2πχ(M)</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="329.41" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >球面：χ=2，总曲率 = 4π</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="329.41" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >亏格：χ=2−2g 与总曲率符号</tspan></text>
+<g clip-path="url(#k1246e5_0)"><g transform="translate(22 86.5)"><text x="129.33" y="18.9" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∬</tspan><tspan font-size="10.5" dy="3">M</tspan><tspan dy="-3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dA</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2πχ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<path d="M52 98 C53.33 87.67 59.17 72.33 68 64 C76.83 55.67 91.33 50 105 48 C118.67 46 137.17 47.67 150 52 C162.83 56.33 175.67 64.67 182 74 C188.33 83.33 190 97.33 188 108 C186 118.67 179.67 130.33 170 138 C160.33 145.67 143.67 152.67 130 154 C116.33 155.33 99.67 150.67 88 146 C76.33 141.33 66 134 60 126 C54 118 50.67 108.33 52 98 Z" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M76 78 C81.67 76.33 97.67 69 110 68 C122.33 67 139.67 68 150 72 C160.33 76 168.33 88.67 172 92" fill="none" stroke="#8db0e5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 108 C76.33 106.67 95 101.33 108 100 C121 98.67 136 98.33 148 100 C160 101.67 174.67 108.33 180 110" fill="none" stroke="#8db0e5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78 130 C83.67 128.33 99.67 122 112 120 C124.33 118 142 117 152 118 C162 119 168.67 124.67 172 126" fill="none" stroke="#8db0e5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 54 C98.33 61.67 89.33 84.33 90 100 C90.67 115.67 101.67 140 104 148" fill="none" stroke="#8db0e5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M145 52 C146.5 60 153.83 83.67 154 100 C154.17 116.33 147.33 141.67 146 150" fill="none" stroke="#8db0e5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="112,82 146,78 152,110 116,114" fill="#E07B1F" stroke="#E07B1F" stroke-width="1.4" fill-opacity="0.35"/>
+<text x="132" y="97.58" text-anchor="middle" font-size="10.5" fill="#a85c17" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dA</tspan></text>
+<text x="129.33" y="180.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">χ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan >：欧拉示性数</tspan></text>
+<text x="129.33" y="205.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >左边：曲率积分（几何量）</tspan></text>
+<text x="129.33" y="229.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >右边：欧拉示性数（拓扑量）</tspan></text>
+<text x="129.33" y="253.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >局部弯曲累加 = 整体拓扑不变量</tspan></text></g></g>
+<g clip-path="url(#k1246e5_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >球面：χ = 2（V − E + F）</tspan></text>
+<polygon points="129,40 86,118 160,124" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.14"/>
+<polygon points="129,40 160,124 184,98" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.14"/>
+<polygon points="129,40 184,98 110,94" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.14"/>
+<polygon points="129,40 110,94 86,118" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.14"/>
+<polygon points="129,168 86,118 160,124" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.14"/>
+<polygon points="129,168 160,124 184,98" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.14"/>
+<polygon points="129,168 184,98 110,94" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.14"/>
+<polygon points="129,168 110,94 86,118" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.14"/>
+<line x1="129" y1="40" x2="86" y2="118" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="129" y1="168" x2="86" y2="118" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="129" y1="40" x2="160" y2="124" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="129" y1="168" x2="160" y2="124" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="129" y1="40" x2="184" y2="98" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="129" y1="168" x2="184" y2="98" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="129" y1="40" x2="110" y2="94" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="129" y1="168" x2="110" y2="94" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="86" y1="118" x2="160" y2="124" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="160" y1="124" x2="184" y2="98" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="184" y1="98" x2="110" y2="94" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="110" y1="94" x2="86" y2="118" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="129" cy="40" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="129" cy="168" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="86" cy="118" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="160" cy="124" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="184" cy="98" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="110" cy="94" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="189.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >V=6，E=12，F=8</tspan></text>
+<text x="129.33" y="214.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=6-12+8=2</tspan></text>
+<text x="129.33" y="239.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∬</tspan><tspan font-size="9.1" dy="2.6">S</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dA</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2π·2=4π</tspan></text>
+<text x="129.33" y="263.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >无论球面如何凹凸，总曲率恒为 4π</tspan></text></g></g>
+<g clip-path="url(#k1246e5_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="18.9" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">χ=2-2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan></text>
+<circle cx="44" cy="62" r="24" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.4"/>
+<ellipse cx="44" cy="62" rx="24" ry="8" fill="none" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="78" y="51.89" text-anchor="start" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >g=0：球面</tspan></text>
+<text x="78" y="72.03" text-anchor="start" font-size="10.5" fill="#1F2933"><tspan >χ=2，总曲率 &gt; 0</tspan></text>
+<ellipse cx="44" cy="128" rx="28" ry="15" fill="#d5ecde" stroke="#2E9E5B" stroke-width="1.4"/>
+<ellipse cx="44" cy="128" rx="11" ry="5.5" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="78" y="117.89" text-anchor="start" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >g=1：环面</tspan></text>
+<text x="78" y="138.03" text-anchor="start" font-size="10.5" fill="#1F2933"><tspan >χ=0，总曲率 = 0</tspan></text>
+<ellipse cx="33" cy="194" rx="17" ry="13" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.4"/>
+<ellipse cx="55" cy="194" rx="17" ry="13" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.4"/>
+<ellipse cx="33" cy="194" rx="6" ry="4" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.1"/>
+<ellipse cx="55" cy="194" rx="6" ry="4" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="78" y="183.89" text-anchor="start" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >g=2：双环面</tspan></text>
+<text x="78" y="204.03" text-anchor="start" font-size="10.5" fill="#1F2933"><tspan >χ=−2，总曲率为负</tspan></text>
+<text x="129.33" y="233.46" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >g≥2 时 χ=2−2g&lt;0 ⇒ 总曲率 &lt; 0</tspan></text>
+<text x="129.33" y="257.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >由常负曲率承载双曲结构</tspan></text>
+<text x="129.33" y="281.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >非欧几何与黎曼曲面、拓扑相连</tspan></text></g></g>
+</svg>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>中国剩余定理的应用</title>
+<defs>
+<clipPath id="ke402c8_0"><rect x="202" y="64" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="ke402c8_1"><rect x="202" y="192" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="ke402c8_2"><rect x="202" y="320" width="656" height="98" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">中国剩余定理的应用</text>
+<rect x="14" y="56" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="75.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >思路：拆成小模数</tspan></text>
+<rect x="14" y="184" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<circle cx="33" cy="203" r="10" fill="#2E9E5B"/>
+<text x="33" y="207.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="48" y="203.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >应用：加速与解方程组</tspan></text>
+<rect x="14" y="312" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<circle cx="33" cy="331" r="10" fill="#E07B1F"/>
+<text x="33" y="335.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="331.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：CRT 是拼接工具</tspan></text>
+<g clip-path="url(#ke402c8_0)"><g transform="translate(202 64)"><rect x="4" y="16" width="101" height="52" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="54.5" y="43.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >模 105 的问题</tspan></text>
+<line x1="105" y1="42" x2="116.2" y2="42" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="121,42 115,39.3 115,44.7" fill="#1F2933"/>
+<rect x="121" y="16" width="101" height="52" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="171.5" y="35.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >拆成小模数</tspan></text>
+<text x="171.5" y="51.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >模 3、5、7</tspan></text>
+<line x1="222" y1="42" x2="233.2" y2="42" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="238,42 232,39.3 232,44.7" fill="#1F2933"/>
+<rect x="238" y="16" width="101" height="52" rx="6" fill="#def0f1" stroke="#14919B" stroke-width="1.3"/>
+<text x="288.5" y="43.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >各自单独求解</tspan></text>
+<line x1="339" y1="42" x2="350.2" y2="42" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="355,42 349,39.3 349,44.7" fill="#1F2933"/>
+<rect x="355" y="16" width="101" height="52" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="405.5" y="43.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >CRT 拼回</tspan></text></g></g>
+<g clip-path="url(#ke402c8_1)"><g transform="translate(202 192)"><rect x="4" y="16" width="140" height="52" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="74" y="35.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >大整数运算</tspan></text>
+<text x="74" y="51.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >分块计算</tspan></text>
+<line x1="144" y1="42" x2="155.2" y2="42" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="160,42 154,39.3 154,44.7" fill="#1F2933"/>
+<rect x="160" y="16" width="140" height="52" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="230" y="35.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >RSA 解密</tspan></text>
+<text x="230" y="51.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >模 p、q 提速约 4 倍</tspan></text>
+<line x1="300" y1="42" x2="311.2" y2="42" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="316,42 310,39.3 310,44.7" fill="#1F2933"/>
+<rect x="316" y="16" width="140" height="52" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="386" y="35.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >解同余方程组</tspan></text>
+<text x="386" y="51.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >如 5.6 节示例</tspan></text></g></g>
+<g clip-path="url(#ke402c8_2)"><g transform="translate(202 320)"><rect x="4" y="2" width="120" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="64" y="15.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >模 3：x≡2</tspan></text>
+<line x1="124" y1="14" x2="164.25" y2="38.7" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="168,41 164.61,36.01 162.02,40.23" fill="#6B7280"/>
+<rect x="4" y="28" width="120" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="64" y="41.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >模 5：x≡3</tspan></text>
+<line x1="124" y1="40" x2="163.6" y2="40.9" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="168,41 162.56,38.4 162.45,43.35" fill="#6B7280"/>
+<rect x="4" y="54" width="120" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="64" y="67.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >模 7：x≡2</tspan></text>
+<line x1="124" y1="66" x2="164.17" y2="43.17" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="168,41 162,41.57 164.44,45.87" fill="#6B7280"/>
+<rect x="170" y="18" width="120" height="46" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="230" y="34" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >x≡23</tspan></text>
+<text x="230" y="51.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >(mod 105)</tspan></text>
+<text x="300" y="13.89" text-anchor="start" font-size="11.5" fill="#2E9E5B"><tspan >23 mod 3 = 2</tspan></text>
+<text x="300" y="37.89" text-anchor="start" font-size="11.5" fill="#2E9E5B"><tspan >23 mod 5 = 3</tspan></text>
+<text x="300" y="61.89" text-anchor="start" font-size="11.5" fill="#2E9E5B"><tspan >23 mod 7 = 2</tspan></text></g></g>
+</svg>

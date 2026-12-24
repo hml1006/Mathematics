@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 392" width="880" height="392" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>整除的定义</title>
+<defs>
+<clipPath id="kf35bd2_0"><rect x="22" y="86.5" width="258.67" height="291.62" rx="4"/></clipPath>
+<clipPath id="kf35bd2_1"><rect x="310.67" y="86.5" width="258.67" height="291.62" rx="4"/></clipPath>
+<clipPath id="kf35bd2_2"><rect x="599.33" y="86.5" width="258.67" height="291.62" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">整除的定义</text>
+<rect x="14" y="56" width="274.67" height="322.12" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：存在整数 q 使 a=bq</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="322.12" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >直观：平均装盒一个不剩</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="322.12" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >性质：传递、加减、倍乘</tspan></text>
+<g clip-path="url(#kf35bd2_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∃ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℤ: </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">bq</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> ⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan></text>
+<rect x="8" y="36" width="242" height="72" rx="8" fill="#e6f3eb" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="18" y="53.03" text-anchor="start" font-size="10.5" fill="#2E9E5B" font-weight="600"><tspan >例 1</tspan></text>
+<text x="129.33" y="56.49" text-anchor="middle" font-size="12.2" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">18=6×3</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=3∈ℤ</tspan></text>
+<text x="129.33" y="86.04" text-anchor="middle" font-size="14" fill="#2E9E5B" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒ 6∣18</tspan></text>
+<rect x="8" y="122" width="242" height="72" rx="8" fill="#f9e8e8" stroke="#D14343" stroke-width="1.4"/>
+<text x="18" y="139.03" text-anchor="start" font-size="10.5" fill="#D14343" font-weight="600"><tspan >例 2</tspan></text>
+<text x="129.33" y="142.15" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">15÷4=3.75</tspan><tspan >，无整数 q</tspan></text>
+<text x="129.33" y="172.04" text-anchor="middle" font-size="14" fill="#D14343" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒ 4∤15</tspan></text>
+<text x="129.33" y="221.63" text-anchor="middle" font-size="11.2" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≠0</tspan><tspan >；</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan > 即 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">bq</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan > 是 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan > 的倍数</tspan></text>
+<text x="129.33" y="247.72" text-anchor="middle" font-size="11.3" fill="#6B7280"><tspan >b 是 a 的因数，a 是 b 的倍数</tspan></text></g></g>
+<g clip-path="url(#kf35bd2_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.15" text-anchor="middle" font-size="11.8" fill="#6B7280"><tspan >12 个物品平均装进 3 个盒子</tspan></text>
+<rect x="12" y="36" width="70" height="74" rx="8" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.5"/>
+<circle cx="33" cy="58" r="8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="61" cy="58" r="8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="33" cy="86" r="8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="61" cy="86" r="8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="47" y="125.46" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="600"><tspan >4 个</tspan></text>
+<rect x="94" y="36" width="70" height="74" rx="8" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.5"/>
+<circle cx="115" cy="58" r="8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="143" cy="58" r="8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="115" cy="86" r="8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="143" cy="86" r="8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="129" y="125.46" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="600"><tspan >4 个</tspan></text>
+<rect x="176" y="36" width="70" height="74" rx="8" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.5"/>
+<circle cx="197" cy="58" r="8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="225" cy="58" r="8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="197" cy="86" r="8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="225" cy="86" r="8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="211" y="125.46" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="600"><tspan >4 个</tspan></text>
+<text x="129.33" y="156.49" text-anchor="middle" font-size="12.2" fill="#2F6FD0" font-weight="600"><tspan >每盒 4 个，一个不剩</tspan></text>
+<text x="129.33" y="186.04" text-anchor="middle" font-size="14" fill="#2E9E5B" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">12=3×4 ⇒ 3∣12</tspan></text>
+<text x="129.33" y="219.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >若换成 13 个，每盒 4 个还剩 1 个</tspan></text>
+<text x="129.33" y="246.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">13=3×4+1 ⇒ 3∤13</tspan></text></g></g>
+<g clip-path="url(#kf35bd2_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >整除的四条基本性质</tspan></text>
+<rect x="6" y="34" width="246" height="48" rx="7" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="16" y="50.72" text-anchor="start" font-size="11.3" fill="#285eb1" font-weight="600"><tspan >传递性</tspan></text>
+<text x="129.33" y="71.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3∣6, 6∣12⇒3∣12</tspan></text>
+<rect x="6" y="90" width="246" height="48" rx="7" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="16" y="106.72" text-anchor="start" font-size="11.3" fill="#27864d" font-weight="600"><tspan >加减封闭</tspan></text>
+<text x="129.33" y="127.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">4∣12, 4∣20⇒4∣8</tspan></text>
+<rect x="6" y="146" width="246" height="48" rx="7" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="16" y="162.72" text-anchor="start" font-size="11.3" fill="#be691a" font-weight="600"><tspan >倍乘</tspan></text>
+<text x="129.33" y="183.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3∣12⇒3∣(12×5)=60</tspan></text>
+<rect x="6" y="202" width="246" height="48" rx="7" fill="#f2edf9" stroke="#7A4FBF" stroke-width="1.2"/>
+<text x="16" y="218.72" text-anchor="start" font-size="11.3" fill="#6843a2" font-weight="600"><tspan >互整除</tspan></text>
+<text x="129.33" y="239.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">6∣-6, -6∣6⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=± </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan></text>
+<text x="129.33" y="273.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >注：a|b 意为 a 整除 b（a 是因数）</tspan></text></g></g>
+</svg>

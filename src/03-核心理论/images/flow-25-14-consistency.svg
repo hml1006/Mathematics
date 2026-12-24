@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 378" width="880" height="378" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>一致性</title>
+<defs>
+<clipPath id="kc4d61e0_1"><rect x="34" y="34" width="214" height="138"/></clipPath>
+<clipPath id="k4d61e0_0"><rect x="22" y="86.5" width="258.67" height="278.33" rx="4"/></clipPath>
+<clipPath id="k4d61e0_1"><rect x="310.67" y="86.5" width="258.67" height="278.33" rx="4"/></clipPath>
+<clipPath id="k4d61e0_2"><rect x="599.33" y="86.5" width="258.67" height="278.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">一致性</text>
+<rect x="14" y="56" width="274.67" height="308.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：θ̂ₙ 依概率收敛到 θ</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="308.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >形式：偏差超过 ε 的概率趋于 0</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="308.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：样本越多估计越接近真相</tspan></text>
+<g clip-path="url(#k4d61e0_0)"><g transform="translate(22 86.5)"><text x="129.33" y="11.72" text-anchor="middle" font-size="11.3" fill="#6B7280"><tspan >横轴 n，纵轴估计值：点云向 θ 收缩</tspan></text>
+<line x1="34" y1="172" x2="248" y2="172" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="34" y1="172" x2="34" y2="34" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="248,172 241,168.85 241,175.15" fill="#1F2933"/>
+<polygon points="34,34 30.85,41 37.15,41" fill="#1F2933"/>
+<line x1="78.06" y1="169" x2="78.06" y2="175" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="78.06" y="186.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >n=5</tspan></text>
+<line x1="141" y1="169" x2="141" y2="175" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="141" y="186.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >n=20</tspan></text>
+<line x1="203.94" y1="169" x2="203.94" y2="175" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="203.94" y="186.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >n=100</tspan></text>
+<line x1="31" y1="137.5" x2="37" y2="137.5" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="29" y="139.07" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="31" y1="103" x2="37" y2="103" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="29" y="104.58" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="31" y1="68.5" x2="37" y2="68.5" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="29" y="70.08" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="31" y1="34" x2="37" y2="34" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="29" y="35.58" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="34" y1="103" x2="248" y2="103" stroke="#D14343" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="238.56" y="92.84" text-anchor="end" font-size="11" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ=2</tspan></text>
+<circle cx="70.51" cy="137.5" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="84.35" cy="130.6" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="74.28" cy="121.97" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="81.84" cy="115.08" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="78.06" cy="108.17" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="72.39" cy="99.55" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="83.72" cy="90.92" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="76.17" cy="84.03" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="79.95" cy="75.4" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="85.61" cy="68.5" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="133.45" cy="121.97" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="147.29" cy="116.8" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="137.22" cy="112.66" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="144.78" cy="109.21" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="141" cy="106.45" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="135.34" cy="99.55" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="146.66" cy="96.79" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="139.11" cy="93.34" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="142.89" cy="89.2" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="148.55" cy="84.03" r="3.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="196.39" cy="109.21" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="210.24" cy="107.14" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="200.16" cy="105.42" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="207.72" cy="104.03" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="203.94" cy="103" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="198.28" cy="101.97" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="209.61" cy="100.59" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="202.05" cy="99.2" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="205.83" cy="97.14" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="206.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >n 变大，点云向虚线 θ 收紧</tspan></text>
+<text x="129.33" y="234.04" text-anchor="middle" font-size="14" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ̂</tspan><tspan font-size="9.8" dy="2.8">n</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→</tspan><tspan font-size="9.8" dy="-5.88">p</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan><tspan >（依概率收敛）</tspan></text>
+<text x="129.33" y="259.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >又称相合性</tspan></text></g></g>
+<g clip-path="url(#k4d61e0_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="12.66" text-anchor="middle" font-size="12.4" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">lim</tspan><tspan font-size="8.68" dy="2.48">n→∞</tspan><tspan dy="-2.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(|θ̂</tspan><tspan font-size="8.68" dy="2.48">n</tspan><tspan dy="-2.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-θ|&gt;ε)=0</tspan></text>
+<text x="129.33" y="31.72" text-anchor="middle" font-size="11.3" fill="#6B7280"><tspan >例：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∼ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(μ,1)</tspan><tspan >，取 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ε=0.5</tspan></text>
+<rect x="19.1" y="60.33" width="36.19" height="105.67" rx="2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="37.2" y="51.45" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0.317</tspan></text>
+<text x="37.2" y="179.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >n=4</tspan></text>
+<rect x="65.5" y="121.33" width="36.19" height="44.67" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="83.6" y="112.45" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0.134</tspan></text>
+<text x="83.6" y="179.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >n=9</tspan></text>
+<rect x="111.9" y="150.67" width="36.19" height="15.33" rx="2" fill="#C9961A" stroke="none" stroke-width="1.2"/>
+<text x="130" y="141.79" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0.046</tspan></text>
+<text x="130" y="179.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >n=16</tspan></text>
+<rect x="158.3" y="162" width="36.19" height="4" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="176.4" y="153.12" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0.012</tspan></text>
+<text x="176.4" y="179.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >n=25</tspan></text>
+<rect x="204.7" y="166" width="36.19" height="0" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="222.8" y="157.12" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >≈0</tspan></text>
+<text x="222.8" y="179.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >n=100</tspan></text>
+<text x="129.33" y="207.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄-μ|&gt;0.5)=2-2Φ(0.5√</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="232.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >概率随 n 增大迅速降到 0</tspan></text>
+<text x="129.33" y="255.72" text-anchor="middle" font-size="11.3" fill="#6B7280"><tspan >方差 σ²=1，标准误随 n 缩小</tspan></text></g></g>
+<g clip-path="url(#k4d61e0_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="11.72" text-anchor="middle" font-size="11.3" fill="#1F2933"><tspan >以 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄</tspan><tspan > 估计 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">μ</tspan><tspan >（</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">σ=1</tspan><tspan >）：误差条 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">±σ/√</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan></text>
+<line x1="128" y1="42" x2="128" y2="158" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="4" y="47.65" text-anchor="start" font-size="11" fill="#2F6FD0"><tspan >n=25</tspan></text>
+<rect x="46" y="38" width="164" height="16" rx="4" fill="#acc5ec" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="128" cy="46" r="3" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="216" y="47.58" text-anchor="start" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >±0.200</tspan></text>
+<text x="4" y="79.65" text-anchor="start" font-size="11" fill="#2F6FD0"><tspan >n=100</tspan></text>
+<rect x="87" y="70" width="82" height="16" rx="4" fill="#acc5ec" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="128" cy="78" r="3" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="216" y="79.58" text-anchor="start" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >±0.100</tspan></text>
+<text x="4" y="111.65" text-anchor="start" font-size="11" fill="#2F6FD0"><tspan >n=400</tspan></text>
+<rect x="107.5" y="102" width="41" height="16" rx="4" fill="#acc5ec" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="128" cy="110" r="3" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="216" y="111.58" text-anchor="start" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >±0.050</tspan></text>
+<text x="4" y="143.65" text-anchor="start" font-size="11" fill="#2F6FD0"><tspan >n=1600</tspan></text>
+<rect x="117.75" y="134" width="20.5" height="16" rx="4" fill="#acc5ec" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="128" cy="142" r="3" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="216" y="143.57" text-anchor="start" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >±0.025</tspan></text>
+<text x="129.33" y="180.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >误差与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1/√</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > 成正比</tspan></text>
+<text x="129.33" y="206.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >样本越多，估计越接近真相</tspan></text>
+<text x="129.33" y="231.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >这是一致性的直观含义</tspan></text>
+<text x="129.33" y="255.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >好估计量必须守住的最基本底线</tspan></text></g></g>
+</svg>

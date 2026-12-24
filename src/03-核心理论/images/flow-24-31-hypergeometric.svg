@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 351" width="880" height="351" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>超几何分布</title>
+<defs>
+<clipPath id="kcf478e9_1"><rect x="30" y="28" width="216" height="94"/></clipPath>
+<clipPath id="kf478e9_0"><rect x="22" y="86.5" width="258.67" height="251.04" rx="4"/></clipPath>
+<clipPath id="kf478e9_1"><rect x="310.67" y="86.5" width="258.67" height="251.04" rx="4"/></clipPath>
+<clipPath id="kf478e9_2"><rect x="599.33" y="86.5" width="258.67" height="251.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">超几何分布</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Hypergeometric Distribution</text>
+<rect x="14" y="56" width="274.67" height="281.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >模型：不放回抽样的特殊品个数</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="281.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >PMF：超几何组合计数</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="281.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对比：均值 nK/N，近似二项</tspan></text>
+<g clip-path="url(#kf478e9_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >N 个物品中 K 个特殊，不放回抽 n 个</tspan></text>
+<circle cx="44" cy="40" r="13" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.3"/>
+<circle cx="44" cy="40" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="86" cy="40" r="13" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.3"/>
+<circle cx="86" cy="40" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="128" cy="40" r="13" fill="#e9eaec" stroke="#6B7280" stroke-width="1.3"/>
+<circle cx="170" cy="40" r="13" fill="#e9eaec" stroke="#6B7280" stroke-width="1.3"/>
+<circle cx="212" cy="40" r="13" fill="#e9eaec" stroke="#6B7280" stroke-width="1.3"/>
+<circle cx="44" cy="74" r="13" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.3"/>
+<circle cx="44" cy="74" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="86" cy="74" r="13" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.3"/>
+<circle cx="86" cy="74" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="128" cy="74" r="13" fill="#e9eaec" stroke="#6B7280" stroke-width="1.3"/>
+<circle cx="170" cy="74" r="13" fill="#e9eaec" stroke="#6B7280" stroke-width="1.3"/>
+<circle cx="212" cy="74" r="13" fill="#e9eaec" stroke="#6B7280" stroke-width="1.3"/>
+<text x="14" y="113.63" text-anchor="start" font-size="11.2" fill="#E07B1F" font-weight="600"><tspan >橙：特殊 4 个</tspan></text>
+<text x="244" y="113.63" text-anchor="end" font-size="11.2" fill="#6B7280" font-weight="600"><tspan >灰：普通 6 个</tspan></text>
+<line x1="129.33" y1="100" x2="129.33" y2="113.2" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="129.33,118 132.03,112 126.63,112" fill="#6B7280"/>
+<rect x="88" y="122" width="30" height="30" rx="5" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.2"/>
+<circle cx="103" cy="137" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<rect x="128" y="122" width="30" height="30" rx="5" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.2"/>
+<circle cx="143" cy="137" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<rect x="168" y="122" width="30" height="30" rx="5" fill="#e9eaec" stroke="#6B7280" stroke-width="1.2"/>
+<text x="129.33" y="178.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >抽 3 个：X = 抽到的特殊品个数</tspan></text>
+<text x="129.33" y="204.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >图中抽到 2 个特殊品（X=2）</tspan></text>
+<text x="129.33" y="232.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >N=10，K=4，n=3，不放回</tspan></text></g></g>
+<g clip-path="url(#kf478e9_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="15.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">) </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="46.15" text-anchor="middle" font-size="11.8" fill="#6B7280"><tspan >例：N=10，K=4，n=3，求 P(X=2)</tspan></text>
+<rect x="10" y="64" width="68" height="46" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="44" y="80.56" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >特殊取 2</tspan></text>
+<text x="44" y="96.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >C(4,2)=6</tspan></text>
+<rect x="84" y="64" width="68" height="46" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="118" y="80.56" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >普通取 1</tspan></text>
+<text x="118" y="96.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >C(6,1)=6</tspan></text>
+<rect x="158" y="64" width="90" height="46" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="203" y="80.56" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >总抽法</tspan></text>
+<text x="203" y="96.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >C(10,3)=120</tspan></text>
+<text x="129.33" y="130.06" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">6× 6=36</tspan></text>
+<text x="129.33" y="146.94" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(10,3)=120</tspan></text>
+<line x1="86.59" y1="133.94" x2="172.08" y2="133.94" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<text x="129.33" y="191.18" text-anchor="middle" font-size="13" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2)=36/120=3/10=0.3</tspan></text>
+<text x="129.33" y="223.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >分子按特殊/普通分类，分母数全部抽法</tspan></text></g></g>
+<g clip-path="url(#kf478e9_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >Hyper(20,8,5) 与 Bin(5, 0.4) 对比</tspan></text>
+<line x1="48" y1="28" x2="48" y2="122" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="84" y1="28" x2="84" y2="122" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="120" y1="28" x2="120" y2="122" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="156" y1="28" x2="156" y2="122" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="192" y1="28" x2="192" y2="122" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="228" y1="28" x2="228" y2="122" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="30" y1="122" x2="246" y2="122" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="30" y1="78.28" x2="246" y2="78.28" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="30" y1="34.56" x2="246" y2="34.56" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="30" y1="122" x2="246" y2="122" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="48" y1="122" x2="48" y2="28" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="246,122 239,118.85 239,125.15" fill="#1F2933"/>
+<polygon points="48,28 44.85,35 51.15,35" fill="#1F2933"/>
+<text x="43" y="135.03" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="84" y1="119" x2="84" y2="125" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="84" y="136.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="120" y1="119" x2="120" y2="125" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="120" y="136.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="156" y1="119" x2="156" y2="125" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="156" y="136.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="192" y1="119" x2="192" y2="125" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="192" y="136.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="228" y1="119" x2="228" y2="125" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="228" y="136.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >5</tspan></text>
+<line x1="45" y1="78.28" x2="51" y2="78.28" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="43" y="79.85" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >0.2</tspan></text>
+<line x1="45" y1="34.56" x2="51" y2="34.56" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="43" y="36.13" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >0.4</tspan></text>
+<line x1="42.6" y1="122" x2="42.6" y2="110.83" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="42.6" cy="110.83" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="53.4" y1="122" x2="53.4" y2="105" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="53.4" cy="105" r="3.2" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.5"/>
+<line x1="78.6" y1="122" x2="78.6" y2="66.16" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="78.6" cy="66.16" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="89.4" y1="122" x2="89.4" y2="65.34" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="89.4" cy="65.34" r="3.2" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.5"/>
+<line x1="114.6" y1="122" x2="114.6" y2="35.14" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="114.6" cy="35.14" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="125.4" y1="122" x2="125.4" y2="46.45" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="125.4" cy="46.45" r="3.2" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.5"/>
+<line x1="150.6" y1="122" x2="150.6" y2="69.89" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="150.6" cy="69.89" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="161.4" y1="122" x2="161.4" y2="71.63" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="161.4" cy="71.63" r="3.2" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.5"/>
+<line x1="186.6" y1="122" x2="186.6" y2="110.16" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="186.6" cy="110.16" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="197.4" y1="122" x2="197.4" y2="105.21" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="197.4" cy="105.21" r="3.2" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.5"/>
+<line x1="222.6" y1="122" x2="222.6" y2="121.21" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="222.6" cy="121.21" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="233.4" y1="122" x2="233.4" y2="119.76" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="233.4" cy="119.76" r="3.2" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.5"/>
+<text x="129.33" y="163.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >蓝点：超几何；橙圈：二项 p=0.4</tspan></text>
+<text x="129.33" y="194.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">nK</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=5×8/20=2</tspan></text>
+<text x="129.33" y="224.15" text-anchor="middle" font-size="11.8" fill="#6B7280"><tspan >差别只在「不放回」；N 大时趋近二项</tspan></text></g></g>
+</svg>

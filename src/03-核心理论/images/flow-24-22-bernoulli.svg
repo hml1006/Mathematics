@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 361" width="880" height="361" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Bernoulli 分布 (伯努利分布)</title>
+<defs>
+<clipPath id="kcdd766e_1"><rect x="36" y="28" width="210" height="98"/></clipPath>
+<clipPath id="kdd766e_0"><rect x="22" y="86.5" width="258.67" height="261.04" rx="4"/></clipPath>
+<clipPath id="kdd766e_1"><rect x="310.67" y="86.5" width="258.67" height="261.04" rx="4"/></clipPath>
+<clipPath id="kdd766e_2"><rect x="599.33" y="86.5" width="258.67" height="261.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Bernoulli 分布 (伯努利分布)</text>
+<rect x="14" y="56" width="274.67" height="291.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >模型：一次成败试验 Bern(p)</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="291.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >数字：E=p，Var=p(1−p)</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="291.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >地位：计次分布的公共积木</tspan></text>
+<g clip-path="url(#kdd766e_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.15" text-anchor="middle" font-size="11.8" fill="#6B7280"><tspan >只做一次试验：成功记 1，失败记 0</tspan></text>
+<rect x="70" y="32" width="118" height="34" rx="6" fill="#e0e1e2" stroke="#1F2933" stroke-width="1.3"/>
+<text x="129" y="50.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >一次试验</tspan></text>
+<rect x="8" y="98" width="112" height="42" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="64" y="112.17" text-anchor="middle" font-size="12.2" fill="#1F2933" font-weight="600"><tspan >成功：X=1</tspan></text>
+<text x="64" y="129.49" text-anchor="middle" font-size="12.2" fill="#1F2933" font-weight="600"><tspan >概率 p</tspan></text>
+<rect x="138" y="98" width="112" height="42" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="194" y="112.28" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >失败：X=0</tspan></text>
+<text x="194" y="129.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >概率 1−p</tspan></text>
+<line x1="100" y1="66" x2="67.59" y2="94.81" stroke="#2E9E5B" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="64,98 70.28,96.03 66.69,92" fill="#2E9E5B"/>
+<line x1="158" y1="66" x2="190.41" y2="94.81" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="194,98 191.31,92 187.72,96.03" fill="#6B7280"/>
+<text x="96" y="90.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan></text>
+<text x="162" y="90.32" text-anchor="middle" font-size="12" fill="#6B7280" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan></text>
+<text x="129.33" y="174.04" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∼</tspan><tspan >Bern</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="202.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,   </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0)=1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan></text>
+<text x="129.33" y="234.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >一次试验只有两种结局</tspan></text></g></g>
+<g clip-path="url(#kdd766e_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >E[X]=p；方差在 p=1/2 时最大</tspan></text>
+<line x1="36" y1="28" x2="36" y2="126" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="141" y1="28" x2="141" y2="126" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="246" y1="28" x2="246" y2="126" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="36" y1="126" x2="246" y2="126" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="36" y1="93.33" x2="246" y2="93.33" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="36" y1="60.67" x2="246" y2="60.67" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="36" y1="28" x2="246" y2="28" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="36" y1="126" x2="246" y2="126" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="36" y1="126" x2="36" y2="28" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="246,126 239,122.85 239,129.15" fill="#1F2933"/>
+<polygon points="36,28 32.85,35 39.15,35" fill="#1F2933"/>
+<line x1="36" y1="123" x2="36" y2="129" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="36" y="140.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="141" y1="123" x2="141" y2="129" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="141" y="140.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="246" y1="123" x2="246" y2="129" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="246" y="140.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="33" y1="93.33" x2="39" y2="93.33" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="31" y="94.91" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >0.1</tspan></text>
+<line x1="33" y1="60.67" x2="39" y2="60.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="31" y="62.24" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >0.2</tspan></text>
+<line x1="33" y1="28" x2="39" y2="28" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="31" y="29.58" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >0.3</tspan></text>
+<polyline points="36,126 36.88,124.64 37.75,123.3 38.62,121.97 39.5,120.65 40.38,119.34 41.25,118.04 42.12,116.75 43,115.47 43.88,114.21 44.75,112.96 45.62,111.71 46.5,110.48 47.38,109.26 48.25,108.06 49.12,106.86 50,105.67 50.88,104.5 51.75,103.34 52.62,102.19 53.5,101.05 54.38,99.92 55.25,98.8 56.12,97.69 57,96.6 57.88,95.52 58.75,94.44 59.62,93.38 60.5,92.34 61.38,91.3 62.25,90.27 63.12,89.26 64,88.25 64.88,87.26 65.75,86.28 66.62,85.31 67.5,84.35 68.38,83.4 69.25,82.47 70.12,81.54 71,80.63 71.88,79.73 72.75,78.84 73.62,77.96 74.5,77.09 75.38,76.23 76.25,75.39 77.12,74.56 78,73.73 78.88,72.92 79.75,72.12 80.62,71.33 81.5,70.56 82.38,69.79 83.25,69.04 84.12,68.29 85,67.56 85.88,66.84 86.75,66.13 87.62,65.44 88.5,64.75 89.38,64.08 90.25,63.41 91.12,62.76 92,62.12 92.88,61.49 93.75,60.87 94.62,60.26 95.5,59.67 96.38,59.08 97.25,58.51 98.12,57.95 99,57.4 99.88,56.86 100.75,56.33 101.62,55.82 102.5,55.31 103.38,54.82 104.25,54.34 105.12,53.87 106,53.41 106.88,52.96 107.75,52.52 108.62,52.1 109.5,51.68 110.38,51.28 111.25,50.89 112.12,50.51 113,50.14 113.88,49.78 114.75,49.44 115.62,49.1 116.5,48.78 117.38,48.47 118.25,48.17 119.12,47.88 120,47.6 120.88,47.33 121.75,47.08 122.62,46.83 123.5,46.6 124.38,46.38 125.25,46.17 126.12,45.97 127,45.79 127.88,45.61 128.75,45.44 129.62,45.29 130.5,45.15 131.38,45.02 132.25,44.9 133.12,44.79 134,44.7 134.88,44.61 135.75,44.54 136.62,44.48 137.5,44.42 138.38,44.38 139.25,44.36 140.12,44.34 141,44.33 141.88,44.34 142.75,44.36 143.62,44.38 144.5,44.42 145.38,44.48 146.25,44.54 147.12,44.61 148,44.7 148.88,44.79 149.75,44.9 150.62,45.02 151.5,45.15 152.38,45.29 153.25,45.44 154.12,45.61 155,45.79 155.88,45.97 156.75,46.17 157.62,46.38 158.5,46.6 159.38,46.83 160.25,47.08 161.12,47.33 162,47.6 162.88,47.88 163.75,48.17 164.62,48.47 165.5,48.78 166.38,49.1 167.25,49.44 168.12,49.78 169,50.14 169.88,50.51 170.75,50.89 171.62,51.28 172.5,51.68 173.38,52.1 174.25,52.52 175.12,52.96 176,53.41 176.88,53.87 177.75,54.34 178.62,54.82 179.5,55.31 180.38,55.82 181.25,56.33 182.12,56.86 183,57.4 183.88,57.95 184.75,58.51 185.62,59.08 186.5,59.67 187.38,60.26 188.25,60.87 189.12,61.49 190,62.12 190.88,62.76 191.75,63.41 192.62,64.08 193.5,64.75 194.38,65.44 195.25,66.13 196.12,66.84 197,67.56 197.88,68.29 198.75,69.04 199.62,69.79 200.5,70.56 201.38,71.33 202.25,72.12 203.12,72.92 204,73.73 204.88,74.56 205.75,75.39 206.62,76.23 207.5,77.09 208.38,77.96 209.25,78.84 210.12,79.73 211,80.63 211.88,81.54 212.75,82.47 213.62,83.4 214.5,84.35 215.38,85.31 216.25,86.28 217.12,87.26 218,88.25 218.88,89.26 219.75,90.27 220.62,91.3 221.5,92.34 222.38,93.38 223.25,94.44 224.12,95.52 225,96.6 225.88,97.69 226.75,98.8 227.62,99.92 228.5,101.05 229.38,102.19 230.25,103.34 231.12,104.5 232,105.67 232.88,106.86 233.75,108.06 234.62,109.26 235.5,110.48 236.38,111.71 237.25,112.96 238.12,114.21 239,115.47 239.88,116.75 240.75,118.04 241.62,119.34 242.5,120.65 243.38,121.97 244.25,123.3 245.12,124.64 246,126" fill="none" stroke="#E07B1F" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="141" y1="126" x2="141" y2="44.33" stroke="#D14343" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="141" cy="44.33" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="149" y="44.32" text-anchor="start" font-size="12" fill="#D14343" font-weight="600"><tspan >最大 1/4</tspan></text>
+<text x="129.33" y="166.04" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan></text>
+<text x="129.33" y="194.04" text-anchor="middle" font-size="14" fill="#E07B1F" font-weight="600"><tspan >Var</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="224.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >p 越接近 1/2，波动越大</tspan></text></g></g>
+<g clip-path="url(#kdd766e_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >计次分布的公共积木</tspan></text>
+<rect x="64" y="30" width="130" height="34" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="129" y="48.92" text-anchor="middle" font-size="12.8" fill="#1F2933" font-weight="600"><tspan >Bern(p)：一次 0/1</tspan></text>
+<rect x="4" y="114" width="78" height="42" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="43" y="128.56" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >二项</tspan></text>
+<text x="43" y="144.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >Bin(n,p)</tspan></text>
+<rect x="90" y="114" width="78" height="42" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="128.56" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >几何</tspan></text>
+<text x="129" y="144.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >Geom(p)</tspan></text>
+<rect x="176" y="114" width="78" height="42" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="215" y="128.56" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >负二项</tspan></text>
+<text x="215" y="144.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >NB(r,p)</tspan></text>
+<line x1="106" y1="64" x2="46.76" y2="111.02" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="43,114 49.38,112.38 46.02,108.16" fill="#6B7280"/>
+<line x1="129" y1="64" x2="129" y2="109.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129,114 131.7,108 126.3,108" fill="#6B7280"/>
+<line x1="152" y1="64" x2="211.24" y2="111.02" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="215,114 211.98,108.16 208.62,112.38" fill="#6B7280"/>
+<rect x="24" y="176" width="210" height="36" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129" y="196.02" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">pe</tspan><tspan font-size="9.45" dy="-5.67">t</tspan></text>
+<text x="129.33" y="242.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >重复独立 Bernoulli 试验就搭出它们</tspan></text></g></g>
+</svg>

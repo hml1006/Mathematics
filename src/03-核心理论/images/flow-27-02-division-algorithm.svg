@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 399" width="880" height="399" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>带余除法</title>
+<defs>
+<clipPath id="k5aa982_0"><rect x="22" y="86.5" width="258.67" height="299.04" rx="4"/></clipPath>
+<clipPath id="k5aa982_1"><rect x="310.67" y="86.5" width="258.67" height="299.04" rx="4"/></clipPath>
+<clipPath id="k5aa982_2"><rect x="599.33" y="86.5" width="258.67" height="299.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">带余除法</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Division Algorithm</text>
+<rect x="14" y="56" width="274.67" height="329.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：a=bq+r，0≤r&lt;b</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="329.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构造：q=⌊a/b⌋，r=a−bq</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="329.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >示例：17 块糖分给 5 人</tspan></text>
+<g clip-path="url(#k5aa982_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >对 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&gt;0</tspan><tspan >，存在唯一整数 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan > 使</tspan></text>
+<text x="129.33" y="42.9" text-anchor="middle" font-size="15" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">bq</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,     0≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&lt;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan></text>
+<rect x="18" y="98" width="48" height="26" rx="4" fill="#c5d7f2" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="42" y="112.8" text-anchor="middle" font-size="12" fill="#2659a6" font-weight="600"><tspan >b</tspan></text>
+<rect x="66" y="98" width="48" height="26" rx="4" fill="#c5d7f2" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="90" y="112.8" text-anchor="middle" font-size="12" fill="#2659a6" font-weight="600"><tspan >b</tspan></text>
+<rect x="114" y="98" width="48" height="26" rx="4" fill="#c5d7f2" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="138" y="112.8" text-anchor="middle" font-size="12" fill="#2659a6" font-weight="600"><tspan >b</tspan></text>
+<rect x="162" y="98" width="26" height="26" rx="4" fill="#f6d7bc" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="175" y="112.8" text-anchor="middle" font-size="12" fill="#b36219" font-weight="600"><tspan >r</tspan></text>
+<path d="M18 94 Q18 89 23 89 L98 89 Q103 89 103 84 Q103 89 108 89 L183 89 Q188 89 188 94" fill="none" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="103" y="72.28" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >a</tspan></text>
+<line x1="162" y1="142" x2="188" y2="142" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="162" y1="146" x2="162" y2="138" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="188" y1="146" x2="188" y2="138" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round"/>
+<text x="175" y="133.57" text-anchor="middle" font-size="10.5" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >r&lt;b</tspan></text>
+<text x="129.33" y="175.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >前 q 段每段长 b，余下尾巴 r 短于 b</tspan></text>
+<text x="129.33" y="202.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >q 与 r 都唯一确定</tspan></text>
+<text x="129.33" y="227.72" text-anchor="middle" font-size="11.3" fill="#6B7280"><tspan >若允许 r=b，商与余数就不唯一</tspan></text></g></g>
+<g clip-path="url(#k5aa982_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >取 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=17, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=5</tspan><tspan >：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=⌊ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⌋</tspan></text>
+<rect x="20" y="34" width="218" height="36" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="129" y="53.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=17/5=3.4</tspan></text>
+<line x1="129.33" y1="72" x2="129.33" y2="89.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,94 132.03,88 126.63,88" fill="#6B7280"/>
+<text x="137.33" y="84.55" text-anchor="start" font-size="10.3" fill="#6B7280"><tspan >向下取整 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⌊·⌋</tspan></text>
+<rect x="52" y="98" width="154" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="116.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=⌊3.4⌋=3</tspan></text>
+<line x1="129.33" y1="134" x2="129.33" y2="151.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,156 132.03,150 126.63,150" fill="#6B7280"/>
+<text x="137.33" y="146.55" text-anchor="start" font-size="10.3" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">bq</tspan></text>
+<rect x="40" y="160" width="178" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="178.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=17-5×3=2</tspan></text>
+<line x1="6" y1="232" x2="252.67" y2="232" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="252.67,232 245.67,228.85 245.67,235.15" fill="#1F2933"/>
+<polygon points="6,232 13,235.15 13,228.85" fill="#1F2933"/>
+<line x1="16" y1="228" x2="16" y2="236" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="16" y="248.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="72.67" y1="228" x2="72.67" y2="236" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="72.67" y="248.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >5</tspan></text>
+<line x1="129.33" y1="228" x2="129.33" y2="236" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129.33" y="248.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >10</tspan></text>
+<line x1="186" y1="228" x2="186" y2="236" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="186" y="248.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >15</tspan></text>
+<line x1="242.67" y1="228" x2="242.67" y2="236" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="242.67" y="248.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >20</tspan></text>
+<circle cx="208.67" cy="232" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<rect x="186" y="226" width="22.67" height="8" rx="2" fill="#f0bd8f" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="197.33" y="205.84" text-anchor="middle" font-size="11" fill="#E07B1F" font-weight="600"><tspan >余 2</tspan></text>
+<text x="129.33" y="280.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">0≤2&lt;5</tspan><tspan >，存在性得证</tspan></text></g></g>
+<g clip-path="url(#k5aa982_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >17 块糖分给 5 人</tspan></text>
+<rect x="8" y="34" width="40" height="76" rx="7" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="28" cy="52" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="28" cy="74" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="28" cy="96" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="28" y="124.86" text-anchor="middle" font-size="10.3" fill="#2F6FD0" font-weight="600"><tspan >3 块</tspan></text>
+<rect x="51" y="34" width="40" height="76" rx="7" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="71" cy="52" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="71" cy="74" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="71" cy="96" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="71" y="124.86" text-anchor="middle" font-size="10.3" fill="#2F6FD0" font-weight="600"><tspan >3 块</tspan></text>
+<rect x="94" y="34" width="40" height="76" rx="7" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="114" cy="52" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="114" cy="74" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="114" cy="96" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="114" y="124.86" text-anchor="middle" font-size="10.3" fill="#2F6FD0" font-weight="600"><tspan >3 块</tspan></text>
+<rect x="137" y="34" width="40" height="76" rx="7" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="157" cy="52" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="157" cy="74" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="157" cy="96" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="157" y="124.86" text-anchor="middle" font-size="10.3" fill="#2F6FD0" font-weight="600"><tspan >3 块</tspan></text>
+<rect x="180" y="34" width="40" height="76" rx="7" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="200" cy="52" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="200" cy="74" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="200" cy="96" r="7" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="200" y="124.86" text-anchor="middle" font-size="10.3" fill="#2F6FD0" font-weight="600"><tspan >3 块</tspan></text>
+<circle cx="236" cy="62" r="7" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="236" cy="88" r="7" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="236" y="116.86" text-anchor="middle" font-size="10.3" fill="#E07B1F" font-weight="600"><tspan >剩 2</tspan></text>
+<text x="129.33" y="163.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >每人 3 块共分出 15 块，还剩 2 块</tspan></text>
+<text x="129.33" y="195.76" text-anchor="middle" font-size="16" fill="#E07B1F" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">17=5×3+2</tspan></text>
+<text x="129.33" y="224.32" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=3, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2, 0≤2&lt;5</tspan></text>
+<text x="129.33" y="251.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >余数比除数小，商与余数唯一</tspan></text></g></g>
+</svg>
