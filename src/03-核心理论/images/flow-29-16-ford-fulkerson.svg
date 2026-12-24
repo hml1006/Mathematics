@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Ford-Fulkerson 算法</title>
+<defs>
+<clipPath id="kb52a01_0"><rect x="202" y="64" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="kb52a01_1"><rect x="202" y="192" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="kb52a01_2"><rect x="202" y="320" width="656" height="98" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Ford-Fulkerson 算法</text>
+<rect x="14" y="56" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="75.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起</tspan><tspan >点</tspan><tspan >：</tspan><tspan >零</tspan><tspan >流</tspan><tspan >开</tspan><tspan >始</tspan><tspan >找</tspan><tspan >增</tspan><tspan >广</tspan></text>
+<text x="48" y="93.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >路</tspan></text>
+<rect x="14" y="184" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<circle cx="33" cy="203" r="10" fill="#2E9E5B"/>
+<text x="33" y="207.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="48" y="203.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >增</tspan><tspan >广</tspan><tspan >：</tspan><tspan >沿</tspan><tspan >路</tspan><tspan >径</tspan><tspan >加</tspan><tspan >最</tspan><tspan >小</tspan><tspan >剩</tspan></text>
+<text x="48" y="221.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >余</tspan><tspan >容</tspan><tspan >量</tspan></text>
+<rect x="14" y="312" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<circle cx="33" cy="331" r="10" fill="#E07B1F"/>
+<text x="33" y="335.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="331.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >反</tspan><tspan >悔</tspan><tspan >：</tspan><tspan >反</tspan><tspan >向</tspan><tspan >边</tspan><tspan >回</tspan><tspan >退</tspan><tspan >不</tspan><tspan >理</tspan></text>
+<text x="48" y="349.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >想</tspan><tspan >的</tspan><tspan >安</tspan><tspan >排</tspan></text>
+<g clip-path="url(#kb52a01_0)"><g transform="translate(202 64)"><line x1="51.49" y1="46.55" x2="103.14" y2="31.06" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="108.51,29.45 100.9,28.44 102.71,34.48" fill="#6B7280"/>
+<line x1="51.49" y1="53.45" x2="103.14" y2="68.94" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="108.51,70.55 102.71,65.52 100.9,71.56" fill="#6B7280"/>
+<line x1="120" y1="38" x2="120" y2="56.4" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="120,62 123.15,55 116.85,55" fill="#6B7280"/>
+<line x1="131.49" y1="29.45" x2="183.14" y2="44.94" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="188.51,46.55 182.71,41.52 180.9,47.56" fill="#6B7280"/>
+<line x1="131.49" y1="70.55" x2="183.14" y2="55.06" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="188.51,53.45 180.9,52.44 182.71,58.48" fill="#6B7280"/>
+<text x="76" y="31.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >1</tspan></text>
+<text x="76" y="73.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >1</tspan></text>
+<text x="132" y="51.8" text-anchor="start" font-size="12" fill="#1F2933" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >1</tspan></text>
+<text x="160" y="29.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >1</tspan></text>
+<text x="160" y="73.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >1</tspan></text>
+<circle cx="40" cy="50" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="40" y="51.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >s</tspan></text>
+<circle cx="120" cy="26" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="120" y="27.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >a</tspan></text>
+<circle cx="120" cy="74" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="120" y="75.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >b</tspan></text>
+<circle cx="200" cy="50" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="200" y="51.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >t</tspan></text>
+<text x="240" y="20.75" text-anchor="start" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >① 从零流开始（f 全为 0）</tspan></text>
+<text x="240" y="44.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >在残量网络中找 s 到 t 的增广路径</tspan></text>
+<text x="240" y="68.32" text-anchor="start" font-size="12" fill="#6B7280"><tspan >每条边标注剩余容量，这里全为 1</tspan></text>
+<text x="240" y="89.46" text-anchor="start" font-size="11" fill="#6B7280"><tspan >残量网络 = 当前还能通过的容量</tspan></text></g></g>
+<g clip-path="url(#kb52a01_1)"><g transform="translate(202 192)"><line x1="51.49" y1="53.45" x2="103.14" y2="68.94" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="108.51,70.55 102.71,65.52 100.9,71.56" fill="#2E9E5B"/>
+<line x1="131.49" y1="29.45" x2="183.14" y2="44.94" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="188.51,46.55 182.71,41.52 180.9,47.56" fill="#2E9E5B"/>
+<line x1="120" y1="62" x2="120" y2="43.6" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="120,38 116.85,45 123.15,45" fill="#E07B1F"/>
+<text x="76" y="73.8" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >1</tspan></text>
+<text x="160" y="29.8" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >1</tspan></text>
+<text x="108" y="51.8" text-anchor="end" font-size="12" fill="#E07B1F" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >1</tspan></text>
+<circle cx="40" cy="50" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="40" y="51.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >s</tspan></text>
+<circle cx="120" cy="26" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="120" y="27.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >a</tspan></text>
+<circle cx="120" cy="74" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="120" y="75.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >b</tspan></text>
+<circle cx="200" cy="50" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="200" y="51.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >t</tspan></text>
+<text x="240" y="18.75" text-anchor="start" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >② 增广路 s→a→b→t，增量 1</tspan></text>
+<text x="240" y="42.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >s→a、a→b、b→t 耗尽，残量归 0</tspan></text>
+<text x="240" y="66.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >残量网络只剩 s→b、a→t 与反向边 b→a</tspan></text>
+<text x="240" y="89.46" text-anchor="start" font-size="11" fill="#E07B1F"><tspan >反向边 b→a 的容量 = 已送出的流量 1</tspan></text></g></g>
+<g clip-path="url(#kb52a01_2)"><g transform="translate(202 320)"><line x1="51.49" y1="46.55" x2="103.14" y2="31.06" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="108.51,29.45 100.9,28.44 102.71,34.48" fill="#6B7280"/>
+<line x1="51.49" y1="53.45" x2="103.14" y2="68.94" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="108.51,70.55 102.71,65.52 100.9,71.56" fill="#2F6FD0"/>
+<line x1="131.49" y1="29.45" x2="183.14" y2="44.94" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="188.51,46.55 182.71,41.52 180.9,47.56" fill="#2E9E5B"/>
+<line x1="120" y1="62" x2="120" y2="43.6" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="120,38 116.85,45 123.15,45" fill="#E07B1F"/>
+<text x="76" y="31.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >1</tspan></text>
+<text x="76" y="73.8" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >1</tspan></text>
+<text x="160" y="29.8" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >1</tspan></text>
+<text x="108" y="51.8" text-anchor="end" font-size="12" fill="#E07B1F" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >1</tspan></text>
+<circle cx="40" cy="50" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="40" y="51.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >s</tspan></text>
+<circle cx="120" cy="26" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="120" y="27.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >a</tspan></text>
+<circle cx="120" cy="74" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="120" y="75.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >b</tspan></text>
+<circle cx="200" cy="50" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="200" y="51.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >t</tspan></text>
+<text x="240" y="16.75" text-anchor="start" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >③ 反向边 b→a 可「反悔」</tspan></text>
+<text x="240" y="40.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >沿 s→b→a→t 增广 1：撤销 a→b 的流量</tspan></text>
+<text x="240" y="64.32" text-anchor="start" font-size="12" fill="#1F2933"><tspan >最终流：s→a 1，s→b 1，a→t 1（总 2）</tspan></text>
+<text x="240" y="89.89" text-anchor="start" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >无 s→t 增广路 ⇒ 最大流 = 2</tspan></text></g></g>
+</svg>

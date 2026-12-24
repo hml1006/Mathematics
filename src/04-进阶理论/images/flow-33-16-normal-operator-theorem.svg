@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 382" width="880" height="382" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>正规算子的谱定理（乘法算子模型）*（新增）*</title>
+<defs>
+<clipPath id="kc7b6366_1"><rect x="34" y="142" width="210.67" height="82"/></clipPath>
+<clipPath id="kc7b6366_2"><rect x="58" y="34" width="142" height="142"/></clipPath>
+<clipPath id="k7b6366_0"><rect x="22" y="86.5" width="258.67" height="282.33" rx="4"/></clipPath>
+<clipPath id="k7b6366_1"><rect x="310.67" y="86.5" width="258.67" height="282.33" rx="4"/></clipPath>
+<clipPath id="k7b6366_2"><rect x="599.33" y="86.5" width="258.67" height="282.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">正规算子的谱定理（乘法算子模型）*（新增）*</text>
+<rect x="14" y="56" width="274.67" height="312.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：N*N=NN*</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="312.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >模型：酉等价于 L² 上的乘法</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="312.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >谱 = 本质值域；自伴回到实谱</tspan></text>
+<g clip-path="url(#k7b6366_0)"><g transform="translate(22 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >N 与 N* 的复合可交换</tspan></text>
+<rect x="40" y="34" width="178" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="53.25" text-anchor="middle" font-size="15" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-size="10.5" dy="-6.3">*</tspan><tspan dy="6.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan></text>
+<text x="129.33" y="98.62" text-anchor="middle" font-size="17" fill="#2E9E5B" font-weight="700"><tspan >=</tspan></text>
+<rect x="40" y="108" width="178" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="127.25" text-anchor="middle" font-size="15" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">NN</tspan><tspan font-size="10.5" dy="-6.3">*</tspan></text>
+<rect x="48.13" y="160" width="78.1" height="30" rx="5" fill="#e6f3eb" stroke="#2E9E5B" stroke-width="1.25"/>
+<text x="87.18" y="176.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >自伴：T*=T</tspan></text>
+<rect x="136.23" y="160" width="74.31" height="30" rx="5" fill="#efeaf7" stroke="#7A4FBF" stroke-width="1.25"/>
+<text x="173.38" y="176.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >酉：U*U=I</tspan></text>
+<text x="129.33" y="214.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >两者都是正规算子</tspan></text>
+<text x="129.33" y="239.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >N*N = NN* 即 N 与 N* 可交换</tspan></text></g></g>
+<g clip-path="url(#k7b6366_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >酉等价：N 变成乘法算子 M</tspan><tspan font-size="8.05" dy="2.3">φ</tspan></text>
+<rect x="12" y="36" width="84" height="44" rx="6" fill="#f0f5fc" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="54" y="50.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan></text>
+<text x="54" y="74.9" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan></text>
+<rect x="162" y="36" width="86" height="44" rx="6" fill="#fdf7f2" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="205" y="50.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="8.4" dy="-5.04">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(μ)</tspan></text>
+<text x="205" y="76.9" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="10.5" dy="3">ϕ</tspan></text>
+<line x1="100" y1="52" x2="153.2" y2="52" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="158,52 152,49.3 152,54.7" fill="#6B7280"/>
+<text x="129" y="42.65" text-anchor="middle" font-size="11" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan></text>
+<line x1="158" y1="72" x2="104.8" y2="72" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="100,72 106,74.7 106,69.3" fill="#6B7280"/>
+<text x="129" y="62.65" text-anchor="middle" font-size="11" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="7.7" dy="-4.62">-1</tspan></text>
+<text x="129.33" y="106.04" text-anchor="middle" font-size="14" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">UNU</tspan><tspan font-size="9.8" dy="-5.88">-1</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="9.8" dy="2.8">ϕ</tspan></text>
+<text x="129.33" y="131.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >φ 是 L²(μ) 上的复值函数</tspan></text>
+<line x1="34" y1="191.91" x2="244.67" y2="191.91" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="34" y1="224" x2="34" y2="142" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="244.67,191.91 237.67,188.76 237.67,195.06" fill="#1F2933"/>
+<polygon points="34,142 30.85,149 37.15,149" fill="#1F2933"/>
+<g clip-path="url(#kc7b6366_1)">
+<polyline points="34,168.74 34.88,168.48 35.76,168.22 36.63,167.96 37.51,167.7 38.39,167.44 39.27,167.18 40.14,166.93 41.02,166.67 41.9,166.41 42.78,166.16 43.66,165.9 44.53,165.65 45.41,165.4 46.29,165.15 47.17,164.9 48.04,164.66 48.92,164.41 49.8,164.17 50.68,163.93 51.56,163.69 52.43,163.45 53.31,163.22 54.19,162.99 55.07,162.76 55.94,162.53 56.82,162.31 57.7,162.08 58.58,161.87 59.46,161.65 60.33,161.44 61.21,161.23 62.09,161.02 62.97,160.82 63.84,160.62 64.72,160.43 65.6,160.23 66.48,160.05 67.36,159.86 68.23,159.68 69.11,159.5 69.99,159.33 70.87,159.16 71.74,159 72.62,158.84 73.5,158.68 74.38,158.53 75.26,158.38 76.13,158.24 77.01,158.1 77.89,157.97 78.77,157.84 79.64,157.71 80.52,157.59 81.4,157.48 82.28,157.37 83.16,157.27 84.03,157.17 84.91,157.07 85.79,156.98 86.67,156.9 87.54,156.82 88.42,156.74 89.3,156.67 90.18,156.61 91.06,156.55 91.93,156.5 92.81,156.45 93.69,156.41 94.57,156.37 95.44,156.34 96.32,156.31 97.2,156.29 98.08,156.28 98.96,156.27 99.83,156.26 100.71,156.26 101.59,156.27 102.47,156.28 103.34,156.3 104.22,156.32 105.1,156.35 105.98,156.38 106.86,156.42 107.73,156.46 108.61,156.51 109.49,156.56 110.37,156.62 111.24,156.69 112.12,156.76 113,156.83 113.88,156.91 114.76,157 115.63,157.09 116.51,157.19 117.39,157.29 118.27,157.39 119.14,157.5 120.02,157.62 120.9,157.74 121.78,157.86 122.66,157.99 123.53,158.13 124.41,158.27 125.29,158.41 126.17,158.56 127.04,158.71 127.92,158.87 128.8,159.03 129.68,159.2 130.56,159.37 131.43,159.54 132.31,159.72 133.19,159.9 134.07,160.08 134.94,160.27 135.82,160.47 136.7,160.66 137.58,160.86 138.46,161.06 139.33,161.27 140.21,161.48 141.09,161.69 141.97,161.91 142.84,162.13 143.72,162.35 144.6,162.58 145.48,162.8 146.36,163.03 147.23,163.27 148.11,163.5 148.99,163.74 149.87,163.98 150.74,164.22 151.62,164.46 152.5,164.71 153.38,164.95 154.26,165.2 155.13,165.45 156.01,165.7 156.89,165.96 157.77,166.21 158.64,166.47 159.52,166.72 160.4,166.98 161.28,167.24 162.16,167.49 163.03,167.75 163.91,168.01 164.79,168.27 165.67,168.53 166.54,168.79 167.42,169.05 168.3,169.31 169.18,169.57 170.06,169.83 170.93,170.09 171.81,170.35 172.69,170.6 173.57,170.86 174.44,171.12 175.32,171.37 176.2,171.63 177.08,171.88 177.96,172.13 178.83,172.38 179.71,172.63 180.59,172.87 181.47,173.12 182.34,173.36 183.22,173.6 184.1,173.84 184.98,174.07 185.86,174.31 186.73,174.54 187.61,174.77 188.49,174.99 189.37,175.22 190.24,175.44 191.12,175.66 192,175.87 192.88,176.08 193.76,176.29 194.63,176.5 195.51,176.7 196.39,176.9 197.27,177.09 198.14,177.28 199.02,177.47 199.9,177.65 200.78,177.83 201.66,178.01 202.53,178.18 203.41,178.35 204.29,178.51 205.17,178.67 206.04,178.83 206.92,178.98 207.8,179.13 208.68,179.27 209.56,179.4 210.43,179.54 211.31,179.67 212.19,179.79 213.07,179.91 213.94,180.02 214.82,180.13 215.7,180.23 216.58,180.33 217.46,180.43 218.33,180.51 219.21,180.6 220.09,180.68 220.97,180.75 221.84,180.82 222.72,180.88 223.6,180.94 224.48,180.99 225.36,181.04 226.23,181.08 227.11,181.11 227.99,181.14 228.87,181.17 229.74,181.19 230.62,181.2 231.5,181.21 232.38,181.22 233.26,181.22 234.13,181.21 235.01,181.2 235.89,181.18 236.77,181.15 237.64,181.13 238.52,181.09 239.4,181.05 240.28,181.01 241.16,180.96 242.03,180.9 242.91,180.84 243.79,180.78 244.67,180.7" fill="none" stroke="#E07B1F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g clip-path="url(#kc7b6366_1)">
+<polyline points="34,183 34.88,183 35.76,183.01 36.63,183.02 37.51,183.03 38.39,183.05 39.27,183.07 40.14,183.09 41.02,183.12 41.9,183.16 42.78,183.19 43.66,183.23 44.53,183.28 45.41,183.32 46.29,183.38 47.17,183.43 48.04,183.49 48.92,183.55 49.8,183.62 50.68,183.69 51.56,183.76 52.43,183.84 53.31,183.92 54.19,184 55.07,184.09 55.94,184.18 56.82,184.28 57.7,184.37 58.58,184.47 59.46,184.58 60.33,184.68 61.21,184.8 62.09,184.91 62.97,185.02 63.84,185.14 64.72,185.27 65.6,185.39 66.48,185.52 67.36,185.65 68.23,185.78 69.11,185.92 69.99,186.06 70.87,186.2 71.74,186.34 72.62,186.49 73.5,186.64 74.38,186.79 75.26,186.94 76.13,187.1 77.01,187.25 77.89,187.41 78.77,187.58 79.64,187.74 80.52,187.9 81.4,188.07 82.28,188.24 83.16,188.41 84.03,188.58 84.91,188.75 85.79,188.93 86.67,189.1 87.54,189.28 88.42,189.46 89.3,189.64 90.18,189.82 91.06,190 91.93,190.18 92.81,190.36 93.69,190.54 94.57,190.73 95.44,190.91 96.32,191.1 97.2,191.28 98.08,191.47 98.96,191.65 99.83,191.84 100.71,192.02 101.59,192.21 102.47,192.4 103.34,192.58 104.22,192.77 105.1,192.95 105.98,193.14 106.86,193.32 107.73,193.5 108.61,193.68 109.49,193.87 110.37,194.05 111.24,194.23 112.12,194.41 113,194.58 113.88,194.76 114.76,194.93 115.63,195.11 116.51,195.28 117.39,195.45 118.27,195.62 119.14,195.79 120.02,195.96 120.9,196.12 121.78,196.28 122.66,196.44 123.53,196.6 124.41,196.76 125.29,196.92 126.17,197.07 127.04,197.22 127.92,197.37 128.8,197.51 129.68,197.66 130.56,197.8 131.43,197.93 132.31,198.07 133.19,198.2 134.07,198.33 134.94,198.46 135.82,198.58 136.7,198.71 137.58,198.83 138.46,198.94 139.33,199.05 140.21,199.16 141.09,199.27 141.97,199.37 142.84,199.47 143.72,199.57 144.6,199.66 145.48,199.75 146.36,199.84 147.23,199.92 148.11,200 148.99,200.08 149.87,200.15 150.74,200.22 151.62,200.29 152.5,200.35 153.38,200.41 154.26,200.46 155.13,200.51 156.01,200.56 156.89,200.6 157.77,200.64 158.64,200.68 159.52,200.71 160.4,200.74 161.28,200.76 162.16,200.78 163.03,200.8 163.91,200.81 164.79,200.82 165.67,200.82 166.54,200.83 167.42,200.82 168.3,200.82 169.18,200.81 170.06,200.79 170.93,200.77 171.81,200.75 172.69,200.73 173.57,200.7 174.44,200.66 175.32,200.63 176.2,200.58 177.08,200.54 177.96,200.49 178.83,200.44 179.71,200.38 180.59,200.32 181.47,200.26 182.34,200.19 183.22,200.12 184.1,200.05 184.98,199.97 185.86,199.89 186.73,199.8 187.61,199.72 188.49,199.63 189.37,199.53 190.24,199.43 191.12,199.33 192,199.23 192.88,199.12 193.76,199.01 194.63,198.89 195.51,198.78 196.39,198.66 197.27,198.53 198.14,198.41 199.02,198.28 199.9,198.15 200.78,198.01 201.66,197.88 202.53,197.74 203.41,197.6 204.29,197.45 205.17,197.31 206.04,197.16 206.92,197.01 207.8,196.85 208.68,196.7 209.56,196.54 210.43,196.38 211.31,196.22 212.19,196.05 213.07,195.89 213.94,195.72 214.82,195.55 215.7,195.38 216.58,195.21 217.46,195.04 218.33,194.86 219.21,194.69 220.09,194.51 220.97,194.33 221.84,194.15 222.72,193.97 223.6,193.79 224.48,193.61 225.36,193.43 226.23,193.24 227.11,193.06 227.99,192.88 228.87,192.69 229.74,192.51 230.62,192.32 231.5,192.13 232.38,191.95 233.26,191.76 234.13,191.58 235.01,191.39 235.89,191.21 236.77,191.02 237.64,190.84 238.52,190.65 239.4,190.47 240.28,190.29 241.16,190.1 242.03,189.92 242.91,189.74 243.79,189.56 244.67,189.38" fill="none" stroke="#2E9E5B" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+</g>
+<text x="129.33" y="241.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >实线 Re φ，虚线 Im φ</tspan></text>
+<text x="129.33" y="263.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >乘法算子 M</tspan><tspan font-size="8.05" dy="2.3">φ</tspan><tspan dy="-2.3"> 自动是正规算子</tspan></text></g></g>
+<g clip-path="url(#k7b6366_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >谱 = 本质值域 ess ran(φ)</tspan></text>
+<line x1="58" y1="105" x2="200" y2="105" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="129" y1="176" x2="129" y2="34" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="200,105 193,101.85 193,108.15" fill="#1F2933"/>
+<polygon points="129,34 125.85,41 132.15,41" fill="#1F2933"/>
+<text x="202" y="106.58" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >Re</tspan></text>
+<text x="129" y="26.12" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >Im</tspan></text>
+<ellipse cx="142.15" cy="102.37" rx="28.93" ry="23.67" fill="#f6dac0" stroke="#E07B1F" stroke-width="2"/>
+<text x="142.15" y="103.87" text-anchor="middle" font-size="10" fill="#925014" font-weight="600"><tspan >ess ran</tspan></text>
+<text x="129.33" y="195.18" text-anchor="middle" font-size="13" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">σ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan >ess ran</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(ϕ)</tspan></text>
+<text x="129.33" y="217.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B"><tspan >自伴情形：φ 取实值</tspan></text>
+<line x1="30" y1="234" x2="228.67" y2="234" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="228.67,234 221.67,230.85 221.67,237.15" fill="#1F2933"/>
+<polygon points="30,234 37,237.15 37,230.85" fill="#1F2933"/>
+<line x1="40" y1="230" x2="40" y2="238" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="40" y="249.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >-1</tspan></text>
+<line x1="84.67" y1="230" x2="84.67" y2="238" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="84.67" y="249.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >-0.5</tspan></text>
+<line x1="129.33" y1="230" x2="129.33" y2="238" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129.33" y="249.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="174" y1="230" x2="174" y2="238" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="174" y="249.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="218.67" y1="230" x2="218.67" y2="238" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="218.67" y="249.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="71.27" y="227" width="129.53" height="4" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/></g></g>
+</svg>

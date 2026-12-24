@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 363" width="880" height="363" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>排列</title>
+<defs>
+<clipPath id="kc4428b_0"><rect x="22" y="86.5" width="258.67" height="263.04" rx="4"/></clipPath>
+<clipPath id="kc4428b_1"><rect x="310.67" y="86.5" width="258.67" height="263.04" rx="4"/></clipPath>
+<clipPath id="kc4428b_2"><rect x="599.33" y="86.5" width="258.67" height="263.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">排列</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Permutations</text>
+<rect x="14" y="56" width="274.67" height="293.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：P(n,k)=n(n−1)⋯(n−k+1)</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="293.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构造：逐位选，候选依次少 1</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="293.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >示例：5 人排队有 5!=120 种</tspan></text>
+<g clip-path="url(#kc4428b_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >从 5 个不同元素中选 3 个排列</tspan></text>
+<circle cx="30" cy="44" r="12" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="30" y="45.88" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="600"><tspan >1</tspan></text>
+<circle cx="79" cy="44" r="12" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="79" y="45.88" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="600"><tspan >2</tspan></text>
+<circle cx="128" cy="44" r="12" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="128" y="45.88" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="600"><tspan >3</tspan></text>
+<circle cx="177" cy="44" r="12" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="177" y="45.88" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="600"><tspan >4</tspan></text>
+<circle cx="226" cy="44" r="12" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="226" y="45.88" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="600"><tspan >5</tspan></text>
+<text x="129.33" y="73.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >5 个不同元素（n=5）</tspan></text>
+<line x1="129" y1="82" x2="129" y2="94" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129,100 132.38,92.5 125.62,92.5" fill="#6B7280"/>
+<text x="139" y="92.65" text-anchor="middle" font-size="11" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >选出 3 个并排序</tspan></text>
+<rect x="30" y="104" width="54" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="57" y="123.25" text-anchor="middle" font-size="15" fill="#2E9E5B" font-weight="600"><tspan >3</tspan></text>
+<rect x="102" y="104" width="54" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="123.25" text-anchor="middle" font-size="15" fill="#2E9E5B" font-weight="600"><tspan >1</tspan></text>
+<rect x="174" y="104" width="54" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="201" y="123.25" text-anchor="middle" font-size="15" fill="#2E9E5B" font-weight="600"><tspan >5</tspan></text>
+<text x="129.33" y="155.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >例：(3,1,5) 是一种有序排列</tspan></text>
+<text x="129.33" y="186.9" text-anchor="middle" font-size="15" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(5,3)=5×4×3=60</tspan></text>
+<text x="129.33" y="216.04" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">!)/((</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)!)</tspan></text>
+<text x="129.33" y="244.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >顺序不同算不同排列</tspan></text></g></g>
+<g clip-path="url(#kc4428b_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >逐位选：每位候选少 1 个</tspan></text>
+<text x="40" y="40.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >n 种</tspan></text>
+<rect x="8" y="50" width="64" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="40" y="68.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >第 1 位</tspan></text>
+<text x="129" y="40.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >n−1 种</tspan></text>
+<rect x="97" y="50" width="64" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="68.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >第 2 位</tspan></text>
+<text x="218" y="40.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >n−k+1 种</tspan></text>
+<rect x="186" y="50" width="64" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="218" y="68.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >第 k 位</tspan></text>
+<line x1="73" y1="67" x2="92" y2="67" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="96,67 91,64.75 91,69.25" fill="#6B7280"/>
+<line x1="162" y1="67" x2="181" y2="67" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="185,67 180,64.75 180,69.25" fill="#6B7280"/>
+<text x="173.5" y="58.8" text-anchor="middle" font-size="12" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >⋯</tspan></text>
+<text x="129.33" y="104.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >每位选择依次：n, n−1, …, n−k+1</tspan></text>
+<text x="129.33" y="133.61" text-anchor="middle" font-size="13.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1)⋯(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1)</tspan></text>
+<text x="129.33" y="160.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >第 1 位 n 种，第 2 位 n−1 种</tspan></text>
+<text x="129.33" y="186.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >第 k 位剩 n−k+1 种</tspan></text>
+<text x="129.33" y="212.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >各步依次完成 → 乘法原理</tspan></text></g></g>
+<g clip-path="url(#kc4428b_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >5 个人排成一排：全排列</tspan></text>
+<text x="35" y="44.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >5</tspan></text>
+<rect x="14" y="54" width="42" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="35" y="72.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >甲</tspan></text>
+<text x="82" y="44.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >4</tspan></text>
+<rect x="61" y="54" width="42" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="82" y="72.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >乙</tspan></text>
+<text x="129" y="44.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >3</tspan></text>
+<rect x="108" y="54" width="42" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="72.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >丙</tspan></text>
+<text x="176" y="44.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >2</tspan></text>
+<rect x="155" y="54" width="42" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="176" y="72.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >丁</tspan></text>
+<text x="223" y="44.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<rect x="202" y="54" width="42" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="223" y="72.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >戊</tspan></text>
+<text x="129.33" y="104.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >第 1 人 5 种，第 2 人 4 种，…</tspan></text>
+<text x="129.33" y="133.61" text-anchor="middle" font-size="13.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">5×4×3×2×1=5!=120</tspan></text>
+<text x="129.33" y="164.9" text-anchor="middle" font-size="15" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(5,5)=120</tspan></text>
+<text x="129.33" y="192.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >全排列：把全部 5 人都排上</tspan></text>
+<text x="129.33" y="218.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >顺序不同算不同排法</tspan></text></g></g>
+</svg>

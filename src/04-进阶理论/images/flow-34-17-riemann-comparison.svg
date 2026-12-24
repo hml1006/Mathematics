@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 344" width="880" height="344" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>与 Riemann 积分的比较</title>
+<defs>
+<clipPath id="kc6dd101_1"><rect x="28" y="24" width="220.67" height="60"/></clipPath>
+<clipPath id="kc6dd101_2"><rect x="28" y="128" width="220.67" height="56"/></clipPath>
+<clipPath id="kc6dd101_3"><rect x="34" y="110" width="212.67" height="78"/></clipPath>
+<clipPath id="k6dd101_0"><rect x="22" y="86.5" width="258.67" height="244.33" rx="4"/></clipPath>
+<clipPath id="k6dd101_1"><rect x="310.67" y="86.5" width="258.67" height="244.33" rx="4"/></clipPath>
+<clipPath id="k6dd101_2"><rect x="599.33" y="86.5" width="258.67" height="244.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">与 Riemann 积分的比较</text>
+<rect x="14" y="56" width="274.67" height="274.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >切法：竖切区间 vs 横切取值层</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="274.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >范围：Riemann 可积推 Lebesgue</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="274.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >反例：Dirichlet 函数</tspan></text>
+<g clip-path="url(#k6dd101_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >Riemann：竖切 x 轴区间</tspan></text>
+<line x1="28" y1="24" x2="28" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="101.56" y1="24" x2="101.56" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="175.11" y1="24" x2="175.11" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="248.67" y1="24" x2="248.67" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="28" y1="84" x2="248.67" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="28" y1="56.73" x2="248.67" y2="56.73" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="28" y1="29.45" x2="248.67" y2="29.45" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="28" y1="84" x2="248.67" y2="84" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="28" y1="84" x2="28" y2="24" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="248.67,84 241.67,80.85 241.67,87.15" fill="#1F2933"/>
+<polygon points="28,24 24.85,31 31.15,31" fill="#1F2933"/>
+<line x1="28" y1="81" x2="28" y2="87" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="28" y="97.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="101.56" y1="81" x2="101.56" y2="87" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="101.56" y="97.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="175.11" y1="81" x2="175.11" y2="87" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="175.11" y="97.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="248.67" y1="81" x2="248.67" y2="87" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="248.67" y="97.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="25" y1="56.73" x2="31" y2="56.73" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="23" y="58.15" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="25" y1="29.45" x2="31" y2="29.45" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="23" y="30.88" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<g clip-path="url(#kc6dd101_1)">
+<polyline points="28,73.09 28.92,72.9 29.84,72.72 30.76,72.53 31.68,72.34 32.6,72.15 33.52,71.97 34.44,71.78 35.36,71.59 36.27,71.4 37.19,71.22 38.11,71.03 39.03,70.84 39.95,70.65 40.87,70.47 41.79,70.28 42.71,70.09 43.63,69.9 44.55,69.72 45.47,69.53 46.39,69.34 47.31,69.15 48.23,68.97 49.15,68.78 50.07,68.59 50.99,68.4 51.91,68.22 52.83,68.03 53.74,67.84 54.66,67.65 55.58,67.47 56.5,67.28 57.42,67.09 58.34,66.9 59.26,66.72 60.18,66.53 61.1,66.34 62.02,66.15 62.94,65.97 63.86,65.78 64.78,65.59 65.7,65.4 66.62,65.22 67.54,65.03 68.46,64.84 69.38,64.65 70.29,64.47 71.21,64.28 72.13,64.09 73.05,63.9 73.97,63.72 74.89,63.53 75.81,63.34 76.73,63.15 77.65,62.97 78.57,62.78 79.49,62.59 80.41,62.4 81.33,62.22 82.25,62.03 83.17,61.84 84.09,61.65 85.01,61.47 85.93,61.28 86.84,61.09 87.76,60.9 88.68,60.72 89.6,60.53 90.52,60.34 91.44,60.15 92.36,59.97 93.28,59.78 94.2,59.59 95.12,59.4 96.04,59.22 96.96,59.03 97.88,58.84 98.8,58.65 99.72,58.47 100.64,58.28 101.56,58.09 102.47,57.9 103.39,57.72 104.31,57.53 105.23,57.34 106.15,57.15 107.07,56.97 107.99,56.78 108.91,56.59 109.83,56.4 110.75,56.22 111.67,56.03 112.59,55.84 113.51,55.65 114.43,55.47 115.35,55.28 116.27,55.09 117.19,54.9 118.11,54.72 119.03,54.53 119.94,54.34 120.86,54.15 121.78,53.97 122.7,53.78 123.62,53.59 124.54,53.4 125.46,53.22 126.38,53.03 127.3,52.84 128.22,52.65 129.14,52.47 130.06,52.28 130.98,52.09 131.9,51.9 132.82,51.72 133.74,51.53 134.66,51.34 135.57,51.15 136.49,50.97 137.41,50.78 138.33,50.59 139.25,50.4 140.17,50.22 141.09,50.03 142.01,49.84 142.93,49.65 143.85,49.47 144.77,49.28 145.69,49.09 146.61,48.9 147.53,48.72 148.45,48.53 149.37,48.34 150.29,48.15 151.21,47.97 152.12,47.78 153.04,47.59 153.96,47.4 154.88,47.22 155.8,47.03 156.72,46.84 157.64,46.65 158.56,46.47 159.48,46.28 160.4,46.09 161.32,45.9 162.24,45.72 163.16,45.53 164.08,45.34 165,45.15 165.92,44.97 166.84,44.78 167.76,44.59 168.68,44.4 169.59,44.22 170.51,44.03 171.43,43.84 172.35,43.65 173.27,43.47 174.19,43.28 175.11,43.09 176.03,42.9 176.95,42.72 177.87,42.53 178.79,42.34 179.71,42.15 180.63,41.97 181.55,41.78 182.47,41.59 183.39,41.4 184.31,41.22 185.23,41.03 186.14,40.84 187.06,40.65 187.98,40.47 188.9,40.28 189.82,40.09 190.74,39.9 191.66,39.72 192.58,39.53 193.5,39.34 194.42,39.15 195.34,38.97 196.26,38.78 197.18,38.59 198.1,38.4 199.02,38.22 199.94,38.03 200.86,37.84 201.78,37.65 202.69,37.47 203.61,37.28 204.53,37.09 205.45,36.9 206.37,36.72 207.29,36.53 208.21,36.34 209.13,36.15 210.05,35.97 210.97,35.78 211.89,35.59 212.81,35.4 213.73,35.22 214.65,35.03 215.57,34.84 216.49,34.65 217.41,34.47 218.32,34.28 219.24,34.09 220.16,33.9 221.08,33.72 222,33.53 222.92,33.34 223.84,33.15 224.76,32.97 225.68,32.78 226.6,32.59 227.52,32.4 228.44,32.22 229.36,32.03 230.28,31.84 231.2,31.65 232.12,31.47 233.04,31.28 233.96,31.09 234.88,30.9 235.79,30.72 236.71,30.53 237.63,30.34 238.55,30.15 239.47,29.97 240.39,29.78 241.31,29.59 242.23,29.4 243.15,29.22 244.07,29.03 244.99,28.84 245.91,28.65 246.83,28.47 247.75,28.28 248.67,28.09" fill="none" stroke="#1F2933" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="50.07" y="64.99" width="35.31" height="19.01" rx="0" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.28"/>
+<rect x="85.37" y="57.79" width="35.31" height="26.21" rx="0" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.28"/>
+<rect x="120.68" y="50.59" width="35.31" height="33.41" rx="0" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.28"/>
+<rect x="155.99" y="43.39" width="35.31" height="40.61" rx="0" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.28"/>
+<rect x="191.29" y="36.19" width="35.31" height="47.81" rx="0" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.28"/>
+<text x="129.33" y="118.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >Lebesgue：横切 y 轴取值层</tspan></text>
+<line x1="28" y1="128" x2="28" y2="184" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="101.56" y1="128" x2="101.56" y2="184" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="175.11" y1="128" x2="175.11" y2="184" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="248.67" y1="128" x2="248.67" y2="184" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="28" y1="184" x2="248.67" y2="184" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="28" y1="158.55" x2="248.67" y2="158.55" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="28" y1="133.09" x2="248.67" y2="133.09" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="28" y1="184" x2="248.67" y2="184" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="28" y1="184" x2="28" y2="128" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="248.67,184 241.67,180.85 241.67,187.15" fill="#1F2933"/>
+<polygon points="28,128 24.85,135 31.15,135" fill="#1F2933"/>
+<line x1="28" y1="181" x2="28" y2="187" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="28" y="197.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="101.56" y1="181" x2="101.56" y2="187" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="101.56" y="197.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="175.11" y1="181" x2="175.11" y2="187" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="175.11" y="197.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="248.67" y1="181" x2="248.67" y2="187" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="248.67" y="197.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="25" y1="158.55" x2="31" y2="158.55" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="23" y="159.97" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="25" y1="133.09" x2="31" y2="133.09" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="23" y="134.52" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<g clip-path="url(#kc6dd101_2)">
+<polyline points="28,173.82 28.92,173.64 29.84,173.47 30.76,173.29 31.68,173.12 32.6,172.94 33.52,172.77 34.44,172.59 35.36,172.42 36.27,172.24 37.19,172.07 38.11,171.89 39.03,171.72 39.95,171.54 40.87,171.37 41.79,171.19 42.71,171.02 43.63,170.84 44.55,170.67 45.47,170.49 46.39,170.32 47.31,170.14 48.23,169.97 49.15,169.79 50.07,169.62 50.99,169.44 51.91,169.27 52.83,169.09 53.74,168.92 54.66,168.74 55.58,168.57 56.5,168.39 57.42,168.22 58.34,168.04 59.26,167.87 60.18,167.69 61.1,167.52 62.02,167.34 62.94,167.17 63.86,166.99 64.78,166.82 65.7,166.64 66.62,166.47 67.54,166.29 68.46,166.12 69.38,165.94 70.29,165.77 71.21,165.59 72.13,165.42 73.05,165.24 73.97,165.07 74.89,164.89 75.81,164.72 76.73,164.54 77.65,164.37 78.57,164.19 79.49,164.02 80.41,163.84 81.33,163.67 82.25,163.49 83.17,163.32 84.09,163.14 85.01,162.97 85.93,162.79 86.84,162.62 87.76,162.44 88.68,162.27 89.6,162.09 90.52,161.92 91.44,161.74 92.36,161.57 93.28,161.39 94.2,161.22 95.12,161.04 96.04,160.87 96.96,160.69 97.88,160.52 98.8,160.34 99.72,160.17 100.64,159.99 101.56,159.82 102.47,159.64 103.39,159.47 104.31,159.29 105.23,159.12 106.15,158.94 107.07,158.77 107.99,158.59 108.91,158.42 109.83,158.24 110.75,158.07 111.67,157.89 112.59,157.72 113.51,157.54 114.43,157.37 115.35,157.19 116.27,157.02 117.19,156.84 118.11,156.67 119.03,156.49 119.94,156.32 120.86,156.14 121.78,155.97 122.7,155.79 123.62,155.62 124.54,155.44 125.46,155.27 126.38,155.09 127.3,154.92 128.22,154.74 129.14,154.57 130.06,154.39 130.98,154.22 131.9,154.04 132.82,153.87 133.74,153.69 134.66,153.52 135.57,153.34 136.49,153.17 137.41,152.99 138.33,152.82 139.25,152.64 140.17,152.47 141.09,152.29 142.01,152.12 142.93,151.94 143.85,151.77 144.77,151.59 145.69,151.42 146.61,151.24 147.53,151.07 148.45,150.89 149.37,150.72 150.29,150.54 151.21,150.37 152.12,150.19 153.04,150.02 153.96,149.84 154.88,149.67 155.8,149.49 156.72,149.32 157.64,149.14 158.56,148.97 159.48,148.79 160.4,148.62 161.32,148.44 162.24,148.27 163.16,148.09 164.08,147.92 165,147.74 165.92,147.57 166.84,147.39 167.76,147.22 168.68,147.04 169.59,146.87 170.51,146.69 171.43,146.52 172.35,146.34 173.27,146.17 174.19,145.99 175.11,145.82 176.03,145.64 176.95,145.47 177.87,145.29 178.79,145.12 179.71,144.94 180.63,144.77 181.55,144.59 182.47,144.42 183.39,144.24 184.31,144.07 185.23,143.89 186.14,143.72 187.06,143.54 187.98,143.37 188.9,143.19 189.82,143.02 190.74,142.84 191.66,142.67 192.58,142.49 193.5,142.32 194.42,142.14 195.34,141.97 196.26,141.79 197.18,141.62 198.1,141.44 199.02,141.27 199.94,141.09 200.86,140.92 201.78,140.74 202.69,140.57 203.61,140.39 204.53,140.22 205.45,140.04 206.37,139.87 207.29,139.69 208.21,139.52 209.13,139.34 210.05,139.17 210.97,138.99 211.89,138.82 212.81,138.64 213.73,138.47 214.65,138.29 215.57,138.12 216.49,137.94 217.41,137.77 218.32,137.59 219.24,137.42 220.16,137.24 221.08,137.07 222,136.89 222.92,136.72 223.84,136.54 224.76,136.37 225.68,136.19 226.6,136.02 227.52,135.84 228.44,135.67 229.36,135.49 230.28,135.32 231.2,135.14 232.12,134.97 233.04,134.79 233.96,134.62 234.88,134.44 235.79,134.27 236.71,134.09 237.63,133.92 238.55,133.74 239.47,133.57 240.39,133.39 241.31,133.22 242.23,133.04 243.15,132.87 244.07,132.69 244.99,132.52 245.91,132.34 246.83,132.17 247.75,131.99 248.67,131.82" fill="none" stroke="#1F2933" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="28" y="162.36" width="6.69" height="10.18" rx="0" fill="#E07B1F" stroke="#E07B1F" stroke-width="1.1" fill-opacity="0.28"/>
+<rect x="28" y="151.67" width="62.86" height="10.18" rx="0" fill="#E07B1F" stroke="#E07B1F" stroke-width="1.1" fill-opacity="0.28"/>
+<rect x="28" y="140.98" width="119.03" height="10.18" rx="0" fill="#E07B1F" stroke="#E07B1F" stroke-width="1.1" fill-opacity="0.28"/>
+<rect x="28" y="130.29" width="175.2" height="10.18" rx="0" fill="#E07B1F" stroke="#E07B1F" stroke-width="1.1" fill-opacity="0.28"/>
+<text x="129.33" y="217.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >竖切看小区间上的高；横切看每层铺多宽</tspan></text></g></g>
+<g clip-path="url(#k6dd101_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >有界函数：Riemann 可积 ⇒ Lebesgue 可积</tspan></text>
+<rect x="10" y="34" width="108" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="64" y="46.28" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >Riemann</tspan></text>
+<text x="64" y="63.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >可积</tspan></text>
+<rect x="142" y="34" width="108" height="38" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="196" y="46.28" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >Lebesgue</tspan></text>
+<text x="196" y="63.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >可积</tspan></text>
+<line x1="120" y1="53" x2="135.2" y2="53" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="140,53 134,50.3 134,55.7" fill="#6B7280"/>
+<text x="129.33" y="94.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >且两种积分值相等</tspan></text>
+<line x1="34" y1="110" x2="34" y2="188" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="211.22" y1="110" x2="211.22" y2="188" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="34" y1="188" x2="246.67" y2="188" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="34" y1="128" x2="246.67" y2="128" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="34" y1="188" x2="246.67" y2="188" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="34" y1="188" x2="34" y2="110" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="246.67,188 239.67,184.85 239.67,191.15" fill="#1F2933"/>
+<polygon points="34,110 30.85,117 37.15,117" fill="#1F2933"/>
+<line x1="34" y1="185" x2="34" y2="191" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="34" y="201.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="211.22" y1="185" x2="211.22" y2="191" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="211.22" y="201.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="31" y1="128" x2="37" y2="128" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="29" y="129.42" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<g clip-path="url(#kc6dd101_3)">
+<polygon points="34,188 34.74,188 35.48,188 36.22,187.99 36.95,187.98 37.69,187.97 38.43,187.96 39.17,187.95 39.91,187.93 40.65,187.92 41.38,187.9 42.12,187.87 42.86,187.85 43.6,187.82 44.34,187.8 45.08,187.77 45.81,187.73 46.55,187.7 47.29,187.66 48.03,187.62 48.77,187.58 49.51,187.54 50.25,187.5 50.98,187.45 51.72,187.4 52.46,187.35 53.2,187.3 53.94,187.24 54.68,187.18 55.41,187.12 56.15,187.06 56.89,187 57.63,186.93 58.37,186.87 59.11,186.8 59.84,186.72 60.58,186.65 61.32,186.57 62.06,186.5 62.8,186.42 63.54,186.33 64.28,186.25 65.01,186.16 65.75,186.07 66.49,185.98 67.23,185.89 67.97,185.8 68.71,185.7 69.44,185.6 70.18,185.5 70.92,185.4 71.66,185.29 72.4,185.18 73.14,185.07 73.88,184.96 74.61,184.85 75.35,184.73 76.09,184.62 76.83,184.5 77.57,184.37 78.31,184.25 79.04,184.12 79.78,184 80.52,183.87 81.26,183.73 82,183.6 82.74,183.46 83.47,183.32 84.21,183.18 84.95,183.04 85.69,182.9 86.43,182.75 87.17,182.6 87.91,182.45 88.64,182.3 89.38,182.14 90.12,181.98 90.86,181.82 91.6,181.66 92.34,181.5 93.07,181.33 93.81,181.17 94.55,181 95.29,180.82 96.03,180.65 96.77,180.47 97.5,180.3 98.24,180.12 98.98,179.93 99.72,179.75 100.46,179.56 101.2,179.37 101.94,179.18 102.67,178.99 103.41,178.8 104.15,178.6 104.89,178.4 105.63,178.2 106.37,178 107.1,177.79 107.84,177.58 108.58,177.37 109.32,177.16 110.06,176.95 110.8,176.73 111.53,176.52 112.27,176.3 113.01,176.07 113.75,175.85 114.49,175.62 115.23,175.4 115.97,175.17 116.7,174.93 117.44,174.7 118.18,174.46 118.92,174.22 119.66,173.98 120.4,173.74 121.13,173.5 121.87,173.25 122.61,173 123.35,172.75 124.09,172.5 124.83,172.24 125.56,171.98 126.3,171.72 127.04,171.46 127.78,171.2 128.52,170.93 129.26,170.67 130,170.4 130.73,170.12 131.47,169.85 132.21,169.57 132.95,169.3 133.69,169.02 134.43,168.73 135.16,168.45 135.9,168.16 136.64,167.87 137.38,167.58 138.12,167.29 138.86,167 139.59,166.7 140.33,166.4 141.07,166.1 141.81,165.8 142.55,165.49 143.29,165.18 144.03,164.87 144.76,164.56 145.5,164.25 146.24,163.93 146.98,163.62 147.72,163.3 148.46,162.97 149.19,162.65 149.93,162.32 150.67,162 151.41,161.67 152.15,161.33 152.89,161 153.63,160.66 154.36,160.32 155.1,159.98 155.84,159.64 156.58,159.3 157.32,158.95 158.06,158.6 158.79,158.25 159.53,157.9 160.27,157.54 161.01,157.18 161.75,156.82 162.49,156.46 163.22,156.1 163.96,155.73 164.7,155.37 165.44,155 166.18,154.62 166.92,154.25 167.66,153.87 168.39,153.5 169.13,153.12 169.87,152.73 170.61,152.35 171.35,151.96 172.09,151.57 172.82,151.18 173.56,150.79 174.3,150.4 175.04,150 175.78,149.6 176.52,149.2 177.25,148.8 177.99,148.39 178.73,147.98 179.47,147.57 180.21,147.16 180.95,146.75 181.69,146.33 182.42,145.92 183.16,145.5 183.9,145.07 184.64,144.65 185.38,144.22 186.12,143.8 186.85,143.37 187.59,142.93 188.33,142.5 189.07,142.06 189.81,141.62 190.55,141.18 191.28,140.74 192.02,140.3 192.76,139.85 193.5,139.4 194.24,138.95 194.98,138.5 195.72,138.04 196.45,137.58 197.19,137.12 197.93,136.66 198.67,136.2 199.41,135.73 200.15,135.27 200.88,134.8 201.62,134.32 202.36,133.85 203.1,133.37 203.84,132.9 204.58,132.42 205.31,131.93 206.05,131.45 206.79,130.96 207.53,130.47 208.27,129.98 209.01,129.49 209.75,129 210.48,128.5 211.22,128 211.22,188 34,188" fill="#E07B1F" stroke="none" stroke-width="1.2" fill-opacity="0.28"/>
+<polyline points="34,188 34.74,188 35.48,188 36.22,187.99 36.95,187.98 37.69,187.97 38.43,187.96 39.17,187.95 39.91,187.93 40.65,187.92 41.38,187.9 42.12,187.87 42.86,187.85 43.6,187.82 44.34,187.8 45.08,187.77 45.81,187.73 46.55,187.7 47.29,187.66 48.03,187.62 48.77,187.58 49.51,187.54 50.25,187.5 50.98,187.45 51.72,187.4 52.46,187.35 53.2,187.3 53.94,187.24 54.68,187.18 55.41,187.12 56.15,187.06 56.89,187 57.63,186.93 58.37,186.87 59.11,186.8 59.84,186.72 60.58,186.65 61.32,186.57 62.06,186.5 62.8,186.42 63.54,186.33 64.28,186.25 65.01,186.16 65.75,186.07 66.49,185.98 67.23,185.89 67.97,185.8 68.71,185.7 69.44,185.6 70.18,185.5 70.92,185.4 71.66,185.29 72.4,185.18 73.14,185.07 73.88,184.96 74.61,184.85 75.35,184.73 76.09,184.62 76.83,184.5 77.57,184.37 78.31,184.25 79.04,184.12 79.78,184 80.52,183.87 81.26,183.73 82,183.6 82.74,183.46 83.47,183.32 84.21,183.18 84.95,183.04 85.69,182.9 86.43,182.75 87.17,182.6 87.91,182.45 88.64,182.3 89.38,182.14 90.12,181.98 90.86,181.82 91.6,181.66 92.34,181.5 93.07,181.33 93.81,181.17 94.55,181 95.29,180.82 96.03,180.65 96.77,180.47 97.5,180.3 98.24,180.12 98.98,179.93 99.72,179.75 100.46,179.56 101.2,179.37 101.94,179.18 102.67,178.99 103.41,178.8 104.15,178.6 104.89,178.4 105.63,178.2 106.37,178 107.1,177.79 107.84,177.58 108.58,177.37 109.32,177.16 110.06,176.95 110.8,176.73 111.53,176.52 112.27,176.3 113.01,176.07 113.75,175.85 114.49,175.62 115.23,175.4 115.97,175.17 116.7,174.93 117.44,174.7 118.18,174.46 118.92,174.22 119.66,173.98 120.4,173.74 121.13,173.5 121.87,173.25 122.61,173 123.35,172.75 124.09,172.5 124.83,172.24 125.56,171.98 126.3,171.72 127.04,171.46 127.78,171.2 128.52,170.93 129.26,170.67 130,170.4 130.73,170.12 131.47,169.85 132.21,169.57 132.95,169.3 133.69,169.02 134.43,168.73 135.16,168.45 135.9,168.16 136.64,167.87 137.38,167.58 138.12,167.29 138.86,167 139.59,166.7 140.33,166.4 141.07,166.1 141.81,165.8 142.55,165.49 143.29,165.18 144.03,164.87 144.76,164.56 145.5,164.25 146.24,163.93 146.98,163.62 147.72,163.3 148.46,162.97 149.19,162.65 149.93,162.32 150.67,162 151.41,161.67 152.15,161.33 152.89,161 153.63,160.66 154.36,160.32 155.1,159.98 155.84,159.64 156.58,159.3 157.32,158.95 158.06,158.6 158.79,158.25 159.53,157.9 160.27,157.54 161.01,157.18 161.75,156.82 162.49,156.46 163.22,156.1 163.96,155.73 164.7,155.37 165.44,155 166.18,154.62 166.92,154.25 167.66,153.87 168.39,153.5 169.13,153.12 169.87,152.73 170.61,152.35 171.35,151.96 172.09,151.57 172.82,151.18 173.56,150.79 174.3,150.4 175.04,150 175.78,149.6 176.52,149.2 177.25,148.8 177.99,148.39 178.73,147.98 179.47,147.57 180.21,147.16 180.95,146.75 181.69,146.33 182.42,145.92 183.16,145.5 183.9,145.07 184.64,144.65 185.38,144.22 186.12,143.8 186.85,143.37 187.59,142.93 188.33,142.5 189.07,142.06 189.81,141.62 190.55,141.18 191.28,140.74 192.02,140.3 192.76,139.85 193.5,139.4 194.24,138.95 194.98,138.5 195.72,138.04 196.45,137.58 197.19,137.12 197.93,136.66 198.67,136.2 199.41,135.73 200.15,135.27 200.88,134.8 201.62,134.32 202.36,133.85 203.1,133.37 203.84,132.9 204.58,132.42 205.31,131.93 206.05,131.45 206.79,130.96 207.53,130.47 208.27,129.98 209.01,129.49 209.75,129 210.48,128.5 211.22,128" fill="none" stroke="#E07B1F" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="161.6" y="130.69" text-anchor="start" font-size="11.5" fill="#E07B1F"><tspan >阴影面积 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/3</tspan></text>
+<text x="129.33" y="222.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >例：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫</tspan><tspan font-size="8.75" dy="2.5">0</tspan><tspan font-size="8.75" dy="-7.75">1</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/3</tspan></text></g></g>
+<g clip-path="url(#k6dd101_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >Dirichlet 函数 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1</tspan><tspan font-size="8.4" dy="2.4">ℚ∩[0,1]</tspan></text>
+<line x1="26" y1="62" x2="236" y2="62" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<text x="16" y="63.65" text-anchor="end" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="26" y1="150" x2="236" y2="150" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<text x="16" y="151.65" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0</tspan></text>
+<circle cx="32" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="32" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="39.8" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="55.4" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="55.4" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="63.2" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="63.2" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="71" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="78.8" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="86.6" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="94.4" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="94.4" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="102.2" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="110" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="110" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="117.8" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="133.4" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="133.4" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="141.2" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="141.2" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="149" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="149" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="164.6" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="172.4" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="172.4" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="180.2" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="188" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="188" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="195.8" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="203.6" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="211.4" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="219.2" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="219.2" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="227" cy="62" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="227" cy="150" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="172" y="51.03" text-anchor="middle" font-size="10.5" fill="#D14343"><tspan >有理点 → 1</tspan></text>
+<text x="172" y="175.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0"><tspan >无理点 → 0</tspan></text>
+<text x="129.33" y="113.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >有理数与无理数稠密交错</tspan></text>
+<text x="129.33" y="200.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan >Riemann：处处不连续 ⇒ 不可积</tspan></text>
+<text x="129.33" y="225.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >Lebesgue：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dm</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1· </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(ℚ)=0</tspan></text></g></g>
+</svg>

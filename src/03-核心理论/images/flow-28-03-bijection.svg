@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 416" width="880" height="416" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>双射原理</title>
+<defs>
+<clipPath id="k6304dc_0"><rect x="22" y="86.5" width="258.67" height="315.88" rx="4"/></clipPath>
+<clipPath id="k6304dc_1"><rect x="310.67" y="86.5" width="258.67" height="315.88" rx="4"/></clipPath>
+<clipPath id="k6304dc_2"><rect x="599.33" y="86.5" width="258.67" height="315.88" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">双射原理</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Bijection Principle</text>
+<rect x="14" y="56" width="274.67" height="346.38" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：存在双射则 |A|=|B|</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="346.38" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >直观：两班点名式一一配对</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="346.38" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >示例：子集 ↔ 0-1 序列共 2ⁿ 个</tspan></text>
+<g clip-path="url(#k6304dc_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >双射 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan >（一一对应）</tspan></text>
+<rect x="12" y="44" width="74" height="122" rx="6" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.3"/>
+<rect x="172" y="44" width="74" height="122" rx="6" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="49" y="39.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="700"><tspan >A</tspan></text>
+<text x="209" y="39.18" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="700"><tspan >B</tspan></text>
+<text x="49" y="72.03" text-anchor="middle" font-size="13.5" fill="#1F2933"><tspan >a</tspan></text>
+<text x="209" y="72.03" text-anchor="middle" font-size="13.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="89" y1="70" x2="163.2" y2="70" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="168,70 162,67.3 162,72.7" fill="#2F6FD0"/>
+<text x="49" y="108.03" text-anchor="middle" font-size="13.5" fill="#1F2933"><tspan >b</tspan></text>
+<text x="209" y="108.03" text-anchor="middle" font-size="13.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="89" y1="106" x2="163.2" y2="106" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="168,106 162,103.3 162,108.7" fill="#2F6FD0"/>
+<text x="49" y="144.02" text-anchor="middle" font-size="13.5" fill="#1F2933"><tspan >c</tspan></text>
+<text x="209" y="144.02" text-anchor="middle" font-size="13.5" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="89" y1="142" x2="163.2" y2="142" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="168,142 162,139.3 162,144.7" fill="#2F6FD0"/>
+<text x="129.33" y="196.9" text-anchor="middle" font-size="15" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=3</tspan></text>
+<text x="129.33" y="224.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >难数的集合映射到好数的集合</tspan></text>
+<text x="129.33" y="250.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >先建立双射，再数另一边</tspan></text></g></g>
+<g clip-path="url(#k6304dc_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >两班点名：每人恰好配到一人</tspan></text>
+<line x1="50" y1="48" x2="208" y2="48" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="196.3,48 189.3,44.85 189.3,51.15" fill="#2F6FD0"/>
+<line x1="50" y1="84" x2="208" y2="84" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="196.3,84 189.3,80.85 189.3,87.15" fill="#2F6FD0"/>
+<line x1="50" y1="120" x2="208" y2="120" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="196.3,120 189.3,116.85 189.3,123.15" fill="#2F6FD0"/>
+<line x1="50" y1="156" x2="208" y2="156" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="196.3,156 189.3,152.85 189.3,159.15" fill="#2F6FD0"/>
+<circle cx="50" cy="48" r="13.04" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="50" y="49.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >甲</tspan></text>
+<circle cx="50" cy="84" r="13.04" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="50" y="85.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >乙</tspan></text>
+<circle cx="50" cy="120" r="13.04" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="50" y="121.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >丙</tspan></text>
+<circle cx="50" cy="156" r="13.04" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="50" y="157.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >丁</tspan></text>
+<circle cx="208" cy="48" r="13" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="208" y="49.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >1</tspan></text>
+<circle cx="208" cy="84" r="13" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="208" y="85.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >2</tspan></text>
+<circle cx="208" cy="120" r="13" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="208" y="121.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >3</tspan></text>
+<circle cx="208" cy="156" r="13" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="208" y="157.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >4</tspan></text>
+<text x="129.33" y="195.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >配对存在 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒ |</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan></text>
+<text x="129.33" y="220.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >不必先数出总人数</tspan></text>
+<text x="129.33" y="246.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >一一扣链，两边不漏不重</tspan></text></g></g>
+<g clip-path="url(#k6304dc_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >每个子集 ↔ 一个长度 3 的 0-1 串</tspan></text>
+<rect x="41.83" y="34" width="175" height="24" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="89.33" y="47.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >子集 S</tspan></text>
+<text x="176.83" y="47.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >0-1 序列</tspan></text>
+<text x="89.33" y="71.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∅</tspan></text>
+<text x="176.83" y="71.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >000</tspan></text>
+<text x="89.33" y="95.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1</tspan><tspan >}</tspan></text>
+<text x="176.83" y="95.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >100</tspan></text>
+<text x="89.33" y="119.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan >}</tspan></text>
+<text x="176.83" y="119.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >010</tspan></text>
+<text x="89.33" y="143.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3</tspan><tspan >}</tspan></text>
+<text x="176.83" y="143.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >001</tspan></text>
+<text x="89.33" y="167.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1,2</tspan><tspan >}</tspan></text>
+<text x="176.83" y="167.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >110</tspan></text>
+<text x="89.33" y="191.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1,3</tspan><tspan >}</tspan></text>
+<text x="176.83" y="191.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >101</tspan></text>
+<text x="89.33" y="215.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2,3</tspan><tspan >}</tspan></text>
+<text x="176.83" y="215.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >011</tspan></text>
+<text x="89.33" y="239.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1,2,3</tspan><tspan >}</tspan></text>
+<text x="176.83" y="239.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >111</tspan></text>
+<line x1="41.83" y1="34" x2="41.83" y2="250" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="136.83" y1="34" x2="136.83" y2="250" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="216.83" y1="34" x2="216.83" y2="250" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="41.83" y1="34" x2="216.83" y2="34" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="41.83" y1="58" x2="216.83" y2="58" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="41.83" y1="82" x2="216.83" y2="82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="41.83" y1="106" x2="216.83" y2="106" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="41.83" y1="130" x2="216.83" y2="130" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="41.83" y1="154" x2="216.83" y2="154" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="41.83" y1="178" x2="216.83" y2="178" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="41.83" y1="202" x2="216.83" y2="202" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="41.83" y1="226" x2="216.83" y2="226" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="41.83" y1="250" x2="216.83" y2="250" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="270.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >8 个子集 ↔ 8 个 0-1 串</tspan></text>
+<text x="129.33" y="296.04" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="9.8" dy="-5.88">3</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=8</tspan></text></g></g>
+</svg>

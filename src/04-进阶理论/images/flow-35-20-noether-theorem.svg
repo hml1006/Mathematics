@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Noether 定理</title>
+<defs>
+<clipPath id="k0e9e1b_0"><rect x="202" y="64" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="k0e9e1b_1"><rect x="202" y="192" width="656" height="98" rx="4"/></clipPath>
+<clipPath id="k0e9e1b_2"><rect x="202" y="320" width="656" height="98" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Noether 定理</text>
+<rect x="14" y="56" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="75.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >前提：变换下泛函不变</tspan></text>
+<rect x="14" y="184" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<circle cx="33" cy="203" r="10" fill="#2E9E5B"/>
+<text x="33" y="207.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="48" y="203.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >推导：δJ=0 凑成全导数</tspan></text>
+<rect x="14" y="312" width="852" height="114" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<circle cx="33" cy="331" r="10" fill="#E07B1F"/>
+<text x="33" y="335.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="331.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：对称性给守恒律</tspan></text>
+<g clip-path="url(#k0e9e1b_0)"><g transform="translate(202 64)"><path d="M12 52 C13.17 51.65 16.67 50.61 19 49.93 C21.33 49.24 23.67 48.55 26 47.89 C28.33 47.22 30.67 46.56 33 45.92 C35.33 45.28 37.67 44.65 40 44.05 C42.33 43.45 44.67 42.87 47 42.32 C49.33 41.77 51.67 41.24 54 40.75 C56.33 40.26 58.67 39.79 61 39.37 C63.33 38.94 65.67 38.55 68 38.2 C70.33 37.85 72.67 37.54 75 37.27 C77.33 37 79.67 36.77 82 36.58 C84.33 36.4 86.67 36.26 89 36.16 C91.33 36.06 93.67 36.01 96 36 C98.33 35.99 100.67 36.03 103 36.11 C105.33 36.2 107.67 36.32 110 36.49 C112.33 36.66 114.67 36.88 117 37.14 C119.33 37.39 121.67 37.69 124 38.03 C126.33 38.37 128.67 38.75 131 39.16 C133.33 39.57 135.67 40.02 138 40.5 C140.33 40.99 142.67 41.5 145 42.04 C147.33 42.59 150.83 43.47 152 43.75" fill="none" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 43 C13.17 42.65 16.67 41.61 19 40.93 C21.33 40.24 23.67 39.55 26 38.89 C28.33 38.22 30.67 37.56 33 36.92 C35.33 36.28 37.67 35.65 40 35.05 C42.33 34.45 44.67 33.87 47 33.32 C49.33 32.77 51.67 32.24 54 31.75 C56.33 31.26 58.67 30.79 61 30.37 C63.33 29.94 65.67 29.55 68 29.2 C70.33 28.85 72.67 28.54 75 28.27 C77.33 28 79.67 27.77 82 27.58 C84.33 27.4 86.67 27.26 89 27.16 C91.33 27.06 93.67 27.01 96 27 C98.33 26.99 100.67 27.03 103 27.11 C105.33 27.2 107.67 27.32 110 27.49 C112.33 27.66 114.67 27.88 117 28.14 C119.33 28.39 121.67 28.69 124 29.03 C126.33 29.37 128.67 29.75 131 30.16 C133.33 30.57 135.67 31.02 138 31.5 C140.33 31.99 142.67 32.5 145 33.04 C147.33 33.59 150.83 34.47 152 34.75" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<line x1="61" y1="37.37" x2="61" y2="37.37" stroke="#D14343" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="61,33.37 58.75,38.37 63.25,38.37" fill="#D14343"/>
+<line x1="112.8" y1="34.72" x2="112.8" y2="34.72" stroke="#D14343" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="112.8,30.72 110.55,35.72 115.05,35.72" fill="#D14343"/>
+<text x="14" y="84.15" text-anchor="start" font-size="11.8" fill="#2F6FD0"><tspan >y(x)</tspan></text>
+<text x="100" y="16.15" text-anchor="start" font-size="11.8" fill="#E07B1F"><tspan >y*(x*)</tspan></text>
+<text x="302" y="23.35" text-anchor="middle" font-size="13.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="9.24" dy="-5.54">*</tspan><tspan dy="5.54" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+εξ,  </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="9.24" dy="-5.54">*</tspan><tspan dy="5.54" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+εη</tspan></text>
+<text x="302" y="54.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >单参数变换：ξ、η 给出变形方向</tspan></text>
+<text x="302" y="76.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >泛函在此变换下不变：J*[y*] = J[y]</tspan></text></g></g>
+<g clip-path="url(#k0e9e1b_1)"><g transform="translate(202 192)"><rect x="8" y="20" width="100.5" height="42" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="58.25" y="42.77" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">J</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan></text>
+<line x1="108.5" y1="41" x2="117.7" y2="41" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="122.5,41 116.5,38.3 116.5,43.7" fill="#1F2933"/>
+<rect x="122.5" y="20" width="100.5" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="172.75" y="42.77" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan >代入 EL 方程</tspan></text>
+<line x1="223" y1="41" x2="232.2" y2="41" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="237,41 231,38.3 231,43.7" fill="#1F2933"/>
+<rect x="237" y="20" width="100.5" height="42" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="287.25" y="42.77" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan >凑成全导数</tspan></text>
+<line x1="337.5" y1="41" x2="346.7" y2="41" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="351.5,41 345.5,38.3 345.5,43.7" fill="#1F2933"/>
+<rect x="351.5" y="20" width="100.5" height="42" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="401.75" y="42.77" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dI</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan></text>
+<text x="230" y="82.58" text-anchor="middle" font-size="12.3" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> [(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">' ∂ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/∂ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">) ξ+(∂ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/∂ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">') η]=0</tspan></text></g></g>
+<g clip-path="url(#k0e9e1b_2)"><g transform="translate(202 320)"><rect x="12" y="4" width="430" height="21" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="106" y="16.27" text-anchor="middle" font-size="11.8" fill="#1F2933" font-weight="600"><tspan >连续对称性（变换）</tspan></text>
+<text x="321" y="16.27" text-anchor="middle" font-size="11.8" fill="#1F2933" font-weight="600"><tspan >守恒量 I（沿极值曲线为常数）</tspan></text>
+<rect x="12" y="25" width="430" height="21" rx="0" fill="#e2ebf8" stroke="none" stroke-width="1.2"/>
+<rect x="12" y="25" width="188" height="21" rx="0" fill="#e2ebf8" stroke="none" stroke-width="1.2"/>
+<text x="106" y="37.27" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan >时间平移 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ξ=1, η=0</tspan></text>
+<rect x="200" y="25" width="242" height="21" rx="0" fill="#eef3fb" stroke="none" stroke-width="1.2"/>
+<text x="321" y="37.27" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">' ∂ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/∂ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan></text>
+<rect x="12" y="46" width="430" height="21" rx="0" fill="#fbede0" stroke="none" stroke-width="1.2"/>
+<rect x="12" y="46" width="188" height="21" rx="0" fill="#fbede0" stroke="none" stroke-width="1.2"/>
+<text x="106" y="58.27" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan >空间平移 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ξ=0, η=1</tspan></text>
+<rect x="200" y="46" width="242" height="21" rx="0" fill="#fdf4ed" stroke="none" stroke-width="1.2"/>
+<text x="321" y="58.27" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∂ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/∂ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan></text>
+<rect x="12" y="67" width="430" height="21" rx="0" fill="#e2f1e8" stroke="none" stroke-width="1.2"/>
+<rect x="12" y="67" width="188" height="21" rx="0" fill="#e2f1e8" stroke="none" stroke-width="1.2"/>
+<text x="106" y="79.27" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan >空间旋转</tspan></text>
+<rect x="200" y="67" width="242" height="21" rx="0" fill="#eef7f2" stroke="none" stroke-width="1.2"/>
+<text x="321" y="79.27" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan >角动量</tspan></text>
+<line x1="12" y1="4" x2="12" y2="88" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="200" y1="4" x2="200" y2="88" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="442" y1="4" x2="442" y2="88" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12" y1="4" x2="442" y2="4" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12" y1="25" x2="442" y2="25" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12" y1="46" x2="442" y2="46" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12" y1="67" x2="442" y2="67" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="12" y1="88" x2="442" y2="88" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/></g></g>
+</svg>

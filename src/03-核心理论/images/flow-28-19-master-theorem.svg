@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 407" width="880" height="407" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>分治递推与主定理</title>
+<defs>
+<clipPath id="kd3a3da_0"><rect x="22" y="86.5" width="258.67" height="307.04" rx="4"/></clipPath>
+<clipPath id="kd3a3da_1"><rect x="310.67" y="86.5" width="258.67" height="307.04" rx="4"/></clipPath>
+<clipPath id="kd3a3da_2"><rect x="599.33" y="86.5" width="258.67" height="307.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">分治递推与主定理</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Master Theorem</text>
+<rect x="14" y="56" width="274.67" height="337.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >形式：T(n)=aT(n/b)+f(n)</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="337.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >比较：f(n) 与 n</tspan><tspan font-size="9.1" dy="-5.46">log_(b) a</tspan><tspan dy="5.46"> 三种情形</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="337.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >示例：归并排序得 Θ(n log n)</tspan></text>
+<g clip-path="url(#kd3a3da_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.47" text-anchor="middle" font-size="14.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">aT</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="37.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >递归树：每层分成 a 个子问题</tspan></text>
+<line x1="139" y1="72" x2="79" y2="86" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="139" y1="72" x2="199" y2="86" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="79" y1="110" x2="49" y2="126" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="79" y1="110" x2="109" y2="126" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="199" y1="110" x2="169" y2="126" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="199" y1="110" x2="229" y2="126" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="49" y1="150" x2="34" y2="166" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="49" y1="150" x2="64" y2="166" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="109" y1="150" x2="94" y2="166" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="109" y1="150" x2="124" y2="166" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="169" y1="150" x2="154" y2="166" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="169" y1="150" x2="184" y2="166" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="229" y1="150" x2="214" y2="166" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="229" y1="150" x2="244" y2="166" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="111" y="48" width="56" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="139" y="61.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >n</tspan></text>
+<text x="172" y="61.73" text-anchor="start" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >f(n)</tspan></text>
+<rect x="53" y="86" width="52" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="79" y="99.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >n/2</tspan></text>
+<rect x="173" y="86" width="52" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="199" y="99.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >n/2</tspan></text>
+<text x="139" y="107.46" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan >2·f(n/2)</tspan></text>
+<rect x="31" y="126" width="36" height="24" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="49" y="139.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >n/4</tspan></text>
+<rect x="91" y="126" width="36" height="24" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="109" y="139.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >n/4</tspan></text>
+<rect x="151" y="126" width="36" height="24" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="169" y="139.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >n/4</tspan></text>
+<rect x="211" y="126" width="36" height="24" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="229" y="139.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >n/4</tspan></text>
+<rect x="22" y="166" width="24" height="22" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="34" y="178.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="52" y="166" width="24" height="22" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="64" y="178.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="82" y="166" width="24" height="22" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="94" y="178.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="112" y="166" width="24" height="22" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="124" y="178.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="142" y="166" width="24" height="22" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="154" y="178.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="172" y="166" width="24" height="22" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="184" y="178.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="202" y="166" width="24" height="22" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="214" y="178.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="232" y="166" width="24" height="22" rx="6" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="244" y="178.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<text x="129.33" y="209.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >各层代价：f(n)，2f(n/2)，4f(n/4)…</tspan></text>
+<text x="129.33" y="236.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >叶子处为 1，共 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="8.4" dy="-5.04">log_(b) n</tspan><tspan dy="5.04"> 个</tspan></text>
+<text x="129.33" y="262.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >比较每层总代价与 f(n)</tspan></text>
+<text x="129.33" y="288.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >总和由最大项决定</tspan></text></g></g>
+<g clip-path="url(#kd3a3da_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >比较 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-size="8.75" dy="-5.25">log_(b)a</tspan></text>
+<line x1="24" y1="42" x2="229.2" y2="42" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="234,42 228,39.3 228,44.7" fill="#1F2933"/>
+<circle cx="70" cy="42" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="70" y="59.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >f 更小</tspan></text>
+<circle cx="129" cy="42" r="6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="129" y="59.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >f 相当</tspan></text>
+<circle cx="190" cy="42" r="6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="190" y="59.89" text-anchor="middle" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >f 更大</tspan></text>
+<rect x="12" y="78" width="234" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="92.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >① f 更小（差 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-size="8.05" dy="-4.83">ε</tspan><tspan dy="4.83">）</tspan></text>
+<text x="129" y="108.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=Θ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-size="8.05" dy="-4.83">log_(b)a</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="12" y="128" width="234" height="42" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="142.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >② f 相当（同阶）</tspan></text>
+<text x="129" y="158.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=Θ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-size="8.05" dy="-4.83">log_(b)a</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="12" y="178" width="234" height="42" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="192.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >③ f 更大（大 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-size="8.05" dy="-4.83">ε</tspan><tspan dy="4.83">）</tspan></text>
+<text x="129" y="208.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=Θ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))</tspan></text>
+<text x="129.33" y="246.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >只需比较两边的数量级</tspan></text>
+<text x="129.33" y="272.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >相等时多乘一个 log n</tspan></text></g></g>
+<g clip-path="url(#kd3a3da_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >归并排序：不断二分再合并</tspan></text>
+<rect x="11" y="28" width="34" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="28" y="41.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >38</tspan></text>
+<rect x="49" y="28" width="34" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="66" y="41.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >27</tspan></text>
+<rect x="87" y="28" width="34" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="104" y="41.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >43</tspan></text>
+<rect x="125" y="28" width="34" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="142" y="41.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >3</tspan></text>
+<rect x="163" y="28" width="34" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="180" y="41.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >9</tspan></text>
+<rect x="201" y="28" width="34" height="24" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="218" y="41.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >82</tspan></text>
+<rect x="13" y="64" width="104" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="65" y="77.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >38 27 43</tspan></text>
+<rect x="141" y="64" width="104" height="24" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="193" y="77.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >3 9 82</tspan></text>
+<line x1="61" y1="53" x2="61" y2="59.8" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="61,63 62.8,59 59.2,59" fill="#6B7280"/>
+<line x1="175" y1="53" x2="175" y2="59.8" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="175,63 176.8,59 173.2,59" fill="#6B7280"/>
+<line x1="61" y1="89" x2="61" y2="97.8" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="61,101 62.8,97 59.2,97" fill="#6B7280"/>
+<line x1="175" y1="89" x2="175" y2="97.8" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="175,101 176.8,97 173.2,97" fill="#6B7280"/>
+<rect x="11" y="102" width="34" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="28" y="115.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >3</tspan></text>
+<rect x="49" y="102" width="34" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="66" y="115.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >9</tspan></text>
+<rect x="87" y="102" width="34" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="104" y="115.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >27</tspan></text>
+<rect x="125" y="102" width="34" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="142" y="115.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >38</tspan></text>
+<rect x="163" y="102" width="34" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="180" y="115.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >43</tspan></text>
+<rect x="201" y="102" width="34" height="24" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="218" y="115.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >82</tspan></text>
+<text x="129.33" y="151.61" text-anchor="middle" font-size="13.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/2)+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">O</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="175.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-size="8.05" dy="2.3">2</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 2=1</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">O</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-size="8.05" dy="-4.83">1</tspan><tspan dy="4.83"> 同阶</tspan></text>
+<text x="129.33" y="200.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >属于主定理第二种情形</tspan></text>
+<text x="129.33" y="229.33" text-anchor="middle" font-size="15.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=Θ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="258.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >每层合并代价 O(n)</tspan></text>
+<text x="129.33" y="284.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >共 log₂n 层，每层 O(n)</tspan></text></g></g>
+</svg>

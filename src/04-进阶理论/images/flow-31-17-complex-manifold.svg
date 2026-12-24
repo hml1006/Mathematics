@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 377" width="880" height="377" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>复流形的基本定义</title>
+<defs>
+<clipPath id="kd66920_0"><rect x="22" y="86.5" width="258.67" height="277.04" rx="4"/></clipPath>
+<clipPath id="kd66920_1"><rect x="310.67" y="86.5" width="258.67" height="277.04" rx="4"/></clipPath>
+<clipPath id="kd66920_2"><rect x="599.33" y="86.5" width="258.67" height="277.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">复流形的基本定义</text>
+<rect x="14" y="56" width="274.67" height="307.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：开覆盖 + 坐标同胚</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="307.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >拼缝：坐标变换全纯</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="307.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >维数：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-size="9.1" dy="2.6">ℂ</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan></text>
+<g clip-path="url(#kd66920_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >开覆盖 {</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="8.4" dy="2.4">α</tspan><tspan dy="-2.4">} 与坐标同胚</tspan></text>
+<path d="M36 86 C37.33 76.33 43.67 53.33 56 44 C68.33 34.67 91 31 110 30 C129 29 151 32.67 170 38 C189 43.33 213.67 53 224 62 C234.33 71 235.67 84.67 232 92 C228.33 99.33 215.67 102.67 202 106 C188.33 109.33 169 111.67 150 112 C131 112.33 105 109.67 88 108 C71 106.33 56.67 105.67 48 102 C39.33 98.33 34.67 95.67 36 86 Z" fill="#e4e6e8" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="86" cy="74" rx="44" ry="28" fill="#acc5ec" stroke="#2F6FD0" stroke-width="1.6"/>
+<ellipse cx="172" cy="74" rx="44" ry="28" fill="#f1c49a" stroke="#E07B1F" stroke-width="1.6"/>
+<text x="68" y="72.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="8.4" dy="2.4">α</tspan></text>
+<text x="190" y="72.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="8.4" dy="2.4">β</tspan></text>
+<text x="129" y="38.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan></text>
+<line x1="68" y1="102" x2="68" y2="128" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 2"/>
+<polygon points="68,132 70.25,127 65.75,127" fill="#6B7280"/>
+<line x1="190" y1="102" x2="190" y2="128" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 2"/>
+<polygon points="190,132 192.25,127 187.75,127" fill="#6B7280"/>
+<rect x="12" y="134" width="108" height="30" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="66" y="150.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">φ</tspan><tspan font-size="7.7" dy="2.2">α</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="7.7" dy="2.2">α</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)⊂ℂ</tspan><tspan font-size="7.7" dy="-4.62">n</tspan></text>
+<rect x="136" y="134" width="108" height="30" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="190" y="150.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">φ</tspan><tspan font-size="7.7" dy="2.2">β</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="7.7" dy="2.2">β</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)⊂ℂ</tspan><tspan font-size="7.7" dy="-4.62">n</tspan></text>
+<text x="129.33" y="190.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >同胚 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">φ</tspan><tspan font-size="8.75" dy="2.5">α</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">: </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="8.75" dy="2.5">α</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→ℂ</tspan><tspan font-size="8.75" dy="-5.25">n</tspan></text>
+<text x="129.33" y="216.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >X 是 Hausdorff 空间</tspan></text>
+<text x="129.33" y="242.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >局部都像 ℂⁿ 的开集</tspan></text></g></g>
+<g clip-path="url(#kd66920_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >重叠区换坐标：全纯对齐</tspan></text>
+<rect x="12" y="34" width="76" height="74" rx="4" fill="#d1dff5" stroke="#2F6FD0" stroke-width="1.5"/>
+<rect x="170" y="34" width="76" height="74" rx="4" fill="#f8e2ce" stroke="#E07B1F" stroke-width="1.5"/>
+<text x="50" y="31.46" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">φ</tspan><tspan font-size="7.7" dy="2.2">α</tspan><tspan dy="-2.2"> 坐标</tspan></text>
+<text x="208" y="31.46" text-anchor="middle" font-size="11" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">φ</tspan><tspan font-size="7.7" dy="2.2">β</tspan><tspan dy="-2.2"> 坐标</tspan></text>
+<path d="M22 78 C24 74.67 28.67 60.33 34 58 C39.33 55.67 47 60.33 54 64 C61 67.67 74 74.67 76 80 C78 85.33 72.33 93.33 66 96 C59.67 98.67 45.33 99 38 96 C30.67 93 24.67 81 22 78 C19.33 75 20 81.33 22 78 Z" fill="#78a1e0" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 78 C182 74.67 186.67 60.33 192 58 C197.33 55.67 205 60.33 212 64 C219 67.67 232 74.67 234 80 C236 85.33 230.33 93.33 224 96 C217.67 98.67 203.33 99 196 96 C188.67 93 182.67 81 180 78 C177.33 75 178 81.33 180 78 Z" fill="#eba96d" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="92" y1="72" x2="160.4" y2="72" stroke="#7A4FBF" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="166,72 159,68.85 159,75.15" fill="#7A4FBF"/>
+<text x="129" y="55.46" text-anchor="middle" font-size="11" fill="#7A4FBF" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">φ</tspan><tspan font-size="7.7" dy="2.2">β</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∘φ</tspan><tspan font-size="7.7" dy="2.2">α</tspan><tspan font-size="7.7" dy="-6.82">-1</tspan></text>
+<text x="129" y="95.46" text-anchor="middle" font-size="11" fill="#7A4FBF" font-weight="600"><tspan >全纯</tspan></text>
+<text x="129.33" y="132.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >重叠区内换坐标</tspan></text>
+<text x="129.33" y="156.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >只用全纯映射把拼缝对齐</tspan></text>
+<text x="129.33" y="182.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >若只要求光滑，就丢掉复结构</tspan></text>
+<text x="129.33" y="208.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >这样拼出来的是复流形</tspan></text></g></g>
+<g clip-path="url(#kd66920_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >n 称为复维数</tspan></text>
+<rect x="29.33" y="24" width="200" height="26" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="96.33" y="38.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >流形 X</tspan></text>
+<text x="196.33" y="38.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >复维数</tspan></text>
+<text x="96.33" y="64.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℂ</tspan><tspan font-size="8.4" dy="-5.04">n</tspan></text>
+<text x="196.33" y="64.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >n</tspan></text>
+<text x="96.33" y="90.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℂ</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="8.4" dy="-5.04">n</tspan></text>
+<text x="196.33" y="90.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >n</tspan></text>
+<text x="96.33" y="116.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >黎曼曲面</tspan></text>
+<text x="196.33" y="116.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >1</tspan></text>
+<text x="96.33" y="142.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >复环面 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℂ</tspan><tspan font-size="8.4" dy="-5.04">n</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/Λ</tspan></text>
+<text x="196.33" y="142.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >n</tspan></text>
+<line x1="29.33" y1="24" x2="29.33" y2="154" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="163.33" y1="24" x2="163.33" y2="154" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="229.33" y1="24" x2="229.33" y2="154" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="29.33" y1="24" x2="229.33" y2="24" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="29.33" y1="50" x2="229.33" y2="50" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="29.33" y1="76" x2="229.33" y2="76" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="29.33" y1="102" x2="229.33" y2="102" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="29.33" y1="128" x2="229.33" y2="128" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="29.33" y1="154" x2="229.33" y2="154" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="182.62" text-anchor="middle" font-size="17" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-size="11.9" dy="3.4">ℂ</tspan><tspan dy="-3.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan></text>
+<text x="129.33" y="208.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >每张坐标图都映入 ℂⁿ</tspan></text>
+<text x="129.33" y="234.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >复维数 n 对应实维数 2n</tspan></text>
+<text x="129.33" y="258.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >故称复 n 维流形</tspan></text></g></g>
+</svg>

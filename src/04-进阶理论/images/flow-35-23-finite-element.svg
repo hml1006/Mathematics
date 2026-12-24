@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>有限元方法概述</title>
+<defs>
+<clipPath id="k65472f_0"><rect x="22" y="86.5" width="453.28" height="331.5" rx="4"/></clipPath>
+<clipPath id="k65472f_1"><rect x="505.28" y="86.5" width="352.72" height="139.5" rx="4"/></clipPath>
+<clipPath id="k65472f_2"><rect x="505.28" y="278.5" width="352.72" height="139.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">有限元方法概述</text>
+<rect x="14" y="56" width="469.28" height="363.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="469.28" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >离散：区域剖分成简单单元</tspan></text>
+<rect x="497.28" y="56" width="368.72" height="178" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="497.28" y="56" width="368.72" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="516.28" cy="75" r="10" fill="#2E9E5B"/>
+<text x="516.28" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="531.28" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >插值：单元形函数与刚度矩阵</tspan></text>
+<rect x="497.28" y="248" width="368.72" height="178" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="497.28" y="248" width="368.72" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="516.28" cy="267" r="10" fill="#E07B1F"/>
+<text x="516.28" y="271.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="531.28" y="268.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >组装：拼成稀疏总体方程组</tspan></text>
+<g clip-path="url(#k65472f_0)"><g transform="translate(22 86.5)"><text x="226.64" y="16.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >区域 Ω 剖分成 m 个简单子区域（单元）</tspan></text>
+<polygon points="131,236 195,236 195,172" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<polygon points="131,236 195,172 131,172" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<polygon points="195,236 259,236 259,172" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<polygon points="195,236 259,172 195,172" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<polygon points="259,236 323,236 323,172" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<polygon points="259,236 323,172 259,172" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<polygon points="131,172 195,172 195,108" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<polygon points="131,172 195,108 131,108" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<polygon points="195,172 259,172 259,108" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<polygon points="195,172 259,108 195,108" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<polygon points="131,108 195,108 195,44" fill="#f9e5d2" stroke="#E07B1F" stroke-width="2"/>
+<polygon points="131,108 195,44 131,44" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="131" cy="172" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="195" cy="108" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="259" cy="172" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="131" cy="236" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="323" cy="172" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="195" cy="172" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="131" cy="44" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="259" cy="236" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="323" cy="236" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="131" cy="108" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="259" cy="108" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="195" cy="236" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="195" cy="44" r="3.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="177.08" cy="86.88" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="300" y1="56" x2="177.08" y2="86.88" stroke="#E07B1F" stroke-width="1" stroke-linecap="round"/>
+<text x="300" y="57.8" text-anchor="middle" font-size="12" fill="#E07B1F"><tspan >三角形单元 e</tspan></text>
+<text x="226.64" y="270.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >剖分可以贴合任意复杂的几何区域</tspan></text>
+<text x="226.64" y="292.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >节点上的未知量 = 离散后的自由度</tspan></text>
+<text x="226.64" y="314.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >单元只取三角形、四边形等简单形状</tspan></text></g></g>
+<g clip-path="url(#k65472f_1)"><g transform="translate(505.28 86.5)"><polygon points="36,104 126,104 84,42" fill="#faebdd" stroke="#E07B1F" stroke-width="1.8"/>
+<circle cx="36" cy="104" r="10.38" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<text x="36" y="105.73" text-anchor="middle" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<circle cx="126" cy="104" r="10.38" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<text x="126" y="105.73" text-anchor="middle" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >2</tspan></text>
+<circle cx="84" cy="42" r="10.38" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<text x="84" y="43.73" text-anchor="middle" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >3</tspan></text>
+<text x="84" y="123.72" text-anchor="middle" font-size="11.3" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="7.91" dy="2.26">e</tspan><tspan dy="-2.26" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-size="7.91" dy="2.26">1</tspan><tspan dy="-2.26" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="7.91" dy="2.26">1</tspan><tspan dy="-2.26" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-size="7.91" dy="2.26">2</tspan><tspan dy="-2.26" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="7.91" dy="2.26">2</tspan><tspan dy="-2.26" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-size="7.91" dy="2.26">3</tspan><tspan dy="-2.26" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="7.91" dy="2.26">3</tspan></text>
+<text x="232" y="26.15" text-anchor="middle" font-size="11.8" fill="#6B7280"><tspan >单元刚度矩阵 Kₑ</tspan></text>
+<rect x="188" y="38" width="29.04" height="19.62" rx="3" fill="#f8e2ce" stroke="none" stroke-width="1.2"/>
+<text x="202.52" y="49.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="7.7" dy="2.2">11</tspan></text>
+<text x="202.52" y="69.08" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="7.7" dy="2.2">12</tspan></text>
+<text x="202.52" y="88.7" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="7.7" dy="2.2">13</tspan></text>
+<text x="231.56" y="49.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="7.7" dy="2.2">12</tspan></text>
+<rect x="217.04" y="57.62" width="29.04" height="19.62" rx="3" fill="#f8e2ce" stroke="none" stroke-width="1.2"/>
+<text x="231.56" y="69.08" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="7.7" dy="2.2">22</tspan></text>
+<text x="231.56" y="88.7" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="7.7" dy="2.2">23</tspan></text>
+<text x="260.59" y="49.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="7.7" dy="2.2">13</tspan></text>
+<text x="260.59" y="69.08" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="7.7" dy="2.2">23</tspan></text>
+<rect x="246.07" y="77.24" width="29.04" height="19.62" rx="3" fill="#f8e2ce" stroke="none" stroke-width="1.2"/>
+<text x="260.59" y="88.7" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="7.7" dy="2.2">33</tspan></text>
+<path d="M187 38 L181 38 L181 96.86 L187 96.86" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M276.11 38 L282.11 38 L282.11 96.86 L276.11 96.86" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="134" y1="74" x2="179.2" y2="74" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="184,74 178,71.3 178,76.7" fill="#6B7280"/>
+<text x="232" y="109.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >载荷向量 fₑ</tspan></text>
+<text x="232" y="129.72" text-anchor="middle" font-size="11.3" fill="#6B7280"><tspan >形函数 Nᵢ(x)：低阶多项式</tspan></text></g></g>
+<g clip-path="url(#k65472f_2)"><g transform="translate(505.28 278.5)"><rect x="38" y="34" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="51" y="34" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="64" y="34" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="77" y="34" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="90" y="34" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="103" y="34" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="38" y="47" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="51" y="47" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="64" y="47" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="77" y="47" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="90" y="47" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="103" y="47" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="38" y="60" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="51" y="60" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="64" y="60" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="77" y="60" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="90" y="60" width="13" height="13" rx="0" fill="#b6cdef" stroke="#6B7280" stroke-width="1"/>
+<rect x="103" y="60" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="38" y="73" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="51" y="73" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="64" y="73" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="77" y="73" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="90" y="73" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="103" y="73" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="38" y="86" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="51" y="86" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="64" y="86" width="13" height="13" rx="0" fill="#b6cdef" stroke="#6B7280" stroke-width="1"/>
+<rect x="77" y="86" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="90" y="86" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="103" y="86" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="38" y="99" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="51" y="99" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="64" y="99" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="77" y="99" width="13" height="13" rx="0" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<rect x="90" y="99" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="103" y="99" width="13" height="13" rx="0" fill="#78a1e0" stroke="#6B7280" stroke-width="1"/>
+<rect x="180" y="26" width="10" height="10" rx="0" fill="#eeb684" stroke="#E07B1F" stroke-width="1"/>
+<rect x="190" y="26" width="10" height="10" rx="0" fill="#eeb684" stroke="#E07B1F" stroke-width="1"/>
+<rect x="200" y="26" width="10" height="10" rx="0" fill="#eeb684" stroke="#E07B1F" stroke-width="1"/>
+<rect x="180" y="36" width="10" height="10" rx="0" fill="#eeb684" stroke="#E07B1F" stroke-width="1"/>
+<rect x="190" y="36" width="10" height="10" rx="0" fill="#eeb684" stroke="#E07B1F" stroke-width="1"/>
+<rect x="200" y="36" width="10" height="10" rx="0" fill="#eeb684" stroke="#E07B1F" stroke-width="1"/>
+<rect x="180" y="46" width="10" height="10" rx="0" fill="#eeb684" stroke="#E07B1F" stroke-width="1"/>
+<rect x="190" y="46" width="10" height="10" rx="0" fill="#eeb684" stroke="#E07B1F" stroke-width="1"/>
+<rect x="200" y="46" width="10" height="10" rx="0" fill="#eeb684" stroke="#E07B1F" stroke-width="1"/>
+<text x="195" y="15.89" text-anchor="middle" font-size="11.5" fill="#ca6f1c" font-weight="600"><tspan >K⁽¹⁾</tspan></text>
+<rect x="250" y="26" width="10" height="10" rx="0" fill="#8ccaa5" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="260" y="26" width="10" height="10" rx="0" fill="#8ccaa5" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="270" y="26" width="10" height="10" rx="0" fill="#8ccaa5" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="250" y="36" width="10" height="10" rx="0" fill="#8ccaa5" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="260" y="36" width="10" height="10" rx="0" fill="#8ccaa5" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="270" y="36" width="10" height="10" rx="0" fill="#8ccaa5" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="250" y="46" width="10" height="10" rx="0" fill="#8ccaa5" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="260" y="46" width="10" height="10" rx="0" fill="#8ccaa5" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="270" y="46" width="10" height="10" rx="0" fill="#8ccaa5" stroke="#2E9E5B" stroke-width="1"/>
+<text x="265" y="15.89" text-anchor="middle" font-size="11.5" fill="#298e52" font-weight="600"><tspan >K⁽²⁾</tspan></text>
+<line x1="190" y1="60" x2="131.95" y2="69.36" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="128,70 133.29,71.43 132.58,66.98" fill="#6B7280"/>
+<line x1="260" y1="60" x2="131.9" y2="89.11" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="128,90 133.37,91.09 132.38,86.7" fill="#6B7280"/>
+<text x="60" y="123.72" text-anchor="middle" font-size="11.3" fill="#6B7280"><tspan >总体矩阵（稀疏）</tspan></text>
+<text x="244" y="106.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∑ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-size="8.75" dy="2.5">e</tspan></text>
+<text x="244" y="125.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ku</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan > 稀疏带状</tspan></text></g></g>
+</svg>

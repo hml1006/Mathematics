@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 411" width="880" height="411" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Tutte 定理</title>
+<defs>
+<clipPath id="kba6534_0"><rect x="22" y="86.5" width="258.67" height="311.17" rx="4"/></clipPath>
+<clipPath id="kba6534_1"><rect x="310.67" y="86.5" width="258.67" height="311.17" rx="4"/></clipPath>
+<clipPath id="kba6534_2"><rect x="599.33" y="86.5" width="258.67" height="311.17" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Tutte 定理</text>
+<rect x="14" y="56" width="274.67" height="341.67" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >陈述：完美匹配的 Tutte 判据</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="341.67" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >必要性：奇分量须借用 S 中顶点</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="341.67" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：限制到二分图得到 Hall 定理</tspan></text>
+<g clip-path="url(#kba6534_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan > 有完美匹配 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟺</tspan></text>
+<text x="129.33" y="36.04" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∀ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊆ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">: </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">o</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan></text>
+<line x1="38" y1="94" x2="100" y2="94" stroke="#D14343" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="100" y1="94" x2="162" y2="94" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="162" y1="94" x2="224" y2="94" stroke="#D14343" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="38" cy="94" r="15" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="38" y="95.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="700"><tspan >1</tspan></text>
+<circle cx="100" cy="94" r="15" fill="#f9e5d2" stroke="#E07B1F" stroke-width="2.6"/>
+<text x="100" y="95.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="700"><tspan >2</tspan></text>
+<circle cx="162" cy="94" r="15" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="162" y="95.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="700"><tspan >3</tspan></text>
+<circle cx="224" cy="94" r="15" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="224" y="95.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="700"><tspan >4</tspan></text>
+<text x="69" y="75.46" text-anchor="middle" font-size="11" fill="#D14343"><tspan >匹配边</tspan></text>
+<text x="193" y="75.46" text-anchor="middle" font-size="11" fill="#D14343"><tspan >匹配边</tspan></text>
+<text x="100" y="70.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan></text>
+<text x="129.33" y="141.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >删去 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan >} 后 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan >：</tspan></text>
+<circle cx="62" cy="170" r="14" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.6"/>
+<text x="62" y="171.8" text-anchor="middle" font-size="12" fill="#a85c17" font-weight="700"><tspan >1</tspan></text>
+<line x1="148" y1="170" x2="196" y2="170" stroke="#1F2933" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="148" cy="170" r="14" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<circle cx="196" cy="170" r="14" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="148" y="171.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="700"><tspan >3</tspan></text>
+<text x="196" y="171.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="700"><tspan >4</tspan></text>
+<text x="62" y="199.46" text-anchor="middle" font-size="11" fill="#a85c17"><tspan >奇分量（1 点）</tspan></text>
+<text x="172" y="199.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >偶分量（2 点）</tspan></text>
+<text x="129.33" y="229.61" text-anchor="middle" font-size="13.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">o</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=1≤|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=1</tspan><tspan > ✓</tspan></text>
+<text x="129.33" y="255.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >判据成立，确有完美匹配</tspan></text></g></g>
+<g clip-path="url(#kba6534_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >每个奇分量内部配对后必剩 1 个顶点</tspan></text>
+<text x="129.33" y="32.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=3</tspan></text>
+<rect x="74" y="42" width="110" height="44" rx="8" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.5"/>
+<circle cx="100" cy="64" r="9" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="129" cy="64" r="9" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="160" cy="64" r="9" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="44" cy="160" r="24" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.7"/>
+<text x="44" y="161.95" text-anchor="middle" font-size="13" fill="#a85c17" font-weight="700"><tspan >3</tspan></text>
+<circle cx="129" cy="160" r="24" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.7"/>
+<text x="129" y="161.95" text-anchor="middle" font-size="13" fill="#a85c17" font-weight="700"><tspan >3</tspan></text>
+<circle cx="210" cy="160" r="16" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.7"/>
+<text x="210" y="161.95" text-anchor="middle" font-size="13" fill="#a85c17" font-weight="700"><tspan >1</tspan></text>
+<line x1="44" y1="134" x2="92.11" y2="91.45" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="96,88 89.19,90.12 93.07,94.5" fill="#D14343"/>
+<line x1="129" y1="134" x2="129" y2="93.2" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="129,88 126.08,94.5 131.93,94.5" fill="#D14343"/>
+<line x1="210" y1="142" x2="167.37" y2="91.96" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="164,88 165.99,94.84 170.44,91.05" fill="#D14343"/>
+<text x="129.33" y="205.89" text-anchor="middle" font-size="11.5" fill="#a85c17"><tspan >3 个奇分量各剩 1 个点要配到 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan></text>
+<circle cx="212" cy="242" r="17" fill="#d5ecde" stroke="#2E9E5B" stroke-width="1.6"/>
+<text x="212" y="243.88" text-anchor="middle" font-size="12.5" fill="#227644" font-weight="700"><tspan >2</tspan></text>
+<text x="12" y="243.46" text-anchor="start" font-size="11" fill="#227644"><tspan >偶分量可内部配完</tspan></text>
+<text x="12" y="263.46" text-anchor="start" font-size="11" fill="#6B7280"><tspan >不必借用 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan></text>
+<text x="129.33" y="291.61" text-anchor="middle" font-size="13.5" fill="#2E9E5B" font-weight="600"><tspan >⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">o</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=3≤|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=3</tspan></text></g></g>
+<g clip-path="url(#kba6534_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >Tutte 是一般图匹配理论的核心</tspan></text>
+<rect x="14" y="28" width="230" height="46" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="52.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">o</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|  (∀ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊆ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="89.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >一般图的完美匹配判据</tspan></text>
+<line x1="100" y1="100" x2="100" y2="115.2" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="100,120 102.7,114 97.3,114" fill="#6B7280"/>
+<text x="134" y="113.46" text-anchor="start" font-size="11" fill="#6B7280"><tspan >限制到二分图</tspan></text>
+<rect x="14" y="124" width="230" height="44" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="147.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)|≥|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|  (∀ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊆ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="179.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >Hall 定理（二分图匹配判据）</tspan></text>
+<line x1="50" y1="214" x2="200" y2="200" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="50" y1="214" x2="200" y2="230" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="50" y1="256" x2="200" y2="230" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="50" y1="256" x2="200" y2="260" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="50" cy="214" r="13" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="50" y="215.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="7.35" dy="2.1">1</tspan></text>
+<circle cx="50" cy="256" r="13" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="50" y="257.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="7.35" dy="2.1">2</tspan></text>
+<circle cx="200" cy="200" r="13" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="200" y="201.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="7.35" dy="2.1">1</tspan></text>
+<circle cx="200" cy="230" r="13" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="200" y="231.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="7.35" dy="2.1">2</tspan></text>
+<circle cx="200" cy="260" r="13" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="200" y="261.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="7.35" dy="2.1">3</tspan></text>
+<text x="129.33" y="291.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >Tutte 覆盖一般图，Hall 是其二分特例</tspan></text></g></g>
+</svg>

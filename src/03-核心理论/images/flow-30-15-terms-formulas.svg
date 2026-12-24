@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 374" width="880" height="374" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>项与公式</title>
+<defs>
+<clipPath id="kdec8aa_0"><rect x="22" y="86.5" width="258.67" height="273.75" rx="4"/></clipPath>
+<clipPath id="kdec8aa_1"><rect x="310.67" y="86.5" width="258.67" height="273.75" rx="4"/></clipPath>
+<clipPath id="kdec8aa_2"><rect x="599.33" y="86.5" width="258.67" height="273.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">项与公式</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Terms and Formulas</text>
+<rect x="14" y="56" width="274.67" height="304.25" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >项：变元、常量经函数递归生成</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="304.25" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >原子公式：项相等或谓词作用</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="304.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >合式公式：原子公式加联结词量词</tspan></text>
+<g clip-path="url(#kdec8aa_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >从变元、常量出发，反复套函数符号</tspan></text>
+<line x1="129.33" y1="34" x2="28" y2="122" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129.33" y1="34" x2="230.67" y2="122" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="129.33" cy="34" r="15" fill="#faebdd" stroke="#E07B1F" stroke-width="1.4"/>
+<text x="129.33" y="36.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan >+</tspan></text>
+<circle cx="28" cy="122" r="15" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="28" y="124.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan >x</tspan></text>
+<circle cx="230.67" cy="122" r="15" fill="#e0f0e6" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="230.67" y="124.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan >1</tspan></text>
+<text x="129.33" y="164.9" text-anchor="middle" font-size="15" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1</tspan><tspan > 是项</tspan></text>
+<text x="129.33" y="192.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >根：二元函数符号 +</tspan></text>
+<text x="129.33" y="214.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >叶：变元 x、常量 1</tspan></text>
+<text x="129.33" y="241.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >递归生成：变元/常量 → 套函数 → 仍是项</tspan></text></g></g>
+<g clip-path="url(#kdec8aa_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="15.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >两项用 = 连接，或谓词作用于项</tspan></text>
+<rect x="82.47" y="28" width="36.95" height="32" rx="4" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="100.94" y="46.1" text-anchor="middle" font-size="14" fill="#225096"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1</tspan></text>
+<rect x="127.41" y="28" width="20.16" height="32" rx="4" fill="#fbefe4" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="137.5" y="46.1" text-anchor="middle" font-size="14" fill="#a15916"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan></text>
+<rect x="155.58" y="28" width="20.62" height="32" rx="4" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="165.89" y="46.1" text-anchor="middle" font-size="14" fill="#225096"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">0</tspan></text>
+<text x="129.33" y="78.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >等号连接两个项 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-size="8.75" dy="2.5">1</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-size="8.75" dy="2.5">2</tspan></text>
+<rect x="14" y="100" width="46" height="30" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="37" y="116.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<rect x="66" y="100" width="46" height="30" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="89" y="116.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan></text>
+<line x1="116" y1="115" x2="134" y2="115" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="140,115 132.5,111.62 132.5,118.38" fill="#6B7280"/>
+<rect x="144" y="100" width="98" height="30" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="193" y="116.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="152.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >谓词 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan > 作用于项 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan > 也得原子公式</tspan></text>
+<text x="129.33" y="180.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >原子公式是「最小的公式」</tspan></text>
+<text x="129.33" y="204.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >它本身已能判断真假</tspan></text></g></g>
+<g clip-path="url(#kdec8aa_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >原子公式反复加联结词与量词</tspan></text>
+<line x1="129.33" y1="34" x2="129.33" y2="78" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129.33" y1="78" x2="36" y2="122" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129.33" y1="78" x2="222.67" y2="122" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="222.67" y1="122" x2="222.67" y2="166" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="129.33" cy="34" r="18.04" fill="#def0f1" stroke="#14919B" stroke-width="1.4"/>
+<text x="129.33" y="35.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∀ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<circle cx="129.33" cy="78" r="14" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.4"/>
+<text x="129.33" y="79.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→</tspan></text>
+<circle cx="36" cy="122" r="20.14" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="36" y="123.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<circle cx="222.67" cy="122" r="18.04" fill="#def0f1" stroke="#14919B" stroke-width="1.4"/>
+<text x="222.67" y="123.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∃ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan></text>
+<circle cx="222.67" cy="166" r="26.2" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="222.67" y="167.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="204.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >叶：原子公式 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >、</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="228.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >内点：量词 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∀ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,∃ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan > 与联结词 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→</tspan></text>
+<text x="129.33" y="254.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >有限次应用 ⇒ 合式公式</tspan></text></g></g>
+</svg>

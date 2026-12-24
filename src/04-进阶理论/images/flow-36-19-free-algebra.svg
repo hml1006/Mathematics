@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 344" width="880" height="344" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>自由代数与泛映射性质</title>
+<defs>
+<clipPath id="kac6084_0"><rect x="22" y="86.5" width="258.67" height="244.33" rx="4"/></clipPath>
+<clipPath id="kac6084_1"><rect x="310.67" y="86.5" width="258.67" height="244.33" rx="4"/></clipPath>
+<clipPath id="kac6084_2"><rect x="599.33" y="86.5" width="258.67" height="244.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">自由代数与泛映射性质</text>
+<rect x="14" y="56" width="274.67" height="274.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：嵌入 ι 与泛映射性质</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="274.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >泛性质：赋值唯一延拓为同态</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="274.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >存在唯一：自由代数存在且唯一</tspan></text>
+<g clip-path="url(#kac6084_0)"><g transform="translate(22 86.5)"><text x="129.33" y="17.61" text-anchor="middle" font-size="13.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ι:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="9.45" dy="2.7">𝒱</tspan><tspan dy="-2.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<ellipse cx="48" cy="92" rx="32" ry="46" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.5"/>
+<circle cx="48" cy="68" r="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="48" y="69.58" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<circle cx="48" cy="92" r="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="48" y="93.58" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan></text>
+<circle cx="48" cy="116" r="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="48" y="117.58" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan></text>
+<line x1="82" y1="92" x2="116" y2="92" stroke="#7A4FBF" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="122,92 114.5,88.62 114.5,95.38" fill="#7A4FBF"/>
+<text x="102" y="85.18" text-anchor="middle" font-size="13" fill="#7A4FBF"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ι</tspan></text>
+<rect x="126" y="40" width="106" height="110" rx="10" fill="#f2edf9" stroke="#7A4FBF" stroke-width="1.4"/>
+<text x="136" y="57.18" text-anchor="start" font-size="13" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan></text>
+<circle cx="158" cy="84" r="14" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="158" y="85.42" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ι(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<circle cx="202" cy="80" r="14" fill="#d5ecde" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="202" y="81.42" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ι(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="158" y1="98" x2="172" y2="108" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="202" y1="94" x2="186" y2="108" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="178" cy="124" r="16" fill="#faebdd" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="178" y="125.42" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">· </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan></text>
+<text x="129.33" y="184.04" text-anchor="middle" font-size="14" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ι:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="9.8" dy="2.8">𝒱</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="207.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >嵌入 ι + 泛映射性质 = 自由代数</tspan></text></g></g>
+<g clip-path="url(#kac6084_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >赋值 f 唯一延拓为同态</tspan></text>
+<rect x="12" y="132" width="46" height="30" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="35" y="149.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan></text>
+<rect x="150" y="132" width="74" height="30" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="187" y="149.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan></text>
+<rect x="72" y="34" width="118" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="131" y="52.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="8.4" dy="2.4">𝒱</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="58" y1="140" x2="114.03" y2="76.5" stroke="#7A4FBF" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="118,72 110.51,75.39 115.57,79.86" fill="#7A4FBF"/>
+<text x="79.75" y="100.6" text-anchor="middle" font-size="12.5" fill="#7A4FBF" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ι</tspan></text>
+<line x1="136" y1="72" x2="180.1" y2="123.44" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="184,128 181.68,120.11 176.56,124.5" fill="#2E9E5B"/>
+<text x="168.35" y="94.72" text-anchor="middle" font-size="12.5" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄</tspan></text>
+<line x1="58" y1="158" x2="142" y2="158" stroke="#2F6FD0" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="148,158 140.5,154.62 140.5,161.38" fill="#2F6FD0"/>
+<text x="103" y="146.88" text-anchor="middle" font-size="12.5" fill="#2F6FD0" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan></text>
+<text x="129.33" y="202.04" text-anchor="middle" font-size="14" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄∘ι=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan></text>
+<text x="129.33" y="225.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >唯一同态 f̄ 使三角交换</tspan></text></g></g>
+<g clip-path="url(#kac6084_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="15.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >任意簇 V、任意集合 X</tspan></text>
+<rect x="8" y="30" width="95" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="55.5" y="49.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-size="8.75" dy="2.5">Σ</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="103" y1="48" x2="134.2" y2="48" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="139,48 133,45.3 133,50.7" fill="#1F2933"/>
+<text x="121" y="31.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >商 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan></text>
+<rect x="139" y="30" width="95" height="36" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="186.5" y="49.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="8.75" dy="2.5">𝒱</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="87.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >θ：V 中全部等式生成的最小同余</tspan></text>
+<rect x="36" y="112" width="64" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="68" y="130.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="9.1" dy="2.6">1</tspan></text>
+<rect x="142" y="112" width="64" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="174" y="130.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="9.1" dy="2.6">2</tspan></text>
+<line x1="100" y1="120" x2="136" y2="120" stroke="#7A4FBF" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="142,120 134.5,116.62 134.5,123.38" fill="#7A4FBF"/>
+<line x1="142" y1="138" x2="106" y2="138" stroke="#7A4FBF" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="100,138 107.5,141.38 107.5,134.62" fill="#7A4FBF"/>
+<text x="129.33" y="109.46" text-anchor="middle" font-size="11" fill="#7A4FBF"><tspan >唯一同构</tspan></text>
+<text x="129.33" y="182.04" text-anchor="middle" font-size="14" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="9.8" dy="2.8">1</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≅</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="9.8" dy="2.8">2</tspan></text>
+<text x="129.33" y="207.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >存在性 + 唯一性：自由代数存在且唯一</tspan></text></g></g>
+</svg>

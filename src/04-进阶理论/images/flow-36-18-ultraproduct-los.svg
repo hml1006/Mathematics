@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 338" width="880" height="338" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>超积与 Loś 定理</title>
+<defs>
+<clipPath id="kbc97e5_0"><rect x="22" y="86.5" width="258.67" height="238" rx="4"/></clipPath>
+<clipPath id="kbc97e5_1"><rect x="310.67" y="86.5" width="258.67" height="238" rx="4"/></clipPath>
+<clipPath id="kbc97e5_2"><rect x="599.33" y="86.5" width="258.67" height="238" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">超积与 Loś 定理</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Ultraproducts and Loś's Theorem</text>
+<rect x="14" y="56" width="274.67" height="268.5" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >超滤子：A 与补集恰有一个</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="268.5" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >超积：多数坐标相等视为同元</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="268.5" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Loś 定理：多数满足即超积满足</tspan></text>
+<g clip-path="url(#kbc97e5_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >指标集 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan > 上的超滤子 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℱ</tspan></text>
+<rect x="22" y="36" width="28" height="30" rx="5" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="36" y="52.73" text-anchor="middle" font-size="11.5" fill="#2659a6" font-weight="600"><tspan >1</tspan></text>
+<rect x="56" y="36" width="28" height="30" rx="5" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="70" y="52.73" text-anchor="middle" font-size="11.5" fill="#2659a6" font-weight="600"><tspan >2</tspan></text>
+<rect x="90" y="36" width="28" height="30" rx="5" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="104" y="52.73" text-anchor="middle" font-size="11.5" fill="#2659a6" font-weight="600"><tspan >3</tspan></text>
+<rect x="124" y="36" width="28" height="30" rx="5" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="138" y="52.73" text-anchor="middle" font-size="11.5" fill="#565b66" font-weight="600"><tspan >4</tspan></text>
+<rect x="158" y="36" width="28" height="30" rx="5" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="172" y="52.73" text-anchor="middle" font-size="11.5" fill="#565b66" font-weight="600"><tspan >5</tspan></text>
+<rect x="192" y="36" width="28" height="30" rx="5" fill="#eaebed" stroke="#6B7280" stroke-width="1.3"/>
+<text x="206" y="52.73" text-anchor="middle" font-size="11.5" fill="#565b66" font-weight="600"><tspan >6</tspan></text>
+<path d="M22 76 Q22 81 27 81 L68 81 Q73 81 73 86 Q73 81 78 81 L119 81 Q124 81 124 76" fill="none" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="73" y="101.32" text-anchor="middle" font-size="12" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℱ</tspan></text>
+<path d="M124 76 Q124 81 129 81 L164 81 Q169 81 169 86 Q169 81 174 81 L209 81 Q214 81 214 76" fill="none" stroke="#D14343" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="169" y="100.89" text-anchor="middle" font-size="11.5" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∉ℱ</tspan></text>
+<text x="129.33" y="135.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >异或：A 与补集恰有一个在 F 中</tspan></text>
+<text x="129.33" y="162.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℱ ⊕ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℱ</tspan></text></g></g>
+<g clip-path="url(#kbc97e5_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="15.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >直积按 F-多数相等取商</tspan></text>
+<text x="45" y="37.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >1</tspan></text>
+<rect x="29" y="46" width="32" height="28" rx="4" fill="#c0e2ce" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="45" y="61.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="29" y="78" width="32" height="28" rx="4" fill="#c0e2ce" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="45" y="93.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="83" y="37.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >2</tspan></text>
+<rect x="67" y="46" width="32" height="28" rx="4" fill="#c0e2ce" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="83" y="61.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >2</tspan></text>
+<rect x="67" y="78" width="32" height="28" rx="4" fill="#c0e2ce" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="83" y="93.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >2</tspan></text>
+<text x="121" y="37.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >3</tspan></text>
+<rect x="105" y="46" width="32" height="28" rx="4" fill="#c0e2ce" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="121" y="61.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="105" y="78" width="32" height="28" rx="4" fill="#c0e2ce" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="121" y="93.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="159" y="37.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >4</tspan></text>
+<rect x="143" y="46" width="32" height="28" rx="4" fill="#c0e2ce" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="159" y="61.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >3</tspan></text>
+<rect x="143" y="78" width="32" height="28" rx="4" fill="#c0e2ce" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="159" y="93.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >3</tspan></text>
+<text x="197" y="37.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >5</tspan></text>
+<rect x="181" y="46" width="32" height="28" rx="4" fill="#f8e3e3" stroke="#D14343" stroke-width="1.2"/>
+<text x="197" y="61.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0</tspan></text>
+<rect x="181" y="78" width="32" height="28" rx="4" fill="#f8e3e3" stroke="#D14343" stroke-width="1.2"/>
+<text x="197" y="93.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >7</tspan></text>
+<path d="M29 114 Q29 119 34 119 L97 119 Q102 119 102 124 Q102 119 107 119 L170 119 Q175 119 175 114" fill="none" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="138.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B"><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="8.05" dy="2.3">i</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="8.05" dy="2.3">i</tspan><tspan dy="-2.3">}</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℱ</tspan></text>
+<text x="197" y="120.17" text-anchor="middle" font-size="9.5" fill="#D14343" font-weight="600"><tspan >仅第 5 列不等</tspan></text>
+<rect x="50" y="152" width="142" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="121" y="170.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∏</tspan><tspan font-size="8.75" dy="2.5">i</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="8.75" dy="2.5">i</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/ℱ</tspan></text>
+<text x="129.33" y="209.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >a 与 b 在超积中视为同一元素</tspan></text></g></g>
+<g clip-path="url(#kbc97e5_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >Loś 定理：多数坐标投票</tspan></text>
+<circle cx="42" cy="44" r="14" fill="#c0e2ce" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="42" y="45.5" text-anchor="middle" font-size="10" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="7" dy="2">1</tspan></text>
+<text x="42" y="78.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<circle cx="82" cy="44" r="14" fill="#c0e2ce" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="82" y="45.5" text-anchor="middle" font-size="10" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="7" dy="2">2</tspan></text>
+<text x="82" y="78.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<circle cx="122" cy="44" r="14" fill="#c0e2ce" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="122" y="45.5" text-anchor="middle" font-size="10" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="7" dy="2">3</tspan></text>
+<text x="122" y="78.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<circle cx="162" cy="44" r="14" fill="#c0e2ce" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="162" y="45.5" text-anchor="middle" font-size="10" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="7" dy="2">4</tspan></text>
+<text x="162" y="78.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<circle cx="202" cy="44" r="14" fill="#f1c7c7" stroke="#D14343" stroke-width="1.4"/>
+<text x="202" y="45.5" text-anchor="middle" font-size="10" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="7" dy="2">5</tspan></text>
+<text x="202" y="78.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="700"><tspan >✗</tspan></text>
+<path d="M28 86 Q28 91 33 91 L97 91 Q102 91 102 96 Q102 91 107 91 L171 91 Q176 91 176 86" fill="none" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="110.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B"><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="8.05" dy="2.3">i</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊨φ</tspan><tspan >}</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℱ</tspan></text>
+<rect x="12" y="124" width="218" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="121" y="142.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="8.4" dy="2.4">i</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊨φ</tspan><tspan >}</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℱ</tspan></text>
+<text x="129.33" y="179.76" text-anchor="middle" font-size="16" fill="#7A4FBF" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟺</tspan></text>
+<rect x="12" y="192" width="218" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="121" y="210.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∏</tspan><tspan font-size="8.75" dy="2.5">i</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="8.75" dy="2.5">i</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/ℱ⊨φ</tspan></text></g></g>
+</svg>

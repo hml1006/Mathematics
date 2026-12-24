@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 352" width="880" height="352" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>完备性</title>
+<defs>
+<clipPath id="k37fb93_0"><rect x="22" y="86.5" width="258.67" height="252.33" rx="4"/></clipPath>
+<clipPath id="k37fb93_1"><rect x="310.67" y="86.5" width="258.67" height="252.33" rx="4"/></clipPath>
+<clipPath id="k37fb93_2"><rect x="599.33" y="86.5" width="258.67" height="252.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">完备性</text>
+<rect x="14" y="56" width="274.67" height="282.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >问题：Riemann 可积类不完备</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="282.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >技巧：抽子列使范数差 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤ 2</tspan><tspan font-size="9.1" dy="-5.46">-k</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="282.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="9.1" dy="-5.46">p</tspan><tspan dy="5.46"> 是 Banach 空间</tspan></text>
+<g clip-path="url(#k37fb93_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >在 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="8.05" dy="-4.83">1</tspan><tspan dy="4.83"> 度量下取一列 Riemann 可积函数</tspan></text>
+<rect x="14" y="32" width="230" height="92" rx="10" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="24" y="47.46" text-anchor="start" font-size="11" fill="#23539c" font-weight="600"><tspan >Riemann 可积函数类</tspan></text>
+<polyline points="28,95.83 30.2,94.18 32.4,92.17 34.6,89.82 36.8,87.22 39,84.5 41.2,81.86 43.4,79.5 45.6,77.62 47.8,76.42 50,76 52.2,76.42 54.4,77.62 56.6,79.5 58.8,81.86 61,84.5 63.2,87.22 65.4,89.82 67.6,92.17 69.8,94.18 72,95.83" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="113.03" text-anchor="middle" font-size="10.5" fill="#23539c"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="7.35" dy="2.1">1</tspan></text>
+<polyline points="102,95.83 104.2,94.18 106.4,92.17 108.6,89.82 110.8,87.22 113,84.5 115.2,81.86 117.4,79.5 119.6,77.62 121.8,76.42 124,76 126.2,76.42 128.4,77.62 130.6,79.5 132.8,81.86 135,84.5 137.2,87.22 139.4,89.82 141.6,92.17 143.8,94.18 146,95.83" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="124" y="113.03" text-anchor="middle" font-size="10.5" fill="#23539c"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="7.35" dy="2.1">2</tspan></text>
+<polyline points="176,95.83 178.2,94.18 180.4,92.17 182.6,89.82 184.8,87.22 187,84.5 189.2,81.86 191.4,79.5 193.6,77.62 195.8,76.42 198,76 200.2,76.42 202.4,77.62 204.6,79.5 206.8,81.86 209,84.5 211.2,87.22 213.4,89.82 215.6,92.17 217.8,94.18 220,95.83" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="198" y="113.03" text-anchor="middle" font-size="10.5" fill="#23539c"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="7.35" dy="2.1">3</tspan></text>
+<line x1="129" y1="126" x2="129" y2="145.2" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="129,150 131.7,144 126.3,144" fill="#D14343"/>
+<text x="137" y="139.46" text-anchor="start" font-size="11" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="7.7" dy="-4.62">1</tspan><tspan dy="4.62"> 极限</tspan></text>
+<line x1="30" y1="196" x2="228" y2="196" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<circle cx="36" cy="170" r="2.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="44" cy="188" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="52" cy="170" r="2.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="60" cy="188" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="68" cy="170" r="2.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="76" cy="188" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="84" cy="170" r="2.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="92" cy="188" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="100" cy="170" r="2.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="108" cy="188" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="116" cy="170" r="2.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="124" cy="188" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="132" cy="170" r="2.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="140" cy="188" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="148" cy="170" r="2.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="156" cy="188" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="164" cy="170" r="2.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="172" cy="188" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="180" cy="170" r="2.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="188" cy="188" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="196" cy="170" r="2.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="204" cy="188" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="212" cy="170" r="2.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="220" cy="188" r="2.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="213.89" text-anchor="middle" font-size="11.5" fill="#D14343" font-weight="600"><tspan >极限 f 处处不连续，跳出原集合</tspan></text></g></g>
+<g clip-path="url(#k37fb93_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >取子列使相邻差的 p 范数 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤ 2</tspan><tspan font-size="8.05" dy="-4.83">-k</tspan></text>
+<line x1="16" y1="118" x2="242" y2="118" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="34" y="58" width="34" height="60" rx="2" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="51" y="47.84" text-anchor="middle" font-size="11" fill="#23539c" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="7.7" dy="-4.62">-1</tspan></text>
+<text x="51" y="132.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1</tspan></text>
+<rect x="86" y="88" width="34" height="30" rx="2" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="103" y="77.84" text-anchor="middle" font-size="11" fill="#23539c" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="7.7" dy="-4.62">-2</tspan></text>
+<text x="103" y="132.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2</tspan></text>
+<rect x="138" y="103" width="34" height="15" rx="2" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="155" y="92.84" text-anchor="middle" font-size="11" fill="#23539c" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="7.7" dy="-4.62">-3</tspan></text>
+<text x="155" y="132.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=3</tspan></text>
+<rect x="190" y="110" width="34" height="8" rx="2" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="207" y="99.84" text-anchor="middle" font-size="11" fill="#23539c" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="7.7" dy="-4.62">-4</tspan></text>
+<text x="207" y="132.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=4</tspan></text>
+<path d="M22 140 Q22 145 27 145 L124 145 Q129 145 129 150 Q129 145 134 145 L231 145 Q236 145 236 140" fill="none" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129" y="164.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B"><tspan >总长 ≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="8.05" dy="-4.83">-1</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+2</tspan><tspan font-size="8.05" dy="-4.83">-2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+⋯=1</tspan></text>
+<text x="129.33" y="184.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∑</tspan><tspan font-size="8.75" dy="2.5">k</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="8.75" dy="2.5">nₖ₊₁</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="8.75" dy="2.5">nₖ</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-size="8.75" dy="2.5">p</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤ 1&lt;∞</tspan></text>
+<text x="129.33" y="209.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >Minkowski 控制 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-size="8.05" dy="2.3">p</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤1</tspan><tspan > ⇒ g 几乎处处有限</tspan></text>
+<text x="129.33" y="233.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >子列几乎处处收敛到 f</tspan></text></g></g>
+<g clip-path="url(#k37fb93_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >Riesz–Fischer：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="8.75" dy="-5.25">p</tspan><tspan dy="5.25"> 完备</tspan></text>
+<rect x="12" y="30" width="234" height="108" rx="12" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="22" y="47.18" text-anchor="start" font-size="13" fill="#227644" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="9.1" dy="-5.46">p</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(μ)</tspan></text>
+<circle cx="46" cy="86" r="6" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="46" y="107.89" text-anchor="middle" font-size="11.5" fill="#23539c"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="8.05" dy="2.3">1</tspan></text>
+<circle cx="94" cy="86" r="6" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="94" y="107.89" text-anchor="middle" font-size="11.5" fill="#23539c"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="8.05" dy="2.3">2</tspan></text>
+<circle cx="142" cy="86" r="6" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="142" y="107.89" text-anchor="middle" font-size="11.5" fill="#23539c"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⋯</tspan></text>
+<circle cx="198" cy="86" r="8" fill="#D14343" stroke="#D14343" stroke-width="1.4"/>
+<text x="198" y="107.89" text-anchor="middle" font-size="11.5" fill="#9d3232"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan></text>
+<line x1="56" y1="86" x2="80" y2="86" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="84,86 79,83.75 79,88.25" fill="#6B7280"/>
+<line x1="104" y1="86" x2="128" y2="86" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="132,86 127,83.75 127,88.25" fill="#6B7280"/>
+<line x1="152" y1="86" x2="184" y2="86" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="188,86 183,83.75 183,88.25" fill="#6B7280"/>
+<text x="129.33" y="127.89" text-anchor="middle" font-size="11.5" fill="#227644" font-weight="600"><tspan >柯西列的极限仍在空间内</tspan></text>
+<text x="129.33" y="159.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="9.1" dy="2.6">n</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-size="9.1" dy="2.6">p</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→0</tspan></text>
+<rect x="20" y="176" width="218" height="32" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129" y="193.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >完备赋范空间 = Banach 空间</tspan></text>
+<text x="129.33" y="229.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >对 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤∞</tspan><tspan > 皆完备</tspan></text></g></g>
+</svg>
