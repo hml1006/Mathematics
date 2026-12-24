@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Beltrami-Klein 模型</title>
+<defs>
+<clipPath id="ke61b99_0"><rect x="22" y="86.5" width="258.67" height="289.62" rx="4"/></clipPath>
+<clipPath id="ke61b99_1"><rect x="310.67" y="86.5" width="258.67" height="289.62" rx="4"/></clipPath>
+<clipPath id="ke61b99_2"><rect x="599.33" y="86.5" width="258.67" height="289.62" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Beltrami-Klein 模型</text>
+<rect x="14" y="56" width="274.67" height="320.12" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >点集：单位开圆盘 ‖x‖ &lt; 1</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="320.12" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >直线：测地线是圆内直线段</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="320.12" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >代价：不共形，越靠边越扭曲</tspan></text>
+<g clip-path="url(#ke61b99_0)"><g transform="translate(22 86.5)"><circle cx="129" cy="104" r="72" fill="#f3f6fc" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="96" cy="82" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="142" cy="74" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="160" cy="108" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="112" cy="128" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="86" cy="108" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="146" cy="138" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="129" y1="104" x2="194.04" y2="104" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="198.84,104 192.84,101.3 192.84,106.7" fill="#E07B1F"/>
+<text x="163.92" y="94.73" text-anchor="middle" font-size="11.5" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖&lt;1</tspan></text>
+<text x="129" y="197.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">𝔻=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℝ</tspan><tspan font-size="9.1" dy="-5.46">2</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖&lt;1</tspan><tspan >}</tspan></text>
+<text x="129.33" y="226.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >点集：单位开圆盘</tspan></text>
+<text x="129.33" y="249.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >边界 ‖x‖=1 不属于模型</tspan></text>
+<text x="129.33" y="271.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >圆盘内每一点都是模型中的点</tspan></text></g></g>
+<g clip-path="url(#ke61b99_1)"><g transform="translate(310.67 86.5)"><circle cx="129" cy="104" r="72" fill="#f5f8fd" stroke="#6B7280" stroke-width="1.5"/>
+<line x1="116.5" y1="33.09" x2="73.84" y2="150.28" stroke="#D14343" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="196.66" y1="79.37" x2="66.65" y2="68" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="153.63" y1="36.34" x2="196.66" y2="128.63" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="129" cy="104" r="4.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="137" y="95.5" text-anchor="start" font-size="10" fill="#1F2933"><tspan >交点</tspan></text>
+<text x="129.33" y="200.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >测地线 = 圆盘内的直线段（弦）</tspan></text>
+<text x="129.33" y="224.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >好画、好想象，交点一眼可见</tspan></text>
+<text x="129.33" y="247.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >与 Poincaré 圆盘的圆弧测地线不同</tspan></text></g></g>
+<g clip-path="url(#ke61b99_2)"><g transform="translate(599.33 86.5)"><circle cx="129" cy="96" r="70" fill="#f5f8fd" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="113" y="80" width="32" height="32" rx="0" fill="none" stroke="#2E9E5B" stroke-width="1.8"/>
+<polyline points="113,92 125,92 125,80" fill="none" stroke="#2E9E5B" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102" y="97.58" text-anchor="end" font-size="10.5" fill="#2E9E5B" font-weight="600"><tspan >中心保真</tspan></text>
+<polygon points="170,68 196,84 191,102 172,96" fill="#D14343" stroke="#D14343" stroke-width="1.8" fill-opacity="0.22"/>
+<text x="188" y="125.03" text-anchor="middle" font-size="10.5" fill="#D14343" font-weight="600"><tspan >边缘失真</tspan></text>
+<text x="129.33" y="193.89" text-anchor="middle" font-size="11.5" fill="#D14343" font-weight="600"><tspan >不共形：越靠边缘，角度与形状越失真</tspan></text>
+<text x="129.33" y="220.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >圆心附近欧氏形状基本可信</tspan></text>
+<text x="129.33" y="244.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >Klein 保“直”不保“角”</tspan></text>
+<text x="129.33" y="267.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >算角度请换回圆盘 / 上半平面模型</tspan></text></g></g>
+</svg>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>秩：矩阵"压缩空间"的程度</title>
+<defs>
+<clipPath id="k462bc3_0"><rect x="22" y="86.5" width="258.67" height="260.33" rx="4"/></clipPath>
+<clipPath id="k462bc3_1"><rect x="310.67" y="86.5" width="258.67" height="260.33" rx="4"/></clipPath>
+<clipPath id="k462bc3_2"><rect x="599.33" y="86.5" width="258.67" height="260.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">秩：矩阵"压缩空间"的程度</text>
+<rect x="14" y="56" width="274.67" height="290.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：变形后空间还剩的独立维数</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="290.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >例子：投线得 1、投面得 2、压点得 0</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="290.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：秩是有效信息量</tspan></text>
+<g clip-path="url(#k462bc3_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >变形前是平面，变形后只剩一条线</tspan></text>
+<line x1="16" y1="44" x2="16" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="39.5" y1="44" x2="39.5" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="63" y1="44" x2="63" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="86.5" y1="44" x2="86.5" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="110" y1="44" x2="110" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="16" y1="44" x2="110" y2="44" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="16" y1="67.5" x2="110" y2="67.5" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="16" y1="91" x2="110" y2="91" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="16" y1="114.5" x2="110" y2="114.5" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="16" y1="138" x2="110" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polygon points="16,44 110,44 110,138 16,138" fill="none" stroke="#6B7280" stroke-width="1.2"/>
+<circle cx="56" cy="84" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="84" cy="108" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="63" y="157.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >2 维</tspan></text>
+<line x1="120" y1="90" x2="139.2" y2="90" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="144,90 138,87.3 138,92.7" fill="#D14343"/>
+<text x="132" y="81.03" text-anchor="middle" font-size="10.5" fill="#D14343"><tspan >压</tspan></text>
+<line x1="152" y1="90" x2="242" y2="90" stroke="#2F6FD0" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="172" cy="90" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="212" cy="90" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="228" cy="90" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="197" y="157.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan >1 维</tspan></text>
+<text x="129.33" y="184.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >变形后还剩 1 个独立方向</tspan></text>
+<text x="129.33" y="212.9" text-anchor="middle" font-size="15" fill="#2F6FD0" font-weight="700"><tspan >rank</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=1</tspan></text>
+<text x="129.33" y="241.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >秩 = 变形后空间的维数</tspan></text></g></g>
+<g clip-path="url(#k462bc3_1)"><g transform="translate(310.67 86.5)"><line x1="18" y1="60" x2="70" y2="26" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="25.8" cy="54.9" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="44" cy="43" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="62.2" cy="31.1" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="94" y="34.32" text-anchor="start" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >投影到一条线</tspan></text>
+<text x="94" y="55.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >秩 = 1，只剩 1 维</tspan></text>
+<polygon points="20,124 52,98 72,112 40,138" fill="#abd8bd" stroke="#2E9E5B" stroke-width="1.4"/>
+<line x1="28" y1="122" x2="60" y2="108" stroke="#2E9E5B" stroke-width="1" stroke-linecap="round"/>
+<line x1="38" y1="132" x2="66" y2="118" stroke="#2E9E5B" stroke-width="1" stroke-linecap="round"/>
+<text x="94" y="108.32" text-anchor="start" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >投影到地面</tspan></text>
+<text x="94" y="129.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >秩 = 2，仍是 2 维</tspan></text>
+<line x1="20" y1="172" x2="44" y2="190" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="20" y1="208" x2="44" y2="190" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="68" y1="172" x2="44" y2="190" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="68" y1="208" x2="44" y2="190" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="44" cy="190" r="5.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="94" y="182.32" text-anchor="start" font-size="12" fill="#E07B1F" font-weight="600"><tspan >压成一个点</tspan></text>
+<text x="94" y="203.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >秩 = 0，0 维</tspan></text>
+<text x="129.33" y="237.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan >秩 = 有效信息量：损耗后还剩多少</tspan></text></g></g>
+<g clip-path="url(#k462bc3_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >把输入的维数看成一份份信息</tspan></text>
+<text x="129.33" y="33.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >原空间 3 维</tspan></text>
+<rect x="58" y="46" width="42" height="30" rx="4" fill="#b6ddc6" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="79" y="62.95" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<rect x="106" y="46" width="42" height="30" rx="4" fill="#b6ddc6" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="127" y="62.95" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<rect x="154" y="46" width="42" height="30" rx="4" fill="#cbced3" stroke="#6B7280" stroke-width="1.3"/>
+<text x="175" y="62.95" text-anchor="middle" font-size="13" fill="#6B7280" font-weight="700"><tspan >✗</tspan></text>
+<text x="129.33" y="94.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >秩 = 2：留下 2 维，丢掉 1 维</tspan></text>
+<text x="129.33" y="123.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >原空间 3 维</tspan></text>
+<rect x="58" y="136" width="42" height="30" rx="4" fill="#b6cdef" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="79" y="152.95" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="700"><tspan >✓</tspan></text>
+<rect x="106" y="136" width="42" height="30" rx="4" fill="#cbced3" stroke="#6B7280" stroke-width="1.3"/>
+<text x="127" y="152.95" text-anchor="middle" font-size="13" fill="#6B7280" font-weight="700"><tspan >✗</tspan></text>
+<rect x="154" y="136" width="42" height="30" rx="4" fill="#cbced3" stroke="#6B7280" stroke-width="1.3"/>
+<text x="175" y="152.95" text-anchor="middle" font-size="13" fill="#6B7280" font-weight="700"><tspan >✗</tspan></text>
+<text x="129.33" y="184.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >秩 = 1：只留下 1 维</tspan></text>
+<text x="129.33" y="215.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >秩 0：全压成点，信息全丢</tspan></text>
+<text x="129.33" y="241.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >秩 = 还能区分的独立方向数</tspan></text></g></g>
+</svg>

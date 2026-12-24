@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 389" width="880" height="389" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>多重张量积</title>
+<defs>
+<clipPath id="k001783_0"><rect x="22" y="86.5" width="258.67" height="289.05" rx="4"/></clipPath>
+<clipPath id="k001783_1"><rect x="310.67" y="86.5" width="258.67" height="289.05" rx="4"/></clipPath>
+<clipPath id="k001783_2"><rect x="599.33" y="86.5" width="258.67" height="289.05" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">多重张量积</text>
+<rect x="14" y="56" width="274.67" height="319.55" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >递归：逐个向右 ⊗ 一个空间</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="319.55" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >幂：V</tspan><tspan font-size="9.1" dy="-5.46">⊗k</tspan><tspan dy="5.46"> 连乘 k 次</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="319.55" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >维数：层层相乘 n₁n₂⋯nₖ</tspan></text>
+<g clip-path="url(#k001783_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >递归地在最右边再 ⊗ 一个空间</tspan></text>
+<line x1="172.75" y1="36" x2="111.5" y2="70.67" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="172.75" y1="36" x2="234" y2="70.67" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="111.5" y1="70.67" x2="59" y2="105.33" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="111.5" y1="70.67" x2="164" y2="105.33" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="59" y1="105.33" x2="24" y2="140" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="59" y1="105.33" x2="94" y2="140" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="172.75" cy="36" r="12" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="172.75" y="37.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >⊗</tspan></text>
+<circle cx="111.5" cy="70.67" r="12" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="111.5" y="72.32" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >⊗</tspan></text>
+<circle cx="59" cy="105.33" r="12" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="59" y="106.98" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >⊗</tspan></text>
+<circle cx="24" cy="140" r="13.29" fill="#dae5f7" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="24" y="141.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >V₁</tspan></text>
+<circle cx="94" cy="140" r="13.29" fill="#dae5f7" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="94" y="141.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >V₂</tspan></text>
+<circle cx="164" cy="105.33" r="13.29" fill="#dae5f7" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="164" y="106.98" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >V₃</tspan></text>
+<circle cx="234" cy="70.67" r="13.29" fill="#dae5f7" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="234" y="72.32" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >V₄</tspan></text>
+<text x="129.33" y="170.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">((</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="8.4" dy="2.4">1</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊗ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="8.4" dy="2.4">2</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)⊗ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="8.4" dy="2.4">3</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)⊗ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="8.4" dy="2.4">4</tspan></text>
+<text x="129.33" y="199.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊗⋯⊗ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="8.05" dy="2.3">k</tspan></text>
+<text x="129.33" y="216.22" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊗⋯⊗ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="8.05" dy="2.3">k-1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)⊗ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="8.05" dy="2.3">k</tspan></text>
+<text x="129.33" y="253.12" text-anchor="middle" font-size="10.6" fill="#6B7280"><tspan >括号换法只差自然同构，维数不变</tspan></text></g></g>
+<g clip-path="url(#k001783_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="8.05" dy="-4.83">⊗ k</tspan><tspan dy="4.83">：同一个 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan > 连乘 k 次</tspan></text>
+<rect x="20" y="28" width="56" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="48" y="46.02" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan></text>
+<text x="88" y="45.95" text-anchor="middle" font-size="13" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊗</tspan></text>
+<rect x="100" y="28" width="56" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="128" y="46.02" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan></text>
+<text x="168" y="45.95" text-anchor="middle" font-size="13" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊗</tspan></text>
+<rect x="180" y="28" width="56" height="32" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="208" y="46.02" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan></text>
+<line x1="129" y1="64" x2="129" y2="79.2" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="129,84 131.7,78 126.3,78" fill="#6B7280"/>
+<text x="138" y="74.88" text-anchor="start" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="8.75" dy="-5.25">⊗ 3</tspan></text>
+<text x="76" y="100.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >i₁=1</tspan></text>
+<text x="166" y="100.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >i₁=2</tspan></text>
+<rect x="40" y="108" width="72" height="66" rx="6" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="62" cy="126" r="5.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="90" cy="126" r="5.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="62" cy="156" r="5.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="90" cy="156" r="5.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<rect x="130" y="108" width="72" height="66" rx="6" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1.1"/>
+<circle cx="152" cy="126" r="5.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="180" cy="126" r="5.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="152" cy="156" r="5.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="180" cy="156" r="5.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="197.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2×2×2=8</tspan><tspan > 个基元 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="7.7" dy="2.2">i₁</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊗ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="7.7" dy="2.2">i₂</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊗ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="7.7" dy="2.2">i₃</tspan></text>
+<rect x="14" y="214" width="230.67" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="233.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="9.8" dy="-5.88">⊗ k</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-size="9.8" dy="-5.88">k</tspan></text>
+<text x="129.33" y="271.12" text-anchor="middle" font-size="10.6" fill="#6B7280"><tspan >取 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2</tspan><tspan >：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="7.42" dy="-4.45">1</tspan><tspan dy="4.45" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,2</tspan><tspan font-size="7.42" dy="-4.45">2</tspan><tspan dy="4.45" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,2</tspan><tspan font-size="7.42" dy="-4.45">3</tspan><tspan dy="4.45" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…</tspan><tspan > 迅速变大</tspan></text></g></g>
+<g clip-path="url(#k001783_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2</tspan><tspan >：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="7.7" dy="-4.62">⊗ k</tspan><tspan dy="4.62" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2</tspan><tspan font-size="7.7" dy="-4.62">k</tspan><tspan dy="4.62"> 层层相乘</tspan></text>
+<rect x="37.66" y="159.78" width="40.17" height="16.22" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="57.75" y="150.62" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<text x="57.75" y="189.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >k=1</tspan></text>
+<rect x="89.17" y="143.56" width="40.17" height="32.44" rx="2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="109.25" y="134.4" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >4</tspan></text>
+<text x="109.25" y="189.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >k=2</tspan></text>
+<rect x="140.66" y="111.11" width="40.17" height="64.89" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="160.75" y="101.95" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >8</tspan></text>
+<text x="160.75" y="189.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >k=3</tspan></text>
+<rect x="192.16" y="46.22" width="40.17" height="129.78" rx="2" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<text x="212.25" y="37.06" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >16</tspan></text>
+<text x="212.25" y="189.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >k=4</tspan></text>
+<text x="129.33" y="217.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >2 → 4 → 8 → 16：配对数爆炸式增长</tspan></text>
+<text x="129.33" y="241.29" text-anchor="middle" font-size="10.8" fill="#6B7280"><tspan >外代数、克利福德代数都从这层地基商出来</tspan></text></g></g>
+</svg>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>参数方程初步（方法总览）</title>
+<defs>
+<clipPath id="kcebc19c_1"><rect x="28" y="12" width="180" height="168"/></clipPath>
+<clipPath id="kebc19c_0"><rect x="22" y="86.5" width="258.67" height="300.33" rx="4"/></clipPath>
+<clipPath id="kebc19c_1"><rect x="310.67" y="86.5" width="258.67" height="300.33" rx="4"/></clipPath>
+<clipPath id="kebc19c_2"><rect x="599.33" y="86.5" width="258.67" height="300.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">参数方程初步（方法总览）</text>
+<rect x="14" y="56" width="274.67" height="330.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：到定点距离等于定长的轨迹</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="330.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >标准：圆心 C(h,k)、半径 r 的方程</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="330.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >一般：配方求圆心与半径</tspan></text>
+<g clip-path="url(#kebc19c_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >圆：到定点的距离等于定长</tspan></text>
+<circle cx="129" cy="108" r="54" fill="#eaf1fa" stroke="#1F2933" stroke-width="1.7"/>
+<line x1="129" y1="108" x2="177.94" y2="85.18" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="177.94" cy="85.18" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="129" y1="108" x2="106.18" y2="59.06" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="106.18" cy="59.06" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="129" y1="108" x2="80.06" y2="130.82" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="80.06" cy="130.82" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="129" y1="108" x2="151.82" y2="156.94" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="151.82" cy="156.94" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="129" cy="108" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="136" y="126.75" text-anchor="start" font-size="12.5" fill="#D14343" font-weight="700"><tspan >C</tspan></text>
+<text x="156" y="105.89" text-anchor="start" font-size="11.5" fill="#2F6FD0" font-weight="700"><tspan >r</tspan></text>
+<text x="129.33" y="200.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >到定点 C 的距离等于定长 r</tspan></text>
+<text x="129.33" y="224.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >所有这样的点组成一条曲线</tspan></text>
+<text x="129.33" y="257.76" text-anchor="middle" font-size="16" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">PC</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan></text></g></g>
+<g clip-path="url(#kebc19c_1)"><g transform="translate(310.67 86.5)"><line x1="28" y1="169.04" x2="208" y2="169.04" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="39.74" y1="180" x2="39.74" y2="12" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="208,169.04 201,165.89 201,172.19" fill="#1F2933"/>
+<polygon points="39.74,12 36.59,19 42.89,19" fill="#1F2933"/>
+<line x1="78.87" y1="166.04" x2="78.87" y2="172.04" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="78.87" y="181.78" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="118" y1="166.04" x2="118" y2="172.04" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="118" y="181.78" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="157.13" y1="166.04" x2="157.13" y2="172.04" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="157.13" y="181.78" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="196.26" y1="166.04" x2="196.26" y2="172.04" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="196.26" y="181.78" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="36.74" y1="132.52" x2="42.74" y2="132.52" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="34.74" y="133.87" text-anchor="end" font-size="9" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="36.74" y1="96" x2="42.74" y2="96" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="34.74" y="97.35" text-anchor="end" font-size="9" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="36.74" y1="59.48" x2="42.74" y2="59.48" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="34.74" y="60.83" text-anchor="end" font-size="9" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="36.74" y1="22.96" x2="42.74" y2="22.96" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="34.74" y="24.31" text-anchor="end" font-size="9" fill="#1F2933"><tspan >4</tspan></text>
+<polygon points="196.26,96 196.15,92.18 195.83,88.36 195.3,84.57 194.55,80.81 193.59,77.09 192.43,73.43 191.06,69.82 189.49,66.29 187.73,62.84 185.78,59.48 183.64,56.22 181.31,53.07 178.82,50.03 176.16,47.12 173.34,44.35 170.37,41.72 167.25,39.23 164,36.91 160.62,34.74 157.13,32.74 153.53,30.92 149.83,29.27 146.05,27.81 142.18,26.53 138.26,25.45 134.27,24.55 130.24,23.86 126.18,23.36 122.1,23.06 118,22.96 113.9,23.06 109.82,23.36 105.76,23.86 101.73,24.55 97.74,25.45 93.82,26.53 89.95,27.81 86.17,29.27 82.47,30.92 78.87,32.74 75.38,34.74 72,36.91 68.75,39.23 65.63,41.72 62.66,44.35 59.84,47.12 57.18,50.03 54.69,53.07 52.36,56.22 50.22,59.48 48.27,62.84 46.51,66.29 44.94,69.82 43.57,73.43 42.41,77.09 41.45,80.81 40.7,84.57 40.17,88.36 39.85,92.18 39.74,96 39.85,99.82 40.17,103.64 40.7,107.43 41.45,111.19 42.41,114.91 43.57,118.57 44.94,122.18 46.51,125.71 48.27,129.16 50.22,132.52 52.36,135.78 54.69,138.93 57.18,141.97 59.84,144.88 62.66,147.65 65.63,150.28 68.75,152.77 72,155.09 75.38,157.26 78.87,159.26 82.47,161.08 86.17,162.73 89.95,164.19 93.82,165.47 97.74,166.55 101.73,167.45 105.76,168.14 109.82,168.64 113.9,168.94 118,169.04 122.1,168.94 126.18,168.64 130.24,168.14 134.27,167.45 138.26,166.55 142.18,165.47 146.05,164.19 149.83,162.73 153.53,161.08 157.13,159.26 160.62,157.26 164,155.09 167.25,152.77 170.37,150.28 173.34,147.65 176.16,144.88 178.82,141.97 181.31,138.93 183.64,135.78 185.78,132.52 187.73,129.16 189.49,125.71 191.06,122.18 192.43,118.57 193.59,114.91 194.55,111.19 195.3,107.43 195.83,103.64 196.15,99.82 196.26,96" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="2"/>
+<line x1="118" y1="96" x2="173.34" y2="44.35" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="118" cy="96" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="173.34" cy="44.35" r="3.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="112" y="109.03" text-anchor="end" font-size="10.5" fill="#D14343" font-weight="600"><tspan >C(2,2)</tspan></text>
+<text x="179.34" y="34.47" text-anchor="start" font-size="10.5" fill="#E07B1F" font-weight="600"><tspan >P(x,y)</tspan></text>
+<text x="149.67" y="72.78" text-anchor="start" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >r=2</tspan></text>
+<text x="129.33" y="209.61" text-anchor="middle" font-size="13.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="9.45" dy="-5.67">2</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="9.45" dy="-5.67">2</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-size="9.45" dy="-5.67">2</tspan></text>
+<text x="129.33" y="236.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >(x−2)² + (y−2)² = 4</tspan></text>
+<text x="129.33" y="261.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >圆心在原点时：x² + y² = r²</tspan></text></g></g>
+<g clip-path="url(#kebc19c_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >一般方程：x² + y² + Dx + Ey + F = 0</tspan></text>
+<text x="129.33" y="38.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-4</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-4=0</tspan></text>
+<text x="129.33" y="65.61" text-anchor="middle" font-size="13.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-2)</tspan><tspan font-size="9.45" dy="-5.67">2</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1)</tspan><tspan font-size="9.45" dy="-5.67">2</tspan><tspan dy="5.67" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=9</tspan></text>
+<text x="129.33" y="91.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >D = −4，E = 2，F = −4</tspan></text>
+<text x="129.33" y="118.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >圆心 (2, −1)，半径 r = 3</tspan></text>
+<circle cx="84" cy="196" r="48" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.8"/>
+<line x1="26" y1="196" x2="142" y2="196" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="84" y1="146" x2="84" y2="246" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="84" y1="196" x2="120.77" y2="165.15" stroke="#2F6FD0" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="84" cy="196" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="90" y="211.89" text-anchor="start" font-size="11.5" fill="#D14343" font-weight="700"><tspan >C</tspan></text>
+<text x="96" y="181.03" text-anchor="end" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >r=3</tspan></text>
+<text x="146" y="177.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >配方后得标准方程</tspan></text>
+<text x="146" y="206.32" text-anchor="start" font-size="12" fill="#D14343" font-weight="600"><tspan >圆心 C(2, −1)</tspan></text>
+<text x="146" y="234.75" text-anchor="start" font-size="12.5" fill="#2E9E5B" font-weight="700"><tspan >半径 r = 3</tspan></text>
+<text x="129.33" y="281.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >r = ½√(D²+E²−4F)</tspan></text></g></g>
+</svg>

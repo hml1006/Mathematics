@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 348" width="880" height="348" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Riemann-Stieltjes 积分</title>
+<defs>
+<clipPath id="k0f6aa1_0"><rect x="22" y="86.5" width="258.67" height="248.33" rx="4"/></clipPath>
+<clipPath id="k0f6aa1_1"><rect x="310.67" y="86.5" width="258.67" height="248.33" rx="4"/></clipPath>
+<clipPath id="k0f6aa1_2"><rect x="599.33" y="86.5" width="258.67" height="248.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Riemann-Stieltjes 积分</text>
+<rect x="14" y="56" width="274.67" height="278.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >换尺：Δxᵢ 换成权重增量 Δαᵢ</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="278.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >上下和：U=ΣMᵢΔαᵢ，L=ΣmᵢΔαᵢ</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="278.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：sup L = inf U 时记 ∫f dα</tspan></text>
+<g clip-path="url(#k0f6aa1_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0"><tspan >把段长 Δxᵢ 换成 Δαᵢ</tspan></text>
+<line x1="18" y1="116" x2="240" y2="116" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="18" y1="62" x2="240" y2="62" stroke="#2F6FD0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="16" y="117.8" text-anchor="end" font-size="12" fill="#1F2933"><tspan >x</tspan></text>
+<text x="16" y="63.8" text-anchor="end" font-size="12" fill="#2F6FD0"><tspan >α</tspan></text>
+<line x1="18" y1="111" x2="18" y2="121" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="18" y1="57" x2="18" y2="67" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="18" y1="112" x2="18" y2="66" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="2 2"/>
+<text x="18" y="46.68" text-anchor="middle" font-size="9.5" fill="#2F6FD0"><tspan >0</tspan></text>
+<line x1="73.5" y1="111" x2="73.5" y2="121" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="31.88" y1="57" x2="31.88" y2="67" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="73.5" y1="112" x2="31.88" y2="66" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="2 2"/>
+<text x="31.88" y="46.68" text-anchor="middle" font-size="9.5" fill="#2F6FD0"><tspan >1</tspan></text>
+<line x1="129" y1="111" x2="129" y2="121" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="45.75" y1="57" x2="45.75" y2="67" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="129" y1="112" x2="45.75" y2="66" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="2 2"/>
+<text x="45.75" y="46.68" text-anchor="middle" font-size="9.5" fill="#2F6FD0"><tspan >4</tspan></text>
+<line x1="184.5" y1="111" x2="184.5" y2="121" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="59.62" y1="57" x2="59.62" y2="67" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="184.5" y1="112" x2="59.62" y2="66" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="2 2"/>
+<text x="59.62" y="46.68" text-anchor="middle" font-size="9.5" fill="#2F6FD0"><tspan >9</tspan></text>
+<line x1="240" y1="111" x2="240" y2="121" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="73.5" y1="57" x2="73.5" y2="67" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="240" y1="112" x2="73.5" y2="66" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="2 2"/>
+<text x="73.5" y="46.68" text-anchor="middle" font-size="9.5" fill="#2F6FD0"><tspan >16</tspan></text>
+<path d="M18 128 Q18 133 23 133 L40.75 133 Q45.75 133 45.75 138 Q45.75 133 50.75 133 L68.5 133 Q73.5 133 73.5 128" fill="none" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45.75" y="151.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >Δx1</tspan></text>
+<path d="M73.5 128 Q73.5 133 78.5 133 L96.25 133 Q101.25 133 101.25 138 Q101.25 133 106.25 133 L124 133 Q129 133 129 128" fill="none" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="101.25" y="151.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >Δx2</tspan></text>
+<path d="M129 128 Q129 133 134 133 L151.75 133 Q156.75 133 156.75 138 Q156.75 133 161.75 133 L179.5 133 Q184.5 133 184.5 128" fill="none" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156.75" y="151.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >Δx3</tspan></text>
+<path d="M184.5 128 Q184.5 133 189.5 133 L207.25 133 Q212.25 133 212.25 138 Q212.25 133 217.25 133 L235 133 Q240 133 240 128" fill="none" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="212.25" y="151.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >Δx4</tspan></text>
+<text x="129.33" y="178.32" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan >α 单调增：Δαᵢ = α(xᵢ) − α(xᵢ₋₁)</tspan></text>
+<text x="129.33" y="204.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >段长被权重增量重新标度</tspan></text>
+<text x="129.33" y="229.89" text-anchor="middle" font-size="11.5" fill="#E07B1F"><tspan >例：α(x)=x²</tspan></text></g></g>
+<g clip-path="url(#k0f6aa1_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∑ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.75" dy="2.5">i</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Δα</tspan><tspan font-size="8.75" dy="2.5">i</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,   </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∑ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-size="8.75" dy="2.5">i</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Δα</tspan><tspan font-size="8.75" dy="2.5">i</tspan></text>
+<line x1="20" y1="158" x2="248" y2="158" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="24" y1="158" x2="24" y2="34" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="24" y1="155" x2="24" y2="161" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="24" y="175.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >0</tspan></text>
+<line x1="37.75" y1="155" x2="37.75" y2="161" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="37.75" y="175.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >1</tspan></text>
+<line x1="79" y1="155" x2="79" y2="161" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="79" y="175.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >4</tspan></text>
+<line x1="147.75" y1="155" x2="147.75" y2="161" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="147.75" y="175.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >9</tspan></text>
+<line x1="244" y1="155" x2="244" y2="161" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="244" y="175.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >16</tspan></text>
+<line x1="21" y1="158" x2="27" y2="158" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="19" y="159.57" text-anchor="end" font-size="10.5" fill="#6B7280"><tspan >0</tspan></text>
+<line x1="21" y1="120.42" x2="27" y2="120.42" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="19" y="122" text-anchor="end" font-size="10.5" fill="#6B7280"><tspan >1</tspan></text>
+<line x1="21" y1="82.85" x2="27" y2="82.85" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="19" y="84.42" text-anchor="end" font-size="10.5" fill="#6B7280"><tspan >2</tspan></text>
+<line x1="21" y1="45.27" x2="27" y2="45.27" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="19" y="46.85" text-anchor="end" font-size="10.5" fill="#6B7280"><tspan >3</tspan></text>
+<rect x="24" y="101.64" width="13.75" height="56.36" rx="0" fill="#D14343" stroke="#D14343" stroke-width="1.2" stroke-dasharray="4 3" fill-opacity="0.1"/>
+<rect x="24" y="120.42" width="13.75" height="37.58" rx="0" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1.2" fill-opacity="0.14"/>
+<rect x="37.75" y="82.85" width="41.25" height="75.15" rx="0" fill="#D14343" stroke="#D14343" stroke-width="1.2" stroke-dasharray="4 3" fill-opacity="0.1"/>
+<rect x="37.75" y="101.64" width="41.25" height="56.36" rx="0" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1.2" fill-opacity="0.14"/>
+<rect x="79" y="64.06" width="68.75" height="93.94" rx="0" fill="#D14343" stroke="#D14343" stroke-width="1.2" stroke-dasharray="4 3" fill-opacity="0.1"/>
+<rect x="79" y="82.85" width="68.75" height="75.15" rx="0" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1.2" fill-opacity="0.14"/>
+<rect x="147.75" y="45.27" width="96.25" height="112.73" rx="0" fill="#D14343" stroke="#D14343" stroke-width="1.2" stroke-dasharray="4 3" fill-opacity="0.1"/>
+<rect x="147.75" y="64.06" width="96.25" height="93.94" rx="0" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1.2" fill-opacity="0.14"/>
+<text x="129.33" y="192.32" text-anchor="middle" font-size="12" fill="#E07B1F"><tspan >只把段长换成权重增量 Δαᵢ</tspan></text>
+<text x="129.33" y="218.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >在 α 轴上，矩形宽为 Δαᵢ</tspan></text></g></g>
+<g clip-path="url(#k0f6aa1_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sup</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">inf</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan > 时记</tspan></text>
+<rect x="28" y="30" width="202" height="40" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129" y="52.4" text-anchor="middle" font-size="16" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫</tspan><tspan font-size="11.2" dy="3.2">a</tspan><tspan font-size="11.2" dy="-9.92">b</tspan><tspan dy="6.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">α</tspan></text>
+<line x1="129.33" y1="78" x2="129.33" y2="97.2" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,102 132.03,96 126.63,96" fill="#6B7280"/>
+<rect x="22" y="108" width="214" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="128.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >取 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">α(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan >：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Δα</tspan><tspan font-size="8.4" dy="2.4">i</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=Δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="2.4">i</tspan></text>
+<text x="129.33" y="170.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >即退回 Riemann 积分</tspan></text>
+<text x="129.33" y="202.15" text-anchor="middle" font-size="11.8" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">α(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.26" dy="-4.96">2</tspan><tspan dy="4.96"> 时 Δαᵢ 逐渐变大</tspan></text>
+<text x="129.33" y="228.15" text-anchor="middle" font-size="11.8" fill="#6B7280"><tspan >权重集中在大 x 处</tspan></text></g></g>
+</svg>

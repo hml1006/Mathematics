@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 396" width="880" height="396" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>示例 8：凹凸性与拐点</title>
+<defs>
+<clipPath id="kc26ec9c_1"><rect x="30" y="16" width="216.67" height="178"/></clipPath>
+<clipPath id="k26ec9c_0"><rect x="22" y="86.5" width="258.67" height="296.33" rx="4"/></clipPath>
+<clipPath id="k26ec9c_1"><rect x="310.67" y="86.5" width="258.67" height="296.33" rx="4"/></clipPath>
+<clipPath id="k26ec9c_2"><rect x="599.33" y="86.5" width="258.67" height="296.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">示例 8：凹凸性与拐点</text>
+<rect x="14" y="56" width="274.67" height="326.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >求导：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">''=12(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1)(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1)</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="326.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >列表：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">''</tspan><tspan > 正负决定凹凸</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="326.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：拐点 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(-1,-5)</tspan><tspan >、</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1,-5)</tspan></text>
+<g clip-path="url(#k26ec9c_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.9" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="10.5" dy="-6.3">4</tspan><tspan dy="6.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-6</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="10.5" dy="-6.3">2</tspan></text>
+<rect x="36.21" y="38" width="186.24" height="46" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="63.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=4</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="9.8" dy="-5.88">3</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-12</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<line x1="129.33" y1="84" x2="129.33" y2="93.2" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,98 132.03,92 126.63,92" fill="#1F2933"/>
+<rect x="36.21" y="98" width="186.24" height="46" rx="6" fill="#def0f1" stroke="#14919B" stroke-width="1.3"/>
+<text x="129.33" y="123.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">''(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=12</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="9.8" dy="-5.88">2</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-12</tspan></text>
+<line x1="129.33" y1="144" x2="129.33" y2="153.2" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,158 132.03,152 126.63,152" fill="#1F2933"/>
+<rect x="36.21" y="158" width="186.24" height="46" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129.33" y="183.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=12(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1)(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1)</tspan></text>
+<text x="129.33" y="228.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan >令 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">''(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=0</tspan><tspan > 得 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=±1</tspan></text>
+<text x="129.33" y="253.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >二阶导数是坡度自身的变化率</tspan></text>
+<text x="129.33" y="277.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >它决定曲线弯曲的方向（凹凸）</tspan></text></g></g>
+<g clip-path="url(#k26ec9c_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >看 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">''(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 的符号判断凹凸</tspan></text>
+<path d="M14 42 C19.33 46.67 35.33 70 46 70 C56.67 70 72.67 46.67 78 42" fill="none" stroke="#2F6FD0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="87.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="700"><tspan >凹</tspan></text>
+<path d="M95 70 C100.67 65.33 117.67 42 129 42 C140.33 42 157.33 65.33 163 70" fill="none" stroke="#D14343" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129" y="87.18" text-anchor="middle" font-size="13" fill="#D14343" font-weight="700"><tspan >凸</tspan></text>
+<path d="M180 42 C185.33 46.67 201.33 70 212 70 C222.67 70 238.67 46.67 244 42" fill="none" stroke="#2F6FD0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="212" y="87.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="700"><tspan >凹</tspan></text>
+<line x1="86.5" y1="30" x2="86.5" y2="72" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="171.5" y1="30" x2="171.5" y2="72" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="86.5" y="103.46" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600"><tspan >−1</tspan></text>
+<text x="171.5" y="103.46" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600"><tspan >1</tspan></text>
+<rect x="8" y="120" width="224" height="27" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="27" y="135.23" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >x</tspan></text>
+<text x="78" y="135.23" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >(-∞,-1)</tspan></text>
+<text x="139" y="135.23" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >(-1,1)</tspan></text>
+<text x="200" y="135.23" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >(1,+∞)</tspan></text>
+<text x="27" y="162.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >f''</tspan></text>
+<rect x="46" y="147" width="64" height="27" rx="0" fill="#d1dff5" stroke="none" stroke-width="1.2"/>
+<text x="78" y="162.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >+</tspan></text>
+<rect x="110" y="147" width="58" height="27" rx="0" fill="#f5d6d6" stroke="none" stroke-width="1.2"/>
+<text x="139" y="162.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >−</tspan></text>
+<rect x="168" y="147" width="64" height="27" rx="0" fill="#d1dff5" stroke="none" stroke-width="1.2"/>
+<text x="200" y="162.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >+</tspan></text>
+<text x="27" y="189.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >凹凸</tspan></text>
+<text x="78" y="189.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >凹</tspan></text>
+<text x="139" y="189.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >凸</tspan></text>
+<text x="200" y="189.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >凹</tspan></text>
+<line x1="8" y1="120" x2="8" y2="201" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="46" y1="120" x2="46" y2="201" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="110" y1="120" x2="110" y2="201" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="168" y1="120" x2="168" y2="201" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="232" y1="120" x2="232" y2="201" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="8" y1="120" x2="232" y2="120" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="8" y1="147" x2="232" y2="147" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="8" y1="174" x2="232" y2="174" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="8" y1="201" x2="232" y2="201" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="232.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >二阶导数在 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=±1</tspan><tspan > 处变号</tspan></text>
+<text x="129.33" y="255.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >变号点就是拐点的候选</tspan></text></g></g>
+<g clip-path="url(#k26ec9c_2)"><g transform="translate(599.33 86.5)"><line x1="48.06" y1="16" x2="48.06" y2="194" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="93.19" y1="16" x2="93.19" y2="194" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="138.33" y1="16" x2="138.33" y2="194" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="183.47" y1="16" x2="183.47" y2="194" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="228.61" y1="16" x2="228.61" y2="194" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="30" y1="168.57" x2="246.67" y2="168.57" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="30" y1="117.71" x2="246.67" y2="117.71" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="30" y1="66.86" x2="246.67" y2="66.86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="30" y1="66.86" x2="246.67" y2="66.86" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="138.33" y1="194" x2="138.33" y2="16" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="246.67,66.86 239.67,63.71 239.67,70.01" fill="#1F2933"/>
+<polygon points="138.33,16 135.18,23 141.48,23" fill="#1F2933"/>
+<line x1="48.06" y1="63.86" x2="48.06" y2="69.86" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="48.06" y="80.89" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >-2</tspan></text>
+<line x1="93.19" y1="63.86" x2="93.19" y2="69.86" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="93.19" y="80.89" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >-1</tspan></text>
+<text x="133.33" y="79.89" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="183.47" y1="63.86" x2="183.47" y2="69.86" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="183.47" y="80.89" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="228.61" y1="63.86" x2="228.61" y2="69.86" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="228.61" y="80.89" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="135.33" y1="168.57" x2="141.33" y2="168.57" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="133.33" y="170.15" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >-8</tspan></text>
+<line x1="135.33" y1="117.71" x2="141.33" y2="117.71" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="133.33" y="119.29" text-anchor="end" font-size="10.5" fill="#1F2933"><tspan >-4</tspan></text>
+<g clip-path="url(#kc26ec9c_1)">
+<polyline points="30,84.43 30.9,91.03 31.81,97.34 32.71,103.37 33.61,109.12 34.51,114.61 35.42,119.84 36.32,124.81 37.22,129.53 38.13,134 39.03,138.24 39.93,142.24 40.83,146.01 41.74,149.56 42.64,152.89 43.54,156.01 44.44,158.92 45.35,161.62 46.25,164.13 47.15,166.44 48.06,168.57 48.96,170.51 49.86,172.28 50.76,173.87 51.67,175.3 52.57,176.55 53.47,177.65 54.38,178.6 55.28,179.4 56.18,180.04 57.08,180.55 57.99,180.93 58.89,181.16 59.79,181.28 60.69,181.26 61.6,181.13 62.5,180.88 63.4,180.53 64.31,180.06 65.21,179.49 66.11,178.82 67.01,178.06 67.92,177.21 68.82,176.27 69.72,175.24 70.62,174.13 71.53,172.95 72.43,171.7 73.33,170.37 74.24,168.99 75.14,167.53 76.04,166.02 76.94,164.46 77.85,162.84 78.75,161.18 79.65,159.47 80.56,157.71 81.46,155.92 82.36,154.09 83.26,152.23 84.17,150.34 85.07,148.43 85.97,146.49 86.88,144.52 87.78,142.54 88.68,140.55 89.58,138.54 90.49,136.52 91.39,134.49 92.29,132.46 93.19,130.43 94.1,128.39 95,126.36 95.9,124.34 96.81,122.32 97.71,120.31 98.61,118.31 99.51,116.32 100.42,114.35 101.32,112.4 102.22,110.47 103.13,108.56 104.03,106.68 104.93,104.82 105.83,102.99 106.74,101.18 107.64,99.41 108.54,97.67 109.44,95.97 110.35,94.3 111.25,92.67 112.15,91.08 113.06,89.53 113.96,88.02 114.86,86.56 115.76,85.13 116.67,83.76 117.57,82.43 118.47,81.15 119.38,79.92 120.28,78.74 121.18,77.61 122.08,76.53 122.99,75.51 123.89,74.54 124.79,73.62 125.69,72.76 126.6,71.96 127.5,71.21 128.4,70.52 129.31,69.89 130.21,69.32 131.11,68.8 132.01,68.35 132.92,67.95 133.82,67.62 134.72,67.34 135.63,67.13 136.53,66.98 137.43,66.89 138.33,66.86 139.24,66.89 140.14,66.98 141.04,67.13 141.94,67.34 142.85,67.62 143.75,67.95 144.65,68.35 145.56,68.8 146.46,69.32 147.36,69.89 148.26,70.52 149.17,71.21 150.07,71.96 150.97,72.76 151.88,73.62 152.78,74.54 153.68,75.51 154.58,76.53 155.49,77.61 156.39,78.74 157.29,79.92 158.19,81.15 159.1,82.43 160,83.76 160.9,85.13 161.81,86.56 162.71,88.02 163.61,89.53 164.51,91.08 165.42,92.67 166.32,94.3 167.22,95.97 168.13,97.67 169.03,99.41 169.93,101.18 170.83,102.99 171.74,104.82 172.64,106.68 173.54,108.56 174.44,110.47 175.35,112.4 176.25,114.35 177.15,116.32 178.06,118.31 178.96,120.31 179.86,122.32 180.76,124.34 181.67,126.36 182.57,128.39 183.47,130.43 184.38,132.46 185.28,134.49 186.18,136.52 187.08,138.54 187.99,140.55 188.89,142.54 189.79,144.52 190.69,146.49 191.6,148.43 192.5,150.34 193.4,152.23 194.31,154.09 195.21,155.92 196.11,157.71 197.01,159.47 197.92,161.18 198.82,162.84 199.72,164.46 200.62,166.02 201.53,167.53 202.43,168.99 203.33,170.37 204.24,171.7 205.14,172.95 206.04,174.13 206.94,175.24 207.85,176.27 208.75,177.21 209.65,178.06 210.56,178.82 211.46,179.49 212.36,180.06 213.26,180.53 214.17,180.88 215.07,181.13 215.97,181.26 216.88,181.28 217.78,181.16 218.68,180.93 219.58,180.55 220.49,180.04 221.39,179.4 222.29,178.6 223.19,177.65 224.1,176.55 225,175.3 225.9,173.87 226.81,172.28 227.71,170.51 228.61,168.57 229.51,166.44 230.42,164.13 231.32,161.62 232.22,158.92 233.13,156.01 234.03,152.89 234.93,149.56 235.83,146.01 236.74,142.24 237.64,138.24 238.54,134 239.44,129.53 240.35,124.81 241.25,119.84 242.15,114.61 243.06,109.12 243.96,103.37 244.86,97.34 245.76,91.03 246.67,84.43" fill="none" stroke="#2F6FD0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="93.19" cy="130.43" r="4.5" fill="#E07B1F" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="183.47" cy="130.43" r="4.5" fill="#E07B1F" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="94.19" cy="125.43" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="99.19" y1="96.43" x2="94.19" y2="125.43" stroke="#E07B1F" stroke-width="1" stroke-linecap="round"/>
+<text x="99.19" y="98" text-anchor="end" font-size="10.5" fill="#E07B1F"><tspan >拐点 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(-1,-5)</tspan></text>
+<circle cx="182.47" cy="125.43" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="177.47" y1="96.43" x2="182.47" y2="125.43" stroke="#E07B1F" stroke-width="1" stroke-linecap="round"/>
+<text x="177.47" y="98" text-anchor="start" font-size="10.5" fill="#E07B1F"><tspan >拐点 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1,-5)</tspan></text>
+<text x="129.33" y="223.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >拐点：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(-1,-5)</tspan><tspan > 与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1,-5)</tspan></text>
+<text x="129.33" y="247.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >二阶导数变号处，曲线凹凸性改变</tspan></text>
+<text x="129.33" y="271.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >凹凸区间与拐点一致对应</tspan></text></g></g>
+</svg>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 369" width="880" height="369" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>正交   正交投影：互不干扰的方向、找最近点</title>
+<defs>
+<clipPath id="kc2dbb91_1"><rect x="26" y="34" width="206" height="122"/></clipPath>
+<clipPath id="kc2dbb91_2"><rect x="26" y="30" width="208" height="136"/></clipPath>
+<clipPath id="k2dbb91_0"><rect x="22" y="86.5" width="258.67" height="269.04" rx="4"/></clipPath>
+<clipPath id="k2dbb91_1"><rect x="310.67" y="86.5" width="258.67" height="269.04" rx="4"/></clipPath>
+<clipPath id="k2dbb91_2"><rect x="599.33" y="86.5" width="258.67" height="269.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">正交   正交投影：互不干扰的方向、找最近点</text>
+<rect x="14" y="56" width="274.67" height="299.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >正交：两个方向垂直、互不影响</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="299.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >投影：人影是地面上的正交投影</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="299.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >应用：最小二乘就是正交投影</tspan></text>
+<g clip-path="url(#k2dbb91_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >向东走，不改变南北位置</tspan></text>
+<line x1="26" y1="122.73" x2="232" y2="122.73" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="53.47" y1="156" x2="53.47" y2="34" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="232,122.73 225,119.58 225,125.88" fill="#1F2933"/>
+<polygon points="53.47,34 50.32,41 56.62,41" fill="#1F2933"/>
+<line x1="53.47" y1="122.73" x2="198.93" y2="122.73" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="204.53,122.73 197.53,119.58 197.53,125.88" fill="#2F6FD0"/>
+<line x1="53.47" y1="122.73" x2="53.47" y2="56.24" stroke="#2E9E5B" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="53.47,50.64 50.32,57.64 56.62,57.64" fill="#2E9E5B"/>
+<polyline points="63.47,122.73 63.47,112.73 53.47,112.73" fill="none" stroke="#D14343" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="53.47" cy="122.73" r="4.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="156.47" cy="122.73" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="53.47" y1="122.73" x2="156.47" y2="122.73" stroke="#D14343" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<text x="204.53" y="140.19" text-anchor="middle" font-size="11" fill="#2F6FD0"><tspan >东</tspan></text>
+<text x="61.47" y="60.1" text-anchor="start" font-size="11" fill="#2E9E5B"><tspan >北</tspan></text>
+<text x="129.33" y="181.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >横向变，纵向不变（始终为 0）</tspan></text>
+<text x="129.33" y="210.04" text-anchor="middle" font-size="14" fill="#7A4FBF" font-weight="700"><tspan >东西 ⊥ 南北</tspan></text>
+<text x="129.33" y="235.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >正交的两个方向互不干扰</tspan></text></g></g>
+<g clip-path="url(#k2dbb91_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >阳光垂直照下</tspan></text>
+<circle cx="110" cy="26" r="11" fill="#dfc076" stroke="#C9961A" stroke-width="1.4"/>
+<line x1="124" y1="26" x2="129" y2="26" stroke="#C9961A" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="119.9" y1="35.9" x2="123.44" y2="39.44" stroke="#C9961A" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="110" y1="40" x2="110" y2="45" stroke="#C9961A" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="100.1" y1="35.9" x2="96.56" y2="39.44" stroke="#C9961A" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="96" y1="26" x2="91" y2="26" stroke="#C9961A" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="100.1" y1="16.1" x2="96.56" y2="12.56" stroke="#C9961A" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="110" y1="12" x2="110" y2="7" stroke="#C9961A" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="119.9" y1="16.1" x2="123.44" y2="12.56" stroke="#C9961A" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="20" y1="152" x2="238" y2="152" stroke="#8C5A2B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="110" y1="40" x2="110" y2="137.2" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="110,142 112.7,136 107.3,136" fill="#E07B1F"/>
+<circle cx="110" cy="68" r="10" fill="#c1d4f1" stroke="#2F6FD0" stroke-width="1.4"/>
+<line x1="110" y1="78" x2="110" y2="118" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="110" y1="86" x2="94" y2="104" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="110" y1="86" x2="126" y2="104" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="110" y1="118" x2="96" y2="152" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="110" y1="118" x2="124" y2="152" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="94" y1="156" x2="126" y2="156" stroke="#6B7280" stroke-width="5" stroke-linecap="round"/>
+<text x="110" y="173.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >影子</tspan></text>
+<text x="230" y="173.03" text-anchor="end" font-size="10.5" fill="#8C5A2B"><tspan >地面</tspan></text>
+<text x="129.33" y="199.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >影子 = 人在「地面」上的正交投影</tspan></text>
+<text x="129.33" y="225.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >也是地面上离人最近的点</tspan></text>
+<text x="129.33" y="250.32" text-anchor="middle" font-size="12" fill="#7A4FBF"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂⊥ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">W</tspan></text></g></g>
+<g clip-path="url(#k2dbb91_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >最小二乘：找离所有数据点最近的点</tspan></text>
+<line x1="26" y1="160.96" x2="234" y2="160.96" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="33.7" y1="166" x2="33.7" y2="30" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="234,160.96 227,157.81 227,164.11" fill="#1F2933"/>
+<polygon points="33.7,30 30.55,37 36.85,37" fill="#1F2933"/>
+<g clip-path="url(#kc2dbb91_2)">
+<polyline points="26,136.28 26.87,135.94 27.73,135.6 28.6,135.26 29.47,134.92 30.33,134.58 31.2,134.24 32.07,133.9 32.93,133.56 33.8,133.22 34.67,132.88 35.53,132.54 36.4,132.2 37.27,131.86 38.13,131.52 39,131.18 39.87,130.84 40.73,130.5 41.6,130.16 42.47,129.82 43.33,129.48 44.2,129.14 45.07,128.8 45.93,128.46 46.8,128.12 47.67,127.78 48.53,127.44 49.4,127.1 50.27,126.76 51.13,126.42 52,126.08 52.87,125.74 53.73,125.4 54.6,125.06 55.47,124.72 56.33,124.38 57.2,124.04 58.07,123.7 58.93,123.36 59.8,123.02 60.67,122.68 61.53,122.34 62.4,122 63.27,121.66 64.13,121.32 65,120.98 65.87,120.64 66.73,120.3 67.6,119.96 68.47,119.62 69.33,119.28 70.2,118.94 71.07,118.6 71.93,118.26 72.8,117.92 73.67,117.58 74.53,117.24 75.4,116.9 76.27,116.56 77.13,116.22 78,115.88 78.87,115.54 79.73,115.2 80.6,114.86 81.47,114.52 82.33,114.18 83.2,113.84 84.07,113.5 84.93,113.16 85.8,112.82 86.67,112.48 87.53,112.14 88.4,111.8 89.27,111.46 90.13,111.12 91,110.78 91.87,110.44 92.73,110.1 93.6,109.76 94.47,109.42 95.33,109.08 96.2,108.74 97.07,108.4 97.93,108.06 98.8,107.72 99.67,107.38 100.53,107.04 101.4,106.7 102.27,106.36 103.13,106.02 104,105.68 104.87,105.34 105.73,105 106.6,104.66 107.47,104.32 108.33,103.98 109.2,103.64 110.07,103.3 110.93,102.96 111.8,102.62 112.67,102.28 113.53,101.94 114.4,101.6 115.27,101.26 116.13,100.92 117,100.58 117.87,100.24 118.73,99.9 119.6,99.56 120.47,99.22 121.33,98.88 122.2,98.54 123.07,98.2 123.93,97.86 124.8,97.52 125.67,97.18 126.53,96.84 127.4,96.5 128.27,96.16 129.13,95.82 130,95.48 130.87,95.14 131.73,94.8 132.6,94.46 133.47,94.12 134.33,93.78 135.2,93.44 136.07,93.1 136.93,92.76 137.8,92.42 138.67,92.08 139.53,91.74 140.4,91.4 141.27,91.06 142.13,90.72 143,90.38 143.87,90.04 144.73,89.7 145.6,89.36 146.47,89.02 147.33,88.68 148.2,88.34 149.07,88 149.93,87.66 150.8,87.32 151.67,86.98 152.53,86.64 153.4,86.3 154.27,85.96 155.13,85.62 156,85.28 156.87,84.94 157.73,84.6 158.6,84.26 159.47,83.92 160.33,83.58 161.2,83.24 162.07,82.9 162.93,82.56 163.8,82.22 164.67,81.88 165.53,81.54 166.4,81.2 167.27,80.86 168.13,80.52 169,80.18 169.87,79.84 170.73,79.5 171.6,79.16 172.47,78.82 173.33,78.48 174.2,78.14 175.07,77.8 175.93,77.46 176.8,77.12 177.67,76.78 178.53,76.44 179.4,76.1 180.27,75.76 181.13,75.42 182,75.08 182.87,74.74 183.73,74.4 184.6,74.06 185.47,73.72 186.33,73.38 187.2,73.04 188.07,72.7 188.93,72.36 189.8,72.02 190.67,71.68 191.53,71.34 192.4,71 193.27,70.66 194.13,70.32 195,69.98 195.87,69.64 196.73,69.3 197.6,68.96 198.47,68.62 199.33,68.28 200.2,67.94 201.07,67.6 201.93,67.26 202.8,66.92 203.67,66.58 204.53,66.24 205.4,65.9 206.27,65.56 207.13,65.22 208,64.88 208.87,64.54 209.73,64.2 210.6,63.86 211.47,63.52 212.33,63.18 213.2,62.84 214.07,62.5 214.93,62.16 215.8,61.82 216.67,61.48 217.53,61.14 218.4,60.8 219.27,60.46 220.13,60.12 221,59.78 221.87,59.44 222.73,59.1 223.6,58.76 224.47,58.42 225.33,58.08 226.2,57.74 227.07,57.4 227.93,57.06 228.8,56.72 229.67,56.38 230.53,56.04 231.4,55.7 232.27,55.36 233.13,55.02 234,54.68" fill="none" stroke="#2F6FD0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<line x1="64.52" y1="120.67" x2="64.52" y2="121.17" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="64.52" cy="120.67" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="95.33" y1="105.56" x2="95.33" y2="109.08" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="95.33" cy="105.56" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="126.15" y1="103.04" x2="126.15" y2="96.99" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="126.15" cy="103.04" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="156.96" y1="80.37" x2="156.96" y2="84.9" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="156.96" cy="80.37" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="187.78" y1="72.81" x2="187.78" y2="72.81" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="187.78" cy="72.81" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="218.59" y1="60.22" x2="218.59" y2="60.73" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="218.59" cy="60.22" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="187.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ax</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan > 无解 → 投影到列空间</tspan></text>
+<text x="129.33" y="213.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >残差垂直最短 ⇒ 最优拟合直线</tspan></text>
+<text x="129.33" y="239.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="700"><tspan >最小二乘的本质就是正交投影</tspan></text></g></g>
+</svg>

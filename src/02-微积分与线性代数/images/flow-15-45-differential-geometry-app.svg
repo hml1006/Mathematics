@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 415" width="880" height="415" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>在微分几何中的应用</title>
+<defs>
+<clipPath id="k3ce906_0"><rect x="22" y="86.5" width="258.67" height="314.91" rx="4"/></clipPath>
+<clipPath id="k3ce906_1"><rect x="310.67" y="86.5" width="258.67" height="314.91" rx="4"/></clipPath>
+<clipPath id="k3ce906_2"><rect x="599.33" y="86.5" width="258.67" height="314.91" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">在微分几何中的应用</text>
+<rect x="14" y="56" width="274.67" height="345.41" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >形式：每点外幂的光滑截面</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="345.41" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >外微分：d²=0 与 de Rham 上同调</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="345.41" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >张量场：度量、曲率与应力</tspan></text>
+<g clip-path="url(#k3ce906_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >流形 M 上每点的外幂：选一个 k-形式</tspan></text>
+<path d="M20 128 C21.33 116 24.67 96 34 84 C43.33 72 60 61.67 76 56 C92 50.33 111.67 49.33 130 50 C148.33 50.67 169.67 53 186 60 C202.33 67 219.33 79 228 92 C236.67 105 240.33 123.33 238 138 C235.67 152.67 226.33 170.33 214 180 C201.67 189.67 182.33 194 164 196 C145.67 198 122.67 195.33 104 192 C85.33 188.67 65 182 52 176 C39 170 31.33 164 26 156 C20.67 148 18.67 140 20 128 Z" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="148.55" text-anchor="middle" font-size="17" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan></text>
+<polygon points="68,111 82,102 100,108 86,117" fill="#f1c49a" stroke="#E07B1F" stroke-width="1.2" fill-opacity="0.8"/>
+<line x1="72" y1="111" x2="90.53" y2="105.95" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="94,105 89.13,104.23 90.19,108.14" fill="#E07B1F"/>
+<polygon points="140,99 154,90 172,96 158,105" fill="#a1d3b5" stroke="#2E9E5B" stroke-width="1.2" fill-opacity="0.8"/>
+<line x1="144" y1="99" x2="162.53" y2="93.95" stroke="#2E9E5B" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="166,93 161.13,92.23 162.19,96.14" fill="#2E9E5B"/>
+<polygon points="160,159 174,150 192,156 178,165" fill="#c3b0e2" stroke="#7A4FBF" stroke-width="1.2" fill-opacity="0.8"/>
+<line x1="164" y1="159" x2="182.53" y2="153.95" stroke="#7A4FBF" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="186,153 181.13,152.23 182.19,156.14" fill="#7A4FBF"/>
+<polygon points="62,163 76,154 94,160 80,169" fill="#eaaaaa" stroke="#D14343" stroke-width="1.2" fill-opacity="0.8"/>
+<line x1="66" y1="163" x2="84.53" y2="157.95" stroke="#D14343" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="88,157 83.13,156.23 84.19,160.14" fill="#D14343"/>
+<text x="129.33" y="223.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >每点 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="8.05" dy="2.3">p</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈∧</tspan><tspan font-size="8.05" dy="-4.83">k</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-size="8.05" dy="2.3">p</tspan><tspan font-size="8.05" dy="-7.13">*</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="249.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >随 p 光滑变化 = 光滑截面</tspan></text>
+<text x="129.33" y="275.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >这就是微分 k-形式</tspan></text></g></g>
+<g clip-path="url(#k3ce906_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:Ω</tspan><tspan font-size="8.05" dy="-4.83">k</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→Ω</tspan><tspan font-size="8.05" dy="-4.83">k+1</tspan><tspan dy="4.83">，且 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan></text>
+<rect x="10" y="36" width="48" height="30" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="34" y="52.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ω</tspan><tspan font-size="7.7" dy="-4.62">0</tspan></text>
+<line x1="59" y1="51" x2="66" y2="51" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="70,51 65,48.75 65,53.25" fill="#6B7280"/>
+<text x="65" y="39.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >d</tspan></text>
+<rect x="72" y="36" width="48" height="30" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="96" y="52.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ω</tspan><tspan font-size="7.7" dy="-4.62">1</tspan></text>
+<line x1="121" y1="51" x2="128" y2="51" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="132,51 127,48.75 127,53.25" fill="#6B7280"/>
+<text x="127" y="39.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >d</tspan></text>
+<rect x="134" y="36" width="48" height="30" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="158" y="52.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ω</tspan><tspan font-size="7.7" dy="-4.62">2</tspan></text>
+<line x1="183" y1="51" x2="190" y2="51" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="194,51 189,48.75 189,53.25" fill="#6B7280"/>
+<text x="189" y="39.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >d</tspan></text>
+<rect x="196" y="36" width="48" height="30" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="220" y="52.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ω</tspan><tspan font-size="7.7" dy="-4.62">3</tspan></text>
+<text x="129.33" y="87.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >d 作用两次 = 0（复合为零）</tspan></text>
+<rect x="18" y="104" width="222" height="92" rx="8" fill="#e7e8eb" stroke="#6B7280" stroke-width="1.3"/>
+<text x="30" y="119.46" text-anchor="start" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ker</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan >（闭形式）</tspan></text>
+<rect x="42" y="138" width="174" height="46" rx="7" fill="#d1eadb" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="129" y="170.46" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >im</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan >（恰当形式）</tspan></text>
+<text x="129.33" y="217.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >de Rham 上同调：</tspan></text>
+<rect x="22" y="228" width="214" height="36" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129" y="247.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.75" dy="-5.25">k</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ker</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan >im</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan></text>
+<text x="129.33" y="286.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >d²=0 才能定义上同调，测空间的洞</tspan></text></g></g>
+<g clip-path="url(#k3ce906_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >张量场：指标类型与对称性</tspan></text>
+<rect x="10" y="30" width="238" height="60" rx="8" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="20" y="48.89" text-anchor="start" font-size="11.5" fill="#285eb1" font-weight="600"><tspan >度量 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan></text>
+<text x="20" y="72.6" text-anchor="start" font-size="10" fill="#6B7280"><tspan >对称 (0,2)</tspan></text>
+<rect x="136" y="60" width="24" height="22" rx="4" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="148" y="72.58" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >μ</tspan></text>
+<rect x="162" y="60" width="24" height="22" rx="4" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="174" y="72.58" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >ν</tspan></text>
+<rect x="10" y="100" width="238" height="60" rx="8" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="20" y="118.89" text-anchor="start" font-size="11.5" fill="#be691a" font-weight="600"><tspan >曲率 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan></text>
+<text x="20" y="142.6" text-anchor="start" font-size="10" fill="#6B7280"><tspan >(1,3)</tspan></text>
+<rect x="136" y="108" width="24" height="22" rx="4" fill="#f7dec7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="148" y="120.58" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >ρ</tspan></text>
+<rect x="162" y="130" width="24" height="22" rx="4" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="174" y="142.57" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >σ</tspan></text>
+<rect x="188" y="130" width="24" height="22" rx="4" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="200" y="142.57" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >μ</tspan></text>
+<rect x="214" y="130" width="24" height="22" rx="4" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="226" y="142.57" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >ν</tspan></text>
+<rect x="10" y="170" width="238" height="60" rx="8" fill="#f2edf9" stroke="#7A4FBF" stroke-width="1.2"/>
+<text x="20" y="188.89" text-anchor="start" font-size="11.5" fill="#6843a2" font-weight="600"><tspan >应力-能量 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan></text>
+<text x="20" y="212.6" text-anchor="start" font-size="10" fill="#6B7280"><tspan >对称 (0,2)</tspan></text>
+<rect x="136" y="200" width="24" height="22" rx="4" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="148" y="212.57" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >μ</tspan></text>
+<rect x="162" y="200" width="24" height="22" rx="4" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="174" y="212.57" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >ν</tspan></text>
+<text x="129.33" y="249.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan >切空间上的张量随点 p 变化 = 张量场</tspan></text>
+<text x="129.33" y="273.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >g 定量长度，R 定量弯曲</tspan></text>
+<text x="129.33" y="297.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >三者构成黎曼几何骨架</tspan></text></g></g>
+</svg>

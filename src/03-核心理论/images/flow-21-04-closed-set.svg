@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>闭集</title>
+<defs>
+<clipPath id="k39cc97_0"><rect x="22" y="86.5" width="258.67" height="330.33" rx="4"/></clipPath>
+<clipPath id="k39cc97_1"><rect x="310.67" y="86.5" width="258.67" height="330.33" rx="4"/></clipPath>
+<clipPath id="k39cc97_2"><rect x="599.33" y="86.5" width="258.67" height="330.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">闭集</text>
+<rect x="14" y="56" width="274.67" height="360.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：补集为开集即闭集</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="360.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >性质：交闭、有限并闭</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="360.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对比：(0,1) 与 [0,1]</tspan></text>
+<g clip-path="url(#k39cc97_0)"><g transform="translate(22 86.5)"><text x="129.33" y="15.61" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan > 开 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟺ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan > 闭</tspan></text>
+<rect x="26" y="44" width="206" height="128" rx="8" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.6"/>
+<text x="42" y="65.61" text-anchor="start" font-size="13.5" fill="#2F6FD0" font-weight="700"><tspan >X</tspan></text>
+<rect x="96" y="68" width="106" height="84" rx="8" fill="#f6dac0" stroke="#E07B1F" stroke-width="1.6"/>
+<text x="149" y="119.76" text-anchor="middle" font-size="16" fill="#E07B1F" font-weight="700"><tspan >A</tspan></text>
+<text x="60" y="115.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="600"><tspan >∁A</tspan></text>
+<text x="60" y="134.32" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan >开</tspan></text>
+<text x="129.33" y="200.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0"><tspan >补集 X∖A 是开集</tspan></text>
+<text x="129.33" y="229.18" text-anchor="middle" font-size="13" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan > 是闭集</tspan></text>
+<text x="129.33" y="258.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >开与闭互为补集</tspan></text></g></g>
+<g clip-path="url(#k39cc97_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∅</tspan><tspan >、</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan > 都是闭集</tspan></text>
+<rect x="76" y="28" width="46" height="28" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="99" y="44.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan >∅</tspan></text>
+<rect x="136" y="28" width="46" height="28" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="159" y="44.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan >X</tspan></text>
+<text x="129.33" y="84.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >任意交：C₁∩C₂∩⋯ 闭</tspan></text>
+<ellipse cx="129.33" cy="140" rx="78" ry="34" fill="#ded3ef" stroke="#7A4FBF" stroke-width="1.4"/>
+<ellipse cx="129.33" cy="140" rx="52" ry="22" fill="#bca7df" stroke="#7A4FBF" stroke-width="1.4"/>
+<ellipse cx="129.33" cy="140" rx="26" ry="11" fill="#a284d2" stroke="#7A4FBF" stroke-width="1.4"/>
+<text x="129.33" y="197.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >任意多个闭集的交仍闭</tspan></text>
+<text x="129.33" y="216.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >有限并：C₁∪C₂ 闭</tspan></text>
+<circle cx="104" cy="262" r="26" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.5" fill-opacity="0.75"/>
+<circle cx="154" cy="262" r="26" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.5" fill-opacity="0.75"/>
+<text x="88" y="239.89" text-anchor="middle" font-size="11.5" fill="#a85c17" font-weight="600"><tspan >C₁</tspan></text>
+<text x="168" y="239.89" text-anchor="middle" font-size="11.5" fill="#a85c17" font-weight="600"><tspan >C₂</tspan></text>
+<text x="129.33" y="311.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >有限多个闭集的并仍闭</tspan></text></g></g>
+<g clip-path="url(#k39cc97_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >开区间 (0, 1)：开集</tspan></text>
+<line x1="6" y1="92" x2="252.67" y2="92" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="62.67" y1="88" x2="62.67" y2="96" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="62.67" y="108.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="129.33" y1="88" x2="129.33" y2="96" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129.33" y="108.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="196" y1="88" x2="196" y2="96" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="196" y="108.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="62.67" y="85" width="133.33" height="4" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="73.56" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(0,1)</tspan></text>
+<circle cx="62.67" cy="92" r="5" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.8"/>
+<text x="62.67" y="74.56" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >0</tspan></text>
+<circle cx="196" cy="92" r="5" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.8"/>
+<text x="196" y="74.56" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >1</tspan></text>
+<text x="129.33" y="137.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >端点 0、1 不包含在内</tspan></text>
+<text x="129.33" y="168.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >闭区间 [0, 1]：闭集</tspan></text>
+<line x1="6" y1="222" x2="252.67" y2="222" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="62.67" y1="218" x2="62.67" y2="226" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="62.67" y="238.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="129.33" y1="218" x2="129.33" y2="226" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129.33" y="238.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="196" y1="218" x2="196" y2="226" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="196" y="238.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="62.67" y="215" width="133.33" height="4" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="203.56" text-anchor="middle" font-size="11.5" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[0,1]</tspan></text>
+<circle cx="62.67" cy="222" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="62.67" y="204.56" text-anchor="middle" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >0</tspan></text>
+<circle cx="196" cy="222" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="196" y="204.56" text-anchor="middle" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<text x="129.33" y="267.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >端点 0、1 收进集合</tspan></text>
+<text x="129.33" y="298.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >闭集把边界也收进来</tspan></text></g></g>
+</svg>

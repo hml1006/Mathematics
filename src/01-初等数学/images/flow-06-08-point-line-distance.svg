@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 396" width="880" height="396" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>点到直线的距离公式</title>
+<defs>
+<clipPath id="kc0058fc_1"><rect x="24" y="26" width="126" height="124"/></clipPath>
+<clipPath id="k0058fc_0"><rect x="22" y="86.5" width="258.67" height="296.33" rx="4"/></clipPath>
+<clipPath id="k0058fc_1"><rect x="310.67" y="86.5" width="258.67" height="296.33" rx="4"/></clipPath>
+<clipPath id="k0058fc_2"><rect x="599.33" y="86.5" width="258.67" height="296.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">点到直线的距离公式</text>
+<rect x="14" y="56" width="274.67" height="326.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：距离是垂线段的长度</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="326.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >公式：代入绝对值与法向量模</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="326.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：绝对值保证 d≥0 并作基础工具</tspan></text>
+<g clip-path="url(#k0058fc_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >点 P₀ 到直线 l 的距离</tspan></text>
+<line x1="20" y1="180" x2="238" y2="70" stroke="#1F2933" stroke-width="2" stroke-linecap="round"/>
+<circle cx="140" cy="44" r="4.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="132" y="33.84" text-anchor="end" font-size="11" fill="#D14343" font-weight="600"><tspan >P₀(x₀,y₀)</tspan></text>
+<line x1="140" y1="44" x2="170.3" y2="104.1" stroke="#D14343" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="170.3" cy="104.1" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<polyline points="176.55,100.95 173.4,94.7 167.15,97.85" fill="none" stroke="#D14343" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="155" cy="74" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="124" y1="78" x2="155" y2="74" stroke="#D14343" stroke-width="1" stroke-linecap="round"/>
+<text x="124" y="79.8" text-anchor="middle" font-size="12" fill="#D14343"><tspan >d</tspan></text>
+<text x="232" y="73.18" text-anchor="end" font-size="13" fill="#1F2933" font-weight="700"><tspan >l</tspan></text>
+<text x="129.33" y="214.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >从 P₀ 向 l 作垂线</tspan></text>
+<text x="129.33" y="238.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >垂足处那条垂线段的长度</tspan></text>
+<text x="129.33" y="264.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan >就是 P₀ 到直线 l 的距离</tspan></text></g></g>
+<g clip-path="url(#k0058fc_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >例：l: 3x+4y−10=0，P₀(3,4)</tspan></text>
+<line x1="24" y1="138.73" x2="150" y2="138.73" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="31.13" y1="150" x2="31.13" y2="26" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="150,138.73 143,135.58 143,141.88" fill="#1F2933"/>
+<polygon points="31.13,26 27.98,33 34.28,33" fill="#1F2933"/>
+<line x1="54.91" y1="135.73" x2="54.91" y2="141.73" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="54.91" y="151.47" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="78.68" y1="135.73" x2="78.68" y2="141.73" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="78.68" y="151.47" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="102.45" y1="135.73" x2="102.45" y2="141.73" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="102.45" y="151.47" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="126.23" y1="135.73" x2="126.23" y2="141.73" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="126.23" y="151.47" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="28.13" y1="116.18" x2="34.13" y2="116.18" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="26.13" y="117.53" text-anchor="end" font-size="9" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="28.13" y1="93.64" x2="34.13" y2="93.64" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="26.13" y="94.99" text-anchor="end" font-size="9" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="28.13" y1="71.09" x2="34.13" y2="71.09" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="26.13" y="72.44" text-anchor="end" font-size="9" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="28.13" y1="48.55" x2="34.13" y2="48.55" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="26.13" y="49.9" text-anchor="end" font-size="9" fill="#1F2933"><tspan >4</tspan></text>
+<g clip-path="url(#kc0058fc_1)">
+<polyline points="31.13,82.36 31.63,82.72 32.12,83.07 32.62,83.42 33.11,83.77 33.61,84.12 34.1,84.48 34.6,84.83 35.09,85.18 35.59,85.53 36.08,85.89 36.58,86.24 37.08,86.59 37.57,86.94 38.07,87.3 38.56,87.65 39.06,88 39.55,88.35 40.05,88.7 40.54,89.06 41.04,89.41 41.53,89.76 42.03,90.11 42.52,90.47 43.02,90.82 43.51,91.17 44.01,91.52 44.5,91.88 45,92.23 45.5,92.58 45.99,92.93 46.49,93.28 46.98,93.64 47.48,93.99 47.97,94.34 48.47,94.69 48.96,95.05 49.46,95.4 49.95,95.75 50.45,96.1 50.94,96.45 51.44,96.81 51.93,97.16 52.43,97.51 52.92,97.86 53.42,98.22 53.92,98.57 54.41,98.92 54.91,99.27 55.4,99.62 55.9,99.98 56.39,100.33 56.89,100.68 57.38,101.03 57.88,101.39 58.37,101.74 58.87,102.09 59.36,102.44 59.86,102.8 60.35,103.15 60.85,103.5 61.34,103.85 61.84,104.2 62.33,104.56 62.83,104.91 63.33,105.26 63.82,105.61 64.32,105.97 64.81,106.32 65.31,106.67 65.8,107.02 66.3,107.38 66.79,107.73 67.29,108.08 67.78,108.43 68.28,108.78 68.77,109.14 69.27,109.49 69.76,109.84 70.26,110.19 70.75,110.55 71.25,110.9 71.75,111.25 72.24,111.6 72.74,111.95 73.23,112.31 73.73,112.66 74.22,113.01 74.72,113.36 75.21,113.72 75.71,114.07 76.2,114.42 76.7,114.77 77.19,115.12 77.69,115.48 78.18,115.83 78.68,116.18 79.17,116.53 79.67,116.89 80.17,117.24 80.66,117.59 81.16,117.94 81.65,118.3 82.15,118.65 82.64,119 83.14,119.35 83.63,119.7 84.13,120.06 84.62,120.41 85.12,120.76 85.61,121.11 86.11,121.47 86.6,121.82 87.1,122.17 87.59,122.52 88.09,122.88 88.58,123.23 89.08,123.58 89.58,123.93 90.07,124.28 90.57,124.64 91.06,124.99 91.56,125.34 92.05,125.69 92.55,126.05 93.04,126.4 93.54,126.75 94.03,127.1 94.53,127.45 95.02,127.81 95.52,128.16 96.01,128.51 96.51,128.86 97,129.22 97.5,129.57 98,129.92 98.49,130.27 98.99,130.62 99.48,130.98 99.98,131.33 100.47,131.68 100.97,132.03 101.46,132.39 101.96,132.74 102.45,133.09 102.95,133.44 103.44,133.8 103.94,134.15 104.43,134.5 104.93,134.85 105.42,135.2 105.92,135.56 106.42,135.91 106.91,136.26 107.41,136.61 107.9,136.97 108.4,137.32 108.89,137.67 109.39,138.02 109.88,138.38 110.38,138.73 110.87,139.08 111.37,139.43 111.86,139.78 112.36,140.14 112.85,140.49 113.35,140.84 113.84,141.19 114.34,141.55 114.83,141.9 115.33,142.25 115.83,142.6 116.32,142.95 116.82,143.31 117.31,143.66 117.81,144.01 118.3,144.36 118.8,144.72 119.29,145.07 119.79,145.42 120.28,145.77 120.78,146.12 121.27,146.48 121.77,146.83 122.26,147.18 122.76,147.53 123.25,147.89 123.75,148.24 124.25,148.59 124.74,148.94 125.24,149.3 125.73,149.65 126.23,150 126.72,150.35 127.22,150.7 127.71,151.06 128.21,151.41 128.7,151.76 129.2,152.11 129.69,152.47 130.19,152.82 130.68,153.17 131.18,153.52 131.67,153.88 132.17,154.23 132.67,154.58 133.16,154.93 133.66,155.28 134.15,155.64 134.65,155.99 135.14,156.34 135.64,156.69 136.13,157.05 136.63,157.4 137.12,157.75 137.62,158.1 138.11,158.45 138.61,158.81 139.1,159.16 139.6,159.51 140.09,159.86 140.59,160.22 141.08,160.57 141.58,160.92 142.08,161.27 142.57,161.62 143.07,161.98 143.56,162.33 144.06,162.68 144.55,163.03 145.05,163.39 145.54,163.74 146.04,164.09 146.53,164.44 147.03,164.8 147.52,165.15 148.02,165.5 148.51,165.85 149.01,166.2 149.5,166.56 150,166.91" fill="none" stroke="#1F2933" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<line x1="102.45" y1="48.55" x2="59.66" y2="102.65" stroke="#D14343" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="102.45" cy="48.55" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="59.66" cy="102.65" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<polyline points="64.55,106.13 68.27,101.43 63.38,97.95" fill="none" stroke="#D14343" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="107.45" y="38.95" text-anchor="start" font-size="10" fill="#D14343" font-weight="600"><tspan >P₀(3,4)</tspan></text>
+<text x="154" y="55.03" text-anchor="start" font-size="10.5" fill="#1F2933"><tspan >l: 3x+4y−10=0</tspan></text>
+<text x="154" y="83.03" text-anchor="start" font-size="10.5" fill="#D14343" font-weight="600"><tspan >P₀(3,4)</tspan></text>
+<text x="154" y="112.32" text-anchor="start" font-size="12" fill="#2E9E5B" font-weight="700"><tspan >d = 3</tspan></text>
+<text x="154" y="136.17" text-anchor="start" font-size="9.5" fill="#6B7280"><tspan >A=3, B=4, C=−10</tspan></text>
+<text x="129.33" y="180.22" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|3×3+4×4-10|</tspan></text>
+<text x="129.33" y="196.42" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">√(3²+4²)</tspan></text>
+<line x1="83.41" y1="183.94" x2="175.25" y2="183.94" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<text x="79.41" y="185.8" text-anchor="end" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >d =</tspan></text>
+<text x="129.33" y="228.04" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=15/5=3</tspan></text>
+<text x="129.33" y="251.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >分子取绝对值，距离非负</tspan></text>
+<text x="129.33" y="277.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >分母 √(A²+B²) 是法向量的模</tspan></text></g></g>
+<g clip-path="url(#k0058fc_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >直线两侧代入符号相反</tspan></text>
+<line x1="18" y1="120" x2="240" y2="74" stroke="#1F2933" stroke-width="2" stroke-linecap="round"/>
+<line x1="78" y1="34" x2="92.6" y2="104.5" stroke="#2E9E5B" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="170" y1="176" x2="152.6" y2="92.1" stroke="#D14343" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="78" cy="34" r="4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="170" cy="176" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="70" y="23.84" text-anchor="end" font-size="11" fill="#2E9E5B" font-weight="700"><tspan >P₀</tspan></text>
+<text x="70" y="59.89" text-anchor="end" font-size="11.5" fill="#2E9E5B" font-weight="700"><tspan >+15</tspan></text>
+<text x="180" y="167.84" text-anchor="start" font-size="11" fill="#D14343" font-weight="700"><tspan >P′</tspan></text>
+<text x="178" y="141.89" text-anchor="start" font-size="11.5" fill="#D14343" font-weight="700"><tspan >−10</tspan></text>
+<text x="236" y="76.75" text-anchor="end" font-size="12.5" fill="#1F2933" font-weight="700"><tspan >l</tspan></text>
+<text x="129.33" y="208.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|+15|/5=3,   |-10|/5=2</tspan></text>
+<text x="129.33" y="235.18" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="700"><tspan >分子取绝对值 ⇒ d ≥ 0</tspan></text>
+<text x="129.33" y="261.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >圆的切线、弦长问题的基础工具</tspan></text></g></g>
+</svg>

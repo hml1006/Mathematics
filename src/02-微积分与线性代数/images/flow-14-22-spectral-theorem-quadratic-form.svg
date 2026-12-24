@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 359" width="880" height="359" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>谱定理   二次型：对称矩阵的"体检报告"</title>
+<defs>
+<clipPath id="kc7a92c0_1"><rect x="22" y="32" width="212" height="116"/></clipPath>
+<clipPath id="kc7a92c0_2"><rect x="28" y="30" width="202" height="124"/></clipPath>
+<clipPath id="kc7a92c0_3"><rect x="28" y="30" width="204" height="108"/></clipPath>
+<clipPath id="k7a92c0_0"><rect x="22" y="86.5" width="258.67" height="258.91" rx="4"/></clipPath>
+<clipPath id="k7a92c0_1"><rect x="310.67" y="86.5" width="258.67" height="258.91" rx="4"/></clipPath>
+<clipPath id="k7a92c0_2"><rect x="599.33" y="86.5" width="258.67" height="258.91" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">谱定理   二次型：对称矩阵的"体检报告"</text>
+<rect x="14" y="56" width="274.67" height="289.41" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >谱定理：实对称有正交特征向量</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="289.41" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >二次型：xᵀAx 描述椭圆与双曲线</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="289.41" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >应用：PCA 降维、正定判稳定</tspan></text>
+<g clip-path="url(#k7a92c0_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >实对称矩阵 A = Aᵀ</tspan></text>
+<line x1="22" y1="96.44" x2="234" y2="96.44" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="124.58" y1="148" x2="124.58" y2="32" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="234,96.44 227,93.29 227,99.59" fill="#1F2933"/>
+<polygon points="124.58,32 121.43,39 127.73,39" fill="#1F2933"/>
+<line x1="124.58" y1="96.44" x2="188.56" y2="56.25" stroke="#2F6FD0" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="192.97,53.48 185.91,54.46 189.02,59.42" fill="#2F6FD0"/>
+<line x1="124.58" y1="96.44" x2="60.6" y2="56.25" stroke="#E07B1F" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="56.19,53.48 60.14,59.42 63.25,54.46" fill="#E07B1F"/>
+<polyline points="133.05,91.12 124.58,85.81 116.11,91.12" fill="none" stroke="#7A4FBF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="194.97" y="44.94" text-anchor="start" font-size="11" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-size="7.7" dy="2.2">1</tspan></text>
+<text x="54.19" y="44.94" text-anchor="end" font-size="11" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-size="7.7" dy="2.2">2</tspan></text>
+<text x="129.33" y="172.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Aq</tspan><tspan font-size="8.4" dy="2.4">1</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=3</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-size="8.4" dy="2.4">1</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,   </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Aq</tspan><tspan font-size="8.4" dy="2.4">2</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-size="8.4" dy="2.4">2</tspan></text>
+<text x="129.33" y="198.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-size="8.4" dy="2.4">1</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊥ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-size="8.4" dy="2.4">2</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,   </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Λ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-size="8.4" dy="-5.04">T</tspan></text>
+<text x="129.33" y="225.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >互相垂直的特征向量组成正交基</tspan></text></g></g>
+<g clip-path="url(#k7a92c0_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >等值线 xᵀAx = c 的形状</tspan></text>
+<line x1="28" y1="92" x2="230" y2="92" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="129" y1="154" x2="129" y2="30" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="230,92 223,88.85 223,95.15" fill="#1F2933"/>
+<polygon points="129,30 125.85,37 132.15,37" fill="#1F2933"/>
+<polyline points="167.27,92 167.12,87.64 166.69,83.3 165.96,79.04 164.96,74.87 163.68,70.84 162.14,66.96 160.35,63.28 158.31,59.81 156.06,56.59 153.6,53.64 150.95,50.98 148.13,48.63 145.17,46.61 142.09,44.94 138.9,43.63 135.65,42.68 132.34,42.11 129,41.92 125.66,42.11 122.35,42.68 119.1,43.63 115.91,44.94 112.83,46.61 109.87,48.63 107.05,50.98 104.4,53.64 101.94,56.59 99.69,59.81 97.65,63.28 95.86,66.96 94.32,70.84 93.04,74.87 92.04,79.04 91.31,83.3 90.88,87.64 90.73,92 90.88,96.36 91.31,100.7 92.04,104.96 93.04,109.13 94.32,113.16 95.86,117.04 97.65,120.72 99.69,124.19 101.94,127.41 104.4,130.36 107.05,133.02 109.87,135.37 112.83,137.39 115.91,139.06 119.1,140.37 122.35,141.32 125.66,141.89 129,142.08 132.34,141.89 135.65,141.32 138.9,140.37 142.09,139.06 145.17,137.39 148.13,135.37 150.95,133.02 153.6,130.36 156.06,127.41 158.31,124.19 160.35,120.72 162.14,117.04 163.68,113.16 164.96,109.13 165.96,104.96 166.69,100.7 167.12,96.36 167.27,92" fill="none" stroke="#2F6FD0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="223.99,148.04 220.18,144.3 216.48,140.57 212.92,136.83 209.5,133.09 206.24,129.36 203.17,125.62 200.31,121.89 197.7,118.15 195.34,114.42 193.28,110.68 191.55,106.94 190.16,103.21 189.16,99.47 188.54,95.74 188.34,92 188.54,88.26 189.16,84.53 190.16,80.79 191.55,77.06 193.28,73.32 195.34,69.58 197.7,65.85 200.31,62.11 203.17,58.38 206.24,54.64 209.5,50.91 212.92,47.17 216.48,43.43 220.18,39.7 223.99,35.96" fill="none" stroke="#E07B1F" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polyline points="34.01,148.04 37.82,144.3 41.52,140.57 45.08,136.83 48.5,133.09 51.76,129.36 54.83,125.62 57.69,121.89 60.3,118.15 62.66,114.42 64.72,110.68 66.45,106.94 67.84,103.21 68.84,99.47 69.46,95.74 69.66,92 69.46,88.26 68.84,84.53 67.84,80.79 66.45,77.06 64.72,73.32 62.66,69.58 60.3,65.85 57.69,62.11 54.83,58.38 51.76,54.64 48.5,50.91 45.08,47.17 41.52,43.43 37.82,39.7 34.01,35.96" fill="none" stroke="#E07B1F" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="129.33" y="178.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="-5.04">T</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ax</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=3</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="2.4">1</tspan><tspan font-size="8.4" dy="-7.44">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="2.4">2</tspan><tspan font-size="8.4" dy="-7.44">2</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1</tspan></text>
+<text x="129.33" y="203.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan >正定 ⇒ 椭圆</tspan></text>
+<text x="129.33" y="229.89" text-anchor="middle" font-size="11.5" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan font-size="8.05" dy="-7.13">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.05" dy="2.3">2</tspan><tspan font-size="8.05" dy="-7.13">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1</tspan><tspan >：不定 ⇒ 双曲线</tspan></text></g></g>
+<g clip-path="url(#k7a92c0_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >数据点云：沿主方向拉得最长</tspan></text>
+<line x1="28" y1="84" x2="232" y2="84" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="130" y1="138" x2="130" y2="30" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="232,84 225,80.85 225,87.15" fill="#1F2933"/>
+<polygon points="130,30 126.85,37 133.15,37" fill="#1F2933"/>
+<circle cx="55.82" cy="100.2" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="74.36" cy="108.3" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="92.91" cy="92.1" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="106.82" cy="97.5" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="120.73" cy="86.7" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="139.27" cy="78.6" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="153.18" cy="82.65" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="171.73" cy="70.5" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="190.27" cy="73.2" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="204.18" cy="62.4" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="130" y1="84" x2="205.76" y2="61.81" stroke="#D14343" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="211.14,60.24 203.53,59.18 205.3,65.23" fill="#D14343"/>
+<line x1="130" y1="84" x2="114.5" y2="62.56" stroke="#2E9E5B" stroke-width="2" stroke-linecap="round"/>
+<polygon points="111.45,58.35 112.89,65.33 117.63,61.9" fill="#2E9E5B"/>
+<text x="129.33" y="162.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan >保留少数主方向 → PCA 降维</tspan></text>
+<text x="129.33" y="189.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >λ &gt; 0（正定）⇒ 系统稳定</tspan></text>
+<text x="129.33" y="215.89" text-anchor="middle" font-size="11.5" fill="#E07B1F"><tspan >λ 有正有负 ⇒ 不定</tspan></text>
+<text x="129.33" y="241.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >二次型正定与否是稳定性的体检报告</tspan></text></g></g>
+</svg>

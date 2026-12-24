@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>范数与距离</title>
+<defs>
+<clipPath id="kc55db8b_1"><rect x="32" y="30" width="214.67" height="142"/></clipPath>
+<clipPath id="kc55db8b_2"><rect x="32" y="30" width="214.67" height="140"/></clipPath>
+<clipPath id="kc55db8b_3"><rect x="32" y="32" width="212.67" height="124"/></clipPath>
+<clipPath id="k55db8b_0"><rect x="22" y="86.5" width="258.67" height="329.99" rx="4"/></clipPath>
+<clipPath id="k55db8b_1"><rect x="310.67" y="105" width="258.67" height="311.49" rx="4"/></clipPath>
+<clipPath id="k55db8b_2"><rect x="599.33" y="86.5" width="258.67" height="329.99" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">范数与距离</text>
+<rect x="14" y="56" width="274.67" height="360.49" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >范数：由内积开方得向量长度</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="360.49" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="49" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >距</tspan><tspan >离</tspan><tspan >：</tspan><tspan >d</tspan><tspan >(</tspan><tspan >u</tspan><tspan >,</tspan><tspan >v</tspan><tspan >)</tspan><tspan >=</tspan><tspan >‖</tspan><tspan >u</tspan><tspan >−</tspan><tspan >v</tspan><tspan >‖</tspan><tspan >，</tspan><tspan >满</tspan><tspan >足</tspan><tspan >三</tspan><tspan >角</tspan><tspan >不</tspan><tspan >等</tspan></text>
+<text x="336.67" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >式</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="360.49" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Cauchy-Schwarz：影子不超过本人</tspan></text>
+<g clip-path="url(#k55db8b_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >由内积诱导范数：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖=√(⟨ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟩)</tspan></text>
+<line x1="53.47" y1="30" x2="53.47" y2="172" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="182.27" y1="30" x2="182.27" y2="172" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="159.09" x2="246.67" y2="159.09" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="55.82" x2="246.67" y2="55.82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="159.09" x2="246.67" y2="159.09" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="53.47" y1="172" x2="53.47" y2="30" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="246.67,159.09 239.67,155.94 239.67,162.24" fill="#1F2933"/>
+<polygon points="53.47,30 50.32,37 56.62,37" fill="#1F2933"/>
+<text x="48.47" y="170.83" text-anchor="end" font-size="9" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="182.27" y1="156.09" x2="182.27" y2="162.09" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="182.27" y="171.83" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="50.47" y1="55.82" x2="56.47" y2="55.82" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="48.47" y="57.17" text-anchor="end" font-size="9" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="53.47" y1="159.09" x2="177.59" y2="59.57" stroke="#D14343" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="182.27,55.82 174.3,57.88 178.53,63.14" fill="#D14343"/>
+<line x1="182.27" y1="159.09" x2="182.27" y2="55.82" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="53.47" y1="159.09" x2="182.27" y2="159.09" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="53.47" y1="159.09" x2="53.47" y2="55.82" stroke="#2E9E5B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="117.87" y="174.52" text-anchor="middle" font-size="9.8" fill="#2F6FD0" font-weight="600"><tspan >3</tspan></text>
+<text x="45.47" y="115.88" text-anchor="end" font-size="9.8" fill="#2E9E5B" font-weight="600"><tspan >4</tspan></text>
+<circle cx="182.27" cy="55.82" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="176.27" y="46.42" text-anchor="end" font-size="10" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(3,4)</tspan></text>
+<text x="130.75" y="116.48" text-anchor="middle" font-size="10.5" fill="#D14343" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖=5</tspan></text>
+<text x="129.33" y="203.46" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖=√(3²+4²)=√25=5</tspan></text>
+<rect x="14" y="222" width="230.67" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="239.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="700"><tspan >范数就是向量的长度</tspan></text>
+<text x="129.33" y="274.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >长度由此定义，夹角也由此而来</tspan></text></g></g>
+<g clip-path="url(#k55db8b_1)"><g transform="translate(310.67 105)"><text x="129.33" y="13.46" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=‖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan >：差的范数</tspan></text>
+<line x1="53.47" y1="30" x2="53.47" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="182.27" y1="30" x2="182.27" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="157.27" x2="246.67" y2="157.27" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="55.45" x2="246.67" y2="55.45" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="157.27" x2="246.67" y2="157.27" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="53.47" y1="170" x2="53.47" y2="30" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="246.67,157.27 239.67,154.12 239.67,160.42" fill="#1F2933"/>
+<polygon points="53.47,30 50.32,37 56.62,37" fill="#1F2933"/>
+<text x="48.47" y="169.01" text-anchor="end" font-size="9" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="182.27" y1="154.27" x2="182.27" y2="160.27" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="182.27" y="170.01" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="50.47" y1="55.45" x2="56.47" y2="55.45" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="48.47" y="56.8" text-anchor="end" font-size="9" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="53.47" y1="157.27" x2="182.27" y2="157.27" stroke="#2F6FD0" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="182.27" y1="157.27" x2="182.27" y2="55.45" stroke="#2E9E5B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="53.47" y1="157.27" x2="182.27" y2="55.45" stroke="#D14343" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="53.47" cy="157.27" r="4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="182.27" cy="157.27" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="182.27" cy="55.45" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="47.47" y="143.95" text-anchor="end" font-size="9.5" fill="#1F2933" font-weight="700"><tspan >O</tspan></text>
+<text x="177.27" y="143.95" text-anchor="end" font-size="9.5" fill="#2F6FD0" font-weight="700"><tspan >A</tspan></text>
+<text x="190.27" y="56.88" text-anchor="start" font-size="9.5" fill="#D14343" font-weight="700"><tspan >B</tspan></text>
+<text x="117.87" y="147.7" text-anchor="middle" font-size="9.8" fill="#2F6FD0" font-weight="600"><tspan >3</tspan></text>
+<text x="188.27" y="114.79" text-anchor="start" font-size="9.8" fill="#2E9E5B" font-weight="600"><tspan >4</tspan></text>
+<text x="104.99" y="107.33" text-anchor="middle" font-size="10" fill="#D14343" font-weight="700"><tspan >5</tspan></text>
+<text x="129.33" y="199.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">O</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=‖(3,4)‖=5</tspan></text>
+<text x="129.33" y="223.03" text-anchor="middle" font-size="10.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">5≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">O</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=3+4</tspan></text>
+<rect x="12" y="242" width="234.67" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129.33" y="260.53" text-anchor="middle" font-size="10.2" fill="#1F2933" font-weight="600"><tspan >非负 · 对称 · 三角不等式</tspan></text>
+<text x="129.33" y="294.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >距离 = 两点之差的长度</tspan></text></g></g>
+<g clip-path="url(#k55db8b_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|⟨ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟩|≤‖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖‖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan></text>
+<line x1="52.25" y1="32" x2="52.25" y2="156" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="102.89" y1="32" x2="102.89" y2="156" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="153.52" y1="32" x2="153.52" y2="156" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="204.16" y1="32" x2="204.16" y2="156" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="145.67" x2="244.67" y2="145.67" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="94" x2="244.67" y2="94" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="42.33" x2="244.67" y2="42.33" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="145.67" x2="244.67" y2="145.67" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="52.25" y1="156" x2="52.25" y2="32" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="244.67,145.67 237.67,142.52 237.67,148.82" fill="#1F2933"/>
+<polygon points="52.25,32 49.1,39 55.4,39" fill="#1F2933"/>
+<text x="47.25" y="157.41" text-anchor="end" font-size="9" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="102.89" y1="142.67" x2="102.89" y2="148.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="102.89" y="158.41" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="153.52" y1="142.67" x2="153.52" y2="148.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="153.52" y="158.41" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="204.16" y1="142.67" x2="204.16" y2="148.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="204.16" y="158.41" text-anchor="middle" font-size="9" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="49.25" y1="94" x2="55.25" y2="94" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="47.25" y="95.35" text-anchor="end" font-size="9" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="49.25" y1="42.33" x2="55.25" y2="42.33" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="47.25" y="43.68" text-anchor="end" font-size="9" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="52.25" y1="145.67" x2="199.53" y2="45.48" stroke="#2F6FD0" stroke-width="2.3" stroke-linecap="round"/>
+<polygon points="204.16,42.33 196.6,43.67 200.14,48.88" fill="#2F6FD0"/>
+<line x1="52.25" y1="145.67" x2="97.69" y2="145.67" stroke="#2E9E5B" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="102.89,145.67 96.39,142.74 96.39,148.59" fill="#2E9E5B"/>
+<line x1="204.16" y1="42.33" x2="204.16" y2="145.67" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="52.25" y1="141.67" x2="204.16" y2="141.67" stroke="#E07B1F" stroke-width="4" stroke-linecap="round"/>
+<text x="143.4" y="109.92" text-anchor="middle" font-size="9.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(3,4)</tspan></text>
+<text x="77.57" y="137.58" text-anchor="middle" font-size="9.2" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(1,0)</tspan></text>
+<text x="153.52" y="137.84" text-anchor="middle" font-size="9.5" fill="#E07B1F" font-weight="700"><tspan >影子 3</tspan></text>
+<text x="234.54" y="101.91" text-anchor="end" font-size="9.2" fill="#2F6FD0" font-weight="600"><tspan >‖u‖=5</tspan></text>
+<text x="129.33" y="181.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|⟨ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟩|=|3|=3≤5×1</tspan></text>
+<text x="129.33" y="206.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >投影长度 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(|⟨ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟩|)/(‖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖)≤‖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan></text>
+<rect x="12" y="228" width="234.67" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="246.5" text-anchor="middle" font-size="10" fill="#1F2933" font-weight="700"><tspan >等号成立 ⇔ u, v 线性相关</tspan></text>
+<text x="129.33" y="280.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >所以 cosθ 一定落在 [−1, 1] 内</tspan></text></g></g>
+</svg>

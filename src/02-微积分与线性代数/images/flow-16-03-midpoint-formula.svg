@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 404" width="880" height="404" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>中点公式</title>
+<defs>
+<clipPath id="k00c4b5_0"><rect x="22" y="86.5" width="258.67" height="304.2" rx="4"/></clipPath>
+<clipPath id="k00c4b5_1"><rect x="310.67" y="86.5" width="258.67" height="304.2" rx="4"/></clipPath>
+<clipPath id="k00c4b5_2"><rect x="599.33" y="86.5" width="258.67" height="304.2" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">中点公式</text>
+<rect x="14" y="56" width="274.67" height="334.7" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >要求：到两端距离相等</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="334.7" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >平均：三个坐标各自取平均</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="334.7" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >向量：OP₁+OP₂ = 2OM</tspan></text>
+<g clip-path="url(#k00c4b5_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >中点 M 到两端距离相等</tspan></text>
+<line x1="34" y1="86" x2="224" y2="86" stroke="#1F2933" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="34" cy="86" r="5.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="34" y="70.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="8.4" dy="2.4">1</tspan></text>
+<circle cx="129" cy="86" r="5.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="129" y="70.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan></text>
+<circle cx="224" cy="86" r="5.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="224" y="70.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="8.4" dy="2.4">2</tspan></text>
+<line x1="81.5" y1="79" x2="81.5" y2="93" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="176.5" y1="79" x2="176.5" y2="93" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M34 104 Q34 109 39 109 L76.5 109 Q81.5 109 81.5 114 Q81.5 109 86.5 109 L124 109 Q129 109 129 104" fill="none" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="81.5" y="128.46" text-anchor="middle" font-size="11" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="7.7" dy="2.2">1</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan></text>
+<path d="M129 104 Q129 109 134 109 L171.5 109 Q176.5 109 176.5 114 Q176.5 109 181.5 109 L219 109 Q224 109 224 104" fill="none" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="176.5" y="128.46" text-anchor="middle" font-size="11" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">MP</tspan><tspan font-size="7.7" dy="2.2">2</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan></text>
+<rect x="40" y="160" width="178" height="36" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="179.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="8.75" dy="2.5">1</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">MP</tspan><tspan font-size="8.75" dy="2.5">2</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan></text>
+<text x="129.33" y="225.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >M 站在线段正中间</tspan></text>
+<text x="129.33" y="251.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >两段一样长：各占一半</tspan></text>
+<text x="129.33" y="277.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >偏左或偏右都不满足</tspan></text></g></g>
+<g clip-path="url(#k00c4b5_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >三个坐标各自取平均</tspan></text>
+<text x="129.33" y="34.6" text-anchor="middle" font-size="10" fill="#2F6FD0"><tspan >x：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1</tspan><tspan > 与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">5</tspan><tspan > 平均得 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3</tspan></text>
+<line x1="36" y1="60" x2="240" y2="60" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="70" cy="60" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="70" y="78.6" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >1</tspan></text>
+<circle cx="190" cy="60" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="190" y="78.6" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >5</tspan></text>
+<circle cx="130" cy="60" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="130" y="78.6" text-anchor="middle" font-size="10" fill="#E07B1F" font-weight="600"><tspan >3</tspan></text>
+<line x1="70" y1="48" x2="126.4" y2="48" stroke="#2F6FD0" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<polygon points="130,48 125.5,45.98 125.5,50.02" fill="#2F6FD0"/>
+<line x1="190" y1="48" x2="133.6" y2="48" stroke="#2F6FD0" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<polygon points="130,48 134.5,50.02 134.5,45.98" fill="#2F6FD0"/>
+<text x="129.33" y="100.6" text-anchor="middle" font-size="10" fill="#2E9E5B"><tspan >y：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan > 与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">8</tspan><tspan > 平均得 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">5</tspan></text>
+<line x1="36" y1="126" x2="240" y2="126" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="63.68" cy="126" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="63.68" y="144.6" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >2</tspan></text>
+<circle cx="196.32" cy="126" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="196.32" y="144.6" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >8</tspan></text>
+<circle cx="130" cy="126" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="130" y="144.6" text-anchor="middle" font-size="10" fill="#E07B1F" font-weight="600"><tspan >5</tspan></text>
+<line x1="63.68" y1="114" x2="126.4" y2="114" stroke="#2F6FD0" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<polygon points="130,114 125.5,111.97 125.5,116.03" fill="#2F6FD0"/>
+<line x1="196.32" y1="114" x2="133.6" y2="114" stroke="#2F6FD0" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<polygon points="130,114 134.5,116.03 134.5,111.97" fill="#2F6FD0"/>
+<text x="129.33" y="166.6" text-anchor="middle" font-size="10" fill="#E07B1F"><tspan >z：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3</tspan><tspan > 与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">7</tspan><tspan > 平均得 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">5</tspan></text>
+<line x1="36" y1="192" x2="240" y2="192" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="70" cy="192" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="70" y="210.6" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >3</tspan></text>
+<circle cx="190" cy="192" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="190" y="210.6" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >7</tspan></text>
+<circle cx="130" cy="192" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="130" y="210.6" text-anchor="middle" font-size="10" fill="#E07B1F" font-weight="600"><tspan >5</tspan></text>
+<line x1="70" y1="180" x2="126.4" y2="180" stroke="#2F6FD0" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<polygon points="130,180 125.5,177.97 125.5,182.03" fill="#2F6FD0"/>
+<line x1="190" y1="180" x2="133.6" y2="180" stroke="#2F6FD0" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<polygon points="130,180 134.5,182.03 134.5,177.97" fill="#2F6FD0"/>
+<text x="129.33" y="245.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">((</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₁+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₂)/2,(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₁+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₂)/2,(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₁+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₂)/2)</tspan></text>
+<text x="129.33" y="281.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >例：x、y、z 三根各取中点</tspan></text></g></g>
+<g clip-path="url(#k00c4b5_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >向量和的一半 = 中点</tspan></text>
+<text x="129.33" y="36.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">OP</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₁⃗+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">OP</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₂⃗=2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">OM</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⃗</tspan></text>
+<polygon points="32,212 88,184 192,96 136,124" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.4" fill-opacity="0.18"/>
+<line x1="32" y1="212" x2="83.71" y2="186.15" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="88,184 81.43,184.27 83.84,189.1" fill="#2F6FD0"/>
+<line x1="32" y1="212" x2="132.34" y2="127.1" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="136,124 129.68,125.81 133.16,129.94" fill="#2E9E5B"/>
+<line x1="32" y1="212" x2="188.11" y2="98.82" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="192,96 185.56,97.34 188.73,101.71" fill="#E07B1F"/>
+<line x1="88" y1="184" x2="136" y2="124" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="32" y1="212" x2="108.11" y2="156.82" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<polygon points="112,154 105.56,155.34 108.73,159.71" fill="#D14343"/>
+<circle cx="112" cy="154" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="24" y="225.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">O</tspan></text>
+<text x="90" y="203.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="7.35" dy="2.1">1</tspan></text>
+<text x="130" y="117.03" text-anchor="middle" font-size="10.5" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="7.35" dy="2.1">2</tspan></text>
+<text x="122" y="171.46" text-anchor="start" font-size="11" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan></text>
+<text x="198" y="96.6" text-anchor="end" font-size="10" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="7" dy="2">1</tspan><tspan dy="-2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="7" dy="2">2</tspan></text>
+<rect x="18" y="224" width="222" height="34" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="129" y="242.65" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">OP</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₁⃗+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">OP</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₂⃗)/2</tspan></text>
+<text x="129.33" y="286.6" text-anchor="middle" font-size="10" fill="#D14343"><tspan >注意：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₂-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₁)/2</tspan><tspan > 只是半长，不是中点</tspan></text></g></g>
+</svg>

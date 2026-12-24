@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 366" width="880" height="366" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>凸组合与凸集</title>
+<defs>
+<clipPath id="kc9cf771_1"><rect x="34" y="22" width="204" height="128"/></clipPath>
+<clipPath id="k9cf771_0"><rect x="22" y="86.5" width="258.67" height="265.62" rx="4"/></clipPath>
+<clipPath id="k9cf771_1"><rect x="310.67" y="86.5" width="258.67" height="265.62" rx="4"/></clipPath>
+<clipPath id="k9cf771_2"><rect x="599.33" y="86.5" width="258.67" height="265.62" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">凸组合与凸集</text>
+<rect x="14" y="56" width="274.67" height="296.12" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：cᵢ≥0 缩到线段</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="296.12" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >凸集：含任意两点的线段</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="296.12" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >凸包：含 S 的最小凸集 conv(S)</tspan></text>
+<g clip-path="url(#k9cf771_0)"><g transform="translate(22 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >凸组合 = 仿射组合再加 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="8.05" dy="2.3">i</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥0</tspan></text>
+<line x1="68" y1="22" x2="68" y2="150" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="116.57" y1="22" x2="116.57" y2="150" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="165.14" y1="22" x2="165.14" y2="150" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="213.71" y1="22" x2="213.71" y2="150" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="34" y1="128.67" x2="238" y2="128.67" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="34" y1="86" x2="238" y2="86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="34" y1="43.33" x2="238" y2="43.33" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="34" y1="128.67" x2="238" y2="128.67" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="68" y1="150" x2="68" y2="22" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="238,128.67 231,125.52 231,131.82" fill="#1F2933"/>
+<polygon points="68,22 64.85,29 71.15,29" fill="#1F2933"/>
+<text x="63" y="142.13" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="116.57" y1="125.67" x2="116.57" y2="131.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="116.57" y="143.13" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="165.14" y1="125.67" x2="165.14" y2="131.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="165.14" y="143.13" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="213.71" y1="125.67" x2="213.71" y2="131.67" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="213.71" y="143.13" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="65" y1="86" x2="71" y2="86" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="63" y="87.65" text-anchor="end" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="65" y1="43.33" x2="71" y2="43.33" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="63" y="44.98" text-anchor="end" font-size="11" fill="#1F2933"><tspan >2</tspan></text>
+<g clip-path="url(#kc9cf771_1)">
+<polyline points="34,173.47 34.85,172.35 35.7,171.23 36.55,170.11 37.4,168.99 38.25,167.87 39.1,166.75 39.95,165.63 40.8,164.51 41.65,163.39 42.5,162.27 43.35,161.15 44.2,160.03 45.05,158.91 45.9,157.79 46.75,156.67 47.6,155.55 48.45,154.43 49.3,153.31 50.15,152.19 51,151.07 51.85,149.95 52.7,148.83 53.55,147.71 54.4,146.59 55.25,145.47 56.1,144.35 56.95,143.23 57.8,142.11 58.65,140.99 59.5,139.87 60.35,138.75 61.2,137.63 62.05,136.51 62.9,135.39 63.75,134.27 64.6,133.15 65.45,132.03 66.3,130.91 67.15,129.79 68,128.67 68.85,127.55 69.7,126.43 70.55,125.31 71.4,124.19 72.25,123.07 73.1,121.95 73.95,120.83 74.8,119.71 75.65,118.59 76.5,117.47 77.35,116.35 78.2,115.23 79.05,114.11 79.9,112.99 80.75,111.87 81.6,110.75 82.45,109.63 83.3,108.51 84.15,107.39 85,106.27 85.85,105.15 86.7,104.03 87.55,102.91 88.4,101.79 89.25,100.67 90.1,99.55 90.95,98.43 91.8,97.31 92.65,96.19 93.5,95.07 94.35,93.95 95.2,92.83 96.05,91.71 96.9,90.59 97.75,89.47 98.6,88.35 99.45,87.23 100.3,86.11 101.15,84.99 102,83.87 102.85,82.75 103.7,81.63 104.55,80.51 105.4,79.39 106.25,78.27 107.1,77.15 107.95,76.03 108.8,74.91 109.65,73.79 110.5,72.67 111.35,71.55 112.2,70.43 113.05,69.31 113.9,68.19 114.75,67.07 115.6,65.95 116.45,64.83 117.3,63.71 118.15,62.59 119,61.47 119.85,60.35 120.7,59.23 121.55,58.11 122.4,56.99 123.25,55.87 124.1,54.75 124.95,53.63 125.8,52.51 126.65,51.39 127.5,50.27 128.35,49.15 129.2,48.03 130.05,46.91 130.9,45.79 131.75,44.67 132.6,43.55 133.45,42.43 134.3,41.31 135.15,40.19 136,39.07 136.85,37.95 137.7,36.83 138.55,35.71 139.4,34.59 140.25,33.47 141.1,32.35 141.95,31.23 142.8,30.11 143.65,28.99 144.5,27.87 145.35,26.75 146.2,25.63 147.05,24.51 147.9,23.39 148.75,22.27 149.6,21.15 150.45,20.03 151.3,18.91 152.15,17.79 153,16.67 153.85,15.55 154.7,14.43 155.55,13.31 156.4,12.19 157.25,11.07 158.1,9.95 158.95,8.83 159.8,7.71 160.65,6.59 161.5,5.47 162.35,4.35 163.2,3.23 164.05,2.11 164.9,0.99 165.75,-0.13 166.6,-1.25 167.45,-2.37 168.3,-3.49 169.15,-4.61 170,-5.73 170.85,-6.85 171.7,-7.97 172.55,-9.09 173.4,-10.21 174.25,-11.33 175.1,-12.45 175.95,-13.57 176.8,-14.69 177.65,-15.81 178.5,-16.93 179.35,-18.05 180.2,-19.17 181.05,-20.29 181.9,-21.41 182.75,-22.53 183.6,-23.65 184.45,-24.77 185.3,-25.89 186.15,-27.01 187,-28.13 187.85,-29.25 188.7,-30.37 189.55,-31.49 190.4,-32.61 191.25,-33.73 192.1,-34.85 192.95,-35.97 193.8,-37.09 194.65,-38.21 195.5,-39.33 196.35,-40.45 197.2,-41.57 198.05,-42.69 198.9,-43.81 199.75,-44.93 200.6,-46.05 201.45,-47.17 202.3,-48.29 203.15,-49.41 204,-50.53 204.85,-51.65 205.7,-52.77 206.55,-53.89 207.4,-55.01 208.25,-56.13 209.1,-57.25 209.95,-58.37 210.8,-59.49 211.65,-60.61 212.5,-61.73 213.35,-62.85 214.2,-63.97 215.05,-65.09 215.9,-66.21 216.75,-67.33 217.6,-68.45 218.45,-69.57 219.3,-70.69 220.15,-71.81 221,-72.93 221.85,-74.05 222.7,-75.17 223.55,-76.29 224.4,-77.41 225.25,-78.53 226.1,-79.65 226.95,-80.77 227.8,-81.89 228.65,-83.01 229.5,-84.13 230.35,-85.25 231.2,-86.37 232.05,-87.49 232.9,-88.61 233.75,-89.73 234.6,-90.85 235.45,-91.97 236.3,-93.09 237.15,-94.21 238,-95.33" fill="none" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3"/>
+</g>
+<line x1="68" y1="128.67" x2="213.71" y2="43.33" stroke="#2E9E5B" stroke-width="3" stroke-linecap="round"/>
+<circle cx="68" cy="128.67" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="213.71" cy="43.33" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="126.29" cy="94.53" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="60" y="116.32" text-anchor="end" font-size="11" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="7.7" dy="2.2">1</tspan></text>
+<text x="213.71" y="44.79" text-anchor="middle" font-size="11" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="7.7" dy="2.2">2</tspan></text>
+<text x="134.29" y="94.18" text-anchor="start" font-size="11" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan></text>
+<text x="129.33" y="189.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0.6</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="7.7" dy="2.2">1</tspan><tspan dy="-2.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+0.4</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="7.7" dy="2.2">2</tspan><tspan dy="-2.2">：系数非负 ⇒ 在线段上</tspan></text>
+<text x="129.33" y="213.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >灰虚线是整条直线（仿射，允许负系数）</tspan></text>
+<text x="129.33" y="239.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >非负约束把整条直线缩到线段</tspan></text></g></g>
+<g clip-path="url(#k9cf771_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan > 含任意两点的整条线段</tspan></text>
+<circle cx="72" cy="66" r="42" fill="#d9eee1" stroke="#2E9E5B" stroke-width="1.6"/>
+<line x1="50" y1="50" x2="94" y2="82" stroke="#1F2933" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="50" cy="50" r="4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="94" cy="82" r="4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="72" y="128.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >凸集 ✓</tspan></text>
+<polygon points="150,24 216,24 216,56 182,56 182,106 150,106" fill="#f7dddd" stroke="#D14343" stroke-width="1.6"/>
+<line x1="206" y1="30" x2="156" y2="100" stroke="#1F2933" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="206" cy="30" r="4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="156" cy="100" r="4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<line x1="183" y1="58" x2="195" y2="70" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="183" y1="70" x2="195" y2="58" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<text x="183" y="128.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan >不凸 ✗</tspan></text>
+<text x="129.33" y="155.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >线段在集合内 ⇒ 凸；出界 ⇒ 不凸</tspan></text>
+<text x="129.33" y="184.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >线段、球、闭区间都是凸集</tspan></text>
+<text x="129.33" y="209.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >凸集 = 两点之间必是线段且不越界</tspan></text>
+<text x="129.33" y="235.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >最优化里极值总在边界，且无局部极小陷阱</tspan></text></g></g>
+<g clip-path="url(#k9cf771_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >凸包 conv</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > = 含 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan > 的最小凸集</tspan></text>
+<polygon points="32,64 74,32 124,42 154,84 116,116 56,110" fill="#faeadb" stroke="#E07B1F" stroke-width="1.8"/>
+<circle cx="32" cy="64" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="74" cy="32" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="124" cy="42" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="154" cy="84" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="116" cy="116" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="56" cy="110" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="70" cy="72" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="102" cy="88" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="95" y="141.18" text-anchor="middle" font-size="13" fill="#E07B1F" font-weight="600"><tspan >conv</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="170.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">= </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan > 中点的所有凸组合之集</tspan></text>
+<text x="129.33" y="195.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >有限点集的凸包叫多胞形</tspan></text>
+<text x="129.33" y="221.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > 个仿射无关点的凸包叫 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan >-单形</tspan></text>
+<text x="129.33" y="247.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >最小凸集：再小就装不下 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan></text></g></g>
+</svg>

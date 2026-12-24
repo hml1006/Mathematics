@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 404" width="880" height="404" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>平面向量基本定理（基底）</title>
+<defs>
+<clipPath id="ka48b77_0"><rect x="22" y="86.5" width="258.67" height="304.33" rx="4"/></clipPath>
+<clipPath id="ka48b77_1"><rect x="310.67" y="86.5" width="258.67" height="304.33" rx="4"/></clipPath>
+<clipPath id="ka48b77_2"><rect x="599.33" y="86.5" width="258.67" height="304.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">平面向量基本定理（基底）</text>
+<rect x="14" y="56" width="274.67" height="334.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：两个不共线向量构成基底</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="334.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >分解：a=λ₁e₁+λ₂e₂ 唯一</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="334.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >坐标：正交单位基底下就是坐标</tspan></text>
+<g clip-path="url(#ka48b77_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >两个不共线的向量</tspan></text>
+<line x1="40" y1="190" x2="194.57" y2="151.36" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="200,150 192.45,148.64 193.97,154.75" fill="#2F6FD0"/>
+<line x1="40" y1="190" x2="97.79" y2="55.15" stroke="#2E9E5B" stroke-width="2" stroke-linecap="round"/>
+<polygon points="100,50 94.35,55.19 100.14,57.67" fill="#2E9E5B"/>
+<circle cx="40" cy="190" r="3.8" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<path d="M65.22 183.69 A26 26 0 0 0 50.24 166.1" fill="none" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66.65" y="169.03" text-anchor="middle" font-size="11.5" fill="#D14343"><tspan >θ</tspan></text>
+<text x="126" y="164.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="700"><tspan >e₁</tspan></text>
+<text x="58" y="124.75" text-anchor="end" font-size="12.5" fill="#2E9E5B" font-weight="700"><tspan >e₂</tspan></text>
+<text x="32" y="207.46" text-anchor="end" font-size="11" fill="#1F2933" font-weight="600"><tspan >O</tspan></text>
+<text x="129.33" y="222.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >两向量不共线</tspan></text>
+<text x="129.33" y="248.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >构成平面的一组基底</tspan></text>
+<text x="129.33" y="273.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >共线或含零向量则不行</tspan></text></g></g>
+<g clip-path="url(#ka48b77_1)"><g transform="translate(310.67 86.5)"><line x1="134" y1="171" x2="159" y2="76" stroke="#7A4FBF" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="59" y1="101" x2="159" y2="76" stroke="#7A4FBF" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="34" y1="196" x2="129.34" y2="172.16" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="134,171 127.52,169.84 128.83,175.07" fill="#2F6FD0"/>
+<line x1="34" y1="196" x2="57.78" y2="105.64" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="59,101 54.86,106.12 60.08,107.49" fill="#2E9E5B"/>
+<line x1="34" y1="196" x2="155.25" y2="79.6" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<polygon points="159,76 152.29,78.39 156.34,82.61" fill="#D14343"/>
+<circle cx="34" cy="196" r="3.6" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="134" cy="171" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="59" cy="101" r="3.4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="159" cy="76" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="96" y="174.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="700"><tspan >e₁</tspan></text>
+<text x="28" y="150.32" text-anchor="end" font-size="12" fill="#2E9E5B" font-weight="700"><tspan >e₂</tspan></text>
+<text x="88" y="132.32" text-anchor="end" font-size="12" fill="#D14343" font-weight="700"><tspan >a</tspan></text>
+<text x="28" y="213.46" text-anchor="end" font-size="11" fill="#1F2933" font-weight="600"><tspan >O</tspan></text>
+<text x="129.33" y="223.61" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⃗=λ</tspan><tspan font-size="9.45" dy="2.7">1</tspan><tspan dy="-2.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⃗</tspan><tspan font-size="9.45" dy="2.7">1</tspan><tspan dy="-2.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+λ</tspan><tspan font-size="9.45" dy="2.7">2</tspan><tspan dy="-2.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⃗</tspan><tspan font-size="9.45" dy="2.7">2</tspan></text>
+<text x="129.33" y="249.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >有且仅有一对实数 (λ₁, λ₂)</tspan></text>
+<text x="129.33" y="275.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >图中 λ₁ = 1，λ₂ = 1</tspan></text></g></g>
+<g clip-path="url(#ka48b77_2)"><g transform="translate(599.33 86.5)"><line x1="20" y1="176" x2="240.4" y2="176" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="246,176 239,172.85 239,179.15" fill="#1F2933"/>
+<line x1="48" y1="204" x2="48" y2="23.6" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="48,18 44.85,25 51.15,25" fill="#1F2933"/>
+<line x1="48" y1="176" x2="83.2" y2="176" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="88,176 82,173.3 82,178.7" fill="#2F6FD0"/>
+<line x1="48" y1="176" x2="48" y2="140.8" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="48,136 45.3,142 50.7,142" fill="#2E9E5B"/>
+<line x1="48" y1="176" x2="123.35" y2="138.33" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<polygon points="128,136 120.88,136.29 123.49,141.52" fill="#D14343"/>
+<line x1="128" y1="136" x2="128" y2="176" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="48" y1="136" x2="128" y2="136" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="48" cy="176" r="3.6" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="128" cy="136" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="86" y="196.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="700"><tspan >i</tspan></text>
+<text x="38" y="158.32" text-anchor="end" font-size="12" fill="#2E9E5B" font-weight="700"><tspan >j</tspan></text>
+<text x="136" y="136.32" text-anchor="start" font-size="12" fill="#D14343" font-weight="700"><tspan >a</tspan></text>
+<text x="136" y="167.03" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >x=2</tspan></text>
+<text x="90" y="131.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >y=1</tspan></text>
+<text x="40" y="193.46" text-anchor="end" font-size="11" fill="#1F2933" font-weight="600"><tspan >O</tspan></text>
+<text x="129.33" y="234.04" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⃗=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">xi</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⃗+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">yj</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⃗</tspan></text>
+<text x="129.33" y="259.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >分解式中的 (x, y) 就是向量坐标</tspan></text>
+<text x="129.33" y="285.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >正交单位基底：i ⊥ j，|i|=|j|=1</tspan></text></g></g>
+</svg>

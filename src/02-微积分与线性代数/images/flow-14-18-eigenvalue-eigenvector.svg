@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>特征值与特征向量：变形中的"定海神针"</title>
+<defs>
+<clipPath id="kc0272ac_1"><rect x="14" y="42" width="230" height="118"/></clipPath>
+<clipPath id="kc0272ac_2"><rect x="10" y="34" width="238" height="136"/></clipPath>
+<clipPath id="k0272ac_0"><rect x="22" y="86.5" width="258.67" height="268.33" rx="4"/></clipPath>
+<clipPath id="k0272ac_1"><rect x="310.67" y="86.5" width="258.67" height="268.33" rx="4"/></clipPath>
+<clipPath id="k0272ac_2"><rect x="599.33" y="86.5" width="258.67" height="268.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">特征值与特征向量：变形中的"定海神针"</text>
+<rect x="14" y="56" width="274.67" height="298.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：Av = λv，方向不变只伸缩</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="298.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >含义：λ 是拉伸或缩短的倍数</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="298.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >类比：沿拉力方向的线不偏转</tspan></text>
+<g clip-path="url(#k0272ac_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.9" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Av</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=λ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan></text>
+<line x1="14" y1="136.4" x2="244" y2="136.4" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="106" y1="160" x2="106" y2="42" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="244,136.4 237,133.25 237,139.55" fill="#1F2933"/>
+<polygon points="106,42 102.85,49 109.15,49" fill="#1F2933"/>
+<line x1="106" y1="136.4" x2="159.1" y2="136.4" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 2"/>
+<polygon points="163.5,136.4 158,133.93 158,138.88" fill="#6B7280"/>
+<line x1="106" y1="136.4" x2="215.4" y2="136.4" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="221,136.4 214,133.25 214,139.55" fill="#2F6FD0"/>
+<line x1="106" y1="136.4" x2="52.41" y2="81.41" stroke="#E07B1F" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="48.5,77.4 51.13,84.61 55.64,80.21" fill="#E07B1F"/>
+<text x="195.13" y="137.76" text-anchor="middle" font-size="10.5" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan></text>
+<text x="134.75" y="156.05" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan></text>
+<text x="43.9" y="79.35" text-anchor="middle" font-size="10.5" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">w</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Aw</tspan></text>
+<text x="129.33" y="186.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >v 被拉长 2 倍，w 保持不变</tspan></text>
+<text x="129.33" y="213.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >方向不变的特殊方向 = 特征向量</tspan></text>
+<text x="129.33" y="239.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan >对应的伸缩倍数就是特征值 λ</tspan></text></g></g>
+<g clip-path="url(#k0272ac_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >特征值 = 该方向上的伸缩倍数</tspan></text>
+<line x1="84" y1="28" x2="124" y2="28" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="128,28 123,25.75 123,30.25" fill="#6B7280"/>
+<line x1="84" y1="44" x2="166.8" y2="44" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="172,44 165.5,41.08 165.5,46.92" fill="#2F6FD0"/>
+<text x="129.33" y="71.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >λ = 2：拉长为 2 倍</tspan></text>
+<line x1="84" y1="94" x2="124" y2="94" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="128,94 123,91.75 123,96.25" fill="#6B7280"/>
+<line x1="84" y1="110" x2="100.8" y2="110" stroke="#E07B1F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="106,110 99.5,107.08 99.5,112.92" fill="#E07B1F"/>
+<text x="129.33" y="135.89" text-anchor="middle" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >λ = 1/2：缩短为一半</tspan></text>
+<line x1="84" y1="158" x2="124" y2="158" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="128,158 123,155.75 123,160.25" fill="#6B7280"/>
+<line x1="84" y1="174" x2="45.2" y2="174" stroke="#7A4FBF" stroke-width="2" stroke-linecap="round"/>
+<polygon points="40,174 46.5,176.93 46.5,171.07" fill="#7A4FBF"/>
+<text x="129.33" y="199.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >λ = −1：反向，长度不变</tspan></text>
+<text x="129.33" y="227.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >λ &gt; 1 拉伸，0 &lt; λ &lt; 1 缩短</tspan></text>
+<text x="129.33" y="249.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >λ &lt; 0 反向</tspan></text></g></g>
+<g clip-path="url(#k0272ac_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >用力拉一块橡皮泥</tspan></text>
+<line x1="10" y1="102" x2="248" y2="102" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="129" y1="170" x2="129" y2="34" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="248,102 241,98.85 241,105.15" fill="#1F2933"/>
+<polygon points="129,34 125.85,41 132.15,41" fill="#1F2933"/>
+<ellipse cx="129" cy="102" rx="38.5" ry="27.82" fill="#dadcdf" stroke="#6B7280" stroke-width="1.2"/>
+<ellipse cx="129" cy="102" rx="87.5" ry="24.73" fill="#f7dec7" stroke="#E07B1F" stroke-width="1.4" fill-opacity="0.45"/>
+<line x1="129" y1="49.45" x2="228.8" y2="49.45" stroke="#D14343" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="234,49.45 227.5,46.53 227.5,52.38" fill="#D14343"/>
+<line x1="129" y1="49.45" x2="29.2" y2="49.45" stroke="#D14343" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="24,49.45 30.5,52.38 30.5,46.53" fill="#D14343"/>
+<text x="129.33" y="39.03" text-anchor="middle" font-size="10.5" fill="#D14343"><tspan >拉力</tspan></text>
+<line x1="17" y1="102" x2="241" y2="102" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<text x="129.33" y="195.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >沿拉力方向的线：只被拉长、不偏转</tspan></text>
+<text x="129.33" y="223.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="700"><tspan >→ 它就是特征向量</tspan></text>
+<text x="129.33" y="249.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >拉长倍数就是特征值 λ</tspan></text></g></g>
+</svg>

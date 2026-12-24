@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 415" width="880" height="415" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>坐标轴的旋转</title>
+<defs>
+<clipPath id="k538dc6_0"><rect x="22" y="86.5" width="258.67" height="314.91" rx="4"/></clipPath>
+<clipPath id="k538dc6_1"><rect x="310.67" y="86.5" width="258.67" height="314.91" rx="4"/></clipPath>
+<clipPath id="k538dc6_2"><rect x="599.33" y="86.5" width="258.67" height="314.91" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">坐标轴的旋转</text>
+<rect x="14" y="56" width="274.67" height="345.41" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：坐标系绕原点逆时针旋转 θ</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="345.41" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >关系：新坐标分解到旧坐标轴</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="345.41" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >消项：令 cot2θ=(A−C)/B 消去 xy</tspan></text>
+<g clip-path="url(#k538dc6_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >绕原点逆时针旋转 θ</tspan></text>
+<line x1="18" y1="118" x2="238.4" y2="118" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="244,118 237,114.85 237,121.15" fill="#1F2933"/>
+<line x1="129" y1="200" x2="129" y2="25.6" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="129,20 125.85,27 132.15,27" fill="#1F2933"/>
+<line x1="94.36" y1="138" x2="220.11" y2="65.4" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 3"/>
+<polygon points="224.26,63 217.72,63.66 220.42,68.34" fill="#E07B1F"/>
+<line x1="144" y1="143.98" x2="81.4" y2="35.55" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 3"/>
+<polygon points="79,31.4 79.66,37.94 84.34,35.24" fill="#E07B1F"/>
+<path d="M173 118 A44 44 0 0 0 167.11 96" fill="none" stroke="#D14343" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="167.11,96 167.99,104.73 174.22,101.13" fill="#D14343"/>
+<text x="184" y="114.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="700"><tspan >θ</tspan></text>
+<text x="244" y="139.89" text-anchor="end" font-size="11.5" fill="#1F2933" font-weight="700"><tspan >x</tspan></text>
+<text x="137" y="31.89" text-anchor="start" font-size="11.5" fill="#1F2933" font-weight="700"><tspan >y</tspan></text>
+<text x="230.26" y="62.73" text-anchor="start" font-size="11.5" fill="#E07B1F" font-weight="700"><tspan >x'</tspan></text>
+<text x="71" y="31.12" text-anchor="end" font-size="11.5" fill="#E07B1F" font-weight="700"><tspan >y'</tspan></text>
+<text x="121" y="135.89" text-anchor="end" font-size="11.5" fill="#1F2933" font-weight="700"><tspan >O</tspan></text>
+<text x="129.33" y="225.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >新坐标轴 x'、y' 是老轴转 θ 得到</tspan></text>
+<text x="129.33" y="250.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >原点 O 不动</tspan></text>
+<text x="129.33" y="274.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >两系描述同一个向量</tspan></text></g></g>
+<g clip-path="url(#k538dc6_1)"><g transform="translate(310.67 86.5)"><line x1="20" y1="150" x2="240.4" y2="150" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="246,150 239,146.85 239,153.15" fill="#1F2933"/>
+<line x1="104" y1="212" x2="104" y2="25.6" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="104,20 100.85,27 107.15,27" fill="#1F2933"/>
+<line x1="69.36" y1="170" x2="203.77" y2="92.4" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 3"/>
+<polygon points="207.92,90 201.38,90.66 204.08,95.34" fill="#E07B1F"/>
+<line x1="119" y1="175.98" x2="56.4" y2="67.55" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 3"/>
+<polygon points="54,63.4 54.66,69.94 59.34,67.24" fill="#E07B1F"/>
+<circle cx="148.3" cy="66.7" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="154.3" y="56.26" text-anchor="start" font-size="11.5" fill="#D14343" font-weight="700"><tspan >P</tspan></text>
+<line x1="148.3" y1="66.7" x2="173.3" y2="110" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="148.3" y1="66.7" x2="79" y2="106.7" stroke="#2E9E5B" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="173.3" cy="110" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="79" cy="106.7" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="244" y="149.89" text-anchor="end" font-size="11.5" fill="#1F2933" font-weight="700"><tspan >x</tspan></text>
+<text x="112" y="31.89" text-anchor="start" font-size="11.5" fill="#1F2933" font-weight="700"><tspan >y</tspan></text>
+<text x="96" y="167.89" text-anchor="end" font-size="11.5" fill="#1F2933" font-weight="700"><tspan >O</tspan></text>
+<text x="212.92" y="97.89" text-anchor="start" font-size="11.5" fill="#E07B1F" font-weight="700"><tspan >x'</tspan></text>
+<text x="49" y="71.29" text-anchor="end" font-size="11.5" fill="#E07B1F" font-weight="700"><tspan >y'</tspan></text>
+<text x="129.33" y="234.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan></text>
+<text x="129.33" y="260.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">cos</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan></text>
+<text x="129.33" y="287.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >旧坐标 = 新坐标在旧轴上的投影</tspan></text></g></g>
+<g clip-path="url(#k538dc6_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">xy</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="8.75" dy="-5.25">2</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1</tspan></text>
+<polygon points="153.09,110.91 155.16,113.03 157.15,115.21 159.07,117.45 160.91,119.73 162.66,122.05 164.32,124.4 165.89,126.77 167.37,129.17 168.74,131.58 170,134 171.15,136.42 172.19,138.83 173.12,141.23 173.93,143.6 174.61,145.95 175.18,148.27 175.62,150.55 175.93,152.79 176.12,154.97 176.19,157.09 176.12,159.16 175.93,161.15 175.62,163.07 175.18,164.91 174.61,166.66 173.93,168.32 173.12,169.89 172.19,171.37 171.15,172.74 170,174 168.74,175.15 167.37,176.19 165.89,177.12 164.32,177.93 162.66,178.61 160.91,179.18 159.07,179.62 157.15,179.93 155.16,180.12 153.09,180.19 150.97,180.12 148.79,179.93 146.55,179.62 144.27,179.18 141.95,178.61 139.6,177.93 137.23,177.12 134.83,176.19 132.42,175.15 130,174 127.58,172.74 125.17,171.37 122.77,169.89 120.4,168.32 118.05,166.66 115.73,164.91 113.45,163.07 111.21,161.15 109.03,159.16 106.91,157.09 104.84,154.97 102.85,152.79 100.93,150.55 99.09,148.27 97.34,145.95 95.68,143.6 94.11,141.23 92.63,138.83 91.26,136.42 90,134 88.85,131.58 87.81,129.17 86.88,126.77 86.07,124.4 85.39,122.05 84.82,119.73 84.38,117.45 84.07,115.21 83.88,113.03 83.81,110.91 83.88,108.84 84.07,106.85 84.38,104.93 84.82,103.09 85.39,101.34 86.07,99.68 86.88,98.11 87.81,96.63 88.85,95.26 90,94 91.26,92.85 92.63,91.81 94.11,90.88 95.68,90.07 97.34,89.39 99.09,88.82 100.93,88.38 102.85,88.07 104.84,87.88 106.91,87.81 109.03,87.88 111.21,88.07 113.45,88.38 115.73,88.82 118.05,89.39 120.4,90.07 122.77,90.88 125.17,91.81 127.58,92.85 130,94 132.42,95.26 134.83,96.63 137.23,98.11 139.6,99.68 141.95,101.34 144.27,103.09 146.55,104.93 148.79,106.85 150.97,108.84 153.09,110.91" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.9"/>
+<line x1="18" y1="134" x2="238.4" y2="134" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="244,134 237,130.85 237,137.15" fill="#1F2933"/>
+<line x1="130" y1="198" x2="130" y2="29.6" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="130,24 126.85,31 133.15,31" fill="#1F2933"/>
+<line x1="67.77" y1="196.23" x2="188.83" y2="75.17" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 3"/>
+<polygon points="192.23,71.77 186.07,74.11 189.89,77.93" fill="#D14343"/>
+<line x1="192.23" y1="196.23" x2="71.17" y2="75.17" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 3"/>
+<polygon points="67.77,71.77 70.11,77.93 73.93,74.11" fill="#D14343"/>
+<path d="M166 134 A36 36 0 0 0 155.46 108.54" fill="none" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="155.46,108.54 158.57,116.75 163.66,111.66" fill="#D14343"/>
+<text x="190" y="115.03" text-anchor="middle" font-size="10.5" fill="#D14343" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >θ=45°</tspan></text>
+<text x="244" y="155.89" text-anchor="end" font-size="11.5" fill="#1F2933" font-weight="700"><tspan >x</tspan></text>
+<text x="138" y="37.89" text-anchor="start" font-size="11.5" fill="#1F2933" font-weight="700"><tspan >y</tspan></text>
+<text x="198.23" y="67.61" text-anchor="start" font-size="11" fill="#D14343" font-weight="700"><tspan >x'</tspan></text>
+<text x="61.77" y="67.61" text-anchor="end" font-size="11" fill="#D14343" font-weight="700"><tspan >y'</tspan></text>
+<text x="129.33" y="225.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >cot 2θ = (A−C)/B = (1−1)/1 = 0</tspan></text>
+<text x="129.33" y="250.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan >⇒ 2θ = 90°，θ = 45°</tspan></text>
+<text x="129.33" y="273.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >化为 x'²/(2/3) + y'²/2 = 1，xy 项消失</tspan></text>
+<text x="129.33" y="297.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >xy 系数： (A−C)sin2θ + Bcos2θ = 0</tspan></text></g></g>
+</svg>

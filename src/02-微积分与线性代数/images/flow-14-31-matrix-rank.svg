@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>矩阵的秩</title>
+<defs>
+<clipPath id="k775649_0"><rect x="22" y="86.5" width="258.67" height="280.33" rx="4"/></clipPath>
+<clipPath id="k775649_1"><rect x="310.67" y="86.5" width="258.67" height="280.33" rx="4"/></clipPath>
+<clipPath id="k775649_2"><rect x="599.33" y="86.5" width="258.67" height="280.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">矩阵的秩</text>
+<rect x="14" y="56" width="274.67" height="310.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：列秩 = 行秩 = 矩阵的秩</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="310.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >计算：化行阶梯形，主元个数就是秩</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="310.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：rank ≤ min(m,n)，满秩即可逆</tspan></text>
+<g clip-path="url(#k775649_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >列秩 = 行秩 = 秩</tspan></text>
+<text x="104.05" y="43.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="104.05" y="65.64" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >0</tspan></text>
+<rect x="93.41" y="74.92" width="21.28" height="22.46" rx="3" fill="#f8e2ce" stroke="none" stroke-width="1.2"/>
+<text x="104.05" y="88.1" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="125.33" y="43.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >0</tspan></text>
+<text x="125.33" y="65.64" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="114.69" y="74.92" width="21.28" height="22.46" rx="3" fill="#f8e2ce" stroke="none" stroke-width="1.2"/>
+<text x="125.33" y="88.1" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="135.97" y="30" width="21.28" height="22.46" rx="3" fill="#d1dff5" stroke="none" stroke-width="1.2"/>
+<text x="146.61" y="43.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<rect x="135.97" y="52.46" width="21.28" height="22.46" rx="3" fill="#d1dff5" stroke="none" stroke-width="1.2"/>
+<text x="146.61" y="65.64" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="146.61" y="88.1" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >2</tspan></text>
+<path d="M92.41 30 L86.41 30 L86.41 97.38 L92.41 97.38" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M158.25 30 L164.25 30 L164.25 97.38 L158.25 97.38" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.33" y="121.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="8.05" dy="2.3">3</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="8.05" dy="2.3">2</tspan><tspan dy="-2.3"> ⇒ 列秩 = 2</tspan></text>
+<text x="129.33" y="147.89" text-anchor="middle" font-size="11.5" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-size="8.05" dy="2.3">3</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-size="8.05" dy="2.3">2</tspan><tspan dy="-2.3"> ⇒ 行秩 = 2</tspan></text>
+<text x="129.33" y="178.04" text-anchor="middle" font-size="14" fill="#7A4FBF" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒</tspan><tspan >rank</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=2</tspan></text>
+<text x="129.33" y="207.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >行空间与列空间维数相同</tspan></text>
+<text x="129.33" y="232.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >列向量张成维数 = 行向量张成维数</tspan></text></g></g>
+<g clip-path="url(#k775649_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >化行阶梯形，数主元个数</tspan></text>
+<text x="104.05" y="41.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="104.05" y="63.64" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >0</tspan></text>
+<text x="104.05" y="86.1" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="125.33" y="41.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >0</tspan></text>
+<text x="125.33" y="63.64" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="125.33" y="86.1" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="146.61" y="41.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="146.61" y="63.64" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="146.61" y="86.1" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >2</tspan></text>
+<path d="M92.41 28 L86.41 28 L86.41 95.38 L92.41 95.38" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M158.25 28 L164.25 28 L164.25 95.38 L158.25 95.38" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="129.33" y1="102" x2="129.33" y2="119.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,124 132.03,118 126.63,118" fill="#6B7280"/>
+<text x="139.33" y="111.03" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >R₃ − R₁ − R₂</tspan></text>
+<rect x="93.41" y="130" width="21.28" height="22.46" rx="3" fill="#d1eadb" stroke="none" stroke-width="1.2"/>
+<text x="104.05" y="143.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="104.05" y="165.64" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >0</tspan></text>
+<text x="104.05" y="188.1" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >0</tspan></text>
+<text x="125.33" y="143.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >0</tspan></text>
+<rect x="114.69" y="152.46" width="21.28" height="22.46" rx="3" fill="#d1eadb" stroke="none" stroke-width="1.2"/>
+<text x="125.33" y="165.64" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="125.33" y="188.1" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >0</tspan></text>
+<text x="146.61" y="143.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="146.61" y="165.64" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >1</tspan></text>
+<text x="146.61" y="188.1" text-anchor="middle" font-size="13" fill="#1F2933"><tspan >0</tspan></text>
+<path d="M92.41 130 L86.41 130 L86.41 197.38 L92.41 197.38" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M158.25 130 L164.25 130 L164.25 197.38 L158.25 197.38" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.33" y="222.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >主元 2 个 ⇒ 秩 = 2</tspan></text>
+<text x="129.33" y="247.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >初等行变换不改变秩</tspan></text></g></g>
+<g clip-path="url(#k775649_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">0≤</tspan><tspan >rank</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">min</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="28" y1="58" x2="230" y2="58" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="230,58 223,54.85 223,61.15" fill="#1F2933"/>
+<polygon points="28,58 35,61.15 35,54.85" fill="#1F2933"/>
+<line x1="38" y1="54" x2="38" y2="62" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="38" y="74.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="98.67" y1="54" x2="98.67" y2="62" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="98.67" y="74.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="159.33" y1="54" x2="159.33" y2="62" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="159.33" y="74.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="220" y1="54" x2="220" y2="62" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="220" y="74.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >3</tspan></text>
+<circle cx="220" cy="58" r="5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="220" y="40.56" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >满秩</tspan></text>
+<text x="129.33" y="103.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >3×3 矩阵的秩只能是 0、1、2、3</tspan></text>
+<rect x="32" y="118" width="194.67" height="28" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="133.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >rank</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan></text>
+<line x1="129.33" y1="148" x2="129.33" y2="157.6" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,162 131.81,156.5 126.86,156.5" fill="#6B7280"/>
+<line x1="129.33" y1="148" x2="129.33" y2="152.4" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,148 126.86,153.5 131.81,153.5" fill="#6B7280"/>
+<rect x="32" y="164" width="194.67" height="28" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129.33" y="179.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">det</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≠0</tspan></text>
+<line x1="129.33" y1="194" x2="129.33" y2="203.6" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,208 131.81,202.5 126.86,202.5" fill="#6B7280"/>
+<line x1="129.33" y1="194" x2="129.33" y2="198.4" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,194 126.86,199.5 131.81,199.5" fill="#6B7280"/>
+<rect x="32" y="210" width="194.67" height="28" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129.33" y="225.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan > 可逆</tspan></text>
+<text x="129.33" y="261.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >方阵满秩 ⇔ 可逆</tspan></text></g></g>
+</svg>

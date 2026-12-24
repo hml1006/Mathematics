@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 395" width="880" height="395" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定义</title>
+<defs>
+<clipPath id="k7ac324_0"><rect x="22" y="86.5" width="258.67" height="295.04" rx="4"/></clipPath>
+<clipPath id="k7ac324_1"><rect x="310.67" y="86.5" width="258.67" height="295.04" rx="4"/></clipPath>
+<clipPath id="k7ac324_2"><rect x="599.33" y="86.5" width="258.67" height="295.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定义</text>
+<rect x="14" y="56" width="274.67" height="325.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：每小时变为 3 倍</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="325.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：相邻两项之比恒为 q</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="325.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：首项 2、公比 3，增长更猛</tspan></text>
+<g clip-path="url(#k7ac324_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >细菌每小时变为原来的 3 倍</tspan></text>
+<rect x="48.21" y="32" width="186.24" height="32.5" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="141.33" y="50.5" text-anchor="middle" font-size="15" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="141.33" y1="64.5" x2="141.33" y2="79.7" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="141.33,84.5 144.03,78.5 138.63,78.5" fill="#1F2933"/>
+<text x="149.33" y="76.6" text-anchor="start" font-size="14" fill="#1F2933"><tspan >×3</tspan></text>
+<rect x="48.21" y="84.5" width="186.24" height="32.5" rx="6" fill="#def0f1" stroke="#14919B" stroke-width="1.3"/>
+<text x="141.33" y="103" text-anchor="middle" font-size="15" fill="#1F2933"><tspan >6</tspan></text>
+<line x1="141.33" y1="117" x2="141.33" y2="132.2" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="141.33,137 144.03,131 138.63,131" fill="#1F2933"/>
+<text x="149.33" y="129.1" text-anchor="start" font-size="14" fill="#1F2933"><tspan >×3</tspan></text>
+<rect x="48.21" y="137" width="186.24" height="32.5" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="141.33" y="155.5" text-anchor="middle" font-size="15" fill="#1F2933"><tspan >18</tspan></text>
+<line x1="141.33" y1="169.5" x2="141.33" y2="184.7" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="141.33,189.5 144.03,183.5 138.63,183.5" fill="#1F2933"/>
+<text x="149.33" y="181.6" text-anchor="start" font-size="14" fill="#1F2933"><tspan >×3</tspan></text>
+<rect x="48.21" y="189.5" width="186.24" height="32.5" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="141.33" y="208" text-anchor="middle" font-size="15" fill="#1F2933"><tspan >54</tspan></text>
+<text x="129.33" y="248.9" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2, 6, 18, 54, …</tspan></text>
+<text x="129.33" y="276.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >每一步都乘同一个数 3</tspan></text></g></g>
+<g clip-path="url(#k7ac324_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="15.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >从第 2 项起，每一项与前一项的比相等</tspan></text>
+<text x="56" y="61.27" text-anchor="middle" font-size="15" fill="#2F6FD0"><tspan >6</tspan></text>
+<text x="56" y="81.53" text-anchor="middle" font-size="15" fill="#2F6FD0"><tspan >2</tspan></text>
+<line x1="46.8" y1="65.92" x2="65.2" y2="65.92" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<text x="129" y="61.27" text-anchor="middle" font-size="15" fill="#2F6FD0"><tspan >18</tspan></text>
+<text x="129" y="81.53" text-anchor="middle" font-size="15" fill="#2F6FD0"><tspan >6</tspan></text>
+<line x1="115.6" y1="65.92" x2="142.4" y2="65.92" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<text x="202" y="61.27" text-anchor="middle" font-size="15" fill="#2F6FD0"><tspan >54</tspan></text>
+<text x="202" y="81.53" text-anchor="middle" font-size="15" fill="#2F6FD0"><tspan >18</tspan></text>
+<line x1="188.6" y1="65.92" x2="215.4" y2="65.92" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<text x="92" y="68.25" text-anchor="middle" font-size="15" fill="#1F2933"><tspan >=</tspan></text>
+<text x="165" y="68.25" text-anchor="middle" font-size="15" fill="#1F2933"><tspan >=</tspan></text>
+<text x="129.33" y="130.9" text-anchor="middle" font-size="15" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ₊₁/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">  (</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≠0)</tspan></text>
+<text x="129.33" y="171.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">6÷2=18÷6=54÷18=3</tspan></text>
+<text x="129.33" y="202.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >公比 q = 3 是非零常数</tspan></text>
+<text x="129.33" y="231.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >aₙ ≠ 0，所以特别要求 q ≠ 0</tspan></text></g></g>
+<g clip-path="url(#k7ac324_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >等差 2, 5, 8, 11 与 等比 2, 6, 18, 54</tspan></text>
+<rect x="36" y="30" width="12" height="10" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="52" y="36.65" text-anchor="start" font-size="11" fill="#2F6FD0"><tspan >等差</tspan></text>
+<rect x="120" y="30" width="12" height="10" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="136" y="36.65" text-anchor="start" font-size="11" fill="#E07B1F"><tspan >等比</tspan></text>
+<rect x="24" y="199" width="21" height="5" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.85"/>
+<rect x="47" y="199" width="21" height="5" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2" fill-opacity="0.85"/>
+<text x="34.5" y="190.12" text-anchor="middle" font-size="10.5" fill="#2F6FD0"><tspan >2</tspan></text>
+<text x="57.5" y="190.12" text-anchor="middle" font-size="10.5" fill="#E07B1F"><tspan >2</tspan></text>
+<rect x="78" y="191.5" width="21" height="12.5" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.85"/>
+<rect x="101" y="189" width="21" height="15" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2" fill-opacity="0.85"/>
+<text x="88.5" y="182.62" text-anchor="middle" font-size="10.5" fill="#2F6FD0"><tspan >5</tspan></text>
+<text x="111.5" y="180.12" text-anchor="middle" font-size="10.5" fill="#E07B1F"><tspan >6</tspan></text>
+<rect x="132" y="184" width="21" height="20" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.85"/>
+<rect x="155" y="159" width="21" height="45" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2" fill-opacity="0.85"/>
+<text x="142.5" y="175.12" text-anchor="middle" font-size="10.5" fill="#2F6FD0"><tspan >8</tspan></text>
+<text x="165.5" y="150.12" text-anchor="middle" font-size="10.5" fill="#E07B1F"><tspan >18</tspan></text>
+<rect x="186" y="176.5" width="21" height="27.5" rx="2" fill="#2F6FD0" stroke="none" stroke-width="1.2" fill-opacity="0.85"/>
+<rect x="209" y="69" width="21" height="135" rx="2" fill="#E07B1F" stroke="none" stroke-width="1.2" fill-opacity="0.85"/>
+<text x="196.5" y="167.62" text-anchor="middle" font-size="10.5" fill="#2F6FD0"><tspan >11</tspan></text>
+<text x="219.5" y="60.12" text-anchor="middle" font-size="10.5" fill="#E07B1F"><tspan >54</tspan></text>
+<line x1="20" y1="204" x2="244" y2="204" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129.33" y="234.04" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="9.8" dy="2.8">1</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2,   </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=3</tspan></text>
+<text x="129.33" y="260.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >第 4 项：等差 11，等比 54</tspan></text></g></g>
+</svg>

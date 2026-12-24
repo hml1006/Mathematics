@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 423" width="880" height="423" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>整环与域的特征</title>
+<defs>
+<clipPath id="kc6bcc5_0"><rect x="22" y="86.5" width="258.67" height="322.78" rx="4"/></clipPath>
+<clipPath id="kc6bcc5_1"><rect x="310.67" y="86.5" width="258.67" height="322.78" rx="4"/></clipPath>
+<clipPath id="kc6bcc5_2"><rect x="599.33" y="86.5" width="258.67" height="322.78" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">整环与域的特征</text>
+<rect x="14" y="56" width="274.67" height="353.28" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >零因子：ℤ₆ 中 2×3 ≡ 0</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="353.28" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >整环：含幺交换且无零因子</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="353.28" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >特征：n 个 1 相加首次为 0</tspan></text>
+<g clip-path="url(#kc6bcc5_0)"><g transform="translate(22 86.5)"><text x="129.33" y="12.43" text-anchor="middle" font-size="9.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℤ</tspan><tspan font-size="6.86" dy="1.96">6</tspan><tspan dy="-1.96"> 中 2 乘遍各元素：撞上 0 两次</tspan></text>
+<rect x="15" y="42" width="30" height="28" rx="4" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="30" y="57.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >0</tspan></text>
+<rect x="51" y="42" width="30" height="28" rx="4" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="66" y="57.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >1</tspan></text>
+<rect x="87" y="42" width="30" height="28" rx="4" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="102" y="57.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >2</tspan></text>
+<rect x="123" y="42" width="30" height="28" rx="4" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="138" y="57.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >3</tspan></text>
+<rect x="159" y="42" width="30" height="28" rx="4" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="174" y="57.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >4</tspan></text>
+<rect x="195" y="42" width="30" height="28" rx="4" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="210" y="57.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >5</tspan></text>
+<rect x="11" y="38" width="38" height="104" rx="6" fill="none" stroke="#D14343" stroke-width="1.6"/>
+<rect x="119" y="38" width="38" height="104" rx="6" fill="none" stroke="#D14343" stroke-width="1.6"/>
+<line x1="30" y1="74" x2="30" y2="96.4" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="30,100 32.02,95.5 27.98,95.5" fill="#6B7280"/>
+<rect x="15" y="104" width="30" height="28" rx="4" fill="#f8e1e1" stroke="#D14343" stroke-width="1.2"/>
+<text x="30" y="119.03" text-anchor="middle" font-size="10.5" fill="#a73636" font-weight="600"><tspan >0</tspan></text>
+<line x1="66" y1="74" x2="66" y2="96.4" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="66,100 68.03,95.5 63.98,95.5" fill="#6B7280"/>
+<rect x="51" y="104" width="30" height="28" rx="4" fill="#deefe5" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="66" y="119.03" text-anchor="middle" font-size="10.5" fill="#257e49" font-weight="600"><tspan >2</tspan></text>
+<line x1="102" y1="74" x2="102" y2="96.4" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="102,100 104.03,95.5 99.97,95.5" fill="#6B7280"/>
+<rect x="87" y="104" width="30" height="28" rx="4" fill="#deefe5" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="102" y="119.03" text-anchor="middle" font-size="10.5" fill="#257e49" font-weight="600"><tspan >4</tspan></text>
+<line x1="138" y1="74" x2="138" y2="96.4" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="138,100 140.03,95.5 135.97,95.5" fill="#6B7280"/>
+<rect x="123" y="104" width="30" height="28" rx="4" fill="#f8e1e1" stroke="#D14343" stroke-width="1.2"/>
+<text x="138" y="119.03" text-anchor="middle" font-size="10.5" fill="#a73636" font-weight="600"><tspan >0</tspan></text>
+<line x1="174" y1="74" x2="174" y2="96.4" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="174,100 176.03,95.5 171.97,95.5" fill="#6B7280"/>
+<rect x="159" y="104" width="30" height="28" rx="4" fill="#deefe5" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="174" y="119.03" text-anchor="middle" font-size="10.5" fill="#257e49" font-weight="600"><tspan >2</tspan></text>
+<line x1="210" y1="74" x2="210" y2="96.4" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="210,100 212.03,95.5 207.97,95.5" fill="#6B7280"/>
+<rect x="195" y="104" width="30" height="28" rx="4" fill="#deefe5" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="210" y="119.03" text-anchor="middle" font-size="10.5" fill="#257e49" font-weight="600"><tspan >4</tspan></text>
+<text x="129.33" y="163.46" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600"><tspan >2×0 ≡ 2×3 ≡ 0 (mod 6)</tspan></text>
+<text x="129.33" y="194.77" text-anchor="middle" font-size="10.2" fill="#1F2933" font-weight="600"><tspan >但 0 ≠ 3：消去律失效</tspan></text>
+<text x="129.33" y="220.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >2、3 都是零因子（非零却乘积为 0）</tspan></text>
+<rect x="18" y="238" width="222.67" height="34" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="129.33" y="256.59" text-anchor="middle" font-size="10.6" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℤ</tspan><tspan font-size="7.42" dy="2.12">6</tspan><tspan dy="-2.12"> 不是整环</tspan></text>
+<text x="129.33" y="296.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >零因子：非零元素 a, b 使 ab = 0</tspan></text></g></g>
+<g clip-path="url(#kc6bcc5_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="12.77" text-anchor="middle" font-size="10.2" fill="#1F2933" font-weight="600"><tspan >整环：含幺交换环 + 不含零因子</tspan></text>
+<rect x="4" y="30" width="78" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="43" y="47.38" text-anchor="middle" font-size="9.2" fill="#1F2933" font-weight="600"><tspan >含幺 ✓</tspan></text>
+<rect x="88" y="30" width="78" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="127" y="47.38" text-anchor="middle" font-size="9.2" fill="#1F2933" font-weight="600"><tspan >交换 ✓</tspan></text>
+<rect x="172" y="30" width="78" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="211" y="47.38" text-anchor="middle" font-size="9.2" fill="#1F2933" font-weight="600"><tspan >无零因子 ✓</tspan></text>
+<text x="129.33" y="82.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >消去律：ab = ac 且 a ≠ 0 ⇒ b = c</tspan></text>
+<line x1="40" y1="174" x2="226" y2="174" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129" y1="112" x2="129" y2="228" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="85" cy="132" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="106" cy="132" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="127" cy="132" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="148" cy="132" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="169" cy="132" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="85" cy="153" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="106" cy="153" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="127" cy="153" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="148" cy="153" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="169" cy="153" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="85" cy="174" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="106" cy="174" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="127" cy="174" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="148" cy="174" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="169" cy="174" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="85" cy="195" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="106" cy="195" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="127" cy="195" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="148" cy="195" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="169" cy="195" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="85" cy="216" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="106" cy="216" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="127" cy="216" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="148" cy="216" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="169" cy="216" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="148" cy="153" r="7" fill="none" stroke="#E07B1F" stroke-width="1.5"/>
+<text x="160" y="153.74" text-anchor="middle" font-size="9" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan></text>
+<text x="204" y="169.22" text-anchor="end" font-size="8.4" fill="#6B7280"><tspan >实轴</tspan></text>
+<text x="134" y="123.91" text-anchor="start" font-size="9.2" fill="#6B7280" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan></text>
+<text x="129.33" y="246.77" text-anchor="middle" font-size="10.2" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℤ[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">bi</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">: </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℤ</tspan><tspan >}</tspan></text>
+<text x="129.33" y="270.43" text-anchor="middle" font-size="9.8" fill="#2E9E5B" font-weight="600"><tspan >ℤ、ℤ[x]、ℤ[i] 都是整环</tspan></text>
+<text x="129.33" y="294.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >无零因子 ⇒ 乘法可以消去</tspan></text></g></g>
+<g clip-path="url(#kc6bcc5_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="12.26" text-anchor="middle" font-size="9.6" fill="#1F2933" font-weight="600"><tspan >特征：最小的 n 使 n·1 = 0（否则为 0）</tspan></text>
+<text x="129.33" y="36.6" text-anchor="middle" font-size="10" fill="#2F6FD0"><tspan >𝔽₃：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1+1+1=3≡0</tspan><tspan >，特征 3</tspan></text>
+<circle cx="72" cy="78" r="17" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.5"/>
+<text x="72" y="79.8" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="700"><tspan >1</tspan></text>
+<circle cx="129" cy="78" r="17" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.5"/>
+<text x="129" y="79.8" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="700"><tspan >2</tspan></text>
+<circle cx="186" cy="78" r="17" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.5"/>
+<text x="186" y="79.8" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="700"><tspan >0</tspan></text>
+<line x1="92" y1="78" x2="104.6" y2="78" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="109,78 103.5,75.53 103.5,80.47" fill="#E07B1F"/>
+<line x1="149" y1="78" x2="161.6" y2="78" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="166,78 160.5,75.53 160.5,80.47" fill="#E07B1F"/>
+<text x="129" y="65.22" text-anchor="middle" font-size="8.4" fill="#E07B1F"><tspan >+1</tspan></text>
+<path d="M145.5 106.58 A33 33 0 0 1 112.5 106.58" fill="none" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2"/>
+<polygon points="112.5,106.58 117.63,113.7 121.23,107.46" fill="#E07B1F"/>
+<text x="129.33" y="125.74" text-anchor="middle" font-size="9" fill="#E07B1F"><tspan >3 步回到 0：循环</tspan></text>
+<text x="129.33" y="148.43" text-anchor="middle" font-size="9.8" fill="#2E9E5B" font-weight="600"><tspan >ℤ：1, 2, 3, … 永远到不了 0</tspan></text>
+<rect x="32" y="162" width="32" height="28" rx="4" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="48" y="177.03" text-anchor="middle" font-size="10.5" fill="#257e49" font-weight="600"><tspan >1</tspan></text>
+<rect x="78" y="162" width="32" height="28" rx="4" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="94" y="177.03" text-anchor="middle" font-size="10.5" fill="#257e49" font-weight="600"><tspan >2</tspan></text>
+<rect x="124" y="162" width="32" height="28" rx="4" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="140" y="177.03" text-anchor="middle" font-size="10.5" fill="#257e49" font-weight="600"><tspan >3</tspan></text>
+<rect x="170" y="162" width="32" height="28" rx="4" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="186" y="177.03" text-anchor="middle" font-size="10.5" fill="#257e49" font-weight="600"><tspan >4</tspan></text>
+<line x1="204" y1="176" x2="231.6" y2="176" stroke="#2E9E5B" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="236,176 230.5,173.53 230.5,178.47" fill="#2E9E5B"/>
+<text x="84" y="209.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >n·1 ≠ 0</tspan></text>
+<text x="129.33" y="234.26" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >永不回到 0 ⇒ char ℤ = 0</tspan></text>
+<rect x="10" y="250" width="238.67" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="268.62" text-anchor="middle" font-size="10.8" fill="#1F2933" font-weight="700"><tspan >有限整环必是域</tspan></text>
+<text x="129.33" y="305.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >特征把环分成 char 0 与 char p 两类</tspan></text></g></g>
+</svg>

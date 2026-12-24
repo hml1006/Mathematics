@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 392" width="880" height="392" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>极限点与聚点</title>
+<defs>
+<clipPath id="k1f12d7_0"><rect x="22" y="86.5" width="258.67" height="291.75" rx="4"/></clipPath>
+<clipPath id="k1f12d7_1"><rect x="310.67" y="86.5" width="258.67" height="291.75" rx="4"/></clipPath>
+<clipPath id="k1f12d7_2"><rect x="599.33" y="86.5" width="258.67" height="291.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">极限点与聚点</text>
+<rect x="14" y="56" width="274.67" height="322.25" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：每个邻域都有别的点</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="322.25" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >导集：闭包等于 A ∪ A′</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="322.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >例子：0 是极限点、1 孤立</tspan></text>
+<g clip-path="url(#k1f12d7_0)"><g transform="translate(22 86.5)"><text x="129.33" y="15.61" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan >x 是 A 的极限点</tspan></text>
+<text x="129.33" y="41.18" text-anchor="middle" font-size="13" fill="#D14343"><tspan >U∩(A∖x) ≠ ∅</tspan></text>
+<line x1="6" y1="118" x2="252.67" y2="118" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="252.67,118 245.67,114.85 245.67,121.15" fill="#1F2933"/>
+<polygon points="6,118 13,121.15 13,114.85" fill="#1F2933"/>
+<line x1="16" y1="114" x2="16" y2="122" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="16" y="134.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="61.33" y1="114" x2="61.33" y2="122" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="61.33" y="134.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="106.67" y1="114" x2="106.67" y2="122" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="106.67" y="134.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="152" y1="114" x2="152" y2="122" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="152" y="134.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="197.33" y1="114" x2="197.33" y2="122" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="197.33" y="134.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="242.67" y1="114" x2="242.67" y2="122" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="242.67" y="134.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >5</tspan></text>
+<ellipse cx="106.67" cy="118" rx="46" ry="32" fill="#f9e5e5" stroke="#D14343" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="43.2" cy="118" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="74.93" cy="118" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="142.93" cy="118" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="179.2" cy="118" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="210.93" cy="118" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="106.67" cy="118" r="6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="142.67" y="102.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="700"><tspan >U</tspan></text>
+<text x="116.67" y="158.32" text-anchor="start" font-size="12" fill="#D14343" font-weight="700"><tspan >x</tspan></text>
+<text x="43.2" y="158.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >A</tspan></text>
+<text x="129.33" y="190.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >U 里除了 x 还挤着 A 的点</tspan></text>
+<text x="129.33" y="218.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan >所以 x 是 A 的极限点</tspan></text>
+<text x="129.33" y="245.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >x 本身可以不属于 A</tspan></text></g></g>
+<g clip-path="url(#k1f12d7_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="15.61" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan >导集 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan><tspan > 与闭包 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">cl</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="40.04" text-anchor="middle" font-size="14" fill="#7A4FBF" font-weight="600"><tspan >cl(A) = A ∪ A′</tspan></text>
+<ellipse cx="129.33" cy="126" rx="100" ry="56" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-dasharray="5 3"/>
+<circle cx="95.33" cy="126" r="40" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.6" fill-opacity="0.32"/>
+<circle cx="163.33" cy="126" r="40" fill="#D14343" stroke="#D14343" stroke-width="1.6" fill-opacity="0.32"/>
+<text x="65.73" y="127.8" text-anchor="middle" font-size="12" fill="#2659a6" font-weight="700"><tspan >A</tspan></text>
+<text x="192.93" y="127.8" text-anchor="middle" font-size="12" fill="#a73636" font-weight="700"><tspan >A′</tspan></text>
+<circle cx="129.33" cy="126" r="3.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="214.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >A 的极限点全体记作 A′（导集）</tspan></text>
+<text x="129.33" y="240.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >闭包 = A 再加上它的极限点</tspan></text>
+<text x="129.33" y="267.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >例：(0,1)′=[0,1]，闭包 [0,1]</tspan></text></g></g>
+<g clip-path="url(#k1f12d7_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="15.61" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1,1/2,1/3,…</tspan><tspan >}</tspan></text>
+<line x1="6" y1="112" x2="252.67" y2="112" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="252.67,112 245.67,108.85 245.67,115.15" fill="#1F2933"/>
+<polygon points="6,112 13,115.15 13,108.85" fill="#1F2933"/>
+<line x1="16" y1="108" x2="16" y2="116" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="16" y="128.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="68.47" y1="108" x2="68.47" y2="116" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="68.47" y="128.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0.25</tspan></text>
+<line x1="120.94" y1="108" x2="120.94" y2="116" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="120.94" y="128.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="173.41" y1="108" x2="173.41" y2="116" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="173.41" y="128.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0.75</tspan></text>
+<line x1="225.88" y1="108" x2="225.88" y2="116" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="225.88" y="128.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<circle cx="225.88" cy="112" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="120.94" cy="112" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="85.96" cy="112" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="68.47" cy="112" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="57.98" cy="112" r="4.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="34.89" y="113.95" text-anchor="middle" font-size="13" fill="#6B7280"><tspan >…</tspan></text>
+<circle cx="21" cy="118" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="78" y1="200" x2="21" y2="118" stroke="#D14343" stroke-width="1" stroke-linecap="round"/>
+<text x="78" y="201.73" text-anchor="middle" font-size="11.5" fill="#D14343"><tspan >0 是极限点，0∉A</tspan></text>
+<circle cx="221.88" cy="116" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="186" y1="162" x2="221.88" y2="116" stroke="#2F6FD0" stroke-width="1" stroke-linecap="round"/>
+<text x="186" y="163.8" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan >1 是孤立点</tspan></text>
+<text x="129.33" y="244.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >1 的某邻域内没有 A 的其他点</tspan></text>
+<text x="129.33" y="272.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >这样的点叫孤立点</tspan></text></g></g>
+</svg>

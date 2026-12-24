@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 378" width="880" height="378" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>度量化问题</title>
+<defs>
+<clipPath id="ke49b31_0"><rect x="22" y="86.5" width="258.67" height="277.62" rx="4"/></clipPath>
+<clipPath id="ke49b31_1"><rect x="310.67" y="86.5" width="258.67" height="277.62" rx="4"/></clipPath>
+<clipPath id="ke49b31_2"><rect x="599.33" y="86.5" width="258.67" height="277.62" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">度量化问题</text>
+<rect x="14" y="56" width="274.67" height="308.12" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >问题：拓扑能否由某度量恰好诱导</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="308.12" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：存在这样的 d 称可度量化</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="308.12" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：给无比例尺的图补上尺子</tspan></text>
+<g clip-path="url(#ke49b31_0)"><g transform="translate(22 86.5)"><text x="129.33" y="15.61" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∃  </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan > 使 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">𝒯</tspan><tspan font-size="9.45" dy="2.7">d</tspan><tspan dy="-2.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=𝒯</tspan><tspan >？</tspan></text>
+<rect x="14" y="40" width="100" height="54" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="64" y="60.28" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >拓扑空间</tspan></text>
+<text x="64" y="77.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >(X, 𝒯)</tspan></text>
+<rect x="144" y="40" width="100" height="54" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="194" y="68.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >(X, d)</tspan></text>
+<text x="129" y="70.3" text-anchor="middle" font-size="22" fill="#D14343" font-weight="700"><tspan >?</tspan></text>
+<rect x="14" y="116" width="100" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="64" y="137.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >U ∈ 𝒯</tspan></text>
+<rect x="144" y="116" width="100" height="40" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="194" y="137.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >U ∈ 𝒯</tspan><tspan font-size="8.75" dy="2.5">d</tspan></text>
+<text x="129" y="138.1" text-anchor="middle" font-size="14" fill="#D14343" font-weight="700"><tspan >=?</tspan></text>
+<text x="129.33" y="184.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >问：能否找到度量 d，</tspan></text>
+<text x="129.33" y="206.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >使它诱导的拓扑恰好等于 𝒯？</tspan></text>
+<text x="129.33" y="234.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="600"><tspan >答案并非总为“是”</tspan></text>
+<text x="129.33" y="257.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >例：下限拓扑 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℝ</tspan><tspan font-size="8.05" dy="2.3">ℓ</tspan><tspan dy="-2.3"> 不可度量化</tspan></text></g></g>
+<g clip-path="url(#ke49b31_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >若有这样的 d，就称 X 可度量化</tspan></text>
+<rect x="28" y="26" width="202" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >拓扑空间 (X, 𝒯)</tspan></text>
+<line x1="129" y1="60" x2="129" y2="73.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129,78 131.7,72 126.3,72" fill="#6B7280"/>
+<polygon points="129,75 162.89,100 129,125 95.11,100" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<text x="129" y="101.65" text-anchor="middle" font-size="11" fill="#b36219" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">𝒯=𝒯</tspan><tspan font-size="7.7" dy="2.2">d</tspan><tspan dy="-2.2"> ?</tspan></text>
+<line x1="108" y1="118" x2="75.3" y2="152.52" stroke="#2E9E5B" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="72,156 78.09,153.5 74.17,149.79" fill="#2E9E5B"/>
+<line x1="150" y1="118" x2="182.7" y2="152.52" stroke="#D14343" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="186,156 183.83,149.79 179.91,153.5" fill="#D14343"/>
+<text x="78" y="141.46" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="600"><tspan >是</tspan></text>
+<text x="180" y="141.46" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600"><tspan >否</tspan></text>
+<rect x="10" y="160" width="118" height="42" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="69" y="182.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >可度量化 ✓</tspan></text>
+<rect x="130" y="160" width="118" height="42" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="189" y="182.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >不可度量化 ✗</tspan></text>
+<text x="129.33" y="235.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >条件相当强：需 T₁、正规且第一可数</tspan></text>
+<text x="129.33" y="259.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >例：ℝ</tspan><tspan font-size="7.7" dy="2.2">ℓ</tspan><tspan dy="-2.2"> 可分却非第二可数，故不可度量化</tspan></text></g></g>
+<g clip-path="url(#ke49b31_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >只有邻近关系，没有距离</tspan></text>
+<rect x="16" y="30" width="226" height="104" rx="8" fill="#f8f8f9" stroke="#6B7280" stroke-width="1.4"/>
+<circle cx="46" cy="56" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="104" cy="84" r="5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="162" cy="52" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="208" cy="96" r="5" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<circle cx="134" cy="118" r="5" fill="#14919B" stroke="none" stroke-width="1.2"/>
+<path d="M46 56 C50.33 59.33 62.33 71.33 72 76 C81.67 80.67 94 85 104 84 C114 83 122.33 75.33 132 70 C141.67 64.67 157 55 162 52" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<path d="M104 84 C106.67 87.33 115 98.33 120 104 C125 109.67 125.33 117 134 118 C142.67 119 159.67 113.67 172 110 C184.33 106.33 202 98.33 208 96" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<line x1="129" y1="142" x2="129" y2="159.2" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="129,164 131.7,158 126.3,158" fill="#E07B1F"/>
+<text x="159" y="154.73" text-anchor="middle" font-size="11.5" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >补上度量 d</tspan></text>
+<rect x="16" y="172" width="226" height="20" rx="3" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.5"/>
+<line x1="24" y1="172" x2="24" y2="182" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<text x="24" y="207.03" text-anchor="middle" font-size="10.5" fill="#9d5616"><tspan >0</tspan></text>
+<line x1="72" y1="172" x2="72" y2="182" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<text x="72" y="207.03" text-anchor="middle" font-size="10.5" fill="#9d5616"><tspan >1</tspan></text>
+<line x1="120" y1="172" x2="120" y2="182" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<text x="120" y="207.03" text-anchor="middle" font-size="10.5" fill="#9d5616"><tspan >2</tspan></text>
+<line x1="168" y1="172" x2="168" y2="182" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<text x="168" y="207.03" text-anchor="middle" font-size="10.5" fill="#9d5616"><tspan >3</tspan></text>
+<line x1="216" y1="172" x2="216" y2="182" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<text x="216" y="207.03" text-anchor="middle" font-size="10.5" fill="#9d5616"><tspan >4</tspan></text>
+<text x="240" y="206.6" text-anchor="end" font-size="10" fill="#6B7280"><tspan >km</tspan></text>
+<text x="129.33" y="232.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >补上尺子：邻近关系一点不变</tspan></text>
+<text x="129.33" y="255.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >从此能谈距离、ε-δ 与 Cauchy 列</tspan></text></g></g>
+</svg>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 362" width="880" height="362" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>球面几何与椭圆几何的区别</title>
+<defs>
+<clipPath id="k4f7441_0"><rect x="22" y="86.5" width="258.67" height="262.33" rx="4"/></clipPath>
+<clipPath id="k4f7441_1"><rect x="310.67" y="86.5" width="258.67" height="262.33" rx="4"/></clipPath>
+<clipPath id="k4f7441_2"><rect x="599.33" y="86.5" width="258.67" height="262.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">球面几何与椭圆几何的区别</text>
+<rect x="14" y="56" width="274.67" height="292.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >球面：两大圆交于两个对跖点</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="292.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >粘合：对跖点视为同一个点</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="292.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >单交：粘合后只交于一个点</tspan></text>
+<g clip-path="url(#k4f7441_0)"><g transform="translate(22 86.5)"><circle cx="129" cy="108" r="68" fill="#f5f8fd" stroke="#6B7280" stroke-width="1.4"/>
+<ellipse cx="129" cy="108" rx="68" ry="31.92" fill="none" stroke="#E5E7EB" stroke-width="1.1" stroke-dasharray="4 3"/>
+<polyline points="142.64,174.61 143.65,174.29 144.63,173.84 145.58,173.26 146.5,172.55 147.38,171.7 148.22,170.73 149.03,169.63 149.79,168.41 150.52,167.06 151.2,165.6 151.83,164.02 152.42,162.32 152.96,160.52 153.46,158.61 153.9,156.6 154.3,154.5 154.64,152.29 154.93,150 155.17,147.63 155.36,145.17 155.49,142.64 155.57,140.04 155.6,137.38 155.57,134.66 155.49,131.88 155.36,129.06 155.17,126.19 154.93,123.28 154.64,120.35 154.3,117.39 153.9,114.41 153.46,111.42 152.96,108.42 152.42,105.42 151.83,102.43 151.2,99.44 150.52,96.48 149.79,93.54 149.03,90.62 148.22,87.74 147.38,84.91 146.5,82.12 145.58,79.38 144.63,76.7 143.65,74.08 142.64,71.53 141.6,69.05 140.54,66.65 139.45,64.34 138.35,62.11 137.22,59.98 136.08,57.94 134.92,56 133.75,54.17 132.57,52.45 131.38,50.83 130.19,49.34 129,47.96 127.81,46.7 126.62,45.57 125.43,44.56 124.25,43.68 123.08,42.93 121.92,42.31 120.78,41.82 119.65,41.46 118.55,41.24 117.46,41.16 116.4,41.21" fill="none" stroke="#2F6FD0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="102.4,78.62 102.43,81.34 102.51,84.12 102.64,86.94 102.83,89.81 103.07,92.72 103.36,95.65 103.7,98.61 104.1,101.59 104.54,104.58 105.04,107.58 105.58,110.58 106.17,113.57 106.8,116.56 107.48,119.52 108.21,122.46 108.97,125.38 109.78,128.26 110.62,131.09 111.5,133.88 112.42,136.62 113.37,139.3 114.35,141.92 115.36,144.47 116.4,146.95 117.46,149.35 118.55,151.66 119.65,153.89 120.78,156.02 121.92,158.06 123.08,160 124.25,161.83 125.43,163.55 126.62,165.17 127.81,166.66 129,168.04 130.19,169.3 131.38,170.43 132.57,171.44 133.75,172.32 134.92,173.07 136.08,173.69 137.22,174.18 138.35,174.54 139.45,174.76 140.54,174.84 141.6,174.79" fill="none" stroke="#2F6FD0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" fill-opacity="0.5"/>
+<polyline points="115.36,41.39 114.35,41.71 113.37,42.16 112.42,42.74 111.5,43.45 110.62,44.3 109.78,45.27 108.97,46.37 108.21,47.59 107.48,48.94 106.8,50.4 106.17,51.98 105.58,53.68 105.04,55.48 104.54,57.39 104.1,59.4 103.7,61.5 103.36,63.71 103.07,66 102.83,68.37 102.64,70.83 102.51,73.36 102.43,75.96 102.4,78.62" fill="none" stroke="#2F6FD0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" fill-opacity="0.5"/>
+<polyline points="129,139.92 127.28,142.12 125.57,144.25 123.87,146.3 122.17,148.28 120.49,150.17 118.83,151.98 117.18,153.7 115.56,155.33 113.97,156.87 112.41,158.3 110.88,159.64 109.39,160.87 107.94,161.99 106.52,163.01 105.16,163.91 103.84,164.71 102.58,165.39 101.36,165.95 100.2,166.39 99.11,166.72 98.07,166.93 97.09,167.02 96.18,166.99 95.33,166.85 94.55,166.58" fill="none" stroke="#D14343" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="164.16,49.8 164.8,50.3 165.37,50.92 165.86,51.65 166.28,52.49 166.62,53.45 166.89,54.52 167.08,55.69 167.2,56.97 167.24,58.35 167.2,59.83 167.08,61.41 166.89,63.09 166.62,64.85 166.28,66.7 165.86,68.63 165.37,70.65 164.8,72.73 164.16,74.89 163.45,77.12 162.67,79.41 161.82,81.75 160.91,84.15 159.93,86.6 158.89,89.09 157.8,91.61 156.64,94.18 155.42,96.76 154.16,99.38 152.84,102 151.48,104.64 150.06,107.29 148.61,109.94 147.12,112.59 145.59,115.22 144.03,117.84 142.44,120.44 140.82,123.02 139.17,125.57 137.51,128.08 135.83,130.55 134.13,132.97 132.43,135.35 130.72,137.66 129,139.92" fill="none" stroke="#D14343" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="93.84,166.2 93.2,165.7 92.63,165.08 92.14,164.35 91.72,163.51 91.38,162.55 91.11,161.48 90.92,160.31 90.8,159.03 90.76,157.65 90.8,156.17 90.92,154.59 91.11,152.91 91.38,151.15 91.72,149.3 92.14,147.37 92.63,145.35 93.2,143.27 93.84,141.11 94.55,138.88 95.33,136.59 96.18,134.25 97.09,131.85 98.07,129.4 99.11,126.91 100.2,124.39 101.36,121.82 102.58,119.24 103.84,116.62 105.16,114 106.52,111.36 107.94,108.71 109.39,106.06 110.88,103.41 112.41,100.78 113.97,98.16 115.56,95.56 117.18,92.98 118.83,90.43 120.49,87.92 122.17,85.45 123.87,83.03 125.57,80.65 127.28,78.34 129,76.08 130.72,73.88 132.43,71.75 134.13,69.7 135.83,67.72 137.51,65.83 139.17,64.02 140.82,62.3 142.44,60.67 144.03,59.13 145.59,57.7 147.12,56.36 148.61,55.13 150.06,54.01 151.48,52.99 152.84,52.09 154.16,51.29 155.42,50.61 156.64,50.05 157.8,49.61 158.89,49.28 159.93,49.07 160.91,48.98 161.82,49.01 162.67,49.15 163.45,49.42" fill="none" stroke="#D14343" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" fill-opacity="0.5"/>
+<circle cx="152.06" cy="103.53" r="4.5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="162.06" y="101.41" text-anchor="start" font-size="12.5" fill="#D14343" font-weight="700"><tspan >P</tspan></text>
+<circle cx="105.94" cy="112.47" r="4.5" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<text x="95.94" y="110.34" text-anchor="end" font-size="12.5" fill="#7A4FBF" font-weight="700"><tspan >P′</tspan></text>
+<text x="129.33" y="196.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >双椭圆几何：交于 2 个对跖点</tspan></text>
+<text x="129.33" y="220.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >球面几何又称双椭圆几何</tspan></text>
+<text x="129.33" y="243.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >任意两条大圆都交于 P 与 P′</tspan></text></g></g>
+<g clip-path="url(#k4f7441_1)"><g transform="translate(310.67 86.5)"><circle cx="129" cy="100" r="62" fill="#fdf4ed" stroke="#6B7280" stroke-width="1.4"/>
+<circle cx="182.69" cy="69" r="4.6" fill="#E07B1F" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="191.69" y="66.8" text-anchor="start" font-size="12" fill="#be691a" font-weight="700"><tspan >A</tspan></text>
+<circle cx="75.31" cy="131" r="4.6" fill="#E07B1F" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="66.31" y="128.8" text-anchor="end" font-size="12" fill="#be691a" font-weight="700"><tspan >A</tspan></text>
+<line x1="182.69" y1="69" x2="75.31" y2="131" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="75.31" cy="69" r="4.6" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="66.31" y="66.8" text-anchor="end" font-size="12" fill="#27864d" font-weight="700"><tspan >B</tspan></text>
+<circle cx="182.69" cy="131" r="4.6" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="191.69" y="128.8" text-anchor="start" font-size="12" fill="#27864d" font-weight="700"><tspan >B</tspan></text>
+<line x1="75.31" y1="69" x2="182.69" y2="131" stroke="#2E9E5B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="129" cy="100" r="3.5" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="185.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >把每一对对跖点 A、A′ 粘为一个点</tspan></text>
+<text x="129.33" y="213.18" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="600"><tspan >得到实射影平面 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℝ</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="9.1" dy="-5.46">2</tspan></text>
+<text x="129.33" y="237.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >半球面边界对跖点两两认同</tspan></text></g></g>
+<g clip-path="url(#k4f7441_2)"><g transform="translate(599.33 86.5)"><circle cx="129" cy="100" r="64" fill="#f0f5fc" stroke="#6B7280" stroke-width="1.4"/>
+<line x1="189.14" y1="78.11" x2="68.86" y2="121.89" stroke="#D14343" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="189.14" cy="78.11" r="4.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="68.86" cy="121.89" r="4.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="156.05" y1="42" x2="101.95" y2="158" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="156.05" cy="42" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="101.95" cy="158" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="129" cy="100" r="5.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="139" y="103.95" text-anchor="start" font-size="13" fill="#1F2933" font-weight="700"><tspan >P</tspan></text>
+<text x="168" y="131.65" text-anchor="start" font-size="11" fill="#1F2933" font-weight="600"><tspan >1 个交点</tspan></text>
+<text x="129.33" y="189.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >双椭圆（2 点） </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟶</tspan><tspan > 椭圆（1 点）</tspan></text>
+<text x="129.33" y="216.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >球面几何 → 严格的椭圆几何</tspan></text>
+<text x="129.33" y="241.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >边界端点已粘合：每条线都闭合</tspan></text></g></g>
+</svg>

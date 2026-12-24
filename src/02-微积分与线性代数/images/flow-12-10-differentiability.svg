@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>可微性判定：可微、连续、偏导存在的关系</title>
+<defs>
+<clipPath id="kef7fb1_0"><rect x="22" y="86.5" width="258.67" height="309.62" rx="4"/></clipPath>
+<clipPath id="kef7fb1_1"><rect x="310.67" y="86.5" width="258.67" height="309.62" rx="4"/></clipPath>
+<clipPath id="kef7fb1_2"><rect x="599.33" y="86.5" width="258.67" height="309.62" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">可微性判定：可微、连续、偏导存在的关系</text>
+<rect x="14" y="56" width="274.67" height="340.12" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >链条：偏导连续 ⇒ 可微 ⇒ 连续</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="340.12" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >反例：偏导存在却不连续</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="340.12" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >判定：先算偏导，再检验全增量</tspan></text>
+<g clip-path="url(#kef7fb1_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >关系链（箭头单向成立）</tspan></text>
+<rect x="6" y="32" width="74" height="40" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="43" y="53.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >偏导连续</tspan></text>
+<rect x="92" y="32" width="74" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="53.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >可微</tspan></text>
+<rect x="178" y="32" width="74" height="40" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="215" y="53.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >连续</tspan></text>
+<rect x="92" y="124" width="74" height="40" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129" y="145.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >偏导存在</tspan></text>
+<line x1="80" y1="52" x2="86.8" y2="52" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="92,52 85.5,49.08 85.5,54.92" fill="#6B7280"/>
+<line x1="166" y1="52" x2="172.8" y2="52" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="178,52 171.5,49.08 171.5,54.92" fill="#6B7280"/>
+<line x1="129" y1="72" x2="129" y2="118.8" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129,124 131.93,117.5 126.08,117.5" fill="#6B7280"/>
+<text x="129.33" y="202.75" text-anchor="middle" font-size="12.5" fill="#D14343" font-weight="700"><tspan >逆命题都不成立</tspan></text>
+<text x="12" y="225.89" text-anchor="start" font-size="11.5" fill="#1F2933"><tspan >· 偏导存在 ⇏ 可微</tspan></text>
+<text x="12" y="249.89" text-anchor="start" font-size="11.5" fill="#1F2933"><tspan >· 可微 ⇏ 偏导连续</tspan></text>
+<text x="12" y="273.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >· 可微 ⇒ 连续、偏导存在</tspan></text></g></g>
+<g clip-path="url(#kef7fb1_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">xy</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">²)</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≠(0,0)</tspan></text>
+<line x1="33.33" y1="130" x2="220.53" y2="130" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="225.33,130 219.33,127.3 219.33,132.7" fill="#6B7280"/>
+<line x1="129.33" y1="214" x2="129.33" y2="50.8" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="129.33,46 126.63,52 132.03,52" fill="#6B7280"/>
+<line x1="41.33" y1="130" x2="217.33" y2="130" stroke="#2F6FD0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="129.33" y1="52" x2="129.33" y2="208" stroke="#2F6FD0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="61.33" y1="198" x2="197.33" y2="62" stroke="#E07B1F" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="129.33" cy="130" r="4.5" fill="#D14343" stroke="#FFFFFF" stroke-width="1"/>
+<text x="185.33" y="147.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >x 轴：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan></text>
+<text x="137.33" y="77.03" text-anchor="start" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >y 轴：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan></text>
+<text x="175.33" y="95.03" text-anchor="start" font-size="10.5" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan >：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/2</tspan></text>
+<text x="129.33" y="234.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="8.4" dy="2.4">x</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(0,0)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="8.4" dy="2.4">y</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(0,0)=0</tspan></text>
+<text x="129.33" y="257.89" text-anchor="middle" font-size="11.5" fill="#D14343" font-weight="600"><tspan >沿 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan > 极限为 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1/2≠0</tspan><tspan >，故不连续</tspan></text>
+<text x="129.33" y="281.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >两个偏导都存在也推不出连续</tspan></text></g></g>
+<g clip-path="url(#kef7fb1_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >判定可微性的步骤</tspan></text>
+<rect x="26" y="26" width="206" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >① 求偏导 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="8.75" dy="2.5">x</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="8.75" dy="2.5">y</tspan></text>
+<line x1="129.33" y1="64" x2="129.33" y2="78.8" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,84 132.26,77.5 126.41,77.5" fill="#6B7280"/>
+<polygon points="129.33,86 225.33,116 129.33,146 33.33,116" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.5"/>
+<text x="129.33" y="117.88" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >偏导连续？</tspan></text>
+<line x1="97.33" y1="146" x2="68.34" y2="165.14" stroke="#2E9E5B" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="64,168 71.04,166.86 67.81,161.98" fill="#2E9E5B"/>
+<line x1="161.33" y1="146" x2="189.69" y2="165.1" stroke="#D14343" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="194,168 190.24,161.94 186.97,166.8" fill="#D14343"/>
+<text x="82" y="161.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="700"><tspan >是</tspan></text>
+<text x="180" y="161.89" text-anchor="middle" font-size="11.5" fill="#D14343" font-weight="700"><tspan >否</tspan></text>
+<rect x="4" y="172" width="112" height="46" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="60" y="188.84" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >是：可微</tspan></text>
+<text x="60" y="204.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >线性主部存在</tspan></text>
+<rect x="142" y="172" width="112" height="46" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="198" y="189.4" text-anchor="middle" font-size="10" fill="#1F2933"><tspan >否：检验全增量</tspan></text>
+<text x="198" y="203.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">o</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(‖ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖)</tspan></text>
+<text x="129.33" y="243.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >先算偏导：偏导连续 ⇒ 可微</tspan></text>
+<text x="129.33" y="267.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >否则回到定义验证全增量</tspan></text>
+<text x="129.33" y="291.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >核心：全增量 = 线性主部 + 高阶小量</tspan></text></g></g>
+</svg>

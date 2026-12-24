@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 376" width="880" height="376" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>对角化：换个坐标系让变形变简单</title>
+<defs>
+<clipPath id="kcb20cb0_1"><rect x="14" y="26" width="230" height="130"/></clipPath>
+<clipPath id="kcb20cb0_2"><rect x="18" y="58" width="100" height="82"/></clipPath>
+<clipPath id="kcb20cb0_3"><rect x="140" y="58" width="108" height="82"/></clipPath>
+<clipPath id="kb20cb0_0"><rect x="22" y="86.5" width="258.67" height="276.33" rx="4"/></clipPath>
+<clipPath id="kb20cb0_1"><rect x="310.67" y="86.5" width="258.67" height="276.33" rx="4"/></clipPath>
+<clipPath id="kb20cb0_2"><rect x="599.33" y="86.5" width="258.67" height="276.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">对角化：换个坐标系让变形变简单</text>
+<rect x="14" y="56" width="274.67" height="306.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >目标：沿特征方向设轴变对角阵</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="306.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >类比：把坐标轴转到拉伸方向</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="306.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：换一副眼镜，变形本身不变</tspan></text>
+<g clip-path="url(#kb20cb0_0)"><g transform="translate(22 86.5)"><line x1="14" y1="100.29" x2="244" y2="100.29" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="129" y1="156" x2="129" y2="26" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="244,100.29 237,97.14 237,103.44" fill="#1F2933"/>
+<polygon points="129,26 125.85,33 132.15,33" fill="#1F2933"/>
+<line x1="129" y1="100.29" x2="214.24" y2="38.34" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="218.44,35.29 211.47,36.74 214.91,41.47" fill="#2F6FD0"/>
+<line x1="129" y1="100.29" x2="50.15" y2="42.99" stroke="#E07B1F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="45.94,39.93 49.48,46.12 52.92,41.38" fill="#E07B1F"/>
+<line x1="39.56" y1="165.29" x2="224.83" y2="30.64" stroke="#e2ebf8" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="212.06" y1="160.64" x2="39.56" y2="35.29" stroke="#fbede0" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<text x="220.44" y="24.75" text-anchor="start" font-size="11" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="7.7" dy="2.2">1</tspan></text>
+<text x="41.94" y="29.39" text-anchor="end" font-size="11" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="7.7" dy="2.2">2</tspan></text>
+<text x="129.33" y="178.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="8.4" dy="-5.04">-1</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">AP</tspan><tspan > 成为对角矩阵</tspan></text>
+<text x="118.41" y="206.04" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >3</tspan></text>
+<text x="118.41" y="229.92" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >0</tspan></text>
+<text x="140.25" y="206.04" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >0</tspan></text>
+<text x="140.25" y="229.92" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >1</tspan></text>
+<path d="M106.49 192 L100.49 192 L100.49 239.76 L106.49 239.76" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M152.17 192 L158.17 192 L158.17 239.76 L152.17 239.76" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.33" y="257.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">λ</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=3, λ</tspan><tspan font-size="8.05" dy="2.3">2</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1</tspan></text></g></g>
+<g clip-path="url(#kb20cb0_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >斜着拉伸一块布</tspan></text>
+<polygon points="36,32 146,22 170,66 60,76" fill="#f7dec7" stroke="#E07B1F" stroke-width="1.4"/>
+<line x1="103" y1="49" x2="145.25" y2="42.71" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="150,42 143.67,40.21 144.46,45.55" fill="#D14343"/>
+<line x1="103" y1="49" x2="60.75" y2="55.29" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="56,56 62.33,57.79 61.54,52.45" fill="#D14343"/>
+<line x1="129.33" y1="86" x2="129.33" y2="107.2" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,112 132.03,106 126.63,106" fill="#6B7280"/>
+<text x="99.33" y="101.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >转轴</tspan></text>
+<rect x="58" y="122" width="124" height="42" rx="0" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="1.4"/>
+<line x1="120" y1="143" x2="179.2" y2="143" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="184,143 178,140.3 178,145.7" fill="#D14343"/>
+<line x1="120" y1="143" x2="58.8" y2="143" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="54,143 60,145.7 60,140.3" fill="#D14343"/>
+<line x1="120" y1="143" x2="120" y2="132.8" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="120,128 117.3,134 122.7,134" fill="#2E9E5B"/>
+<line x1="120" y1="143" x2="120" y2="155.2" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="120,160 122.7,154 117.3,154" fill="#2E9E5B"/>
+<text x="129.33" y="187.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >坐标轴转到拉伸方向</tspan></text>
+<text x="129.33" y="211.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >⇒ 横竖各自独立拉伸</tspan></text></g></g>
+<g clip-path="url(#kb20cb0_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >换基不改变形，只是换描述</tspan></text>
+<text x="129.33" y="38.04" text-anchor="middle" font-size="14" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="9.8" dy="-5.88">-1</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">AP</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan></text>
+<line x1="18" y1="128.29" x2="118" y2="128.29" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="29.11" y1="140" x2="29.11" y2="58" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="118,128.29 111,125.14 111,131.44" fill="#1F2933"/>
+<polygon points="29.11,58 25.96,65 32.26,65" fill="#1F2933"/>
+<line x1="29.11" y1="128.29" x2="69.98" y2="85.2" stroke="#7A4FBF" stroke-width="2" stroke-linecap="round"/>
+<polygon points="73.56,81.43 66.96,84.13 71.2,88.16" fill="#7A4FBF"/>
+<line x1="140" y1="99" x2="248" y2="99" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="194" y1="140" x2="194" y2="58" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="248,99 241,95.85 241,102.15" fill="#1F2933"/>
+<polygon points="194,58 190.85,65 197.15,65" fill="#1F2933"/>
+<line x1="149" y1="133.17" x2="239" y2="64.83" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="149" y1="64.83" x2="239" y2="133.17" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="194" y1="99" x2="225.86" y2="74.81" stroke="#E07B1F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="230,71.67 223.05,73.27 226.59,77.93" fill="#E07B1F"/>
+<text x="68" y="154.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >普通坐标</tspan></text>
+<text x="194" y="154.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >特征坐标</tspan></text>
+<text x="129.33" y="184.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="8.75" dy="-5.25">k</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">PD</tspan><tspan font-size="8.75" dy="-5.25">k</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="8.75" dy="-5.25">-1</tspan></text>
+<text x="129.33" y="209.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >变形本身不变，计算变简单</tspan></text>
+<text x="129.33" y="235.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >换一副贴着特征方向的眼镜</tspan></text></g></g>
+</svg>

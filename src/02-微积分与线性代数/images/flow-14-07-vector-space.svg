@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 385" width="880" height="385" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>向量空间：一个"封闭的超市"</title>
+<defs>
+<clipPath id="kf899e4_0"><rect x="22" y="86.5" width="258.67" height="284.91" rx="4"/></clipPath>
+<clipPath id="kf899e4_1"><rect x="310.67" y="86.5" width="258.67" height="284.91" rx="4"/></clipPath>
+<clipPath id="kf899e4_2"><rect x="599.33" y="86.5" width="258.67" height="284.91" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">向量空间：一个"封闭的超市"</text>
+<rect x="14" y="56" width="274.67" height="315.41" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：加法与数乘结果仍在集合内</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="315.41" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >类比：饮料超市怎么混都还是饮料</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="315.41" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >反例：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3÷2=1.5</tspan><tspan > 跑出整数集</tspan></text>
+<g clip-path="url(#kf899e4_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℝ ⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">cu</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan></text>
+<ellipse cx="129" cy="128" rx="104" ry="76" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.8"/>
+<text x="129" y="81.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="700"><tspan >向量空间 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan></text>
+<line x1="86" y1="146" x2="135.18" y2="125.96" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="140,124 132.88,123.74 135.08,129.16" fill="#2F6FD0"/>
+<text x="145" y="122.17" text-anchor="start" font-size="9.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan></text>
+<line x1="86" y1="146" x2="105.67" y2="106.65" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="108,102 102.48,106.51 107.71,109.12" fill="#2E9E5B"/>
+<text x="113" y="100.17" text-anchor="start" font-size="9.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan></text>
+<line x1="86" y1="146" x2="155.32" y2="112.27" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="160,110 152.88,110.21 155.43,115.47" fill="#E07B1F"/>
+<text x="165" y="108.17" text-anchor="start" font-size="9.5" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan></text>
+<line x1="86" y1="146" x2="166.91" y2="129.07" stroke="#7A4FBF" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="172,128 165.04,126.47 166.24,132.19" fill="#7A4FBF"/>
+<text x="177" y="126.17" text-anchor="start" font-size="9.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1.5</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan></text>
+<circle cx="86" cy="146" r="3.6" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="80" y="158.17" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">O</tspan></text>
+<line x1="146" y1="116" x2="231.76" y2="55.01" stroke="#D14343" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="236,52 229.01,53.38 232.4,58.15" fill="#D14343"/>
+<line x1="221" y1="51" x2="231" y2="61" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="221" y1="61" x2="231" y2="51" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<text x="208" y="42.17" text-anchor="middle" font-size="9.5" fill="#D14343" font-weight="600"><tspan >跑出去 ✗</tspan></text>
+<text x="129.33" y="227.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >无论怎么加、怎么数乘，结果都在里面</tspan></text>
+<text x="129.33" y="255.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >封闭性是向量空间的第一道门</tspan></text></g></g>
+<g clip-path="url(#kf899e4_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >只卖饮料的超市：怎么混都还是饮料</tspan></text>
+<rect x="8" y="34" width="242.67" height="88" rx="8" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="18" y="48.17" text-anchor="start" font-size="9.5" fill="#2E9E5B" font-weight="600"><tspan >饮料集合</tspan></text>
+<rect x="22" y="60" width="13" height="30" rx="4" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.3"/>
+<rect x="23.5" y="61.5" width="10" height="27" rx="2" fill="#78a1e0" stroke="none" stroke-width="1.2"/>
+<rect x="25" y="55" width="7" height="6" rx="1" fill="#6d9ade" stroke="#2F6FD0" stroke-width="1.1"/>
+<rect x="24" y="52" width="9" height="4" rx="1" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1"/>
+<rect x="40" y="60" width="13" height="30" rx="4" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.3"/>
+<rect x="41.5" y="61.5" width="10" height="27" rx="2" fill="#78a1e0" stroke="none" stroke-width="1.2"/>
+<rect x="43" y="55" width="7" height="6" rx="1" fill="#6d9ade" stroke="#2F6FD0" stroke-width="1.1"/>
+<rect x="42" y="52" width="9" height="4" rx="1" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1"/>
+<text x="64" y="86.04" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="700"><tspan >+</tspan></text>
+<rect x="78" y="60" width="13" height="30" rx="4" fill="#FFFFFF" stroke="#14919B" stroke-width="1.3"/>
+<rect x="79.5" y="61.5" width="10" height="27" rx="2" fill="#66b8be" stroke="none" stroke-width="1.2"/>
+<rect x="81" y="55" width="7" height="6" rx="1" fill="#5ab2b9" stroke="#14919B" stroke-width="1.1"/>
+<rect x="80" y="52" width="9" height="4" rx="1" fill="#14919B" stroke="#14919B" stroke-width="1"/>
+<rect x="96" y="60" width="13" height="30" rx="4" fill="#FFFFFF" stroke="#14919B" stroke-width="1.3"/>
+<rect x="97.5" y="61.5" width="10" height="27" rx="2" fill="#66b8be" stroke="none" stroke-width="1.2"/>
+<rect x="99" y="55" width="7" height="6" rx="1" fill="#5ab2b9" stroke="#14919B" stroke-width="1.1"/>
+<rect x="98" y="52" width="9" height="4" rx="1" fill="#14919B" stroke="#14919B" stroke-width="1"/>
+<rect x="114" y="60" width="13" height="30" rx="4" fill="#FFFFFF" stroke="#14919B" stroke-width="1.3"/>
+<rect x="115.5" y="61.5" width="10" height="27" rx="2" fill="#66b8be" stroke="none" stroke-width="1.2"/>
+<rect x="117" y="55" width="7" height="6" rx="1" fill="#5ab2b9" stroke="#14919B" stroke-width="1.1"/>
+<rect x="116" y="52" width="9" height="4" rx="1" fill="#14919B" stroke="#14919B" stroke-width="1"/>
+<text x="136" y="86.04" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="700"><tspan >=</tspan></text>
+<rect x="150" y="60" width="13" height="30" rx="4" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.3"/>
+<rect x="151.5" y="61.5" width="10" height="27" rx="2" fill="#77c094" stroke="none" stroke-width="1.2"/>
+<rect x="153" y="55" width="7" height="6" rx="1" fill="#6dbb8c" stroke="#2E9E5B" stroke-width="1.1"/>
+<rect x="152" y="52" width="9" height="4" rx="1" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="167" y="60" width="13" height="30" rx="4" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.3"/>
+<rect x="168.5" y="61.5" width="10" height="27" rx="2" fill="#77c094" stroke="none" stroke-width="1.2"/>
+<rect x="170" y="55" width="7" height="6" rx="1" fill="#6dbb8c" stroke="#2E9E5B" stroke-width="1.1"/>
+<rect x="169" y="52" width="9" height="4" rx="1" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="184" y="60" width="13" height="30" rx="4" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.3"/>
+<rect x="185.5" y="61.5" width="10" height="27" rx="2" fill="#77c094" stroke="none" stroke-width="1.2"/>
+<rect x="187" y="55" width="7" height="6" rx="1" fill="#6dbb8c" stroke="#2E9E5B" stroke-width="1.1"/>
+<rect x="186" y="52" width="9" height="4" rx="1" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="201" y="60" width="13" height="30" rx="4" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.3"/>
+<rect x="202.5" y="61.5" width="10" height="27" rx="2" fill="#77c094" stroke="none" stroke-width="1.2"/>
+<rect x="204" y="55" width="7" height="6" rx="1" fill="#6dbb8c" stroke="#2E9E5B" stroke-width="1.1"/>
+<rect x="203" y="52" width="9" height="4" rx="1" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="218" y="60" width="13" height="30" rx="4" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.3"/>
+<rect x="219.5" y="61.5" width="10" height="27" rx="2" fill="#77c094" stroke="none" stroke-width="1.2"/>
+<rect x="221" y="55" width="7" height="6" rx="1" fill="#6dbb8c" stroke="#2E9E5B" stroke-width="1.1"/>
+<rect x="220" y="52" width="9" height="4" rx="1" fill="#2E9E5B" stroke="#2E9E5B" stroke-width="1"/>
+<text x="129.33" y="112.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >两瓶水 + 三瓶水 = 五瓶水，仍是水</tspan></text>
+<rect x="55" y="156" width="13" height="30" rx="4" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.3"/>
+<rect x="56.5" y="171" width="10" height="13.5" rx="2" fill="#78a1e0" stroke="none" stroke-width="1.2"/>
+<rect x="58" y="151" width="7" height="6" rx="1" fill="#6d9ade" stroke="#2F6FD0" stroke-width="1.1"/>
+<rect x="57" y="148" width="9" height="4" rx="1" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1"/>
+<text x="120" y="177.46" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="600"><tspan >半瓶水：还是水</tspan></text>
+<line x1="86" y1="168" x2="100" y2="168" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="104,168 99,165.75 99,170.25" fill="#6B7280"/>
+<rect x="10" y="210" width="238.67" height="30" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129.33" y="226.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >饮料集合对加法、数乘封闭</tspan></text>
+<text x="129.33" y="265.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >两瓶加三瓶仍是水，半瓶也仍是水</tspan></text></g></g>
+<g clip-path="url(#kf899e4_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.46" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600"><tspan >反例：整数集合在数乘下不封闭</tspan></text>
+<rect x="16" y="34" width="226.67" height="72" rx="8" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="26" y="48.17" text-anchor="start" font-size="9.5" fill="#2F6FD0" font-weight="600"><tspan >整数集 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℤ</tspan></text>
+<circle cx="42" cy="78" r="13" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="42" y="79.65" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="700"><tspan >-1</tspan></text>
+<circle cx="82" cy="78" r="13" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="82" y="79.65" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="700"><tspan >0</tspan></text>
+<circle cx="122" cy="78" r="13" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="122" y="79.65" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="700"><tspan >1</tspan></text>
+<circle cx="162" cy="78" r="13" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="162" y="79.65" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="700"><tspan >2</tspan></text>
+<circle cx="202" cy="78" r="13" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="202" y="79.65" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="700"><tspan >3</tspan></text>
+<line x1="202" y1="92" x2="134.66" y2="136.89" stroke="#D14343" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="130,140 137.57,138.74 134.08,133.5" fill="#D14343"/>
+<circle cx="112" cy="150" r="16" fill="#FFFFFF" stroke="#D14343" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="112" y="151.73" text-anchor="middle" font-size="11.5" fill="#D14343" font-weight="700"><tspan >1.5</tspan></text>
+<line x1="129" y1="131" x2="139" y2="141" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="129" y1="141" x2="139" y2="131" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<text x="154" y="157.46" text-anchor="start" font-size="11" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">3÷2=1.5∉ℤ</tspan></text>
+<text x="129.33" y="195.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >1.5 不是整数，跑出了集合</tspan></text>
+<rect x="8" y="212" width="242.67" height="32" rx="6" fill="#f9e8e8" stroke="#D14343" stroke-width="1.3"/>
+<text x="129.33" y="229.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="700"><tspan >整数集合不是（实）向量空间</tspan></text>
+<text x="129.33" y="267.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >封闭性一破，整套定理就不能用</tspan></text></g></g>
+</svg>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 414" width="880" height="414" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>中国剩余定理</title>
+<defs>
+<clipPath id="k0abd62_0"><rect x="22" y="86.5" width="258.67" height="313.63" rx="4"/></clipPath>
+<clipPath id="k0abd62_1"><rect x="310.67" y="86.5" width="258.67" height="313.63" rx="4"/></clipPath>
+<clipPath id="k0abd62_2"><rect x="599.33" y="86.5" width="258.67" height="313.63" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">中国剩余定理</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">CRT</text>
+<rect x="14" y="56" width="274.67" height="344.13" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >问题：物不知数同余方程组</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="344.13" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >互素：余数对唯一定模 15</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="344.13" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：模 105 唯一解 23</tspan></text>
+<g clip-path="url(#k0abd62_0)"><g transform="translate(22 86.5)"><text x="129.33" y="12.6" text-anchor="middle" font-size="10" fill="#1F2933" font-weight="600"><tspan >《孙子算经》物不知数：一次同余方程组</tspan></text>
+<text x="129.33" y="42.77" text-anchor="middle" font-size="10.2" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≡ 2</tspan><tspan >（mod 3）</tspan></text>
+<line x1="18" y1="66" x2="240" y2="66" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="240,66 233,62.85 233,69.15" fill="#1F2933"/>
+<polygon points="18,66 25,69.15 25,62.85" fill="#1F2933"/>
+<line x1="28" y1="62" x2="28" y2="70" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="28" y="80.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="129" y1="62" x2="129" y2="70" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129" y="80.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="230" y1="62" x2="230" y2="70" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="230" y="80.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >2</tspan></text>
+<circle cx="230" cy="66" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="98.77" text-anchor="middle" font-size="10.2" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≡ 3</tspan><tspan >（mod 5）</tspan></text>
+<line x1="18" y1="122" x2="240" y2="122" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="240,122 233,118.85 233,125.15" fill="#1F2933"/>
+<polygon points="18,122 25,125.15 25,118.85" fill="#1F2933"/>
+<line x1="28" y1="118" x2="28" y2="126" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="28" y="136.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="78.5" y1="118" x2="78.5" y2="126" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="78.5" y="136.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="129" y1="118" x2="129" y2="126" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129" y="136.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="179.5" y1="118" x2="179.5" y2="126" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="179.5" y="136.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="230" y1="118" x2="230" y2="126" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="230" y="136.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >4</tspan></text>
+<circle cx="179.5" cy="122" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="154.77" text-anchor="middle" font-size="10.2" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≡ 2</tspan><tspan >（mod 7）</tspan></text>
+<line x1="18" y1="178" x2="240" y2="178" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="240,178 233,174.85 233,181.15" fill="#1F2933"/>
+<polygon points="18,178 25,181.15 25,174.85" fill="#1F2933"/>
+<line x1="28" y1="174" x2="28" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="28" y="192.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="61.67" y1="174" x2="61.67" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="61.67" y="192.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="95.33" y1="174" x2="95.33" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="95.33" y="192.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="129" y1="174" x2="129" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129" y="192.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="162.67" y1="174" x2="162.67" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="162.67" y="192.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="196.33" y1="174" x2="196.33" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="196.33" y="192.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >5</tspan></text>
+<line x1="230" y1="174" x2="230" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="230" y="192.91" text-anchor="middle" font-size="9.2" fill="#1F2933"><tspan >6</tspan></text>
+<circle cx="95.33" cy="178" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<rect x="8" y="214" width="242.67" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="232.5" text-anchor="middle" font-size="10" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≡ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="7" dy="2">i</tspan><tspan dy="-2">（mod </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-size="7" dy="2">i</tspan><tspan dy="-2">），</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1,2,3</tspan></text>
+<text x="129.33" y="272.77" text-anchor="middle" font-size="10.2" fill="#1F2933"><tspan >求同时满足三条同余式的 x</tspan></text>
+<text x="129.33" y="296.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >三个模数 3、5、7 两两互素</tspan></text></g></g>
+<g clip-path="url(#k0abd62_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="12.43" text-anchor="middle" font-size="9.8" fill="#1F2933" font-weight="600"><tspan >模 3 与模 5 互素：余数对唯一定模 15</tspan></text>
+<text x="129.33" y="33.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >行：x mod 3　　列：x mod 5</tspan></text>
+<rect x="22" y="46" width="206" height="29" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="35" y="61.94" text-anchor="middle" font-size="9.6" fill="#1F2933" font-weight="600"></text>
+<text x="66" y="61.94" text-anchor="middle" font-size="9.6" fill="#1F2933" font-weight="600"><tspan >0</tspan></text>
+<text x="102" y="61.94" text-anchor="middle" font-size="9.6" fill="#1F2933" font-weight="600"><tspan >1</tspan></text>
+<text x="138" y="61.94" text-anchor="middle" font-size="9.6" fill="#1F2933" font-weight="600"><tspan >2</tspan></text>
+<text x="174" y="61.94" text-anchor="middle" font-size="9.6" fill="#1F2933" font-weight="600"><tspan >3</tspan></text>
+<text x="210" y="61.94" text-anchor="middle" font-size="9.6" fill="#1F2933" font-weight="600"><tspan >4</tspan></text>
+<text x="35" y="90.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >0</tspan></text>
+<text x="66" y="90.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >0</tspan></text>
+<text x="102" y="90.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >6</tspan></text>
+<text x="138" y="90.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >12</tspan></text>
+<text x="174" y="90.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >3</tspan></text>
+<text x="210" y="90.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >9</tspan></text>
+<text x="35" y="119.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >1</tspan></text>
+<text x="66" y="119.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >10</tspan></text>
+<text x="102" y="119.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >1</tspan></text>
+<text x="138" y="119.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >7</tspan></text>
+<text x="174" y="119.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >13</tspan></text>
+<text x="210" y="119.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >4</tspan></text>
+<text x="35" y="148.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >2</tspan></text>
+<text x="66" y="148.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >5</tspan></text>
+<text x="102" y="148.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >11</tspan></text>
+<text x="138" y="148.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >2</tspan></text>
+<rect x="156" y="133" width="36" height="29" rx="0" fill="#fbede0" stroke="none" stroke-width="1.2"/>
+<text x="174" y="148.94" text-anchor="middle" font-size="9.6" fill="#9d5616" font-weight="600"><tspan >8</tspan></text>
+<text x="210" y="148.94" text-anchor="middle" font-size="9.6" fill="#1F2933"><tspan >14</tspan></text>
+<line x1="22" y1="46" x2="22" y2="162" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="46" x2="48" y2="162" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="84" y1="46" x2="84" y2="162" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="120" y1="46" x2="120" y2="162" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="156" y1="46" x2="156" y2="162" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="192" y1="46" x2="192" y2="162" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="228" y1="46" x2="228" y2="162" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="22" y1="46" x2="228" y2="46" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="22" y1="75" x2="228" y2="75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="22" y1="104" x2="228" y2="104" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="22" y1="133" x2="228" y2="133" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="22" y1="162" x2="228" y2="162" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="190.26" text-anchor="middle" font-size="9.6" fill="#2F6FD0" font-weight="600"><tspan >0–14 每个数恰好出现一次</tspan></text>
+<text x="129.33" y="214.26" text-anchor="middle" font-size="9.6" fill="#E07B1F" font-weight="600"><tspan >余数对 (2, 3) 对应 x ≡ 8 (mod 15)</tspan></text>
+<rect x="6" y="232" width="246.67" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129.33" y="250.41" text-anchor="middle" font-size="9.4" fill="#1F2933" font-weight="600"><tspan >3×5 = 15 种组合，无遗漏无重复</tspan></text>
+<text x="129.33" y="294.43" text-anchor="middle" font-size="9.8" fill="#2E9E5B" font-weight="600"><tspan >互素 ⇒ 各钟面余数彼此独立</tspan></text></g></g>
+<g clip-path="url(#k0abd62_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="12.43" text-anchor="middle" font-size="9.8" fill="#1F2933" font-weight="600"><tspan >模 M = m₁⋯mₙ 恰有一解：此处 M = 105</tspan></text>
+<rect x="32" y="28" width="192" height="25" rx="0" fill="#dee8f7" stroke="none" stroke-width="1.2"/>
+<text x="57" y="41.91" text-anchor="middle" font-size="9.4" fill="#1F2933" font-weight="600"><tspan >模</tspan></text>
+<text x="122" y="41.91" text-anchor="middle" font-size="9.4" fill="#1F2933" font-weight="600"><tspan >23 的余数</tspan></text>
+<text x="193" y="41.91" text-anchor="middle" font-size="9.4" fill="#1F2933" font-weight="600"><tspan >要求</tspan></text>
+<text x="57" y="66.91" text-anchor="middle" font-size="9.4" fill="#1F2933"><tspan >3</tspan></text>
+<text x="122" y="66.91" text-anchor="middle" font-size="9.4" fill="#1F2933"><tspan >2</tspan></text>
+<text x="193" y="66.91" text-anchor="middle" font-size="9.4" fill="#2E9E5B"><tspan >2 ✓</tspan></text>
+<text x="57" y="91.91" text-anchor="middle" font-size="9.4" fill="#1F2933"><tspan >5</tspan></text>
+<text x="122" y="91.91" text-anchor="middle" font-size="9.4" fill="#1F2933"><tspan >3</tspan></text>
+<text x="193" y="91.91" text-anchor="middle" font-size="9.4" fill="#2E9E5B"><tspan >3 ✓</tspan></text>
+<text x="57" y="116.91" text-anchor="middle" font-size="9.4" fill="#1F2933"><tspan >7</tspan></text>
+<text x="122" y="116.91" text-anchor="middle" font-size="9.4" fill="#1F2933"><tspan >2</tspan></text>
+<text x="193" y="116.91" text-anchor="middle" font-size="9.4" fill="#2E9E5B"><tspan >2 ✓</tspan></text>
+<line x1="32" y1="28" x2="32" y2="128" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="82" y1="28" x2="82" y2="128" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="162" y1="28" x2="162" y2="128" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="224" y1="28" x2="224" y2="128" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="28" x2="224" y2="28" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="53" x2="224" y2="53" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="78" x2="224" y2="78" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="103" x2="224" y2="103" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="128" x2="224" y2="128" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="14" y1="178" x2="244" y2="178" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="244,178 237,174.85 237,181.15" fill="#1F2933"/>
+<polygon points="14,178 21,181.15 21,174.85" fill="#1F2933"/>
+<line x1="24" y1="174" x2="24" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="24" y="192.4" text-anchor="middle" font-size="8.6" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="66" y1="174" x2="66" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="66" y="192.4" text-anchor="middle" font-size="8.6" fill="#1F2933"><tspan >21</tspan></text>
+<line x1="108" y1="174" x2="108" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="108" y="192.4" text-anchor="middle" font-size="8.6" fill="#1F2933"><tspan >42</tspan></text>
+<line x1="150" y1="174" x2="150" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="150" y="192.4" text-anchor="middle" font-size="8.6" fill="#1F2933"><tspan >63</tspan></text>
+<line x1="192" y1="174" x2="192" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="192" y="192.4" text-anchor="middle" font-size="8.6" fill="#1F2933"><tspan >84</tspan></text>
+<line x1="234" y1="174" x2="234" y2="182" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="234" y="192.4" text-anchor="middle" font-size="8.6" fill="#1F2933"><tspan >105</tspan></text>
+<circle cx="70" cy="178" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="70" y="162.18" text-anchor="middle" font-size="8.6" fill="#D14343" font-weight="600"><tspan >23</tspan></text>
+<text x="129.33" y="220.94" text-anchor="middle" font-size="10.4" fill="#D14343" font-weight="600"><tspan >x = 23 + 105k（k ∈ ℤ）</tspan></text>
+<text x="129.33" y="246.43" text-anchor="middle" font-size="9.8" fill="#1F2933"><tspan >0 ≤ x &lt; 105 内唯一解：x = 23</tspan></text>
+<rect x="4" y="264" width="250.67" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="282.53" text-anchor="middle" font-size="10.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="7.14" dy="2.04">1</tspan><tspan dy="-2.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⋯ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="7.14" dy="2.04">n</tspan><tspan dy="-2.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≅∏ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="7.14" dy="2.04">i</tspan></text></g></g>
+</svg>

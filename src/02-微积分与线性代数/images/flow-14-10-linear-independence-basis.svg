@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 431" width="880" height="431" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>线性无关   基：辨认"真正的原料"</title>
+<defs>
+<clipPath id="kc29afe4_1"><rect x="32" y="34" width="216.67" height="136"/></clipPath>
+<clipPath id="kc29afe4_2"><rect x="32" y="34" width="216.67" height="136"/></clipPath>
+<clipPath id="k29afe4_0"><rect x="22" y="86.5" width="258.67" height="330.91" rx="4"/></clipPath>
+<clipPath id="k29afe4_1"><rect x="310.67" y="86.5" width="258.67" height="330.91" rx="4"/></clipPath>
+<clipPath id="k29afe4_2"><rect x="599.33" y="86.5" width="258.67" height="330.91" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">线性无关   基：辨认"真正的原料"</text>
+<rect x="14" y="56" width="274.67" height="361.41" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >无关：谁都不是其余向量的组合</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="361.41" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >冗余：紫色 = 红 + 蓝，整组线性相关</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="361.41" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >基：去掉冗余后，独立又张成全空间</tspan></text>
+<g clip-path="url(#k29afe4_0)"><g transform="translate(22 86.5)"><text x="129.33" y="13.46" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="600"><tspan >每个向量都提供新方向</tspan></text>
+<line x1="60.89" y1="34" x2="60.89" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="133.11" y1="34" x2="133.11" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="205.33" y1="34" x2="205.33" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="150.57" x2="248.67" y2="150.57" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="102" x2="248.67" y2="102" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="53.43" x2="248.67" y2="53.43" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="150.57" x2="248.67" y2="150.57" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="60.89" y1="170" x2="60.89" y2="34" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="248.67,150.57 241.67,147.42 241.67,153.72" fill="#1F2933"/>
+<polygon points="60.89,34 57.74,41 64.04,41" fill="#1F2933"/>
+<text x="55.89" y="162.74" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="133.11" y1="147.57" x2="133.11" y2="153.57" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="133.11" y="163.74" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="205.33" y1="147.57" x2="205.33" y2="153.57" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="205.33" y="163.74" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="57.89" y1="102" x2="63.89" y2="102" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="55.89" y="103.42" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="57.89" y1="53.43" x2="63.89" y2="53.43" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="55.89" y="54.85" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="60.89" y1="150.57" x2="199.84" y2="122.54" stroke="#2F6FD0" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="205.33,121.43 197.85,119.73 199.09,125.9" fill="#2F6FD0"/>
+<line x1="60.89" y1="150.57" x2="94.86" y2="68.32" stroke="#2E9E5B" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="97,63.14 91.42,68.41 97.24,70.82" fill="#2E9E5B"/>
+<line x1="205.33" y1="121.43" x2="241.44" y2="34" stroke="#E5E7EB" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="97" y1="63.14" x2="241.44" y2="34" stroke="#E5E7EB" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<text x="197.33" y="140.89" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="7.7" dy="2.2">1</tspan></text>
+<text x="105" y="62.6" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="7.7" dy="2.2">2</tspan></text>
+<text x="129.33" y="201.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="7.35" dy="2.1">1</tspan><tspan dy="-2.1" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="7.35" dy="2.1">2</tspan><tspan dy="-2.1"> 不共线：谁都不能由对方表示</tspan></text>
+<rect x="10" y="220" width="238.67" height="30" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129.33" y="236.42" text-anchor="middle" font-size="9.5" fill="#1F2933" font-weight="600"><tspan >线性无关：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="6.65" dy="1.9">1</tspan><tspan dy="-1.9" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="6.65" dy="1.9">1</tspan><tspan dy="-1.9" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="6.65" dy="1.9">2</tspan><tspan dy="-1.9" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="6.65" dy="1.9">2</tspan><tspan dy="-1.9" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="6.65" dy="1.9">i</tspan><tspan dy="-1.9" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan></text>
+<text x="129.33" y="275.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >每个向量都是「新信息」</tspan></text></g></g>
+<g clip-path="url(#k29afe4_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.46" text-anchor="middle" font-size="11" fill="#7A4FBF" font-weight="600"><tspan >紫色 = 红 + 蓝 ⇒ 紫色是多余的</tspan></text>
+<line x1="59.96" y1="34" x2="59.96" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="129.85" y1="34" x2="129.85" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="199.74" y1="34" x2="199.74" y2="170" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="150.57" x2="248.67" y2="150.57" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="102" x2="248.67" y2="102" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="53.43" x2="248.67" y2="53.43" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="32" y1="150.57" x2="248.67" y2="150.57" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="59.96" y1="170" x2="59.96" y2="34" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="248.67,150.57 241.67,147.42 241.67,153.72" fill="#1F2933"/>
+<polygon points="59.96,34 56.81,41 63.11,41" fill="#1F2933"/>
+<text x="54.96" y="162.74" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >0</tspan></text>
+<line x1="129.85" y1="147.57" x2="129.85" y2="153.57" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="129.85" y="163.74" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="199.74" y1="147.57" x2="199.74" y2="153.57" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="199.74" y="163.74" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="56.96" y1="102" x2="62.96" y2="102" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="54.96" y="103.42" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="56.96" y1="53.43" x2="62.96" y2="53.43" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="54.96" y="54.85" text-anchor="end" font-size="9.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="59.96" y1="150.57" x2="173.27" y2="129.73" stroke="#D14343" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="178.77,128.71 171.32,126.88 172.46,133.08" fill="#D14343"/>
+<line x1="59.96" y1="150.57" x2="95.57" y2="89.83" stroke="#2F6FD0" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="98.4,85 92.14,89.45 97.58,92.63" fill="#2F6FD0"/>
+<line x1="59.96" y1="150.57" x2="211.97" y2="66.06" stroke="#7A4FBF" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="217.22,63.14 209.02,63.84 212.3,69.74" fill="#7A4FBF"/>
+<line x1="178.77" y1="128.71" x2="217.22" y2="63.14" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="98.4" y1="85" x2="217.22" y2="63.14" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 2"/>
+<text x="182.77" y="149.31" text-anchor="middle" font-size="10" fill="#D14343" font-weight="700"><tspan >红</tspan></text>
+<text x="94.4" y="77.6" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="700"><tspan >蓝</tspan></text>
+<text x="219.22" y="52.17" text-anchor="middle" font-size="10.5" fill="#7A4FBF" font-weight="700"><tspan >紫</tspan></text>
+<text x="129.33" y="199.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >紫 = 红 + 蓝，它什么新方向也没带来</tspan></text>
+<rect x="10" y="218" width="238.67" height="32" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="235.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="700"><tspan >含冗余 ⇒ 整组线性相关</tspan></text>
+<text x="129.33" y="273.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >擦掉紫色，剩下红、蓝仍够用</tspan></text></g></g>
+<g clip-path="url(#k29afe4_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="13.46" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="600"><tspan >去掉冗余：剩下的就是一组基</tspan></text>
+<line x1="129.33" y1="178" x2="180.06" y2="201.67" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="184.77,203.87 180.12,198.47 177.65,203.77" fill="#1F2933"/>
+<text x="190.77" y="203.45" text-anchor="start" font-size="10.5" fill="#1F2933" font-style="italic"><tspan >e₁</tspan></text>
+<line x1="129.33" y1="178" x2="95.19" y2="205.54" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="91.14,208.8 98.04,207 94.36,202.44" fill="#1F2933"/>
+<text x="85.14" y="208.38" text-anchor="end" font-size="10.5" fill="#1F2933" font-style="italic"><tspan >e₂</tspan></text>
+<line x1="129.33" y1="178" x2="129.33" y2="121.6" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="129.33,116.4 126.41,122.9 132.26,122.9" fill="#1F2933"/>
+<text x="135.33" y="115.97" text-anchor="start" font-size="10.5" fill="#1F2933" font-style="italic"><tspan >e₃</tspan></text>
+<line x1="129.33" y1="178" x2="179.73" y2="201.52" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="129.33" y1="178" x2="94.61" y2="206" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="129.33" y1="178" x2="129.33" y2="122" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="179.73" y1="201.52" x2="145.01" y2="229.52" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="179.73" y1="201.52" x2="179.73" y2="145.52" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="94.61" y1="206" x2="145.01" y2="229.52" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="94.61" y1="206" x2="94.61" y2="150" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="129.33" y1="122" x2="179.73" y2="145.52" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="129.33" y1="122" x2="94.61" y2="150" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="145.01" y1="229.52" x2="145.01" y2="173.52" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="179.73" y1="145.52" x2="145.01" y2="173.52" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="94.61" y1="150" x2="145.01" y2="173.52" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="129.33" y1="178" x2="175.02" y2="199.32" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="179.73,201.52 175.08,196.12 172.61,201.42" fill="#2F6FD0"/>
+<line x1="129.33" y1="178" x2="98.66" y2="202.74" stroke="#2E9E5B" stroke-width="2" stroke-linecap="round"/>
+<polygon points="94.61,206 101.51,204.2 97.84,199.64" fill="#2E9E5B"/>
+<line x1="129.33" y1="178" x2="129.33" y2="127.2" stroke="#E07B1F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="129.33,122 126.41,128.5 132.26,128.5" fill="#E07B1F"/>
+<text x="129.33" y="241.46" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="600"><tspan >线性无关 ✓　且张成全空间 ✓</tspan></text>
+<rect x="10" y="258" width="238.67" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129.33" y="275.5" text-anchor="middle" font-size="10" fill="#1F2933" font-weight="700"><tspan >3 个独立向量撑起 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℝ</tspan><tspan font-size="7" dy="-4.2">3</tspan><tspan dy="4.2">：一组基</tspan></text>
+<text x="129.33" y="313.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >基 = 不多不少的最精简原料</tspan></text></g></g>
+</svg>

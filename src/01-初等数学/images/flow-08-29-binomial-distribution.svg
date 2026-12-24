@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 381" width="880" height="381" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>练习：二项分布</title>
+<defs>
+<clipPath id="k807a04_0"><rect x="22" y="86.5" width="258.67" height="281.04" rx="4"/></clipPath>
+<clipPath id="k807a04_1"><rect x="310.67" y="86.5" width="258.67" height="281.04" rx="4"/></clipPath>
+<clipPath id="k807a04_2"><rect x="599.33" y="86.5" width="258.67" height="281.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">练习：二项分布</text>
+<rect x="14" y="56" width="274.67" height="311.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：抛硬币共 2ⁿ 种序列</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="311.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >挑位置：C(n,k) 种放正</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="311.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >一般式：二项分布 X B(n,p)</tspan></text>
+<g clip-path="url(#k807a04_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >抛均匀硬币 3 次，每次互不影响</tspan></text>
+<rect x="14" y="32" width="108" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="68" y="46.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >正正正</tspan></text>
+<rect x="134" y="32" width="108" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="188" y="46.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >正正反</tspan></text>
+<rect x="14" y="62" width="108" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="68" y="76.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >正反正</tspan></text>
+<rect x="134" y="62" width="108" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="188" y="76.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >正反反</tspan></text>
+<rect x="14" y="92" width="108" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="68" y="106.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >反正正</tspan></text>
+<rect x="134" y="92" width="108" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="188" y="106.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >反正反</tspan></text>
+<rect x="14" y="122" width="108" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="68" y="136.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >反反正</tspan></text>
+<rect x="134" y="122" width="108" height="26" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="188" y="136.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >反反反</tspan></text>
+<text x="129.33" y="172.04" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2×2×2=2</tspan><tspan font-size="9.8" dy="-5.88">3</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=8</tspan></text>
+<text x="129.33" y="200.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > 次就是 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-size="8.4" dy="-5.04">n</tspan><tspan dy="5.04"> 种等可能序列</tspan></text>
+<text x="129.33" y="228.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >每次只有正、反两种可能</tspan></text>
+<text x="129.33" y="256.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >各结果序列等可能</tspan></text></g></g>
+<g clip-path="url(#k807a04_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >从 5 个位置中挑 3 个放“正”</tspan></text>
+<rect x="17" y="36" width="40" height="36" rx="5" fill="#acc5ec" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="37" y="56.1" text-anchor="middle" font-size="14" fill="#2659a6" font-weight="700"><tspan >正</tspan></text>
+<circle cx="37" cy="82" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<rect x="63" y="36" width="40" height="36" rx="5" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="83" y="56.1" text-anchor="middle" font-size="14" fill="#b36219" font-weight="700"><tspan >反</tspan></text>
+<circle cx="83" cy="82" r="3.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<rect x="109" y="36" width="40" height="36" rx="5" fill="#acc5ec" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="129" y="56.1" text-anchor="middle" font-size="14" fill="#2659a6" font-weight="700"><tspan >正</tspan></text>
+<circle cx="129" cy="82" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<rect x="155" y="36" width="40" height="36" rx="5" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="175" y="56.1" text-anchor="middle" font-size="14" fill="#b36219" font-weight="700"><tspan >反</tspan></text>
+<circle cx="175" cy="82" r="3.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<rect x="201" y="36" width="40" height="36" rx="5" fill="#acc5ec" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="221" y="56.1" text-anchor="middle" font-size="14" fill="#2659a6" font-weight="700"><tspan >正</tspan></text>
+<circle cx="221" cy="82" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="106.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >如选第 1、3、5 位为正</tspan></text>
+<text x="129.33" y="139.61" text-anchor="middle" font-size="13.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(5,3)=(5!)/(3! 2!)=10</tspan></text>
+<text x="129.33" y="172.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >恰好 3 次正面：挑 3 个位置</tspan></text>
+<text x="129.33" y="200.75" text-anchor="middle" font-size="12.5" fill="#E07B1F"><tspan >每个序列概率都是 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1/2)</tspan><tspan font-size="8.75" dy="-5.25">5</tspan></text>
+<text x="129.33" y="228.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >先挑位置，再算概率</tspan></text>
+<text x="129.33" y="256.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >组合数给出位置选法数</tspan></text></g></g>
+<g clip-path="url(#k807a04_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="15.61" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∼ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="8" y="26" width="242" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="48.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="9.1" dy="2.6">k</tspan><tspan font-size="9.1" dy="-8.06">n</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="9.1" dy="-5.46">k</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="9.1" dy="-5.46">n-k</tspan></text>
+<rect x="32" y="189" width="24" height="7" rx="2" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="44" y="179.56" text-anchor="middle" font-size="11.5" fill="#2659a6" font-weight="600"><tspan >1</tspan></text>
+<text x="44" y="209.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="66" y="161" width="24" height="35" rx="2" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="78" y="151.56" text-anchor="middle" font-size="11.5" fill="#2659a6" font-weight="600"><tspan >5</tspan></text>
+<text x="78" y="209.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >1</tspan></text>
+<rect x="100" y="126" width="24" height="70" rx="2" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="112" y="116.56" text-anchor="middle" font-size="11.5" fill="#2659a6" font-weight="600"><tspan >10</tspan></text>
+<text x="112" y="209.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >2</tspan></text>
+<rect x="134" y="126" width="24" height="70" rx="2" fill="#eaaaaa" stroke="#D14343" stroke-width="1.2"/>
+<text x="146" y="116.56" text-anchor="middle" font-size="11.5" fill="#a73636" font-weight="600"><tspan >10</tspan></text>
+<text x="146" y="209.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >3</tspan></text>
+<rect x="168" y="161" width="24" height="35" rx="2" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="180" y="151.56" text-anchor="middle" font-size="11.5" fill="#2659a6" font-weight="600"><tspan >5</tspan></text>
+<text x="180" y="209.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >4</tspan></text>
+<rect x="202" y="189" width="24" height="7" rx="2" fill="#a1beea" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="214" y="179.56" text-anchor="middle" font-size="11.5" fill="#2659a6" font-weight="600"><tspan >1</tspan></text>
+<text x="214" y="209.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >5</tspan></text>
+<text x="129.33" y="233.61" text-anchor="middle" font-size="13.5" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=5, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=3</tspan><tspan >：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=10/32=5/16</tspan></text>
+<text x="129.33" y="262.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >6 根柱之和 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=32=2</tspan><tspan font-size="8.4" dy="-5.04">5</tspan></text></g></g>
+</svg>
