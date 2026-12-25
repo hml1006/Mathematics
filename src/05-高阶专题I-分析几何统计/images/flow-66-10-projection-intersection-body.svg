@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 406" width="880" height="406" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>投影体与截面对称体</title>
+<defs>
+<clipPath id="kf127eb_0"><rect x="22" y="86.5" width="258.67" height="305.75" rx="4"/></clipPath>
+<clipPath id="kf127eb_1"><rect x="310.67" y="86.5" width="258.67" height="305.75" rx="4"/></clipPath>
+<clipPath id="kf127eb_2"><rect x="599.33" y="86.5" width="258.67" height="305.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">投影体与截面对称体</text>
+<rect x="14" y="56" width="274.67" height="336.25" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >投影：记录各方向投影体积</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="336.25" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >截面：记录过原点截面积</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="336.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对比：高维形状浓缩为一维读数</tspan></text>
+<g clip-path="url(#kf127eb_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >投影体 ΠK：记录各方向投影体积</tspan></text>
+<ellipse cx="88" cy="128" rx="38" ry="26" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.6"/>
+<line x1="161.99" y1="32.16" x2="207.99" y2="111.84" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="95.35" y1="150.08" x2="199.69" y2="97.46" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="80.65" y1="105.92" x2="170.29" y2="46.54" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="170.29" y1="46.54" x2="199.69" y2="97.46" stroke="#D14343" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="26" y1="186" x2="63.44" y2="164.4" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="67.6,162 61.05,162.66 63.75,167.34" fill="#E07B1F"/>
+<text x="40.3" y="164.61" text-anchor="middle" font-size="12.5" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >u</tspan></text>
+<text x="80" y="134.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="700"><tspan >K</tspan></text>
+<text x="216" y="88.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan >影子</tspan></text>
+<text x="129.33" y="209.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="9.1" dy="2.6">n-1</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="9.1" dy="-5.46">⊥</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="234.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >K 沿 u 投到 u⊥ 上的（n−1）维体积</tspan></text>
+<text x="129.33" y="260.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >h(−u) = h(u) ⇒ ΠK 中心对称</tspan></text>
+<text x="129.33" y="286.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >投影体是新的中心对称凸体</tspan></text></g></g>
+<g clip-path="url(#kf127eb_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >截面对称体：径向函数由过原点截面积定</tspan></text>
+<ellipse cx="129" cy="94" rx="62" ry="46" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.6"/>
+<polygon points="166.2,94 165.83,90.13 164.76,86.4 163.08,82.93 160.9,79.8 158.36,77.05 155.58,74.69 152.66,72.7 149.66,71.05 146.65,69.7 143.65,68.63 140.67,67.79 137.72,67.17 134.79,66.74 131.89,66.48 129,66.4 126.11,66.48 123.21,66.74 120.28,67.17 117.33,67.79 114.35,68.63 111.35,69.7 108.34,71.05 105.34,72.7 102.42,74.69 99.64,77.05 97.1,79.8 94.92,82.93 93.24,86.4 92.17,90.13 91.8,94 92.17,97.87 93.24,101.6 94.92,105.07 97.1,108.2 99.64,110.95 102.42,113.31 105.34,115.3 108.34,116.95 111.35,118.3 114.35,119.37 117.33,120.21 120.28,120.83 123.21,121.26 126.11,121.52 129,121.6 131.89,121.52 134.79,121.26 137.72,120.83 140.67,120.21 143.65,119.37 146.65,118.3 149.66,116.95 152.66,115.3 155.58,113.31 158.36,110.95 160.9,108.2 163.08,105.07 164.76,101.6 165.83,97.87" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.6"/>
+<line x1="76.51" y1="118.48" x2="181.49" y2="69.52" stroke="#D14343" stroke-width="3" stroke-linecap="round"/>
+<line x1="96.23" y1="54.95" x2="161.77" y2="133.05" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 3"/>
+<circle cx="129" cy="94" r="3" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="176" y="126.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="700"><tspan >K</tspan></text>
+<text x="78" y="62.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="700"><tspan >IK</tspan></text>
+<text x="129.33" y="175.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ρ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="9.1" dy="2.6">n-1</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∩ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="9.1" dy="-5.46">⊥</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="200.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >过原点的（n−1）维截面积 ⇒ 径向函数</tspan></text>
+<text x="129.33" y="226.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >IK 是中心对称凸体</tspan></text>
+<text x="129.33" y="252.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >沿每个方向 v 量出切面大小</tspan></text>
+<text x="129.33" y="278.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >ρ(−v) = ρ(v)</tspan></text></g></g>
+<g clip-path="url(#kf127eb_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >对比：都把形状压成一维读数</tspan></text>
+<rect x="10" y="30" width="232" height="25" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="49" y="44.3" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >仪器</tspan></text>
+<text x="134" y="44.3" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >一维读数</tspan></text>
+<text x="211" y="44.3" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >方向</tspan></text>
+<rect x="10" y="55" width="232" height="25" rx="0" fill="#e2ebf8" stroke="none" stroke-width="1.2"/>
+<rect x="10" y="55" width="78" height="25" rx="0" fill="#e2ebf8" stroke="none" stroke-width="1.2"/>
+<text x="49" y="69.3" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >投影体 ΠK</tspan></text>
+<text x="134" y="69.3" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >投影体积</tspan></text>
+<text x="211" y="69.3" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >每个 u</tspan></text>
+<rect x="10" y="80" width="232" height="25" rx="0" fill="#ece6f6" stroke="none" stroke-width="1.2"/>
+<rect x="10" y="80" width="78" height="25" rx="0" fill="#ece6f6" stroke="none" stroke-width="1.2"/>
+<text x="49" y="94.3" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >截面对称体</tspan></text>
+<text x="134" y="94.3" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >原点截面积</tspan></text>
+<text x="211" y="94.3" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >每个 v</tspan></text>
+<line x1="10" y1="30" x2="10" y2="105" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="30" x2="88" y2="105" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="180" y1="30" x2="180" y2="105" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="242" y1="30" x2="242" y2="105" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="30" x2="242" y2="30" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="55" x2="242" y2="55" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="80" x2="242" y2="80" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="105" x2="242" y2="105" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="136.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >影子（投影） vs 切片（截面）</tspan></text>
+<text x="129.33" y="162.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >用来比较 K 与它的中心对称替身</tspan></text>
+<ellipse cx="64" cy="214" rx="32" ry="20" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.4"/>
+<line x1="96" y1="214" x2="116" y2="214" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="118" y1="194" x2="118" y2="234" stroke="#D14343" stroke-width="3.5" stroke-linecap="round"/>
+<ellipse cx="172" cy="214" rx="32" ry="20" fill="#e7dff3" stroke="#7A4FBF" stroke-width="1.4"/>
+<line x1="150" y1="222" x2="194" y2="204" stroke="#D14343" stroke-width="2.4" stroke-linecap="round"/>
+<text x="64" y="256.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >投影</tspan></text>
+<text x="172" y="256.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >截面</tspan></text>
+<text x="129.33" y="286.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >ΠK 与 IK 都是中心对称的</tspan></text></g></g>
+</svg>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 4：Pascal 定理与 Brianchon 定理</title>
+<defs>
+<clipPath id="kac18d0_0"><rect x="22" y="86.5" width="403" height="139.5" rx="4"/></clipPath>
+<clipPath id="kac18d0_1"><rect x="455" y="86.5" width="403" height="139.5" rx="4"/></clipPath>
+<clipPath id="kac18d0_2"><rect x="22" y="278.5" width="836" height="139.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 4：Pascal 定理与 Brianchon 定理</text>
+<rect x="14" y="56" width="419" height="178" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="419" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Pascal：内接六边形三组对边交点共线</tspan></text>
+<rect x="447" y="56" width="419" height="178" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="447" y="56" width="419" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="466" cy="75" r="10" fill="#2E9E5B"/>
+<text x="466" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="481" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >射影：换机位后对任意圆锥曲线成立</tspan></text>
+<rect x="14" y="248" width="852" height="178" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="14" y="248" width="852" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="33" cy="267" r="10" fill="#E07B1F"/>
+<text x="33" y="271.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="268.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Brianchon：外切六边形三对角线共点</tspan></text>
+<g clip-path="url(#kac18d0_0)"><g transform="translate(22 86.5)"><ellipse cx="205.19" cy="103" rx="35.97" ry="23.05" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.4"/>
+<polygon points="232.2,87.77 203.04,79.99 176.72,88.92 169.62,106.46 207.7,126 240.94,105.55" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<line x1="26" y1="32.75" x2="203.04" y2="79.99" stroke="#2F6FD0" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="26" y1="32.75" x2="169.62" y2="106.46" stroke="#2F6FD0" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="203.04" y1="79.99" x2="380" y2="20" stroke="#14919B" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="240.94" y1="105.55" x2="380" y2="20" stroke="#14919B" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="202" y1="26.41" x2="176.72" y2="88.92" stroke="#E07B1F" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="202" y1="26.41" x2="232.2" y2="87.77" stroke="#E07B1F" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="26" y1="32.75" x2="380" y2="20" stroke="#D14343" stroke-width="1.7" stroke-linecap="round"/>
+<circle cx="232.2" cy="87.77" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="203.04" cy="79.99" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="176.72" cy="88.92" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="169.62" cy="106.46" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="207.7" cy="126" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="240.94" cy="105.55" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="26" cy="32.75" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="380" cy="20" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="202" cy="26.41" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="26" y="47.4" text-anchor="middle" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >P</tspan></text>
+<text x="377" y="34.65" text-anchor="middle" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >Q</tspan></text>
+<text x="202" y="41.06" text-anchor="middle" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >R</tspan></text>
+<text x="241.2" y="85.42" text-anchor="start" font-size="11" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A</tspan></text>
+<text x="203.04" y="69.64" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >B</tspan></text>
+<text x="167.72" y="86.57" text-anchor="end" font-size="11" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >C</tspan></text>
+<text x="161.62" y="110.11" text-anchor="end" font-size="11" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >D</tspan></text>
+<text x="199.7" y="129.65" text-anchor="end" font-size="11" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >E</tspan></text>
+<text x="249.94" y="109.2" text-anchor="start" font-size="11" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >F</tspan></text>
+<text x="300" y="13.03" text-anchor="middle" font-size="10.5" fill="#D14343" font-weight="600"><tspan >Pascal 线</tspan></text></g></g>
+<g clip-path="url(#kac18d0_1)"><g transform="translate(455 86.5)"><text x="201.5" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >圆内接六边形 → 椭圆内接六边形</tspan></text>
+<circle cx="78" cy="70" r="38" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.4"/>
+<polygon points="106.53,44.9 75.72,32.07 47.92,46.78 40.43,75.69 80.65,107.91 115.77,74.2" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<circle cx="106.53" cy="44.9" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="75.72" cy="32.07" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="47.92" cy="46.78" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="40.43" cy="75.69" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="80.65" cy="107.91" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="115.77" cy="74.2" r="2.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<ellipse cx="306" cy="70" rx="56" ry="30" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.4"/>
+<polygon points="348.04,50.18 302.65,40.05 261.68,51.67 250.63,74.49 309.91,99.93 361.66,73.31" fill="none" stroke="#1F2933" stroke-width="1.4"/>
+<circle cx="348.04" cy="50.18" r="2.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="302.65" cy="40.05" r="2.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="261.68" cy="51.67" r="2.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="250.63" cy="74.49" r="2.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="309.91" cy="99.93" r="2.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="361.66" cy="73.31" r="2.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<line x1="130" y1="70" x2="208.8" y2="70" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="214,70 207.5,67.08 207.5,72.92" fill="#E07B1F"/>
+<text x="172" y="61.8" text-anchor="middle" font-size="12" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan></text>
+<text x="172" y="95.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >任意射影变换</tspan></text>
+<text x="78" y="111.73" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan >圆</tspan></text>
+<text x="306" y="111.73" text-anchor="middle" font-size="11.5" fill="#2E9E5B"><tspan >椭圆</tspan></text>
+<text x="201.5" y="131.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >射影变换保持共线 ⇒ Pascal 定理是射影命题</tspan></text></g></g>
+<g clip-path="url(#kac18d0_2)"><g transform="translate(22 278.5)"><circle cx="140" cy="72" r="38" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.4"/>
+<polygon points="140,28.12 178,50.06 178,93.94 140,115.88 102,93.94 102,50.06" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="140" y1="28.12" x2="140" y2="115.88" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="178" y1="50.06" x2="102" y2="93.94" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="178" y1="93.94" x2="102" y2="50.06" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="140" cy="72" r="4.2" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<text x="148" y="93.89" text-anchor="start" font-size="11.5" fill="#7A4FBF" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >O</tspan></text>
+<text x="140" y="17.85" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A</tspan></text>
+<text x="188" y="47.79" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >B</tspan></text>
+<text x="188" y="103.66" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >C</tspan></text>
+<text x="140" y="130.6" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >D</tspan></text>
+<text x="92" y="103.66" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >E</tspan></text>
+<text x="92" y="47.79" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >F</tspan></text>
+<text x="230" y="27.61" text-anchor="start" font-size="13.5" fill="#7A4FBF" font-weight="600"><tspan >Brianchon 对偶：外切六边形</tspan></text>
+<text x="230" y="56.75" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan >三条对角线 AD、BE、CF 共点于 O</tspan></text>
+<text x="230" y="86.32" text-anchor="start" font-size="12" fill="#6B7280"><tspan >与 Pascal 互为对偶：内接 ↔ 外切</tspan></text>
+<text x="230" y="115.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >圆锥曲线的外切六边形对角线共点</tspan></text></g></g>
+</svg>

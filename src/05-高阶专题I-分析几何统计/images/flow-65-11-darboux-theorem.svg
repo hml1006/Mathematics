@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 436" width="880" height="436" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 1：接触 Darboux 定理</title>
+<defs>
+<clipPath id="k7b51ad_0"><rect x="22" y="86.5" width="403" height="139.5" rx="4"/></clipPath>
+<clipPath id="k7b51ad_1"><rect x="455" y="86.5" width="403" height="139.5" rx="4"/></clipPath>
+<clipPath id="k7b51ad_2"><rect x="22" y="278.5" width="836" height="139.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 1：接触 Darboux 定理</text>
+<rect x="14" y="56" width="419" height="178" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="419" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >陈述：局部标准形 dz − Σyᵢdxᵢ</tspan></text>
+<rect x="447" y="56" width="419" height="178" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="447" y="56" width="419" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="466" cy="75" r="10" fill="#2E9E5B"/>
+<text x="466" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="481" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >标准化：辛线性代数 + 取 e₀</tspan></text>
+<rect x="14" y="248" width="852" height="174.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="14" y="248" width="852" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="33" cy="267" r="10" fill="#E07B1F"/>
+<text x="33" y="271.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="268.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：Moser 方法无局部不变量</tspan></text>
+<g clip-path="url(#k7b51ad_0)"><g transform="translate(22 86.5)"><text x="201.5" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >任一点 p 附近可取局部坐标</tspan></text>
+<ellipse cx="112" cy="76" rx="86" ry="40" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1.5"/>
+<circle cx="112" cy="76" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="100" y="80.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="700"><tspan >p</tspan></text>
+<line x1="112" y1="76" x2="155.78" y2="63.23" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="160,62 154.03,61.16 155.41,65.92" fill="#1F2933"/>
+<line x1="112" y1="76" x2="87.11" y2="100.89" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="84,104 89.64,101.86 86.14,98.36" fill="#1F2933"/>
+<line x1="112" y1="76" x2="112" y2="44.4" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="112,40 109.53,45.5 114.47,45.5" fill="#1F2933"/>
+<text x="164" y="63.8" text-anchor="start" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.4" dy="2.4">i</tspan></text>
+<text x="80" y="105.8" text-anchor="end" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="8.4" dy="2.4">i</tspan></text>
+<text x="116" y="39.8" text-anchor="start" font-size="12" fill="#1F2933"><tspan >z</tspan></text>
+<rect x="220" y="26" width="172" height="44" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="306" y="50.17" text-anchor="middle" font-size="14.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">α=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dz</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-∑</tspan><tspan font-size="10.15" dy="2.9">i</tspan><tspan dy="-2.9" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="10.15" dy="2.9">i</tspan><tspan dy="-2.9" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan><tspan font-size="10.15" dy="2.9">i</tspan></text>
+<text x="306" y="92.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >Darboux 标准形</tspan></text>
+<text x="306" y="116.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >局部结构全都一样</tspan></text></g></g>
+<g clip-path="url(#k7b51ad_1)"><g transform="translate(455 86.5)"><text x="201.5" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >先标准化 dα 再取横截向量 e₀</tspan></text>
+<polygon points="78,80 190,72 154,40 42,48" fill="#14919B" stroke="#14919B" stroke-width="1.5" fill-opacity="0.2"/>
+<line x1="78" y1="80" x2="185.21" y2="72.34" stroke="#14919B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="190,72 183.82,69.73 184.21,75.12" fill="#14919B"/>
+<line x1="78" y1="80" x2="45.59" y2="51.19" stroke="#14919B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="42,48 44.69,54 48.28,49.97" fill="#14919B"/>
+<text x="166" y="79.8" text-anchor="start" font-size="12" fill="#14919B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="8.4" dy="2.4">1</tspan></text>
+<text x="36" y="39.8" text-anchor="end" font-size="12" fill="#14919B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="8.4" dy="2.4">2</tspan></text>
+<path d="M103.94 78.19 A26 26 0 0 0 58.68 62.6" fill="none" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="58.68,62.6 66.71,59.07 61.36,54.25" fill="#E07B1F"/>
+<line x1="78" y1="80" x2="78" y2="24.8" stroke="#7A4FBF" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 3"/>
+<polygon points="78,20 75.3,26 80.7,26" fill="#7A4FBF"/>
+<text x="70" y="23.88" text-anchor="end" font-size="12.5" fill="#7A4FBF"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="8.75" dy="2.5">0</tspan></text>
+<text x="118" y="114.32" text-anchor="middle" font-size="12" fill="#14919B"><tspan >ξₚ 上 dα 非退化</tspan></text>
+<text x="303" y="34.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">α</tspan><tspan font-size="8.75" dy="2.5">p</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-size="8.75" dy="2.5">ξₚ</tspan><tspan dy="-2.5"> 化为辛基</tspan></text>
+<rect x="228" y="44" width="150" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="303" y="63.1" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">α</tspan><tspan font-size="9.8" dy="2.8">p</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="9.8" dy="2.8">0</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=1</tspan></text>
+<text x="303" y="100.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="8.4" dy="2.4">0</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∉ξ</tspan><tspan font-size="8.4" dy="2.4">p</tspan><tspan dy="-2.4">：补一个方向</tspan></text>
+<text x="303" y="122.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >线性代数即可完成</tspan></text></g></g>
+<g clip-path="url(#k7b51ad_2)"><g transform="translate(22 278.5)"><rect x="14" y="36" width="175" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="101.5" y="58.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >取 α₁=α，α₀=dz−Σyᵢdxᵢ</tspan></text>
+<line x1="189" y1="57" x2="220.2" y2="57" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="225,57 219,54.3 219,59.7" fill="#1F2933"/>
+<text x="207" y="40.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Moser</tspan></text>
+<rect x="225" y="36" width="175" height="42" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="312.5" y="58.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >解 Moser 方程得 Xₜ</tspan></text>
+<line x1="400" y1="57" x2="431.2" y2="57" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="436,57 430,54.3 430,59.7" fill="#1F2933"/>
+<text x="418" y="40.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >积分</tspan></text>
+<rect x="436" y="36" width="175" height="42" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="523.5" y="58.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >积分流 φₜ</tspan></text>
+<line x1="611" y1="57" x2="642.2" y2="57" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="647,57 641,54.3 641,59.7" fill="#1F2933"/>
+<text x="629" y="40.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >⇒</tspan></text>
+<rect x="647" y="36" width="175" height="42" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="734.5" y="58.88" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >φ*α = α₀ 标准形</tspan></text>
+<text x="418" y="102.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >一般 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">α</tspan><tspan > </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟶</tspan><tspan > </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">α</tspan><tspan font-size="8.75" dy="2.5">0</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dz</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-∑</tspan><tspan font-size="8.75" dy="2.5">i</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="8.75" dy="2.5">i</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan><tspan font-size="8.75" dy="2.5">i</tspan><tspan dy="-2.5">，局部全等</tspan></text>
+<text x="418" y="124.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan >接触几何没有局部不变量：不像曲面有曲率</tspan></text></g></g>
+</svg>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3：Desargues 定理</title>
+<defs>
+<clipPath id="k1fa1f5_0"><rect x="22" y="86.5" width="403" height="139.5" rx="4"/></clipPath>
+<clipPath id="k1fa1f5_1"><rect x="455" y="86.5" width="403" height="139.5" rx="4"/></clipPath>
+<clipPath id="k1fa1f5_2"><rect x="22" y="278.5" width="836" height="139.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3：Desargues 定理</text>
+<rect x="14" y="56" width="419" height="178" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="419" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >设定：AA', BB', CC' 共点于 O</tspan></text>
+<rect x="447" y="56" width="419" height="178" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="447" y="56" width="419" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="466" cy="75" r="10" fill="#2E9E5B"/>
+<text x="466" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="481" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >等价：顶点共点 ⇔ P,Q,R 共线</tspan></text>
+<rect x="14" y="248" width="852" height="178" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="14" y="248" width="852" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="33" cy="267" r="10" fill="#E07B1F"/>
+<text x="33" y="271.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="268.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >证明：两射影平面交线上有 P,Q,R</tspan></text>
+<g clip-path="url(#k1fa1f5_0)"><g transform="translate(22 86.5)"><line x1="200" y1="120" x2="40" y2="30" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="200" y1="120" x2="200" y2="22" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="200" y1="120" x2="360" y2="34" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="40,30 200,22 360,34" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.4"/>
+<polygon points="120,75 200,59.24 272,81.3" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.4"/>
+<circle cx="40" cy="30" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="200" cy="22" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="360" cy="34" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="120" cy="75" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="200" cy="59.24" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="272" cy="81.3" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="200" cy="120" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="40" y="19.65" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A</tspan></text>
+<text x="208" y="17.65" text-anchor="start" font-size="11" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >B</tspan></text>
+<text x="368" y="35.65" text-anchor="start" font-size="11" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >C</tspan></text>
+<text x="111" y="74.65" text-anchor="end" font-size="11" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A′</tspan></text>
+<text x="209" y="59.89" text-anchor="start" font-size="11" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >B′</tspan></text>
+<text x="280" y="85.95" text-anchor="start" font-size="11" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >C′</tspan></text>
+<text x="209" y="122.65" text-anchor="start" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >O</tspan></text></g></g>
+<g clip-path="url(#k1fa1f5_1)"><g transform="translate(455 86.5)"><line x1="162.4" y1="13.5" x2="18.4" y2="76.8" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="162.4" y1="13.5" x2="144.8" y2="112.4" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="162.4" y1="13.5" x2="261.1" y2="66.5" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<polygon points="18.4,76.8 144.8,112.4 261.1,66.5" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.3"/>
+<polygon points="110.6,36.3 148.7,90.5 250.4,60.8" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.3"/>
+<line x1="144.8" y1="112.4" x2="168.86" y2="119.18" stroke="#6393dc" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="148.7" y1="90.5" x2="168.86" y2="119.18" stroke="#62b684" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="261.1" y1="66.5" x2="278.67" y2="65.75" stroke="#6393dc" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="250.4" y1="60.8" x2="278.67" y2="65.75" stroke="#62b684" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="261.1" y1="66.5" x2="347.08" y2="32.57" stroke="#6393dc" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="250.4" y1="60.8" x2="347.08" y2="32.57" stroke="#62b684" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="168.86" y1="119.18" x2="347.08" y2="32.57" stroke="#D14343" stroke-width="1.7" stroke-linecap="round"/>
+<circle cx="18.4" cy="76.8" r="3" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="144.8" cy="112.4" r="3" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="261.1" cy="66.5" r="3" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="110.6" cy="36.3" r="3" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="148.7" cy="90.5" r="3" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="250.4" cy="60.8" r="3" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="168.86" cy="119.18" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="278.67" cy="65.75" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="347.08" cy="32.57" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="162.4" cy="13.5" r="3.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="170.4" y="17.07" text-anchor="start" font-size="10.5" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >O</tspan></text>
+<text x="12.4" y="81.38" text-anchor="end" font-size="10.5" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A</tspan></text>
+<text x="140.8" y="126.98" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >B</tspan></text>
+<text x="270.1" y="64.08" text-anchor="start" font-size="10.5" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >C</tspan></text>
+<text x="102.6" y="32.88" text-anchor="end" font-size="10.5" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A′</tspan></text>
+<text x="157.7" y="90.08" text-anchor="start" font-size="10.5" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >B′</tspan></text>
+<text x="242.4" y="53.38" text-anchor="end" font-size="10.5" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >C′</tspan></text>
+<text x="176.86" y="125.83" text-anchor="start" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >P</tspan></text>
+<text x="287.67" y="70.4" text-anchor="start" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >Q</tspan></text>
+<text x="355.08" y="29.22" text-anchor="start" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >R</tspan></text>
+<text x="252" y="119.46" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >P、Q、R 共线</tspan></text></g></g>
+<g clip-path="url(#k1fa1f5_2)"><g transform="translate(22 278.5)"><polygon points="160,84 800,60 752,114 128,118" fill="#c5d7f2" stroke="#2F6FD0" stroke-width="1.4" fill-opacity="0.35"/>
+<polygon points="160,84 800,60 740,16 130,36" fill="#c4e4d1" stroke="#2E9E5B" stroke-width="1.4" fill-opacity="0.35"/>
+<polygon points="245,113 520,112 360,86" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.5" fill-opacity="0.4"/>
+<polygon points="300,62 540,26 560,58" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.5" fill-opacity="0.4"/>
+<line x1="160" y1="84" x2="800" y2="60" stroke="#D14343" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="330" cy="77.62" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="520" cy="70.5" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="700" cy="63.75" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="330" y="94.27" text-anchor="middle" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >P</tspan></text>
+<text x="520" y="87.15" text-anchor="middle" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >Q</tspan></text>
+<text x="700" y="80.4" text-anchor="middle" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >R</tspan></text>
+<text x="190" y="114.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Π</tspan></text>
+<text x="168" y="56.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Π'</tspan></text>
+<text x="162" y="69.65" text-anchor="end" font-size="11" fill="#D14343" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Π∩Π'</tspan></text>
+<text x="14" y="11.89" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >两三角形分别在射影平面 Π、Π′ 内</tspan></text>
+<text x="14" y="130.32" text-anchor="start" font-size="12" fill="#D14343" font-weight="700"><tspan >P, Q, R ∈ Π∩Π′ ⇒ 三点共线</tspan></text></g></g>
+</svg>

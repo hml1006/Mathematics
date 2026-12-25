@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 366" width="880" height="366" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>双曲三维流形</title>
+<defs>
+<clipPath id="k2ec4b4_0"><rect x="22" y="86.5" width="258.67" height="266.33" rx="4"/></clipPath>
+<clipPath id="k2ec4b4_1"><rect x="310.67" y="86.5" width="258.67" height="266.33" rx="4"/></clipPath>
+<clipPath id="k2ec4b4_2"><rect x="599.33" y="86.5" width="258.67" height="266.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">双曲三维流形</text>
+<rect x="14" y="56" width="274.67" height="296.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：完备有限体积曲率 −1</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="296.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >直觉：双曲三角形更瘦</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="296.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >条件：不可约且 atoroidal</tspan></text>
+<g clip-path="url(#k2ec4b4_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >κ = −1 的完备有限体积度量</tspan></text>
+<line x1="14" y1="156" x2="244" y2="156" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 3"/>
+<path d="M211 156 A82 82 0 0 0 47 156" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M181 156 A52 52 0 0 0 77 156" fill="none" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 156 A36 36 0 0 0 24 156" fill="none" stroke="#14919B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M234 156 A36 36 0 0 0 162 156" fill="none" stroke="#14919B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129" y="123.95" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">κ=-1</tspan></text>
+<text x="129.33" y="177.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >∞ 边界</tspan></text>
+<text x="129.33" y="200.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">κ=-1</tspan><tspan > 处处恒定</tspan></text>
+<text x="129.33" y="223.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >完备：测地线可无限延伸</tspan></text>
+<text x="129.33" y="247.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >有限体积：整体不无限大</tspan></text></g></g>
+<g clip-path="url(#k2ec4b4_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="16.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >双曲三角形比欧氏更瘦</tspan></text>
+<polygon points="66,46 34,116 98,116" fill="#f0f1f2" stroke="#6B7280" stroke-width="1.6"/>
+<path d="M61.01 56.91 A12 12 0 0 0 70.99 56.91" fill="none" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38.99 105.09 A12 12 0 0 1 46 116" fill="none" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M93.01 105.09 A12 12 0 0 0 86 116" fill="none" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190 48 C192.33 48 195 59.33 198 66 C201 72.67 204 79.33 208 88 C212 96.67 222.33 113.33 222 118 C221.67 122.67 211.33 117 206 116 C200.67 115 195.33 112 190 112 C184.67 112 179.33 115 174 116 C168.67 117 158 122.67 158 118 C158 113.33 169.67 96.67 174 88 C178.33 79.33 181.33 72.67 184 66 C186.67 59.33 187.67 48 190 48 Z" fill="#fbede0" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M186.26 56.19 A9 9 0 0 0 193.74 56.19" fill="none" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M161.74 109.81 A9 9 0 0 1 167 118" fill="none" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M218.26 109.81 A9 9 0 0 0 213 118" fill="none" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="141.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >和 = 180°</tspan></text>
+<text x="190" y="141.89" text-anchor="middle" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >和 &lt; 180°</tspan></text>
+<text x="66" y="163.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >欧氏三角形</tspan></text>
+<text x="190" y="163.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >双曲三角形</tspan></text>
+<text x="129.33" y="189.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >角越张开，图形越瘦、越尖</tspan></text>
+<text x="129.33" y="213.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >内角和随面积增大而变小</tspan></text>
+<text x="129.33" y="237.89" text-anchor="middle" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >双曲几何的典型特征</tspan></text></g></g>
+<g clip-path="url(#k2ec4b4_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >直觉条件：不可约 + atoroidal</tspan></text>
+<rect x="8" y="34" width="194" height="38" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="105" y="54.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >不可约：无本质球面</tspan></text>
+<text x="224" y="55.4" text-anchor="middle" font-size="16" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<rect x="8" y="86" width="194" height="38" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="105" y="106.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >atoroidal：无本质环面</tspan></text>
+<text x="224" y="107.4" text-anchor="middle" font-size="16" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<rect x="8" y="138" width="194" height="38" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="105" y="158.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >边界是环面</tspan></text>
+<text x="224" y="158.57" text-anchor="middle" font-size="10.5" fill="#E07B1F" font-weight="600"><tspan >仅必要</tspan></text>
+<text x="129.33" y="203.89" text-anchor="middle" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >边界环面 ≠ 充分条件</tspan></text>
+<text x="129.33" y="225.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >还要 atoroidal 与不可约</tspan></text>
+<text x="129.33" y="247.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >之后才由 Thurston 双曲化保证</tspan></text></g></g>
+</svg>

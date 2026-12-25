@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 348" width="880" height="348" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Darboux 定理</title>
+<defs>
+<clipPath id="keb0ca5_0"><rect x="22" y="86.5" width="258.67" height="248.33" rx="4"/></clipPath>
+<clipPath id="keb0ca5_1"><rect x="310.67" y="86.5" width="258.67" height="248.33" rx="4"/></clipPath>
+<clipPath id="keb0ca5_2"><rect x="599.33" y="86.5" width="258.67" height="248.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Darboux 定理</text>
+<rect x="14" y="56" width="274.67" height="278.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >问题：Riemann 有曲率，辛几何呢</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="278.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：局部同构于标准辛空间</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="278.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：辛几何没有局部不变量</tspan></text>
+<g clip-path="url(#keb0ca5_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >Riemann 几何有曲率作局部不变量</tspan></text>
+<circle cx="129" cy="100" r="48" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.6"/>
+<ellipse cx="129" cy="100" rx="48" ry="15" fill="none" stroke="#2F6FD0" stroke-width="1.2" stroke-dasharray="4 3"/>
+<ellipse cx="129" cy="100" rx="20" ry="48" fill="none" stroke="#2F6FD0" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="129" y="102.25" text-anchor="middle" font-size="15" fill="#2F6FD0" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≠0</tspan></text>
+<text x="129.33" y="177.18" text-anchor="middle" font-size="13" fill="#E07B1F" font-weight="600"><tspan >辛几何能否也局部拉直？</tspan></text>
+<text x="129.33" y="204.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >拉直 = 局部同构于标准辛空间</tspan></text>
+<text x="129.33" y="229.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >（1882 年 Darboux 给出肯定回答）</tspan></text></g></g>
+<g clip-path="url(#keb0ca5_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="17.61" text-anchor="middle" font-size="13.5" fill="#1F2933" font-weight="600"><tspan >Darboux（1882）</tspan></text>
+<text x="129.33" y="38.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >每个辛流形局部 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≅(ℝ</tspan><tspan font-size="8.75" dy="-5.25">2n</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,ω</tspan><tspan font-size="8.75" dy="2.5">0</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<path d="M30 112 C31.33 105 37 93.33 42 88 C47 82.67 54 79.33 60 80 C66 80.67 74 86.33 78 92 C82 97.67 85 107 84 114 C83 121 78 129.67 72 134 C66 138.33 54.33 140.67 48 140 C41.67 139.33 37 134.67 34 130 C31 125.33 28.67 119 30 112 Z" fill="#eae3f5" stroke="#7A4FBF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.75"/>
+<text x="56" y="114.1" text-anchor="middle" font-size="14" fill="#7A4FBF" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan></text>
+<line x1="90" y1="112" x2="140.4" y2="112" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="146,112 139,108.85 139,115.15" fill="#6B7280"/>
+<text x="118" y="101.95" text-anchor="middle" font-size="13" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">φ</tspan></text>
+<line x1="160" y1="82" x2="160" y2="154" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="180" y1="82" x2="180" y2="154" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="200" y1="82" x2="200" y2="154" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="220" y1="82" x2="220" y2="154" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="240" y1="82" x2="240" y2="154" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="160" y1="82" x2="240" y2="82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="160" y1="100" x2="240" y2="100" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="160" y1="118" x2="240" y2="118" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="160" y1="136" x2="240" y2="136" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="160" y1="154" x2="240" y2="154" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="160" y1="82" x2="160" y2="162" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="160" y1="154" x2="246" y2="154" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="160" y="136" width="20" height="18" rx="0" fill="#2F6FD0" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.35"/>
+<text x="250" y="176.32" text-anchor="end" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<text x="153" y="84.32" text-anchor="end" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan></text>
+<text x="202" y="97.89" text-anchor="middle" font-size="11.5" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >标准网格</tspan></text>
+<text x="129.33" y="194.04" text-anchor="middle" font-size="14" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ω=∑</tspan><tspan font-size="9.8" dy="2.8">i=1</tspan><tspan font-size="9.8" dy="-8.68">n</tspan><tspan dy="5.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan><tspan font-size="9.8" dy="2.8">i</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∧ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dy</tspan><tspan font-size="9.8" dy="2.8">i</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=ω</tspan><tspan font-size="9.8" dy="2.8">0</tspan></text>
+<text x="129.33" y="221.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >局部坐标 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.05" dy="2.3">n</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="8.05" dy="2.3">n</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text></g></g>
+<g clip-path="url(#keb0ca5_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="17.18" text-anchor="middle" font-size="13" fill="#E07B1F" font-weight="600"><tspan >辛几何没有局部不变量</tspan></text>
+<ellipse cx="70" cy="100" rx="48" ry="40" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.5"/>
+<polygon points="146,100 160,62 196,54 228,72 236,108 206,134 166,132" fill="#def0f1" stroke="#14919B" stroke-width="1.5"/>
+<line x1="52" y1="84" x2="52" y2="116" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="64" y1="84" x2="64" y2="116" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="76" y1="84" x2="76" y2="116" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="88" y1="84" x2="88" y2="116" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="52" y1="84" x2="88" y2="84" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="52" y1="94.67" x2="88" y2="94.67" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="52" y1="105.33" x2="88" y2="105.33" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="52" y1="116" x2="88" y2="116" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<rect x="52" y="105" width="12" height="11" rx="0" fill="#E07B1F" stroke="none" stroke-width="1.2" fill-opacity="0.45"/>
+<line x1="171" y1="84" x2="171" y2="116" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="183" y1="84" x2="183" y2="116" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="195" y1="84" x2="195" y2="116" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="207" y1="84" x2="207" y2="116" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="171" y1="84" x2="207" y2="84" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="171" y1="94.67" x2="207" y2="94.67" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="171" y1="105.33" x2="207" y2="105.33" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="171" y1="116" x2="207" y2="116" stroke="#6B7280" stroke-width="0.9" stroke-linecap="round"/>
+<rect x="171" y="105" width="12" height="11" rx="0" fill="#E07B1F" stroke="none" stroke-width="1.2" fill-opacity="0.45"/>
+<text x="70" y="58.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.75" dy="2.5">1</tspan></text>
+<text x="198" y="54.75" text-anchor="middle" font-size="12.5" fill="#14919B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.75" dy="2.5">2</tspan></text>
+<text x="129.33" y="170.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >每一点附近都长成同一个样子</tspan></text>
+<text x="129.33" y="197.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="600"><tspan >局部都 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≅(ℝ</tspan><tspan font-size="9.1" dy="-5.46">2n</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,ω</tspan><tspan font-size="9.1" dy="2.6">0</tspan><tspan dy="-2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="224.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >差别只能在全局尺度上出现</tspan></text></g></g>
+</svg>

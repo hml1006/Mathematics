@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 359" width="880" height="359" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>映射类群与 Nielsen-Thurston 分类</title>
+<defs>
+<clipPath id="k60496e_0"><rect x="22" y="86.5" width="258.67" height="259.04" rx="4"/></clipPath>
+<clipPath id="k60496e_1"><rect x="310.67" y="86.5" width="258.67" height="259.04" rx="4"/></clipPath>
+<clipPath id="k60496e_2"><rect x="599.33" y="86.5" width="258.67" height="259.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">映射类群与 Nielsen-Thurston 分类</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Mapping Class Group</text>
+<rect x="14" y="56" width="274.67" height="289.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：合痕等价的自同胚等同为一类</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="289.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >例子：环面上 Mod(T²) ≅ SL(2,Z)</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="289.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >三类：周期型、可约型与伪 Anosov</tspan></text>
+<g clip-path="url(#k60496e_0)"><g transform="translate(22 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Mod</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(Σ</tspan><tspan font-size="8.4" dy="2.4">g</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=π</tspan><tspan font-size="8.4" dy="2.4">0</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Homeo</tspan><tspan font-size="8.4" dy="-5.04">+</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(Σ</tspan><tspan font-size="8.4" dy="2.4">g</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))</tspan></text>
+<rect x="14" y="28" width="230" height="66" rx="12" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="129.33" y="46.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >所有保定向自同胚</tspan></text>
+<ellipse cx="44" cy="74" rx="16" ry="9" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="1.6"/>
+<ellipse cx="100" cy="74" rx="16" ry="9" fill="#d5ecde" stroke="#2E9E5B" stroke-width="1.6"/>
+<ellipse cx="156" cy="74" rx="16" ry="9" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1.6"/>
+<ellipse cx="212" cy="74" rx="16" ry="9" fill="#e4dcf2" stroke="#7A4FBF" stroke-width="1.6"/>
+<line x1="60" y1="96" x2="60" y2="110" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="60,114 62.25,109 57.75,109" fill="#6B7280"/>
+<line x1="129.33" y1="96" x2="129.33" y2="110" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129.33,114 131.58,109 127.08,109" fill="#6B7280"/>
+<line x1="198" y1="96" x2="198" y2="110" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="198,114 200.25,109 195.75,109" fill="#6B7280"/>
+<rect x="29" y="118" width="62" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="60" y="135.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >[f1]</tspan></text>
+<rect x="98.33" y="118" width="62" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129.33" y="135.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >[f2]</tspan></text>
+<rect x="167" y="118" width="62" height="32" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="198" y="135.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >[f3]</tspan></text>
+<text x="129.33" y="174.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >合痕不可区分的自同胚等同为一点</tspan></text>
+<text x="129.33" y="200.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >得到离散、有限生成的群</tspan></text>
+<text x="129.33" y="226.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan><tspan font-size="8.4" dy="2.4">0</tspan><tspan dy="-2.4"> 剥离连续变形的「噪声」</tspan></text></g></g>
+<g clip-path="url(#k60496e_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.18" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan >环面：Mod(T²) ≅ SL(2,Z)</tspan></text>
+<ellipse cx="82" cy="94" rx="50" ry="30" fill="#faebdd" stroke="#E07B1F" stroke-width="1.6"/>
+<ellipse cx="82" cy="94" rx="18" ry="10.8" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<ellipse cx="82" cy="90" rx="42" ry="25" fill="none" stroke="#2E9E5B" stroke-width="1.8"/>
+<ellipse cx="82" cy="64" rx="11" ry="17" fill="none" stroke="#2F6FD0" stroke-width="2.2"/>
+<text x="64" y="65.88" text-anchor="end" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >a</tspan></text>
+<text x="128" y="113.88" text-anchor="start" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >b</tspan></text>
+<text x="166" y="81.95" text-anchor="end" font-size="13" fill="#1F2933"><tspan >A =</tspan></text>
+<text x="184.92" y="72.04" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >1</tspan></text>
+<text x="184.92" y="95.92" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >0</tspan></text>
+<rect x="195.84" y="58" width="21.84" height="23.88" rx="3" fill="#d1dff5" stroke="none" stroke-width="1.2"/>
+<text x="206.76" y="72.04" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >1</tspan></text>
+<text x="206.76" y="95.92" text-anchor="middle" font-size="14" fill="#1F2933"><tspan >1</tspan></text>
+<path d="M173 58 L167 58 L167 105.76 L173 105.76" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M218.68 58 L224.68 58 L224.68 105.76 L218.68 105.76" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="198" y="127.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >Dehn 扭转</tspan></text>
+<text x="129.33" y="148.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >自同胚诱导 H₁(T²) 上的矩阵</tspan></text>
+<text x="129.33" y="175.18" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">SL</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(2,ℤ)</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">det</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1</tspan></text>
+<text x="129.33" y="202.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >矩阵就是映射类的「身份证」</tspan></text>
+<text x="129.33" y="228.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >SL(2,Z) 由 Dehn 扭转生成</tspan></text></g></g>
+<g clip-path="url(#k60496e_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="12.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >亏格 g≥2：每个 f 恰属三类之一</tspan></text>
+<circle cx="40" cy="38" r="15" fill="#82a9e3" stroke="#2F6FD0" stroke-width="1.5"/>
+<path d="M58.19 27.5 A21 21 0 0 0 21.81 27.5" fill="none" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="21.81,27.5 28.93,22.37 22.7,18.77" fill="#2F6FD0"/>
+<text x="76" y="36.75" text-anchor="start" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >周期型</tspan></text>
+<text x="76" y="57.89" text-anchor="start" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="8.05" dy="-4.83">m</tspan><tspan dy="4.83"> 合痕于 id（有限阶）</tspan></text>
+<ellipse cx="40" cy="96" rx="17" ry="11" fill="#8ccaa5" stroke="#2E9E5B" stroke-width="1.5"/>
+<line x1="24" y1="96" x2="56" y2="96" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<text x="76" y="94.75" text-anchor="start" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >可约型</tspan></text>
+<text x="76" y="115.89" text-anchor="start" font-size="11.5" fill="#1F2933"><tspan >保持某条本质曲线（族）</tspan></text>
+<rect x="24" y="140" width="33" height="22" rx="0" fill="#eeb684" stroke="#E07B1F" stroke-width="1.5"/>
+<line x1="28" y1="151" x2="49" y2="151" stroke="#D14343" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="53,151 48,148.75 48,153.25" fill="#D14343"/>
+<line x1="40" y1="164" x2="40" y2="142" stroke="#7A4FBF" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="40,138 37.75,143 42.25,143" fill="#7A4FBF"/>
+<text x="76" y="152.75" text-anchor="start" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >伪 Anosov</tspan></text>
+<text x="76" y="173.89" text-anchor="start" font-size="11.5" fill="#1F2933"><tspan >沿两支叶状结构拉/压，λ&gt;1</tspan></text>
+<text x="129.33" y="211.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >三类互斥且穷尽（Nielsen–Thurston）</tspan></text>
+<text x="129.33" y="240.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >多数长字映射类都是伪 Anosov</tspan></text></g></g>
+</svg>

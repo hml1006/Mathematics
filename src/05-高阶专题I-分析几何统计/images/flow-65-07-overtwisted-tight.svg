@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>过切（Over-twisted）与紧贴（Tight）接触结构</title>
+<defs>
+<clipPath id="k685b1a_0"><rect x="22" y="86.5" width="258.67" height="279.62" rx="4"/></clipPath>
+<clipPath id="k685b1a_1"><rect x="310.67" y="86.5" width="258.67" height="279.62" rx="4"/></clipPath>
+<clipPath id="k685b1a_2"><rect x="599.33" y="86.5" width="258.67" height="279.62" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">过切（Over-twisted）与紧贴（Tight）接触结构</text>
+<rect x="14" y="56" width="274.67" height="310.12" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >判别：是否存在过切圆盘 D</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="310.12" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >紧贴：无过切圆盘，抵抗 h-原理</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="310.12" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >过切：含过切圆盘，满足 h-原理</tspan></text>
+<g clip-path="url(#k685b1a_0)"><g transform="translate(22 86.5)"><text x="129.33" y="15.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">TD</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊂ξ</tspan><tspan > 且 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan > 与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ξ</tspan><tspan > 相切</tspan></text>
+<ellipse cx="129" cy="76" rx="64" ry="22" fill="#a1beea" stroke="#2E9E5B" stroke-width="2.2"/>
+<polygon points="72.16,72.11 103.84,69.89 103.84,79.89 72.16,82.11" fill="#b0c8ed" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.55"/>
+<polygon points="113.16,72.11 144.84,69.89 144.84,79.89 113.16,82.11" fill="#b0c8ed" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.55"/>
+<polygon points="154.16,72.11 185.84,69.89 185.84,79.89 154.16,82.11" fill="#b0c8ed" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.55"/>
+<text x="129.33" y="117.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >按是否存在 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan > 二分</tspan></text>
+<rect x="14" y="132" width="108" height="38" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="68" y="144.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >有过切圆盘</tspan></text>
+<text x="68" y="160.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >→ 过切</tspan></text>
+<rect x="136" y="132" width="108" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="190" y="144.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >无过切圆盘</tspan></text>
+<text x="190" y="160.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >→ 紧贴</tspan></text>
+<text x="129.33" y="195.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >整片 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan > 贴合 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ξ</tspan><tspan >，边界相切</tspan></text>
+<text x="129.33" y="221.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >仅边界相切只是 Legendre 盘，不算</tspan></text></g></g>
+<g clip-path="url(#k685b1a_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="17.61" text-anchor="middle" font-size="13.5" fill="#2F6FD0" font-weight="600"><tspan >紧贴（tight）</tspan></text>
+<ellipse cx="129" cy="94" rx="90" ry="34" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.4"/>
+<polygon points="48.98,93.46 75.02,82.54 75.02,94.54 48.98,105.46" fill="#b0c8ed" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.45"/>
+<polygon points="82.03,90.91 113.97,85.09 113.97,97.09 82.03,102.91" fill="#b0c8ed" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.45"/>
+<polygon points="117,88 151,88 151,100 117,100" fill="#b0c8ed" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.45"/>
+<polygon points="154.03,85.09 185.97,90.91 185.97,102.91 154.03,97.09" fill="#b0c8ed" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.45"/>
+<polygon points="190.98,82.54 217.02,93.46 217.02,105.46 190.98,94.54" fill="#b0c8ed" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.45"/>
+<ellipse cx="129" cy="94" rx="70" ry="24" fill="none" stroke="#D14343" stroke-width="1.4" stroke-dasharray="5 3"/>
+<line x1="120" y1="85" x2="138" y2="103" stroke="#D14343" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="120" y1="103" x2="138" y2="85" stroke="#D14343" stroke-width="2.2" stroke-linecap="round"/>
+<text x="129.33" y="160.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >找不到过切圆盘</tspan></text>
+<text x="129.33" y="186.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >绷得紧，抵抗 h-原理式分类</tspan></text>
+<text x="129.33" y="211.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >局部看都紧贴，差别在整体</tspan></text></g></g>
+<g clip-path="url(#k685b1a_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="17.61" text-anchor="middle" font-size="13.5" fill="#E07B1F" font-weight="600"><tspan >过切（over-twisted）</tspan></text>
+<ellipse cx="129" cy="80" rx="64" ry="24" fill="#f3caa5" stroke="#E07B1F" stroke-width="1.6"/>
+<polygon points="70.16,76.11 101.84,73.89 101.84,83.89 70.16,86.11" fill="#f3cdaa" stroke="#E07B1F" stroke-width="1.1" fill-opacity="0.55"/>
+<polygon points="113.16,76.11 144.84,73.89 144.84,83.89 113.16,86.11" fill="#f3cdaa" stroke="#E07B1F" stroke-width="1.1" fill-opacity="0.55"/>
+<polygon points="156.16,76.11 187.84,73.89 187.84,83.89 156.16,86.11" fill="#f3cdaa" stroke="#E07B1F" stroke-width="1.1" fill-opacity="0.55"/>
+<text x="129.33" y="128.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="600"><tspan >含过切圆盘 ✓</tspan></text>
+<rect x="6" y="146" width="71.56" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="41.78" y="164.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >过切圆盘</tspan></text>
+<line x1="77.56" y1="163" x2="88.76" y2="163" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="93.56,163 87.56,160.3 87.56,165.7" fill="#1F2933"/>
+<rect x="93.56" y="146" width="71.56" height="34" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129.33" y="164.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >h-原理</tspan></text>
+<line x1="165.11" y1="163" x2="176.31" y2="163" stroke="#1F2933" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="181.11,163 175.11,160.3 175.11,165.7" fill="#1F2933"/>
+<rect x="181.11" y="146" width="71.56" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="216.89" y="164.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >拓扑分类</tspan></text>
+<text x="129.33" y="207.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >接触结构可被拓扑完全分类</tspan></text>
+<text x="129.33" y="235.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >Eliashberg：由拓扑决定</tspan></text>
+<text x="129.33" y="261.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >高维中对应 loose 结构</tspan></text></g></g>
+</svg>

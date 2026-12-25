@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 358" width="880" height="358" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>映射环面</title>
+<defs>
+<clipPath id="k4bf5e9_0"><rect x="22" y="86.5" width="258.67" height="257.62" rx="4"/></clipPath>
+<clipPath id="k4bf5e9_1"><rect x="310.67" y="86.5" width="258.67" height="257.62" rx="4"/></clipPath>
+<clipPath id="k4bf5e9_2"><rect x="599.33" y="86.5" width="258.67" height="257.62" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">映射环面</text>
+<rect x="14" y="56" width="274.67" height="288.12" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构造：S × [0,1] 扭转粘合</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="288.12" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >扭转：接缝处 x 对上 f(x)</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="288.12" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >分类：三类 f 决定几何</tspan></text>
+<g clip-path="url(#k4bf5e9_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >曲面 S 乘区间 [0,1]</tspan></text>
+<line x1="61" y1="144" x2="61" y2="62" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="197" y1="144" x2="197" y2="62" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<ellipse cx="129" cy="144" rx="68" ry="22" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.6"/>
+<ellipse cx="129" cy="62" rx="68" ry="22" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.6"/>
+<text x="129" y="145.73" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >S×0</tspan></text>
+<text x="129" y="63.73" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >S×1</tspan></text>
+<line x1="93" y1="158" x2="164.93" y2="71.69" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="168,68 162.08,70.88 166.23,74.34" fill="#E07B1F"/>
+<circle cx="90" cy="162" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="170" cy="64" r="3.5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="82" y="167.73" text-anchor="end" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >x</tspan></text>
+<text x="178" y="53.73" text-anchor="start" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >f(x)</tspan></text>
+<text x="129.33" y="197.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.05" dy="2.3">f</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">×[0,1]/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,0)∼(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">),1)</tspan></text>
+<text x="129.33" y="223.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >f: S → S 是曲面自同胚</tspan></text></g></g>
+<g clip-path="url(#k4bf5e9_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >卷成筒后，接缝处错动 f(x)</tspan></text>
+<rect x="67" y="50" width="124" height="102" rx="0" fill="#f3f6fc" stroke="none" stroke-width="1.2"/>
+<line x1="67" y1="50" x2="67" y2="152" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="191" y1="50" x2="191" y2="152" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<ellipse cx="129" cy="152" rx="62" ry="18" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.6"/>
+<ellipse cx="129" cy="50" rx="62" ry="18" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.6"/>
+<text x="56" y="103.58" text-anchor="end" font-size="10.5" fill="#6B7280"><tspan >接缝</tspan></text>
+<line x1="90" y1="160" x2="169.23" y2="47.92" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="172,44 166.33,47.34 170.74,50.46" fill="#E07B1F"/>
+<circle cx="86" cy="165" r="3.5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="78" y="169.73" text-anchor="end" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >x</tspan></text>
+<circle cx="176" cy="39" r="3.5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="188" y="37.73" text-anchor="start" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >f(x)</tspan></text>
+<text x="129.33" y="203.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >接缝不直接连 x，而是连 f(x)</tspan></text>
+<text x="129.33" y="229.18" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,0)∼(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">),1)</tspan></text></g></g>
+<g clip-path="url(#k4bf5e9_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="16.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >f 的类型决定 M</tspan><tspan font-size="8.4" dy="2.4">f</tspan><tspan dy="-2.4"> 的几何</tspan></text>
+<circle cx="38" cy="56" r="19" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.5"/>
+<path d="M57.15 39.93 A25 25 0 0 0 16.35 43.5" fill="none" stroke="#2F6FD0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="16.35,43.5 23.47,38.37 17.23,34.77" fill="#2F6FD0"/>
+<text x="74" y="45.89" text-anchor="start" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >周期 f</tspan></text>
+<text x="74" y="63.03" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >有限阶，如旋转</tspan></text>
+<text x="74" y="81.03" text-anchor="start" font-size="10.5" fill="#1F2933"><tspan >M</tspan><tspan font-size="7.35" dy="2.1">f</tspan><tspan dy="-2.1">：Seifert 纤维空间</tspan></text>
+<circle cx="38" cy="122" r="19" fill="#fbede0" stroke="#E07B1F" stroke-width="1.5"/>
+<path d="M22 122 C24.67 120.67 32.67 114 38 114 C43.33 114 51.33 120.67 54 122" fill="none" stroke="#1F2933" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="29" cy="119" r="2.4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="47" cy="119" r="2.4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="74" y="111.89" text-anchor="start" font-size="11.5" fill="#E07B1F" font-weight="600"><tspan >可约 f</tspan></text>
+<text x="74" y="129.03" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >保持某条曲线族</tspan></text>
+<text x="74" y="147.03" text-anchor="start" font-size="10.5" fill="#1F2933"><tspan >M</tspan><tspan font-size="7.35" dy="2.1">f</tspan><tspan dy="-2.1">：Haken（含本质环面）</tspan></text>
+<circle cx="38" cy="188" r="19" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.5"/>
+<line x1="22" y1="188" x2="50" y2="188" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="54,188 49,185.75 49,190.25" fill="#1F2933"/>
+<line x1="38" y1="200" x2="38" y2="180" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="38,176 35.75,181 40.25,181" fill="#1F2933"/>
+<text x="74" y="177.89" text-anchor="start" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan >拟 Anosov f</tspan></text>
+<text x="74" y="195.03" text-anchor="start" font-size="10.5" fill="#6B7280"><tspan >一拉一压，无不变曲线</tspan></text>
+<text x="74" y="213.03" text-anchor="start" font-size="10.5" fill="#1F2933"><tspan >M</tspan><tspan font-size="7.35" dy="2.1">f</tspan><tspan dy="-2.1">：双曲（或 Sol）</tspan></text>
+<text x="129.33" y="239.46" text-anchor="middle" font-size="11" fill="#7A4FBF" font-weight="600"><tspan >Nielsen–Thurston 分类搬到三维</tspan></text></g></g>
+</svg>

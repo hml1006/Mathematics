@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 374" width="880" height="374" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Moser 稳定性</title>
+<defs>
+<clipPath id="k065e1a_0"><rect x="22" y="86.5" width="258.67" height="273.75" rx="4"/></clipPath>
+<clipPath id="k065e1a_1"><rect x="310.67" y="86.5" width="258.67" height="273.75" rx="4"/></clipPath>
+<clipPath id="k065e1a_2"><rect x="599.33" y="86.5" width="258.67" height="273.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Moser 稳定性</text>
+<rect x="14" y="56" width="274.67" height="304.25" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >问题：辛形式能改成什么新形式？</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="304.25" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：上同调类恒定 ⇒ 微分同胚连通</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="304.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：φ</tspan><tspan font-size="9.1" dy="2.6">t</tspan><tspan dy="-2.6">*ω</tspan><tspan font-size="9.1" dy="2.6">t</tspan><tspan dy="-2.6">=ω</tspan><tspan font-size="9.1" dy="2.6">0</tspan><tspan dy="-2.6">，由上同调类钉死</tspan></text>
+<g clip-path="url(#k065e1a_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan >紧致流形上的辛形式</tspan></text>
+<path d="M229.29 86 C230.76 90.84 230.32 96.56 226.57 101.22 C222.82 105.88 215.07 110.59 206.79 113.97 C198.5 117.36 187.15 119.7 176.86 121.52 C166.56 123.34 155.71 124.18 145 124.9 C134.29 125.62 123.62 126.14 112.6 125.87 C101.57 125.59 89.38 125.1 78.86 123.22 C68.33 121.35 57 118.33 49.46 114.6 C41.91 110.88 36.27 105.65 33.58 100.88 C30.88 96.12 31.82 90.73 33.29 86 C34.76 81.27 38.5 76.83 42.39 72.49 C46.29 68.15 50.57 63.93 56.64 59.98 C62.72 56.03 69.8 51.74 78.86 48.78 C87.91 45.81 99.67 43.11 110.97 42.18 C122.27 41.24 135.65 41.76 146.63 43.14 C157.61 44.53 168.03 47.57 176.86 50.48 C185.68 53.39 192.79 57 199.6 60.61 C206.42 64.22 212.81 67.92 217.76 72.15 C222.71 76.39 227.82 81.16 229.29 86 Z" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.75"/>
+<text x="129" y="86.25" text-anchor="middle" font-size="15" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="10.5" dy="3">0</tspan></text>
+<line x1="129" y1="128" x2="129" y2="146.8" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="129,152 131.93,145.5 126.08,145.5" fill="#6B7280"/>
+<text x="140" y="141.73" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >改造</tspan></text>
+<path d="M232.35 190 C231.68 194.92 226.93 200.17 221.61 204.45 C216.29 208.73 208.12 212.35 200.4 215.68 C192.69 219 184.41 221.81 175.33 224.39 C166.25 226.96 156.62 229.63 145.92 231.13 C135.23 232.63 122.58 233.85 111.15 233.38 C99.72 232.92 86.93 231.06 77.33 228.36 C67.72 225.65 59.49 221.27 53.5 217.15 C47.52 213.03 44.27 208.19 41.41 203.66 C38.55 199.14 37.01 194.66 36.35 190 C35.68 185.34 35.11 180.44 37.43 175.72 C39.75 171 43.61 165.7 50.26 161.68 C56.91 157.67 67.06 153.86 77.33 151.64 C87.6 149.43 100.58 148.57 111.89 148.4 C123.2 148.24 134.61 149.46 145.19 150.66 C155.76 151.86 165.58 153.53 175.33 155.61 C185.07 157.69 195.27 159.94 203.65 163.16 C212.03 166.38 220.81 170.46 225.59 174.93 C230.38 179.41 233.01 185.08 232.35 190 Z" fill="#fbefe4" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.75"/>
+<text x="129" y="190.25" text-anchor="middle" font-size="15" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan > ?</tspan></text>
+<text x="129.33" y="254.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >能改造成怎样的新辛形式？</tspan></text></g></g>
+<g clip-path="url(#k065e1a_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="15.89" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[ω</tspan><tspan font-size="8.05" dy="2.3">t</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]=[ω</tspan><tspan font-size="8.05" dy="2.3">0</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-size="8.05" dy="-4.83">2</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">;ℝ)</tspan></text>
+<rect x="24" y="36" width="44" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="46" y="53.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="8.05" dy="2.3">0</tspan></text>
+<rect x="107" y="36" width="44" height="32" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="53.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="8.05" dy="2.3">t</tspan></text>
+<rect x="190" y="36" width="44" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="212" y="53.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="8.05" dy="2.3">1</tspan></text>
+<line x1="34" y1="92" x2="230" y2="92" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="232,92 225,88.85 225,95.15" fill="#1F2933"/>
+<line x1="46" y1="87" x2="46" y2="97" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="46" y="109.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >t=0</tspan></text>
+<line x1="129" y1="87" x2="129" y2="97" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129" y="109.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >t=t</tspan></text>
+<line x1="212" y1="87" x2="212" y2="97" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="212" y="109.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >t=1</tspan></text>
+<path d="M46 126 Q46 131 51 131 L124 131 Q129 131 129 136 Q129 131 134 131 L207 131 Q212 131 212 126" fill="none" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129" y="150.89" text-anchor="middle" font-size="11.5" fill="#2F6FD0"><tspan >类 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[ω</tspan><tspan font-size="8.05" dy="2.3">t</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan><tspan > 恒定不变</tspan></text>
+<text x="129.33" y="184.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >上同调类不漂移</tspan></text>
+<text x="129.33" y="210.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >⇒ 整族可由微分同胚连通</tspan></text>
+<text x="129.33" y="238.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >存在 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="8.4" dy="2.4">t</tspan><tspan dy="-2.4"> 把各帧连接起来</tspan></text></g></g>
+<g clip-path="url(#k065e1a_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="18.47" text-anchor="middle" font-size="14.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="10.15" dy="2.9">t</tspan><tspan font-size="10.15" dy="-8.99">*</tspan><tspan dy="6.09" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="10.15" dy="2.9">t</tspan><tspan dy="-2.9" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=ω</tspan><tspan font-size="10.15" dy="2.9">0</tspan></text>
+<rect x="30" y="46" width="84" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="72" y="64.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="9.1" dy="2.6">t</tspan></text>
+<rect x="146" y="46" width="84" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="188" y="64.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="9.1" dy="2.6">1</tspan></text>
+<rect x="30" y="122" width="84" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="72" y="140.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="9.1" dy="2.6">0</tspan></text>
+<rect x="146" y="122" width="84" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="188" y="140.95" text-anchor="middle" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="9.1" dy="2.6">0</tspan></text>
+<line x1="114" y1="63" x2="141.2" y2="63" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="146,63 140,60.3 140,65.7" fill="#6B7280"/>
+<text x="130" y="53.65" text-anchor="middle" font-size="11" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >变</tspan></text>
+<line x1="114" y1="139" x2="141.2" y2="139" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="146,139 140,136.3 140,141.7" fill="#6B7280"/>
+<text x="130" y="129.65" text-anchor="middle" font-size="11" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >不变</tspan></text>
+<line x1="72" y1="80" x2="72" y2="116.8" stroke="#2F6FD0" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="72,122 74.92,115.5 69.08,115.5" fill="#2F6FD0"/>
+<text x="85" y="102.8" text-anchor="middle" font-size="12" fill="#2F6FD0" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="8.4" dy="2.4">t</tspan><tspan font-size="8.4" dy="-7.44">*</tspan></text>
+<line x1="188" y1="80" x2="188" y2="116.8" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="188,122 190.93,115.5 185.07,115.5" fill="#E07B1F"/>
+<text x="201" y="102.8" text-anchor="middle" font-size="12" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="8.4" dy="2.4">1</tspan><tspan font-size="8.4" dy="-7.44">*</tspan></text>
+<text x="129.33" y="182.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >每帧都被拉回同一个 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="8.75" dy="2.5">0</tspan></text>
+<text x="129.33" y="210.75" text-anchor="middle" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >辛结构由上同调类完全钉死</tspan></text>
+<text x="129.33" y="237.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >对比 Riemann：曲率可自由变</tspan></text></g></g>
+</svg>

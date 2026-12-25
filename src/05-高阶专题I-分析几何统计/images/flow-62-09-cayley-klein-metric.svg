@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 366" width="880" height="366" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Cayley-Klein度量</title>
+<defs>
+<clipPath id="k2ad968_0"><rect x="22" y="86.5" width="258.67" height="266.33" rx="4"/></clipPath>
+<clipPath id="k2ad968_1"><rect x="310.67" y="86.5" width="258.67" height="266.33" rx="4"/></clipPath>
+<clipPath id="k2ad968_2"><rect x="599.33" y="86.5" width="258.67" height="266.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Cayley-Klein度量</text>
+<rect x="14" y="56" width="274.67" height="296.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >想法：固定绝对二次曲线 Q 藏度量</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="296.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构造：d(P,Q) = c·log 交比</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="296.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >统一：换一条 Q 切换三种几何</tspan></text>
+<g clip-path="url(#k2ad968_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >先固定一条绝对二次曲线</tspan></text>
+<ellipse cx="129" cy="86" rx="84" ry="52" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.6"/>
+<text x="129" y="89" text-anchor="middle" font-size="20" fill="#7A4FBF" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">𝒬</tspan></text>
+<text x="129.33" y="163.18" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="600"><tspan >绝对二次曲线 Q</tspan></text>
+<rect x="24" y="180" width="210" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="200.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >度量信息藏进射影结构</tspan></text>
+<text x="129.33" y="247.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >先选 Q，再定义距离</tspan></text></g></g>
+<g clip-path="url(#k2ad968_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >直线 PQ 与 Q 交于 A、B</tspan></text>
+<ellipse cx="129" cy="108" rx="96" ry="55" fill="#efeaf7" stroke="#7A4FBF" stroke-width="1.4"/>
+<line x1="36.27" y1="122.24" x2="221.73" y2="93.76" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="36.27" cy="122.24" r="3.8" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<circle cx="221.73" cy="93.76" r="3.8" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<circle cx="91.91" cy="113.69" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="169.8" cy="101.74" r="4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="36.27" y="111.96" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A</tspan></text>
+<text x="221.73" y="83.49" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >B</tspan></text>
+<text x="84.91" y="103.42" text-anchor="end" font-size="11.5" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >P</tspan></text>
+<text x="177.8" y="93.46" text-anchor="start" font-size="11.5" fill="#E07B1F" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >Q</tspan></text>
+<text x="129.33" y="189.61" text-anchor="middle" font-size="13.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">·</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">((</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))</tspan></text>
+<text x="129.33" y="215.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >A、B 是直线 PQ 与 Q 的交点</tspan></text>
+<text x="129.33" y="241.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >交比是射影不变量 ⇒ 距离可加</tspan></text></g></g>
+<g clip-path="url(#k2ad968_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="15.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >换一条绝对曲线，换一种几何</tspan></text>
+<rect x="14.33" y="32" width="230" height="27" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="60.33" y="47.23" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >绝对曲线 Q</tspan></text>
+<text x="139.33" y="47.23" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >几何</tspan></text>
+<text x="208.33" y="47.23" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >模型</tspan></text>
+<text x="60.33" y="74.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >虚圆点</tspan></text>
+<rect x="106.33" y="59" width="66" height="27" rx="0" fill="#d5e2f6" stroke="none" stroke-width="1.2"/>
+<text x="139.33" y="74.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >欧氏</tspan></text>
+<text x="208.33" y="74.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >平面</tspan></text>
+<text x="60.33" y="101.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >实二次曲线</tspan></text>
+<rect x="106.33" y="86" width="66" height="27" rx="0" fill="#d5ecde" stroke="none" stroke-width="1.2"/>
+<text x="139.33" y="101.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >双曲</tspan></text>
+<text x="208.33" y="101.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >双曲盘</tspan></text>
+<text x="60.33" y="128.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >空集</tspan></text>
+<rect x="106.33" y="113" width="66" height="27" rx="0" fill="#f9e5d2" stroke="none" stroke-width="1.2"/>
+<text x="139.33" y="128.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >椭圆</tspan></text>
+<text x="208.33" y="128.23" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >球面</tspan></text>
+<line x1="14.33" y1="32" x2="14.33" y2="140" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="106.33" y1="32" x2="106.33" y2="140" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="172.33" y1="32" x2="172.33" y2="140" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="244.33" y1="32" x2="244.33" y2="140" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="14.33" y1="32" x2="244.33" y2="32" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="14.33" y1="59" x2="244.33" y2="59" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="14.33" y1="86" x2="244.33" y2="86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="14.33" y1="113" x2="244.33" y2="113" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="14.33" y1="140" x2="244.33" y2="140" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="168.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >同一射影舞台，三种度量几何</tspan></text>
+<text x="129.33" y="196.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 统一描述</tspan></text>
+<text x="129.33" y="223.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >度量于是成为射影结构的特例</tspan></text></g></g>
+</svg>

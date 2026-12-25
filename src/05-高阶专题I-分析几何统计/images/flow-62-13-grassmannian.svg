@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 382" width="880" height="382" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>高维射影空间与 Grassmann 流形简述</title>
+<defs>
+<clipPath id="k1896b4_0"><rect x="22" y="86.5" width="258.67" height="282.33" rx="4"/></clipPath>
+<clipPath id="k1896b4_1"><rect x="310.67" y="86.5" width="258.67" height="282.33" rx="4"/></clipPath>
+<clipPath id="k1896b4_2"><rect x="599.33" y="86.5" width="258.67" height="282.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">高维射影空间与 Grassmann 流形简述</text>
+<rect x="14" y="56" width="274.67" height="312.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：Rⁿ 中全体 k 维子空间</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="312.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >特例：Gr(1,n)=RPⁿ⁻¹，Gr(2,4) 即直线</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="312.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >维数：dim Gr(k,n) = k(n−k)</tspan></text>
+<g clip-path="url(#k1896b4_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >所有过原点的直线</tspan></text>
+<circle cx="129" cy="96" r="72" fill="#f3f6fc" stroke="#E5E7EB" stroke-width="1.2"/>
+<line x1="201" y1="96" x2="57" y2="96" stroke="#2F6FD0" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="201" cy="96" r="3.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="191.35" y1="60" x2="66.65" y2="132" stroke="#14919B" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="191.35" cy="60" r="3.4" fill="#14919B" stroke="none" stroke-width="1.2"/>
+<line x1="165" y1="33.65" x2="93" y2="158.35" stroke="#2E9E5B" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="165" cy="33.65" r="3.4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<line x1="129" y1="24" x2="129" y2="168" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="129" cy="24" r="3.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="93" y1="33.65" x2="165" y2="158.35" stroke="#7A4FBF" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="93" cy="33.65" r="3.4" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<line x1="66.65" y1="60" x2="191.35" y2="132" stroke="#D14343" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="66.65" cy="60" r="3.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="129" cy="96" r="4.2" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="137" y="115.46" text-anchor="start" font-size="11" fill="#1F2933" font-weight="700"><tspan >O</tspan></text>
+<text x="129.33" y="193.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >每条过 O 的直线是一个 1 维子空间</tspan></text>
+<text x="129.33" y="220.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >收在一个集合里就是 Gr(1, 2)</tspan></text>
+<text x="129.33" y="245.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >一般地：Rⁿ 中全体 k 维子空间</tspan></text></g></g>
+<g clip-path="url(#k1896b4_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >几个特例</tspan></text>
+<rect x="11.33" y="30" width="236" height="28" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="51.33" y="45.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >流形</tspan></text>
+<text x="141.33" y="45.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >几何对象</tspan></text>
+<text x="219.33" y="45.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >备注</tspan></text>
+<text x="51.33" y="73.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Gr(1,n)</tspan></text>
+<text x="141.33" y="73.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >RPⁿ⁻¹</tspan></text>
+<text x="219.33" y="73.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >射影点</tspan></text>
+<text x="51.33" y="101.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Gr(n−1,n)</tspan></text>
+<text x="141.33" y="101.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >超平面簇</tspan></text>
+<text x="219.33" y="101.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >余 1 维</tspan></text>
+<text x="51.33" y="129.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Gr(2,4)</tspan></text>
+<text x="141.33" y="129.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >RP³ 中的直线</tspan></text>
+<text x="219.33" y="129.73" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >4 维</tspan></text>
+<line x1="11.33" y1="30" x2="11.33" y2="142" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="91.33" y1="30" x2="91.33" y2="142" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="191.33" y1="30" x2="191.33" y2="142" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="247.33" y1="30" x2="247.33" y2="142" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="11.33" y1="30" x2="247.33" y2="30" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="11.33" y1="58" x2="247.33" y2="58" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="11.33" y1="86" x2="247.33" y2="86" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="11.33" y1="114" x2="247.33" y2="114" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="11.33" y1="142" x2="247.33" y2="142" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="169.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Gr(1,n) 把方向收成射影点</tspan></text>
+<text x="129.33" y="195.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Gr(2,4) 是所有直线（见 Plücker）</tspan></text>
+<text x="129.33" y="221.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >Gr(n−1,n) 是超平面簇</tspan></text></g></g>
+<g clip-path="url(#k1896b4_2)"><g transform="translate(599.33 86.5)"><rect x="14" y="12" width="230" height="40" rx="6" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.3"/>
+<text x="129" y="34.25" text-anchor="middle" font-size="15" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Gr</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="21.33" y="68" width="216" height="28" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="60.33" y="83.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >流形</tspan></text>
+<text x="140.33" y="83.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >k(n−k)</tspan></text>
+<text x="209.33" y="83.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >维数</tspan></text>
+<text x="60.33" y="111.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >Gr(1,3)</tspan></text>
+<text x="140.33" y="111.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >1·2</tspan></text>
+<text x="209.33" y="111.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >2</tspan></text>
+<text x="60.33" y="139.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >Gr(2,4)</tspan></text>
+<text x="140.33" y="139.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >2·2</tspan></text>
+<text x="209.33" y="139.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >4</tspan></text>
+<text x="60.33" y="167.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >Gr(2,5)</tspan></text>
+<text x="140.33" y="167.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >2·3</tspan></text>
+<text x="209.33" y="167.8" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >6</tspan></text>
+<line x1="21.33" y1="68" x2="21.33" y2="180" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="99.33" y1="68" x2="99.33" y2="180" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="181.33" y1="68" x2="181.33" y2="180" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="237.33" y1="68" x2="237.33" y2="180" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="21.33" y1="68" x2="237.33" y2="68" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="21.33" y1="96" x2="237.33" y2="96" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="21.33" y1="124" x2="237.33" y2="124" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="21.33" y1="152" x2="237.33" y2="152" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="21.33" y1="180" x2="237.33" y2="180" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="207.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >k 个向量共 kn 个参数，减去 GL(k) 的 k²</tspan></text>
+<text x="129.33" y="236.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="8.4" dy="2.4">1</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∧⋯∧ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="8.4" dy="2.4">k</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℙ(Λ</tspan><tspan font-size="8.4" dy="-5.04">k</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℝ</tspan><tspan font-size="8.4" dy="-5.04">n</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="263.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >像由 Plücker 二次关系切出</tspan></text></g></g>
+</svg>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>动机与来龙去脉（从“地图的三种精度”说起）</title>
+<defs>
+<clipPath id="k920de8_0"><rect x="22" y="86.5" width="258.67" height="259.9" rx="4"/></clipPath>
+<clipPath id="k920de8_1"><rect x="310.67" y="86.5" width="258.67" height="259.9" rx="4"/></clipPath>
+<clipPath id="k920de8_2"><rect x="599.33" y="86.5" width="258.67" height="259.9" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">动机与来龙去脉（从“地图的三种精度”说起）</text>
+<rect x="14" y="56" width="274.67" height="290.4" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >三层：光滑 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊂</tspan><tspan > PL </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊂</tspan><tspan > 拓扑</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="290.4" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >低维：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤3</tspan><tspan > 三者重合（Moise）</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="290.4" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >高维：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥4</tspan><tspan > 出现奇异结构</tspan></text>
+<g clip-path="url(#k920de8_0)"><g transform="translate(22 86.5)"><ellipse cx="129" cy="96" rx="112" ry="76" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.6"/>
+<text x="129" y="36.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >拓扑（连续）</tspan></text>
+<ellipse cx="129" cy="102" rx="78" ry="52" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.5"/>
+<text x="129" y="67.72" text-anchor="middle" font-size="11.3" fill="#2E9E5B" font-weight="600"><tspan >PL（分段线性）</tspan></text>
+<ellipse cx="129" cy="108" rx="44" ry="28" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.5"/>
+<text x="129" y="109.68" text-anchor="middle" font-size="11.2" fill="#E07B1F" font-weight="700"><tspan >光滑 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="7.84" dy="-4.7">∞</tspan></text>
+<text x="129.33" y="197.35" text-anchor="middle" font-size="13.2" fill="#1F2933" font-weight="600"><tspan >{光滑}</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊂</tspan><tspan >{PL}</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊂</tspan><tspan >{拓扑}</tspan></text>
+<text x="129.33" y="223.63" text-anchor="middle" font-size="11.2" fill="#6B7280"><tspan >转移函数要求：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="7.84" dy="-4.7">∞</tspan><tspan dy="4.7"> / 分段线性 / 连续</tspan></text></g></g>
+<g clip-path="url(#k920de8_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.58" text-anchor="middle" font-size="12.3" fill="#1F2933" font-weight="600"><tspan >维数轴：重合区与分离区</tspan></text>
+<rect x="14" y="54" width="134" height="40" rx="5" fill="#deefe5" stroke="none" stroke-width="1.2"/>
+<rect x="148" y="54" width="96" height="40" rx="5" fill="#f9e5e5" stroke="none" stroke-width="1.2"/>
+<text x="56" y="43.89" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤3</tspan><tspan >：重合 ✓</tspan></text>
+<text x="202" y="43.89" text-anchor="middle" font-size="11.5" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥4</tspan><tspan >：分离</tspan></text>
+<line x1="14" y1="74" x2="244" y2="74" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="244,74 237,70.85 237,77.15" fill="#1F2933"/>
+<polygon points="14,74 21,77.15 21,70.85" fill="#1F2933"/>
+<line x1="24" y1="70" x2="24" y2="78" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="24" y="90.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="59" y1="70" x2="59" y2="78" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="59" y="90.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >2</tspan></text>
+<line x1="94" y1="70" x2="94" y2="78" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="94" y="90.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >3</tspan></text>
+<line x1="129" y1="70" x2="129" y2="78" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="129" y="90.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >4</tspan></text>
+<line x1="164" y1="70" x2="164" y2="78" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="164" y="90.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >5</tspan></text>
+<line x1="199" y1="70" x2="199" y2="78" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="199" y="90.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >6</tspan></text>
+<line x1="234" y1="70" x2="234" y2="78" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<text x="234" y="90.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >7</tspan></text>
+<ellipse cx="129" cy="166" rx="64" ry="26" fill="#d5ecde" stroke="#2E9E5B" stroke-width="1.6"/>
+<text x="129" y="167.73" text-anchor="middle" font-size="11.5" fill="#2E9E5B" font-weight="700"><tspan >拓扑 = PL = 光滑</tspan></text>
+<text x="129.33" y="138.15" text-anchor="middle" font-size="11.8" fill="#1F2933"><tspan >每个拓扑流形有唯一的光滑结构</tspan></text>
+<text x="129.33" y="219.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >Moise（1952）给出证明</tspan></text></g></g>
+<g clip-path="url(#k920de8_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >Milnor：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="8.4" dy="-5.04">7</tspan><tspan dy="5.04"> 有 28 种光滑结构</tspan></text>
+<circle cx="129" cy="80" r="34" fill="#eae3f5" stroke="#7A4FBF" stroke-width="1.6"/>
+<text x="129" y="82.1" text-anchor="middle" font-size="14" fill="#7A4FBF" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="9.8" dy="-5.88">7</tspan></text>
+<circle cx="129" cy="30" r="2.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="117.87" cy="31.25" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="107.31" cy="34.95" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="97.83" cy="40.91" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="89.91" cy="48.83" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="83.95" cy="58.31" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="80.25" cy="68.87" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="79" cy="80" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="80.25" cy="91.13" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="83.95" cy="101.69" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="89.91" cy="111.17" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="97.83" cy="119.09" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="107.31" cy="125.05" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="117.87" cy="128.75" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="129" cy="130" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="140.13" cy="128.75" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="150.69" cy="125.05" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="160.17" cy="119.09" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="168.09" cy="111.17" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="174.05" cy="101.69" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="177.75" cy="91.13" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="179" cy="80" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="177.75" cy="68.87" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="174.05" cy="58.31" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="168.09" cy="48.83" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="160.17" cy="40.91" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="150.69" cy="34.95" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="140.13" cy="31.25" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="129" y="156.04" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Θ</tspan><tspan font-size="9.8" dy="2.8">7</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≅ℤ/28</tspan></text>
+<text x="129.33" y="181.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >同胚 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="8.05" dy="-4.83">7</tspan><tspan dy="4.83">，但两两不微分同胚</tspan></text>
+<line x1="30" y1="196" x2="228" y2="196" stroke="#E5E7EB" stroke-width="1.4" stroke-linecap="round"/>
+<text x="129.33" y="216.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℝ</tspan><tspan font-size="8.4" dy="-5.04">4</tspan><tspan dy="5.04">：不可数多个奇异光滑结构</tspan></text>
+<text x="129.33" y="241.63" text-anchor="middle" font-size="11.2" fill="#6B7280"><tspan >高维：拓扑结构不再决定光滑结构</tspan></text></g></g>
+</svg>

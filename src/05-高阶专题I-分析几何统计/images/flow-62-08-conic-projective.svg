@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 366" width="880" height="366" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>圆锥曲线射影理论</title>
+<defs>
+<clipPath id="kd65fbb_0"><rect x="22" y="86.5" width="258.67" height="266.12" rx="4"/></clipPath>
+<clipPath id="kd65fbb_1"><rect x="310.67" y="86.5" width="258.67" height="266.12" rx="4"/></clipPath>
+<clipPath id="kd65fbb_2"><rect x="599.33" y="105" width="258.67" height="247.62" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">圆锥曲线射影理论</text>
+<rect x="14" y="56" width="274.67" height="296.62" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：xᵀQx = 0 的零点集</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="296.62" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >分类：按 rank(Q) 分 3、2、1 三类</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="296.62" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="49" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >提</tspan><tspan >醒</tspan><tspan >：</tspan><tspan >椭</tspan><tspan >圆</tspan><tspan >、</tspan><tspan >抛</tspan><tspan >物</tspan><tspan >线</tspan><tspan >、</tspan><tspan >双</tspan><tspan >曲</tspan><tspan >线</tspan><tspan >属</tspan><tspan >仿</tspan><tspan >射</tspan></text>
+<text x="625.33" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >分</tspan><tspan >类</tspan></text>
+<g clip-path="url(#kd65fbb_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.9" text-anchor="middle" font-size="15" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="10.5" dy="-6.3">T</tspan><tspan dy="6.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Qx</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan></text>
+<text x="20" y="59.88" text-anchor="start" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan></text>
+<text x="74.31" y="50.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >a</tspan></text>
+<text x="74.31" y="72.5" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >h</tspan></text>
+<text x="74.31" y="94.25" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >g</tspan></text>
+<text x="94.94" y="50.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >h</tspan></text>
+<text x="94.94" y="72.5" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >b</tspan></text>
+<text x="94.94" y="94.25" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >f</tspan></text>
+<text x="115.56" y="50.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >g</tspan></text>
+<text x="115.56" y="72.5" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >f</tspan></text>
+<text x="115.56" y="94.25" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >c</tspan></text>
+<path d="M63 38 L57 38 L57 103.25 L63 103.25" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M126.88 38 L132.88 38 L132.88 103.25 L126.88 103.25" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="212" cy="66" rx="32" ry="22" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1.4"/>
+<text x="212" y="67.95" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="700"><tspan >C</tspan></text>
+<text x="129.33" y="132.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >Q 为 3×3 对称矩阵</tspan></text>
+<text x="129.33" y="157.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan > 是齐次坐标 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.05" dy="2.3">0</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="8.05" dy="2.3">2</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan></text>
+<text x="129.33" y="183.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >零点集就是射影平面上的圆锥曲线</tspan></text></g></g>
+<g clip-path="url(#kd65fbb_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >按 rank(Q) 分类</tspan></text>
+<ellipse cx="54" cy="44" rx="34" ry="21" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="104" y="33.8" text-anchor="start" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">rank</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=3</tspan><tspan >：非退化</tspan></text>
+<text x="104" y="55.65" text-anchor="start" font-size="11" fill="#6B7280"><tspan >椭圆/抛物线/双曲线</tspan></text>
+<line x1="22" y1="132" x2="86" y2="92" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="22" y1="92" x2="86" y2="132" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<text x="104" y="101.8" text-anchor="start" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">rank</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=2</tspan><tspan >：一对直线</tspan></text>
+<text x="104" y="123.65" text-anchor="start" font-size="11" fill="#6B7280"><tspan >两条直线相交</tspan></text>
+<line x1="26" y1="166" x2="86" y2="166" stroke="#7A4FBF" stroke-width="4.5" stroke-linecap="round"/>
+<text x="104" y="159.8" text-anchor="start" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">rank</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=1</tspan><tspan >：一条重直线</tspan></text>
+<text x="104" y="181.65" text-anchor="start" font-size="11" fill="#6B7280"><tspan >两线完全重合</tspan></text>
+<text x="129.33" y="219.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >秩越低，曲线退化越厉害</tspan></text></g></g>
+<g clip-path="url(#kd65fbb_2)"><g transform="translate(599.33 105)"><text x="129.33" y="13.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >三类只在无穷远直线 H∞ 处分开</tspan></text>
+<line x1="16" y1="60" x2="102" y2="60" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 3"/>
+<ellipse cx="58" cy="40" rx="32" ry="16" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="112" y="35.65" text-anchor="start" font-size="11" fill="#1F2933"><tspan >椭圆：与 H∞ 无实交点</tspan></text>
+<line x1="16" y1="104" x2="102" y2="104" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 3"/>
+<path d="M24 74 C26.33 77 32.33 87 38 92 C43.67 97 51.33 104 58 104 C64.67 104 72.33 97 78 92 C83.67 87 89.67 77 92 74" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="58" cy="104" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="112" y="89.65" text-anchor="start" font-size="11" fill="#1F2933"><tspan >抛物线：与 H∞ 相切</tspan></text>
+<line x1="16" y1="150" x2="102" y2="150" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 3"/>
+<path d="M22 128 C24.33 130 31.33 136.33 36 140 C40.67 143.67 49 146.67 50 150 C51 153.33 45.33 156.67 42 160 C38.67 163.33 32 168.33 30 170" fill="none" stroke="#2E9E5B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 128 C93.67 130 86.67 136.33 82 140 C77.33 143.67 69 146.67 68 150 C67 153.33 72.67 156.67 76 160 C79.33 163.33 86 168.33 88 170" fill="none" stroke="#2E9E5B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="50" cy="150" r="3.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="68" cy="150" r="3.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="112" y="141.65" text-anchor="start" font-size="11" fill="#1F2933"><tspan >双曲线：与 H∞ 交 2 点</tspan></text>
+<text x="129.33" y="204.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >射影分类只看 rank(Q)</tspan></text>
+<text x="129.33" y="229.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >椭圆、抛物线、双曲线的叫法依赖 H∞</tspan></text></g></g>
+</svg>

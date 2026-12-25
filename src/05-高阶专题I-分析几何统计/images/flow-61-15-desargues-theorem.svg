@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 434" width="880" height="434" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Desargues 定理</title>
+<defs>
+<clipPath id="k9c4d68_0"><rect x="22" y="86.5" width="403" height="139.5" rx="4"/></clipPath>
+<clipPath id="k9c4d68_1"><rect x="455" y="86.5" width="403" height="139.5" rx="4"/></clipPath>
+<clipPath id="k9c4d68_2"><rect x="22" y="278.5" width="836" height="139.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Desargues 定理</text>
+<rect x="14" y="56" width="419" height="178" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="419" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >设定：AA', BB', CC' 共点于 O</tspan></text>
+<rect x="447" y="56" width="419" height="178" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="447" y="56" width="419" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="466" cy="75" r="10" fill="#2E9E5B"/>
+<text x="466" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="481" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构造：三组对应边的交点</tspan></text>
+<rect x="14" y="248" width="852" height="172.05" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="14" y="248" width="852" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="33" cy="267" r="10" fill="#E07B1F"/>
+<text x="33" y="271.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="48" y="268.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：P, Q, R 共线（透视轴）</tspan></text>
+<g clip-path="url(#k9c4d68_0)"><g transform="translate(22 86.5)"><line x1="200" y1="28" x2="30" y2="122" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="200" y1="28" x2="190" y2="132" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="200" y1="28" x2="360" y2="112" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="30,122 190,132 360,112" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.4"/>
+<polygon points="123.5,70.3 192.8,102.88 280,70" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.4"/>
+<circle cx="30" cy="122" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="190" cy="132" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="360" cy="112" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="123.5" cy="70.3" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="192.8" cy="102.88" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="280" cy="70" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="200" cy="28" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="208" y="18.73" text-anchor="start" font-size="11.5" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >O</tspan></text>
+<text x="22" y="128.65" text-anchor="end" font-size="11" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A</tspan></text>
+<text x="182" y="130.65" text-anchor="end" font-size="11" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >B</tspan></text>
+<text x="368" y="118.65" text-anchor="start" font-size="11" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >C</tspan></text>
+<text x="114.5" y="66.95" text-anchor="end" font-size="11" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A′</tspan></text>
+<text x="201.8" y="106.53" text-anchor="start" font-size="11" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >B′</tspan></text>
+<text x="288" y="66.65" text-anchor="start" font-size="11" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >C′</tspan></text></g></g>
+<g clip-path="url(#k9c4d68_1)"><g transform="translate(455 86.5)"><text x="201.5" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >三组对应边各自求交点</tspan></text>
+<line x1="16" y1="50" x2="108" y2="34" stroke="#2F6FD0" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="26" y1="32" x2="98" y2="52" stroke="#2E9E5B" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="62" cy="42" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="73" y="36.65" text-anchor="start" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >P</tspan></text>
+<text x="130" y="43.95" text-anchor="start" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">BC</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∩ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan></text>
+<line x1="16" y1="88" x2="108" y2="72" stroke="#14919B" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="26" y1="70" x2="98" y2="90" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="62" cy="80" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="73" y="74.65" text-anchor="start" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >Q</tspan></text>
+<text x="130" y="81.95" text-anchor="start" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">CA</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∩ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan></text>
+<line x1="16" y1="126" x2="108" y2="110" stroke="#7A4FBF" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="26" y1="108" x2="98" y2="128" stroke="#D64F8E" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="62" cy="118" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="73" y="112.65" text-anchor="start" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >R</tspan></text>
+<text x="130" y="119.95" text-anchor="start" font-size="13" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">AB</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∩ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'</tspan></text></g></g>
+<g clip-path="url(#k9c4d68_2)"><g transform="translate(22 278.5)"><line x1="349.65" y1="15.32" x2="25.65" y2="75.46" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="349.65" y1="15.32" x2="310.05" y2="109.28" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="349.65" y1="15.32" x2="571.73" y2="65.67" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="25.65,75.46 310.05,109.28 571.73,65.67" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.4"/>
+<polygon points="233.1,36.98 318.82,88.47 547.65,60.26" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.4"/>
+<line x1="571.73" y1="65.67" x2="765.68" y2="33.47" stroke="#598cd9" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="547.65" y1="60.26" x2="765.68" y2="33.47" stroke="#58b17c" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="571.73" y1="65.67" x2="611.77" y2="65.01" stroke="#598cd9" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="547.65" y1="60.26" x2="611.77" y2="65.01" stroke="#58b17c" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="310.05" y1="109.28" x2="364.28" y2="115.74" stroke="#598cd9" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="318.82" y1="88.47" x2="364.28" y2="115.74" stroke="#58b17c" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="765.68" y1="33.47" x2="611.77" y2="65.01" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="25.65" cy="75.46" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="310.05" cy="109.28" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="571.73" cy="65.67" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="233.1" cy="36.98" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="318.82" cy="88.47" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="547.65" cy="60.26" r="3.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="765.68" cy="33.47" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="611.77" cy="65.01" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="364.28" cy="115.74" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="349.65" cy="15.32" r="3.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="357.65" y="17.98" text-anchor="start" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >O</tspan></text>
+<text x="16.65" y="79.03" text-anchor="end" font-size="10.5" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A</tspan></text>
+<text x="308.05" y="122.86" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >B</tspan></text>
+<text x="562.73" y="75.25" text-anchor="end" font-size="10.5" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >C</tspan></text>
+<text x="225.1" y="32.56" text-anchor="end" font-size="10.5" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >A′</tspan></text>
+<text x="327.82" y="88.05" text-anchor="start" font-size="10.5" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >B′</tspan></text>
+<text x="540.65" y="53.84" text-anchor="end" font-size="10.5" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >C′</tspan></text>
+<text x="771.68" y="30.12" text-anchor="start" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >P</tspan></text>
+<text x="619.77" y="55.66" text-anchor="start" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >Q</tspan></text>
+<text x="372.28" y="123.39" text-anchor="start" font-size="11" fill="#D14343" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >R</tspan></text>
+<text x="520" y="79.46" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >透视轴</tspan></text></g></g>
+</svg>

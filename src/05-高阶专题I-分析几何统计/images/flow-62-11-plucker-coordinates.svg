@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 384" width="880" height="384" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Plücker 坐标</title>
+<defs>
+<clipPath id="kc822a0_0"><rect x="22" y="86.5" width="258.67" height="283.75" rx="4"/></clipPath>
+<clipPath id="kc822a0_1"><rect x="310.67" y="86.5" width="258.67" height="283.75" rx="4"/></clipPath>
+<clipPath id="kc822a0_2"><rect x="599.33" y="86.5" width="258.67" height="283.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Plücker 坐标</text>
+<rect x="14" y="56" width="274.67" height="314.25" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >动机：用叉积给 RP³ 的直线建档</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="314.25" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：六个分量排成 4×4 反对称阵</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="314.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >关系：六分量满足一条二次式 = 0</tspan></text>
+<g clip-path="url(#kc822a0_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >两点 x, y 张成一条直线 L</tspan></text>
+<line x1="74" y1="178" x2="132.29" y2="205.2" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="137,207.4 132.35,202 129.87,207.3" fill="#1F2933"/>
+<text x="143" y="207.05" text-anchor="start" font-size="11" fill="#1F2933" font-style="italic"><tspan >x₁</tspan></text>
+<line x1="74" y1="178" x2="34.65" y2="209.74" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="30.6,213 37.5,211.2 33.82,206.64" fill="#1F2933"/>
+<text x="24.6" y="212.65" text-anchor="end" font-size="11" fill="#1F2933" font-style="italic"><tspan >x₂</tspan></text>
+<line x1="74" y1="178" x2="74" y2="113.2" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="74,108 71.08,114.5 76.92,114.5" fill="#1F2933"/>
+<text x="80" y="107.65" text-anchor="start" font-size="11" fill="#1F2933" font-style="italic"><tspan >x₃</tspan></text>
+<line x1="57.2" y1="166.1" x2="118.87" y2="199.49" stroke="#E07B1F" stroke-width="2" stroke-linecap="round"/>
+<circle cx="57.2" cy="166.1" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="118.87" cy="199.49" r="4" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="49.2" y="161.82" text-anchor="end" font-size="11.5" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >x</tspan></text>
+<text x="126.87" y="203.22" text-anchor="start" font-size="11.5" fill="#2E9E5B" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >y</tspan></text>
+<text x="100" y="171.8" text-anchor="start" font-size="12" fill="#E07B1F" font-weight="700" font-style="italic"><tspan >L</tspan></text>
+<text x="129.33" y="237.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >但直线没有「单点式」坐标</tspan></text>
+<text x="129.33" y="264.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan >→ 用叉积分量给它建档</tspan></text></g></g>
+<g clip-path="url(#kc822a0_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="16.04" text-anchor="middle" font-size="14" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="9.8" dy="2.8">ij</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="9.8" dy="2.8">i</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="9.8" dy="2.8">j</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="9.8" dy="2.8">j</tspan><tspan dy="-2.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="9.8" dy="2.8">i</tspan></text>
+<text x="72.42" y="43.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0</tspan></text>
+<text x="72.42" y="64.22" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >−p₀₁</tspan></text>
+<text x="72.42" y="84.55" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >−p₀₂</tspan></text>
+<text x="72.42" y="104.88" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >−p₀₃</tspan></text>
+<rect x="91.44" y="32" width="38.03" height="20.33" rx="3" fill="#d1dff5" stroke="none" stroke-width="1.2"/>
+<text x="110.46" y="43.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >p₀₁</tspan></text>
+<text x="110.46" y="64.22" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0</tspan></text>
+<text x="110.46" y="84.55" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >−p₁₂</tspan></text>
+<text x="110.46" y="104.88" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >−p₁₃</tspan></text>
+<rect x="129.47" y="32" width="38.03" height="20.33" rx="3" fill="#d1dff5" stroke="none" stroke-width="1.2"/>
+<text x="148.49" y="43.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >p₀₂</tspan></text>
+<rect x="129.47" y="52.33" width="38.03" height="20.33" rx="3" fill="#d1eadb" stroke="none" stroke-width="1.2"/>
+<text x="148.49" y="64.22" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >p₁₂</tspan></text>
+<text x="148.49" y="84.55" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0</tspan></text>
+<text x="148.49" y="104.88" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >−p₂₃</tspan></text>
+<rect x="167.51" y="32" width="29.76" height="20.33" rx="3" fill="#d1dff5" stroke="none" stroke-width="1.2"/>
+<text x="182.39" y="43.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >p₀₃</tspan></text>
+<rect x="167.51" y="52.33" width="29.76" height="20.33" rx="3" fill="#d1eadb" stroke="none" stroke-width="1.2"/>
+<text x="182.39" y="64.22" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >p₁₃</tspan></text>
+<rect x="167.51" y="72.66" width="29.76" height="20.33" rx="3" fill="#f8e2ce" stroke="none" stroke-width="1.2"/>
+<text x="182.39" y="84.55" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >p₂₃</tspan></text>
+<text x="182.39" y="104.88" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >0</tspan></text>
+<path d="M52.4 32 L46.4 32 L46.4 113.32 L52.4 113.32" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M198.26 32 L204.26 32 L204.26 113.32 L198.26 113.32" fill="none" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.33" y="137.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >上三角 6 个分量（0 ≤ i &lt; j ≤ 3）</tspan></text>
+<text x="129.33" y="164.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="8.75" dy="2.5">ji</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="8.75" dy="2.5">ij</tspan><tspan dy="-2.5">（反对称）</tspan></text>
+<text x="129.33" y="189.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >整体缩放不改变所代表的直线</tspan></text>
+<text x="129.33" y="215.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >六个分量在 RP⁵ 中是齐次坐标</tspan></text></g></g>
+<g clip-path="url(#kc822a0_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="8.75" dy="2.5">01</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="8.75" dy="2.5">23</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="8.75" dy="2.5">02</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="8.75" dy="2.5">13</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="8.75" dy="2.5">03</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="8.75" dy="2.5">12</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan></text>
+<rect x="37.71" y="32" width="183.26" height="26" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="52.98" y="46.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >p₀₁</tspan></text>
+<text x="83.52" y="46.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >p₀₂</tspan></text>
+<text x="114.06" y="46.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >p₀₃</tspan></text>
+<text x="144.6" y="46.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >p₁₂</tspan></text>
+<text x="175.15" y="46.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >p₁₃</tspan></text>
+<text x="205.69" y="46.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >p₂₃</tspan></text>
+<text x="52.98" y="72.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="83.52" y="72.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >1</tspan></text>
+<text x="114.06" y="72.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >2</tspan></text>
+<text x="144.6" y="72.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >2</tspan></text>
+<text x="175.15" y="72.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >3</tspan></text>
+<text x="205.69" y="72.72" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >−1</tspan></text>
+<line x1="37.71" y1="32" x2="37.71" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="68.25" y1="32" x2="68.25" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="98.79" y1="32" x2="98.79" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="129.33" y1="32" x2="129.33" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="159.88" y1="32" x2="159.88" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="190.42" y1="32" x2="190.42" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="220.96" y1="32" x2="220.96" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="37.71" y1="32" x2="220.96" y2="32" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="37.71" y1="58" x2="220.96" y2="58" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="37.71" y1="84" x2="220.96" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="109.18" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1·(-1)-1·3+2·2=0</tspan><tspan > ✓</tspan></text>
+<text x="129.33" y="139.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >例：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=[1,2,0,1], </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=[0,1,1,2]</tspan></text>
+<text x="129.33" y="167.89" text-anchor="middle" font-size="11.5" fill="#7A4FBF" font-weight="600"><tspan >只有满足这条二次关系，才真正对应直线</tspan></text>
+<text x="129.33" y="193.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >满足它的点构成 Gr(2,4)</tspan></text>
+<text x="129.33" y="219.46" text-anchor="middle" font-size="11" fill="#2E9E5B"><tspan >Plücker 关系 = 直线存在的充要条件</tspan></text></g></g>
+</svg>

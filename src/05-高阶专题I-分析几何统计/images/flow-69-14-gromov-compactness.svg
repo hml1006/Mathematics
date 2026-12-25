@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 378" width="880" height="378" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 1：Gromov 紧致性定理</title>
+<defs>
+<clipPath id="kc06979e_1"><rect x="48" y="44" width="180" height="64"/></clipPath>
+<clipPath id="k06979e_0"><rect x="22" y="86.5" width="258.67" height="278.33" rx="4"/></clipPath>
+<clipPath id="k06979e_1"><rect x="310.67" y="86.5" width="258.67" height="278.33" rx="4"/></clipPath>
+<clipPath id="k06979e_2"><rect x="599.33" y="86.5" width="258.67" height="278.33" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 1：Gromov 紧致性定理</text>
+<rect x="14" y="56" width="274.67" height="308.83" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >条件：固定同调类，能量 E(u) ≤ C</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="308.83" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >估计：局部能量小处导数一致有界</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="308.83" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >泡泡：能量集中处重缩放提取泡泡</tspan></text>
+<g clip-path="url(#k06979e_0)"><g transform="translate(22 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >固定同调类：能量为常数 E(u) ≤ C</tspan></text>
+<ellipse cx="129.33" cy="84" rx="104" ry="38" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="1.2"/>
+<ellipse cx="89.33" cy="80" rx="24" ry="14" fill="none" stroke="#2F6FD0" stroke-width="1.8"/>
+<ellipse cx="135.33" cy="88" rx="24" ry="14" fill="none" stroke="#2E9E5B" stroke-width="1.8"/>
+<ellipse cx="181.33" cy="80" rx="24" ry="14" fill="none" stroke="#E07B1F" stroke-width="1.8"/>
+<text x="129.33" y="142.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >同一同调类 β 的一族曲线</tspan></text>
+<line x1="40" y1="154" x2="230" y2="154" stroke="#D14343" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="232" y="147.89" text-anchor="end" font-size="11.5" fill="#D14343"><tspan >上界 C</tspan></text>
+<rect x="52" y="160" width="22" height="30" rx="3" fill="#97b7e8" stroke="#2F6FD0" stroke-width="1.3"/>
+<rect x="114" y="160" width="22" height="30" rx="3" fill="#96cead" stroke="#2E9E5B" stroke-width="1.3"/>
+<rect x="176" y="160" width="22" height="30" rx="3" fill="#f0bd8f" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="63" y="205.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="8.05" dy="2.3">1</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="125" y="205.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="8.05" dy="2.3">2</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="187" y="205.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="8.05" dy="2.3">3</tspan><tspan dy="-2.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="232.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=∫</tspan><tspan font-size="8.4" dy="2.4">Σ</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="8.4" dy="-5.04">*</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ω=⟨[ω],β⟩</tspan></text>
+<text x="129.33" y="259.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >只需考虑能量有界的曲线族</tspan></text></g></g>
+<g clip-path="url(#k06979e_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="12.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >局部能量小处导数一致有界</tspan></text>
+<line x1="48" y1="108" x2="228" y2="108" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="48" y1="108" x2="48" y2="44" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="228,108 221,104.85 221,111.15" fill="#1F2933"/>
+<polygon points="48,44 44.85,51 51.15,51" fill="#1F2933"/>
+<line x1="138" y1="105" x2="138" y2="111" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="138" y="122.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="228" y1="105" x2="228" y2="111" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="228" y="122.46" text-anchor="middle" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<line x1="45" y1="80.17" x2="51" y2="80.17" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="43" y="81.82" text-anchor="end" font-size="11" fill="#1F2933"><tspan >0.5</tspan></text>
+<line x1="45" y1="52.35" x2="51" y2="52.35" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<text x="43" y="54" text-anchor="end" font-size="11" fill="#1F2933"><tspan >1</tspan></text>
+<g clip-path="url(#kc06979e_1)">
+<polyline points="48,94.08 48.75,94.08 49.5,94.08 50.25,94.08 51,94.08 51.75,94.08 52.5,94.08 53.25,94.08 54,94.07 54.75,94.07 55.5,94.07 56.25,94.07 57,94.07 57.75,94.07 58.5,94.07 59.25,94.07 60,94.06 60.75,94.06 61.5,94.06 62.25,94.06 63,94.05 63.75,94.05 64.5,94.05 65.25,94.04 66,94.04 66.75,94.04 67.5,94.03 68.25,94.03 69,94.02 69.75,94.02 70.5,94.01 71.25,94.01 72,94 72.75,93.99 73.5,93.98 74.25,93.97 75,93.96 75.75,93.95 76.5,93.94 77.25,93.93 78,93.91 78.75,93.9 79.5,93.88 80.25,93.87 81,93.85 81.75,93.83 82.5,93.8 83.25,93.78 84,93.75 84.75,93.72 85.5,93.69 86.25,93.66 87,93.62 87.75,93.58 88.5,93.54 89.25,93.49 90,93.44 90.75,93.38 91.5,93.32 92.25,93.26 93,93.19 93.75,93.11 94.5,93.03 95.25,92.94 96,92.84 96.75,92.73 97.5,92.62 98.25,92.5 99,92.36 99.75,92.22 100.5,92.06 101.25,91.89 102,91.71 102.75,91.52 103.5,91.3 104.25,91.08 105,90.83 105.75,90.57 106.5,90.29 107.25,89.98 108,89.66 108.75,89.31 109.5,88.94 110.25,88.54 111,88.12 111.75,87.66 112.5,87.18 113.25,86.67 114,86.13 114.75,85.56 115.5,84.95 116.25,84.31 117,83.64 117.75,82.93 118.5,82.19 119.25,81.42 120,80.62 120.75,79.78 121.5,78.91 122.25,78.02 123,77.1 123.75,76.15 124.5,75.18 125.25,74.19 126,73.18 126.75,72.16 127.5,71.13 128.25,70.09 129,69.04 129.75,68 130.5,66.96 131.25,65.93 132,64.91 132.75,63.9 133.5,62.91 134.25,61.94 135,60.99 135.75,60.07 136.5,59.17 137.25,58.31 138,57.47 138.75,56.67 139.5,55.89 140.25,55.15 141,54.45 141.75,53.78 142.5,53.14 143.25,52.53 144,51.96 144.75,51.42 145.5,50.9 146.25,50.42 147,49.97 147.75,49.55 148.5,49.15 149.25,48.78 150,48.43 150.75,48.1 151.5,47.8 152.25,47.52 153,47.25 153.75,47.01 154.5,46.78 155.25,46.57 156,46.38 156.75,46.19 157.5,46.03 158.25,45.87 159,45.73 159.75,45.59 160.5,45.47 161.25,45.35 162,45.25 162.75,45.15 163.5,45.06 164.25,44.98 165,44.9 165.75,44.83 166.5,44.76 167.25,44.7 168,44.65 168.75,44.6 169.5,44.55 170.25,44.51 171,44.47 171.75,44.43 172.5,44.4 173.25,44.36 174,44.34 174.75,44.31 175.5,44.28 176.25,44.26 177,44.24 177.75,44.22 178.5,44.2 179.25,44.19 180,44.17 180.75,44.16 181.5,44.15 182.25,44.13 183,44.12 183.75,44.11 184.5,44.1 185.25,44.1 186,44.09 186.75,44.08 187.5,44.08 188.25,44.07 189,44.06 189.75,44.06 190.5,44.05 191.25,44.05 192,44.05 192.75,44.04 193.5,44.04 194.25,44.04 195,44.03 195.75,44.03 196.5,44.03 197.25,44.03 198,44.02 198.75,44.02 199.5,44.02 200.25,44.02 201,44.02 201.75,44.02 202.5,44.01 203.25,44.01 204,44.01 204.75,44.01 205.5,44.01 206.25,44.01 207,44.01 207.75,44.01 208.5,44.01 209.25,44.01 210,44.01 210.75,44.01 211.5,44.01 212.25,44 213,44 213.75,44 214.5,44 215.25,44 216,44 216.75,44 217.5,44 218.25,44 219,44 219.75,44 220.5,44 221.25,44 222,44 222.75,44 223.5,44 224.25,44 225,44 225.75,44 226.5,44 227.25,44 228,44" fill="none" stroke="#2F6FD0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<line x1="129" y1="108" x2="129" y2="44" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="48" y1="63.48" x2="228" y2="63.48" stroke="#D14343" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="135" y="56.67" text-anchor="start" font-size="11.5" fill="#6B7280"><tspan >ε</tspan></text>
+<text x="55.6" y="53.04" text-anchor="start" font-size="11.5" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="8.05" dy="-4.83">*</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ω‖</tspan><tspan font-size="8.05" dy="2.3">L²</tspan></text>
+<text x="129.33" y="145.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >局部能量</tspan></text>
+<text x="129.33" y="174.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">du</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)|≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="8.75" dy="-5.25">*</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ω‖</tspan><tspan font-size="8.75" dy="2.5">L²</tspan></text>
+<text x="129.33" y="202.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >椭圆方程 ⇒ 强正则性</tspan></text>
+<text x="129.33" y="227.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >能量集中区之外可抽收敛子列</tspan></text>
+<text x="129.33" y="254.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >由椭圆正则性给出</tspan></text></g></g>
+<g clip-path="url(#k06979e_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >能量集中处重缩放，提取泡泡</tspan></text>
+<ellipse cx="86" cy="62" rx="52" ry="28" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1.6"/>
+<text x="86" y="63.73" text-anchor="middle" font-size="11.5" fill="#2F6FD0" font-weight="600"><tspan >主曲线</tspan></text>
+<circle cx="150" cy="78" r="13" fill="#faebdd" stroke="#E07B1F" stroke-width="1.6"/>
+<circle cx="140" cy="74" r="3" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="152" cy="70" r="2.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="198" y1="46" x2="152" y2="70" stroke="#D14343" stroke-width="1" stroke-linecap="round"/>
+<text x="198" y="47.73" text-anchor="middle" font-size="11.5" fill="#D14343"><tspan >能量集中</tspan></text>
+<line x1="129.33" y1="108" x2="129.33" y2="123.2" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="129.33,128 132.03,122 126.63,122" fill="#6B7280"/>
+<text x="143.33" y="119.73" text-anchor="middle" font-size="11.5" fill="#6B7280" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >重缩放</tspan></text>
+<circle cx="129.33" cy="158" r="26" fill="#f6d7bc" stroke="#E07B1F" stroke-width="1.8"/>
+<text x="129.33" y="204.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:ℂℙ</tspan><tspan font-size="8.75" dy="-5.25">1</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan></text>
+<text x="129.33" y="230.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >序列收敛到稳定曲线模空间</tspan></text>
+<text x="129.33" y="255.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >泡泡与主曲线由节点相连</tspan></text></g></g>
+</svg>

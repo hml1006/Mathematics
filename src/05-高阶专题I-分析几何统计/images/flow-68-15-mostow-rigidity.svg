@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 377" width="880" height="377" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>双曲流形与 Mostow 刚性</title>
+<defs>
+<clipPath id="k3530b5_0"><rect x="22" y="86.5" width="258.67" height="277.04" rx="4"/></clipPath>
+<clipPath id="k3530b5_1"><rect x="310.67" y="86.5" width="258.67" height="277.04" rx="4"/></clipPath>
+<clipPath id="k3530b5_2"><rect x="599.33" y="86.5" width="258.67" height="277.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">双曲流形与 Mostow 刚性</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Mostow Rigidity</text>
+<rect x="14" y="56" width="274.67" height="307.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >问题：同一拓扑可穿不同的几何外衣</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="307.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：同伦等价的双曲流形必等距</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="307.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >不变量：体积与闭测地线长度谱</tspan></text>
+<g clip-path="url(#k3530b5_0)"><g transform="translate(22 86.5)"><text x="129.33" y="12.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >同一拓扑 M，能穿几件几何外衣？</tspan></text>
+<ellipse cx="129.33" cy="52" rx="40" ry="24" fill="#eaebed" stroke="#6B7280" stroke-width="1.6"/>
+<text x="129.33" y="54.1" text-anchor="middle" font-size="14" fill="#1F2933" font-weight="700"><tspan >M</tspan></text>
+<line x1="129.33" y1="76" x2="51.62" y2="112.31" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="48,114 53.48,113.92 51.58,109.85" fill="#6B7280"/>
+<polygon points="30,152 48,120 66,152" fill="#b6cdef" stroke="#2F6FD0" stroke-width="1.6"/>
+<text x="48" y="170.32" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan >外衣 g₁</tspan></text>
+<line x1="129.33" y1="76" x2="129.33" y2="110" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="129.33,114 131.58,109 127.08,109" fill="#6B7280"/>
+<polygon points="111.33,152 129.33,120 147.33,152" fill="#b6ddc6" stroke="#2E9E5B" stroke-width="1.6"/>
+<text x="129.33" y="170.32" text-anchor="middle" font-size="12" fill="#2E9E5B"><tspan >外衣 g₂</tspan></text>
+<line x1="129.33" y1="76" x2="206.38" y2="112.3" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="210,114 206.44,109.83 204.52,113.9" fill="#6B7280"/>
+<polygon points="192,152 210,120 228,152" fill="#f4d1b1" stroke="#E07B1F" stroke-width="1.6"/>
+<text x="210" y="170.32" text-anchor="middle" font-size="12" fill="#E07B1F"><tspan >外衣 g₃</tspan></text>
+<text x="129.33" y="200.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >Mostow 1968：结论反直觉</tspan></text>
+<text x="129.33" y="226.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >双曲结构其实唯一</tspan></text></g></g>
+<g clip-path="url(#k3530b5_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >同伦等价的双曲流形必等距（dim ≥ 3）</tspan></text>
+<path d="M36 80 C37.67 74.67 42.67 67 48 64 C53.33 61 62 60.33 68 62 C74 63.67 80.67 68.67 84 74 C87.33 79.33 89.67 88.33 88 94 C86.33 99.67 80 106 74 108 C68 110 58 108 52 106 C46 104 40.67 100.33 38 96 C35.33 91.67 34.33 85.33 36 80 Z" fill="#97b7e8" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170 80 C171.67 74.67 176.67 67 182 64 C187.33 61 196 60.33 202 62 C208 63.67 214.67 68.67 218 74 C221.33 79.33 223.67 88.33 222 94 C220.33 99.67 214 106 208 108 C202 110 192 108 186 106 C180 104 174.67 100.33 172 96 C169.33 91.67 168.33 85.33 170 80 Z" fill="#f0bd8f" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="96" y1="72" x2="157.2" y2="72" stroke="#7A4FBF" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="162,72 156,69.3 156,74.7" fill="#7A4FBF"/>
+<line x1="96" y1="72" x2="100.8" y2="72" stroke="#7A4FBF" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="96,72 102,74.7 102,69.3" fill="#7A4FBF"/>
+<text x="129" y="61.73" text-anchor="middle" font-size="11.5" fill="#7A4FBF" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >同伦等价</tspan></text>
+<line x1="96" y1="100" x2="157.2" y2="100" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="162,100 156,97.3 156,102.7" fill="#2E9E5B"/>
+<line x1="96" y1="100" x2="100.8" y2="100" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="96,100 102,102.7 102,97.3" fill="#2E9E5B"/>
+<text x="129" y="113.73" text-anchor="middle" font-size="11.5" fill="#2E9E5B" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >必等距</tspan></text>
+<text x="62" y="130.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.75" dy="2.5">1</tspan></text>
+<text x="196" y="130.75" text-anchor="middle" font-size="12.5" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.75" dy="2.5">2</tspan></text>
+<text x="129.33" y="158.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.75" dy="2.5">1</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≃ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.75" dy="2.5">2</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> ⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.75" dy="2.5">1</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≅</tspan><tspan font-size="8.75" dy="2.5">iso</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.75" dy="2.5">2</tspan></text>
+<text x="129.33" y="186.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >紧致或有限体积双曲流形</tspan></text>
+<text x="129.33" y="212.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >dim ≥ 3 才成立（二维不成立）</tspan></text>
+<text x="129.33" y="238.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >Mostow (1968)</tspan></text></g></g>
+<g clip-path="url(#k3530b5_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="12.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >体积与长度谱成为同伦不变量</tspan></text>
+<text x="12" y="45.8" text-anchor="start" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Vol</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.4" dy="2.4">1</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="96" y="34" width="108" height="18" rx="3" fill="#97b7e8" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="212" y="45.8" text-anchor="start" font-size="12" fill="#1F2933"><tspan >= V</tspan></text>
+<text x="12" y="77.8" text-anchor="start" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Vol</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="8.4" dy="2.4">2</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="96" y="66" width="108" height="18" rx="3" fill="#96cead" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="212" y="77.8" text-anchor="start" font-size="12" fill="#1F2933"><tspan >= V</tspan></text>
+<text x="129.33" y="110.32" text-anchor="middle" font-size="12" fill="#7A4FBF" font-weight="600"><tspan >体积相等，是同伦不变量</tspan></text>
+<ellipse cx="129.33" cy="152" rx="62" ry="32" fill="#f0f1f2" stroke="#6B7280" stroke-width="1.4"/>
+<ellipse cx="125.33" cy="150" rx="34" ry="16" fill="none" stroke="#D14343" stroke-width="2.2"/>
+<text x="83.33" y="153.18" text-anchor="middle" font-size="13" fill="#D14343" font-weight="600"><tspan >γ</tspan></text>
+<text x="129.33" y="206.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℓ(γ)</tspan><tspan >：闭测地线长度</tspan></text>
+<text x="129.33" y="232.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >长度谱 ℓ(γ) 也是不变量</tspan></text>
+<text x="129.33" y="258.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >等距保持体积与所有长度</tspan></text></g></g>
+</svg>

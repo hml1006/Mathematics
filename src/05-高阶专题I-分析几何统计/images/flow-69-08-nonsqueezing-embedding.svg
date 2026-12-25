@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 377" width="880" height="377" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>辛嵌入与 Gromov 非嵌入定理</title>
+<defs>
+<clipPath id="k66901c_0"><rect x="22" y="86.5" width="258.67" height="277.04" rx="4"/></clipPath>
+<clipPath id="k66901c_1"><rect x="310.67" y="86.5" width="258.67" height="277.04" rx="4"/></clipPath>
+<clipPath id="k66901c_2"><rect x="599.33" y="86.5" width="258.67" height="277.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">辛嵌入与 Gromov 非嵌入定理</text>
+<rect x="14" y="56" width="274.67" height="307.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：辛嵌入满足 φ*ω</tspan><tspan font-size="9.1" dy="2.6">N</tspan><tspan dy="-2.6"> = ω</tspan><tspan font-size="9.1" dy="2.6">M</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="307.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >探测：拟全纯曲线被拉回且保能量</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="307.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：R &gt; r 时不存在辛嵌入</tspan></text>
+<g clip-path="url(#k66901c_0)"><g transform="translate(22 86.5)"><text x="129.33" y="12.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >辛嵌入：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="8.75" dy="-5.25">*</tspan><tspan dy="5.25" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="8.75" dy="2.5">N</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=ω</tspan><tspan font-size="8.75" dy="2.5">M</tspan></text>
+<circle cx="54" cy="88" r="26" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="1.6"/>
+<circle cx="54" cy="88" r="13" fill="#eaaaaa" stroke="#D14343" stroke-width="1.3"/>
+<text x="54" y="136.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >M</tspan></text>
+<ellipse cx="186" cy="92" rx="54" ry="38" fill="#f0f8f4" stroke="#2E9E5B" stroke-width="1.5"/>
+<line x1="84" y1="84" x2="144.42" y2="89.49" stroke="#7A4FBF" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="150,90 143.31,86.23 142.74,92.5" fill="#7A4FBF"/>
+<text x="115.73" y="102.89" text-anchor="middle" font-size="13" fill="#7A4FBF" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan></text>
+<circle cx="186" cy="92" r="26" fill="#eaaaaa" stroke="#D14343" stroke-width="1.6"/>
+<text x="186" y="142.32" text-anchor="middle" font-size="12" fill="#D14343" font-weight="600"><tspan >φ(M)</tspan></text>
+<text x="224" y="68.75" text-anchor="start" font-size="12.5" fill="#2E9E5B" font-weight="600"><tspan >N</tspan></text>
+<text x="129.33" y="168.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >嵌入把辛面积原样搬过去</tspan></text>
+<text x="129.33" y="194.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="8.4" dy="-5.04">*</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan font-size="8.4" dy="2.4">N</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=ω</tspan><tspan font-size="8.4" dy="2.4">M</tspan><tspan dy="-2.4">：面积处处对上</tspan></text>
+<text x="129.33" y="220.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >比普通嵌入严格得多</tspan></text></g></g>
+<g clip-path="url(#k66901c_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="12.75" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >拟全纯曲线被拉回且保能量</tspan></text>
+<circle cx="66" cy="84" r="36" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.5"/>
+<circle cx="66" cy="84" r="24" fill="#f0bd8f" stroke="#E07B1F" stroke-width="1.8"/>
+<circle cx="66" cy="84" r="3.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="66" y1="84" x2="85.92" y2="67.55" stroke="#D14343" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="89,65 83.71,66.45 86.58,69.92" fill="#D14343"/>
+<text x="66" y="137.89" text-anchor="middle" font-size="11.5" fill="#D14343" font-weight="600"><tspan >面积 πR²</tspan></text>
+<line x1="106" y1="86" x2="136.4" y2="86" stroke="#7A4FBF" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="142,86 135,82.85 135,89.15" fill="#7A4FBF"/>
+<text x="124" y="99.95" text-anchor="middle" font-size="13" fill="#7A4FBF" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan></text>
+<rect x="162" y="30" width="72" height="116" rx="4" fill="#f0f8f4" stroke="#2E9E5B" stroke-width="1.4"/>
+<ellipse cx="198" cy="82" rx="26" ry="18" fill="#f0bd8f" stroke="#E07B1F" stroke-width="1.6"/>
+<circle cx="198" cy="82" r="3" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="198" y="131.89" text-anchor="middle" font-size="11.5" fill="#D14343" font-weight="600"><tspan >πR²</tspan></text>
+<text x="198" y="164.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Z</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="189.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >能量 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∫ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="8.05" dy="-4.83">*</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ω</tspan><tspan > 在拉回下不变</tspan></text>
+<text x="129.33" y="216.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >圆盘成为测面积的精确探针</tspan></text>
+<text x="129.33" y="241.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >Z(r) 中过中心的圆盘面积 ≥ πr²</tspan></text></g></g>
+<g clip-path="url(#k66901c_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="12.32" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >Gromov 非嵌入：R &gt; r 时塞不进去</tspan></text>
+<circle cx="48" cy="76" r="34" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.6"/>
+<line x1="48" y1="76" x2="72" y2="52" stroke="#D14343" stroke-width="1.4" stroke-linecap="round"/>
+<text x="48" y="132.32" text-anchor="middle" font-size="12" fill="#2F6FD0" font-weight="600"><tspan >B(R), R=2</tspan></text>
+<rect x="150" y="20" width="40" height="116" rx="0" fill="#f0f8f4" stroke="#2E9E5B" stroke-width="1.4"/>
+<circle cx="170" cy="82" r="34" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-dasharray="5 3"/>
+<line x1="132" y1="76" x2="144" y2="88" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="132" y1="88" x2="144" y2="76" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="196" y1="76" x2="208" y2="88" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="196" y1="88" x2="208" y2="76" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<text x="170" y="152.32" text-anchor="middle" font-size="12" fill="#2E9E5B" font-weight="600"><tspan >Z(r), r=1</tspan></text>
+<text x="129.33" y="179.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-size="8.05" dy="-4.83">2n</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)↪ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-size="8.05" dy="-4.83">2n</tspan><tspan dy="4.83" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)×ℝ</tspan><tspan font-size="8.05" dy="-4.83">2n-2</tspan></text>
+<text x="129.33" y="206.04" text-anchor="middle" font-size="14" fill="#D14343" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan></text>
+<text x="129.33" y="232.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >体积放得下，辛面积不答应</tspan></text>
+<text x="129.33" y="258.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >n=1 时即面积不等式</tspan></text></g></g>
+</svg>
