@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 407" width="880" height="407" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理3：Freyd的伴随函子存在定理</title>
+<defs>
+<clipPath id="k04f54f_0"><rect x="22" y="86.5" width="258.67" height="307.08" rx="4"/></clipPath>
+<clipPath id="k04f54f_1"><rect x="310.67" y="86.5" width="258.67" height="307.08" rx="4"/></clipPath>
+<clipPath id="k04f54f_2"><rect x="599.33" y="86.5" width="258.67" height="307.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理3：Freyd的伴随函子存在定理</text>
+<rect x="14" y="56" width="274.67" height="337.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >C 完备且局部小，G:D→C</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="337.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >G 保持所有小极限</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="337.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >溶液集条件保证左伴随存在</tspan></text>
+<g clip-path="url(#k04f54f_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >Freyd 伴随函子定理：条件</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.86" text-anchor="middle" font-size="5.7" fill="#1F2933" font-weight="600"><tspan >设 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">𝒞</tspan><tspan > 完备且局部小，则 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:𝒟→𝒞</tspan><tspan > 有左伴随 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟺</tspan><tspan > 下面两条成立</tspan></text>
+<text x="129.33" y="82.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >两个条件缺一不可</tspan></text>
+<rect x="16" y="96" width="100" height="44" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="66" y="109.16" text-anchor="middle" font-size="6" fill="#2F6FD0" font-weight="600"><tspan >条件一</tspan></text>
+<text x="66" y="126.64" text-anchor="middle" font-size="5.4" fill="#2F6FD0"><tspan >G 保持小极限</tspan></text>
+<rect x="132" y="96" width="100" height="44" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="109.16" text-anchor="middle" font-size="6" fill="#2E9E5B" font-weight="600"><tspan >条件二</tspan></text>
+<text x="182" y="126.64" text-anchor="middle" font-size="5.4" fill="#2E9E5B"><tspan >溶液集条件</tspan></text>
+<text x="129.33" y="159.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >两条都满足则有左伴随 F ⊣ G</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >充要条件</tspan></text>
+<text x="129.33" y="232.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >C 完备且局部小</tspan></text>
+<text x="129.33" y="254.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >G 保持小极限</tspan></text>
+<text x="129.33" y="276.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >且满足溶液集条件</tspan></text></g></g>
+<g clip-path="url(#k04f54f_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >条件一：G 保持所有小极限</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.01" text-anchor="middle" font-size="6.7" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">lim</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≅</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">lim</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >：把极限送到极限</tspan></text>
+<text x="129.33" y="82.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >极限结构被 G 保住</tspan></text>
+<rect x="18" y="104" width="84" height="36" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="60" y="122.16" text-anchor="middle" font-size="6" fill="#2F6FD0" font-weight="600"><tspan >lim D</tspan></text>
+<line x1="106" y1="122" x2="126.8" y2="122" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="130,122 126,120.2 126,123.8" fill="#6B7280"/>
+<text x="118" y="108.64" text-anchor="middle" font-size="5.4" fill="#6B7280" font-weight="600"><tspan >G</tspan></text>
+<rect x="132" y="104" width="92" height="36" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="178" y="121.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >lim G(D)</tspan></text>
+<text x="129.33" y="158.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >G 与 lim 可交换</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >G 保持小极限</tspan></text>
+<text x="129.33" y="230.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >G(lim D) ≅ lim G(D)</tspan></text>
+<text x="129.33" y="252.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >极限被右伴随保持</tspan></text>
+<text x="129.33" y="274.02" text-anchor="middle" font-size="7" fill="#2F6FD0" font-weight="600"><tspan >这是有左伴随的必要条件</tspan></text></g></g>
+<g clip-path="url(#k04f54f_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >条件二：溶液集条件</tspan></text>
+<rect x="4" y="24" width="250" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.86" text-anchor="middle" font-size="5.7" fill="#1F2933" font-weight="600"><tspan >对任意 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan >，存在集合族 {</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="3.99" dy="1.14">i</tspan><tspan dy="-1.14" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-size="3.99" dy="1.14">i</tspan><tspan dy="-1.14" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >}，每个 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan > 可经某 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="3.99" dy="1.14">i</tspan><tspan dy="-1.14"> 分解</tspan></text>
+<text x="129.33" y="82.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >每个箭头 f 都有一个代表 f</tspan><tspan font-size="4.9" dy="1.4">i</tspan></text>
+<rect x="18" y="94" width="44" height="28" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="40" y="111.5" text-anchor="middle" font-size="6.4" fill="#2F6FD0" font-weight="600"><tspan >A</tspan></text>
+<rect x="118" y="88" width="66" height="20" rx="4" fill="#eef7f2" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="151" y="98.3" text-anchor="middle" font-size="5" fill="#2E9E5B" font-weight="600"><tspan >G(D1)</tspan></text>
+<rect x="118" y="114" width="66" height="20" rx="4" fill="#fdf4ed" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="151" y="124.3" text-anchor="middle" font-size="5" fill="#E07B1F" font-weight="600"><tspan >G(D2)</tspan></text>
+<rect x="118" y="140" width="66" height="20" rx="4" fill="#f4f1fa" stroke="#7A4FBF" stroke-width="0.9"/>
+<text x="151" y="150.3" text-anchor="middle" font-size="5" fill="#7A4FBF" font-weight="600"><tspan >G(D3)</tspan></text>
+<line x1="64" y1="104" x2="113.22" y2="98.32" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="116,98 112.34,96.84 112.7,99.97" fill="#6B7280"/>
+<line x1="64" y1="108" x2="113.32" y2="123.18" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="116,124 113.12,121.47 112.19,124.48" fill="#6B7280"/>
+<line x1="64" y1="112" x2="113.74" y2="148.35" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="116,150 114.1,146.66 112.24,149.21" fill="#6B7280"/>
+<text x="84" y="106.13" text-anchor="middle" font-size="4.8" fill="#6B7280"><tspan >f</tspan><tspan font-size="3.36" dy="0.96">i</tspan></text>
+<text x="129.33" y="174.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >每个 f 可经某个 f</tspan><tspan font-size="4.9" dy="1.4">i</tspan><tspan dy="-1.4"> 分解</tspan></text>
+<rect x="8" y="186" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="204.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >溶液集条件</tspan></text>
+<text x="129.33" y="245.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >存在集合族 f</tspan><tspan font-size="4.76" dy="1.36">i</tspan><tspan dy="-1.36">: A→G(D</tspan><tspan font-size="4.76" dy="1.36">i</tspan><tspan dy="-1.36">)</tspan></text>
+<text x="129.33" y="268.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >任意 f 经某个 f</tspan><tspan font-size="5.18" dy="1.48">i</tspan><tspan dy="-1.48"> 分解</tspan></text>
+<text x="129.33" y="290.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >于是左伴随 F 存在</tspan></text></g></g>
+</svg>

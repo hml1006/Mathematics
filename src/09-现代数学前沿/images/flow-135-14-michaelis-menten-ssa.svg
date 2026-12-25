@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 396" width="880" height="396" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3.4：Michaels-Menten 动力学的拟稳态近似</title>
+<defs>
+<clipPath id="k8139de_0"><rect x="22" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+<clipPath id="k8139de_1"><rect x="310.67" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+<clipPath id="k8139de_2"><rect x="599.33" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3.4：Michaels-Menten 动力学的拟稳态近似</text>
+<rect x="14" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >质量作用列方程，总酶守恒</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >拟稳态令 d[ES]/dt≈0</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >化简得米氏速率 Vmax[S]/(Km+[S])</tspan></text>
+<g clip-path="url(#k8139de_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >拟稳态近似：质量作用方程</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.78" text-anchor="middle" font-size="5.2" fill="#1F2933" font-weight="600"><tspan >由质量作用定律写出各浓度方程，并有总酶守恒 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]+[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ES</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]=[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan><tspan font-size="3.64" dy="1.04">0</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >酶总量守恒</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >复合物</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >[ES]</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >守恒</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >[E]+[ES]=[E]0</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >方程建立</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >E+S⇌ES</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >ES→E+P</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >[E]+[ES]=[E]0</tspan></text></g></g>
+<g clip-path="url(#k8139de_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >拟稳态：d[ES]/dt≈0</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.81" text-anchor="middle" font-size="5.4" fill="#1F2933" font-weight="600"><tspan >假设 ES 变化远慢于底物和产物，令 d[ES]/dt≈0 解出 [ES]</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >中间复合物近似恒定</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >假设</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >d[ES]/dt≈0</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >求解</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >[ES]</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >拟稳态假设</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >ES 生成≈消耗</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >d[ES]/dt≈0</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >解出 [ES]</tspan></text></g></g>
+<g clip-path="url(#k8139de_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >结论：米氏速率</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.72" text-anchor="middle" font-size="4.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₘₐₓ[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">])/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₘ+[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">])</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">V</tspan><tspan font-size="3.36" dy="0.96">max</tspan><tspan dy="-0.96" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="3.36" dy="0.96">2</tspan><tspan dy="-0.96" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan><tspan font-size="3.36" dy="0.96">0</tspan><tspan dy="-0.96">，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-size="3.36" dy="0.96">m</tspan><tspan dy="-0.96" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₋₁+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₂)/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">₁</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >得到饱和双曲曲线</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >最大速率</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >Vmax=k2[E]0</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >米氏常数</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >Km=(k₋₁+k2)/k1</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >米氏方程</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >Vmax=k2[E]0</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >Km 由速率常数</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >v 随 [S] 饱和</tspan></text></g></g>
+</svg>

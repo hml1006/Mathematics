@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 396" width="880" height="396" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>约束优化方法</title>
+<defs>
+<clipPath id="k37d7bf_0"><rect x="22" y="86.5" width="258.67" height="295.94" rx="4"/></clipPath>
+<clipPath id="k37d7bf_1"><rect x="310.67" y="86.5" width="258.67" height="295.94" rx="4"/></clipPath>
+<clipPath id="k37d7bf_2"><rect x="599.33" y="86.5" width="258.67" height="295.94" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">约束优化方法</text>
+<rect x="14" y="56" width="274.67" height="326.44" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >有约束容易越界</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="326.44" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >罚函数法：把越界折成罚金</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="326.44" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >增广拉格朗日更新乘子</tspan></text>
+<g clip-path="url(#k37d7bf_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >约束优化：迭代点容易越界</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.96" text-anchor="middle" font-size="6.4" fill="#1F2933" font-weight="600"><tspan >有约束时迭代点容易越界，需化为无约束问题</tspan></text>
+<text x="129.33" y="78.45" text-anchor="middle" font-size="7.5" fill="#6B7280"><tspan >罚函数法把约束折进目标</tspan></text>
+<polygon points="54,146 54,102 122,90 190,112 174,146" fill="#78a1e0" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="66" cy="100" r="3.6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="130" cy="122" r="3.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="70" y="94.13" text-anchor="middle" font-size="4.8" fill="#D14343"><tspan >越界点</tspan></text>
+<text x="140" y="136.13" text-anchor="middle" font-size="4.8" fill="#2E9E5B"><tspan >可行点</tspan></text>
+<text x="129.33" y="164.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >约束边界不能随意穿越</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >惩罚越界</tspan></text>
+<text x="129.33" y="236.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >越界点被罚金推回</tspan></text>
+<text x="129.33" y="258.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >先化为无约束问题</tspan></text>
+<text x="129.33" y="280.02" text-anchor="middle" font-size="7" fill="#2F6FD0" font-weight="600"><tspan >罚函数法是约束优化入口</tspan></text></g></g>
+<g clip-path="url(#k37d7bf_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >罚函数法：罚金越重越不敢越界</tspan></text>
+<rect x="4" y="24" width="250" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.87" text-anchor="middle" font-size="5.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">min</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)+ρ∑</tspan><tspan font-size="4.06" dy="1.16">i</tspan><tspan dy="-1.16" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">max</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(0,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-size="4.06" dy="1.16">i</tspan><tspan dy="-1.16" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))+ρ/2∑</tspan><tspan font-size="4.06" dy="1.16">j</tspan><tspan dy="-1.16" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-size="4.06" dy="1.16">j</tspan><tspan dy="-1.16" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="4.06" dy="-2.44">2</tspan></text>
+<text x="129.33" y="85.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >罚金随越界程度增长</tspan></text>
+<rect x="16" y="100" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="66" y="112.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >原目标</tspan></text>
+<text x="66" y="130.64" text-anchor="middle" font-size="5.4" fill="#2F6FD0"><tspan >f(x)</tspan></text>
+<rect x="132" y="100" width="100" height="40" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="182" y="112.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >罚项</tspan></text>
+<text x="182" y="130.13" text-anchor="middle" font-size="4.8" fill="#E07B1F"><tspan >ρ × 越界量</tspan></text>
+<text x="129.33" y="157.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >罚参数 ρ 越大越不敢越界</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.08" text-anchor="middle" font-size="7.2" fill="#1F2933" font-weight="600"><tspan >罚函数法：无约束化</tspan></text>
+<text x="129.33" y="229.76" text-anchor="middle" font-size="6.7" fill="#6B7280"><tspan >g</tspan><tspan font-size="4.69" dy="1.34">i</tspan><tspan dy="-1.34"> 正部与 h</tspan><tspan font-size="4.69" dy="1.34">j</tspan><tspan dy="-1.34"> 平方作罚项</tspan></text>
+<text x="129.33" y="252.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >ρ 大可逼近可行域</tspan></text>
+<text x="129.33" y="274.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >代价是数值病态</tspan></text></g></g>
+<g clip-path="url(#k37d7bf_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >增广拉格朗日：乘子也更新</tspan></text>
+<rect x="4" y="24" width="250" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.84" text-anchor="middle" font-size="5.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="3.92" dy="1.12">ρ</tspan><tspan dy="-1.12" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+∑λ</tspan><tspan font-size="3.92" dy="1.12">i</tspan><tspan dy="-1.12" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-size="3.92" dy="1.12">i</tspan><tspan dy="-1.12" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+∑μ</tspan><tspan font-size="3.92" dy="1.12">j</tspan><tspan dy="-1.12" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-size="3.92" dy="1.12">j</tspan><tspan dy="-1.12" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+ρ/2(∑ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-size="3.92" dy="1.12">i</tspan><tspan font-size="3.92" dy="-3.47">2</tspan><tspan dy="2.35" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+∑ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-size="3.92" dy="1.12">j</tspan><tspan font-size="3.92" dy="-3.47">2</tspan><tspan dy="2.35" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="85.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >乘子与罚项一起更新</tspan></text>
+<rect x="14" y="100" width="68" height="36" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="48" y="113.64" text-anchor="middle" font-size="5.4" fill="#2F6FD0" font-weight="600"><tspan >拉氏项</tspan></text>
+<text x="48" y="128.96" text-anchor="middle" font-size="4.6" fill="#2F6FD0"><tspan >λg, μh</tspan></text>
+<rect x="94" y="100" width="68" height="36" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="128" y="113.64" text-anchor="middle" font-size="5.4" fill="#E07B1F" font-weight="600"><tspan >罚项</tspan></text>
+<text x="128" y="128.78" text-anchor="middle" font-size="4.4" fill="#E07B1F"><tspan >½ρ(...)²</tspan></text>
+<rect x="176" y="100" width="52" height="36" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="202" y="113.64" text-anchor="middle" font-size="5.4" fill="#2E9E5B" font-weight="600"><tspan >更新</tspan></text>
+<text x="202" y="128.78" text-anchor="middle" font-size="4.4" fill="#2E9E5B"><tspan >λ, μ, ρ</tspan></text>
+<text x="129.33" y="158.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >比纯罚函数数值更稳</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >增广拉格朗日法</tspan></text>
+<text x="129.33" y="229.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >乘子记录约束影子价格</tspan></text>
+<text x="129.33" y="252.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >罚项保证可行性</tspan></text>
+<text x="129.33" y="274.02" text-anchor="middle" font-size="7" fill="#2F6FD0" font-weight="600"><tspan >迭代更新乘子直到收敛</tspan></text></g></g>
+</svg>

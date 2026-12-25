@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 396" width="880" height="396" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>几何Langlands对应</title>
+<defs>
+<clipPath id="kb7d43d_0"><rect x="22" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+<clipPath id="kb7d43d_1"><rect x="310.67" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+<clipPath id="kb7d43d_2"><rect x="599.33" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">几何Langlands对应</text>
+<rect x="14" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >把数域换成有限域上的代数曲线</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Galois 群换成基本群，自守换 D-模</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Bun</tspan><tspan font-size="9.1" dy="2.6">G</tspan><tspan dy="-2.6"> 上的 D-模对应局部系统</tspan></text>
+<g clip-path="url(#kb7d43d_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >几何 Langlands：曲线替换数域</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.81" text-anchor="middle" font-size="5.4" fill="#1F2933" font-weight="600"><tspan >将数域 F 换成定义在 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">𝔽</tspan><tspan font-size="3.78" dy="1.08">q</tspan><tspan dy="-1.08"> 上的代数曲线 X</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >从算术几何化</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >算术</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >数域 F</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >几何</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >曲线 X/F</tspan><tspan font-size="3.5" dy="1">q</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >几何 Langlands</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >数域 F</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >有限域曲线 X/F</tspan><tspan font-size="5.18" dy="1.48">q</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >函数域类比</tspan></text></g></g>
+<g clip-path="url(#kb7d43d_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >翻译：基本群与 D-模</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.75" text-anchor="middle" font-size="5" fill="#1F2933" font-weight="600"><tspan >Galois 群换成 étale 基本群，自守形式换成 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Bun</tspan><tspan font-size="3.5" dy="1">G</tspan><tspan dy="-1"> 上的 D-模</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >对应物逐一翻译</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >群</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >étale 基本群</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >形式</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >Bun</tspan><tspan font-size="3.5" dy="1">G</tspan><tspan dy="-1"> 上 D-模</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >几何翻译表</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >Galois→基本群</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >自守→D-模</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >在 Bun</tspan><tspan font-size="4.97" dy="1.42">G</tspan><tspan dy="-1.42"> 上</tspan></text></g></g>
+<g clip-path="url(#kb7d43d_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >断言：D-模对应局部系统</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.75" text-anchor="middle" font-size="5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Bun</tspan><tspan font-size="3.5" dy="1">G</tspan><tspan dy="-1"> 上的 D-模/层等价于 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">LocSys</tspan><tspan font-size="3.5" dy="1">^(L)G</tspan><tspan dy="-1"> 上的对象</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >基灵对应</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >一侧</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >Bun</tspan><tspan font-size="3.5" dy="1">G</tspan><tspan dy="-1"> 的 D-模</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >另一侧</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >LocSys</tspan><tspan font-size="3.5" dy="1">LG</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >几何 Langlands 断言</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >Bun</tspan><tspan font-size="5.18" dy="1.48">G</tspan><tspan dy="-1.48"> 上 D-模</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >等价于</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >对偶群局部系统</tspan></text></g></g>
+</svg>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 396" width="880" height="396" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>特征工程</title>
+<defs>
+<clipPath id="k3887e1_0"><rect x="22" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+<clipPath id="k3887e1_1"><rect x="310.67" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+<clipPath id="k3887e1_2"><rect x="599.33" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">特征工程</text>
+<rect x="14" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >原始字段常不好用</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >多项式与交互特征扩展</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >分箱、时间与文本特征</tspan></text>
+<g clip-path="url(#k3887e1_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >特征工程：从原始字段提炼</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.95" text-anchor="middle" font-size="6.3" fill="#1F2933" font-weight="600"><tspan >现成字段常不好用，需借助领域知识从原始数据中提炼新特征</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >构造更有表达力特征</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >原始字段</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >x1,x2</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >新特征</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >更有用</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >特征工程</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >原始字段</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >领域知识加工</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >新特征更有效</tspan></text></g></g>
+<g clip-path="url(#k3887e1_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >多项式与交互特征</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.95" text-anchor="middle" font-size="6.3" fill="#1F2933" font-weight="600"><tspan >把 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.41" dy="1.26">1</tspan><tspan dy="-1.26" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.41" dy="1.26">2</tspan><tspan dy="-1.26"> 扩展为 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.41" dy="1.26">1</tspan><tspan dy="-1.26" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.41" dy="1.26">2</tspan><tspan dy="-1.26" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.41" dy="1.26">1</tspan><tspan font-size="4.41" dy="-3.91">2</tspan><tspan dy="2.65" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.41" dy="1.26">2</tspan><tspan font-size="4.41" dy="-3.91">2</tspan><tspan dy="2.65" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.41" dy="1.26">1</tspan><tspan dy="-1.26" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.41" dy="1.26">2</tspan><tspan dy="-1.26">，构造交互项</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >让线性模型表达非线性</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >平方项</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >x1²,x2²</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >交互项</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >x1·x2</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >多项式与交互</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >平方项捕捉弯曲</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >乘积项捕捉交互</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >维度随阶数增长</tspan></text></g></g>
+<g clip-path="url(#k3887e1_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >扩展：分箱、时间与文本</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.95" text-anchor="middle" font-size="6.3" fill="#1F2933" font-weight="600"><tspan >连续变量分箱离散化，从时间戳提取年月日星期，把文本转为 TF-IDF 或词嵌入</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >不同模态不同构造</tspan></text>
+<rect x="10" y="98" width="76" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="48" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >分箱</tspan></text>
+<text x="48" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >离散化</tspan></text>
+<rect x="90" y="98" width="76" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="128" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >时间</tspan></text>
+<text x="128" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >年月日</tspan></text>
+<rect x="170" y="98" width="64" height="40" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="202" y="108.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >文本</tspan></text>
+<text x="202" y="124.3" text-anchor="middle" font-size="5" fill="#E07B1F"><tspan >TF-IDF</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >扩展特征构造</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >连续变量分箱</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >时间戳拆字段</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >文本 TF-IDF/词向量</tspan></text></g></g>
+</svg>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 396" width="880" height="396" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>自适应算法与多尺度方法</title>
+<defs>
+<clipPath id="k1f4c24_0"><rect x="22" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+<clipPath id="k1f4c24_1"><rect x="310.67" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+<clipPath id="k1f4c24_2"><rect x="599.33" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">自适应算法与多尺度方法</text>
+<rect x="14" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >按局部误差估计加密网格</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >多尺度兼顾整体与细节</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >FMM 把 N 体问题降到 O(N)</tspan></text>
+<g clip-path="url(#k1f4c24_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >自适应算法：按误差调网格</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.95" text-anchor="middle" font-size="6.3" fill="#1F2933" font-weight="600"><tspan >根据局部误差估计自动调整网格或步长，该密的地方密、该疏的地方疏</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >把算力花在刀刃上</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >误差估计</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >局部指示器</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >网格调整</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >加密/稀疏</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >自适应加密</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >估计局部误差</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >误差大处加密</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >误差小处稀疏</tspan></text></g></g>
+<g clip-path="url(#k1f4c24_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >多尺度方法</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.95" text-anchor="middle" font-size="6.3" fill="#1F2933" font-weight="600"><tspan >同时处理不同尺度上的物理现象，兼顾整体与局部细节</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >粗尺度稳，细尺度准</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >粗尺度</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >整体结构</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >细尺度</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >局部细节</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >多尺度方法</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >粗网格抓整体</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >细网格补细节</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >不同尺度耦合</tspan></text></g></g>
+<g clip-path="url(#k1f4c24_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >快速多极子 FMM</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.95" text-anchor="middle" font-size="6.3" fill="#1F2933" font-weight="600"><tspan >把远处一群电荷打包成一个气场团块结算，N 体问题从 O(N²) 降至 O(N)</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >远场打包计算</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >直接求和</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#E07B1F"><tspan >O(N²)</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >FMM</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >O(N)</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >快速多极子方法</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >远处电荷打包</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >多极展开结算</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >复杂度 O(N²)→O(N)</tspan></text></g></g>
+</svg>

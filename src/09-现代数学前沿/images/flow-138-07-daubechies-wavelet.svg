@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 396" width="880" height="396" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Daubechies小波</title>
+<defs>
+<clipPath id="k30f0e7_0"><rect x="22" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+<clipPath id="k30f0e7_1"><rect x="310.67" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+<clipPath id="k30f0e7_2"><rect x="599.33" y="86.5" width="258.67" height="296.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Daubechies小波</text>
+<rect x="14" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >dbN 正交紧支，N 为消失矩阶数</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >支集长度 2N−1，N 阶消失矩</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="326.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >正则性随 N 提高，除 db1 不对称</tspan></text>
+<g clip-path="url(#k30f0e7_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >Daubechies 小波：紧支正交</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.78" text-anchor="middle" font-size="5.2" fill="#1F2933" font-weight="600"><tspan >Daubechies 小波族 dbN 是一类正交紧支集小波，N 为消失矩阶数</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >紧支与正交兼得</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >支集</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >紧支</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >正交与矩</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >N 阶消失矩</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >dbN 小波</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >紧支集</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >正交</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >N 阶消失矩</tspan></text></g></g>
+<g clip-path="url(#k30f0e7_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >性质：支集长度与正交性</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.78" text-anchor="middle" font-size="5.2" fill="#1F2933" font-weight="600"><tspan >支集长度 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1</tspan><tspan >，N 阶消失矩，正交性 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫ψ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)ϕ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dt</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >消失矩利于压缩</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >支集长度</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >2N−1</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >消失矩</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >N 阶</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >dbN 性质</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >支集 2N−1</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >N 阶消失矩</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >小波与尺度正交</tspan></text></g></g>
+<g clip-path="url(#k30f0e7_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >正则性：随 N 提高</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.75" text-anchor="middle" font-size="5" fill="#1F2933" font-weight="600"><tspan >正则性随 N 增加而提高，除 db1 即 Haar 外均不对称</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >光滑性与对称性取舍</tspan></text>
+<rect x="14" y="98" width="100" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >正则性</tspan></text>
+<text x="64" y="124.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >随 N 提高</tspan></text>
+<rect x="132" y="98" width="100" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >对称性</tspan></text>
+<text x="182" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >除 db1 外不对称</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >dbN 正则性</tspan></text>
+<text x="129.33" y="236.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >N 大更光滑</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >一般不对称</tspan></text>
+<text x="129.33" y="280.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >db1 是特例 Haar</tspan></text></g></g>
+</svg>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 396" width="880" height="396" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 5</title>
+<defs>
+<clipPath id="k495628_0"><rect x="22" y="86.5" width="258.67" height="295.66" rx="4"/></clipPath>
+<clipPath id="k495628_1"><rect x="310.67" y="86.5" width="258.67" height="295.66" rx="4"/></clipPath>
+<clipPath id="k495628_2"><rect x="599.33" y="86.5" width="258.67" height="295.66" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 5</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Newton 法的局部二次收敛性</text>
+<rect x="14" y="56" width="274.67" height="326.16" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Hessian Lipschitz 且正定</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="326.16" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Newton 迭代计算 Hessian 逆</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="326.16" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >误差平方缩小，位数翻倍</tspan></text>
+<g clip-path="url(#k495628_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >Newton 法：局部二次收敛</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.84" text-anchor="middle" font-size="5.6" fill="#1F2933" font-weight="600"><tspan >f 二阶连续可微，∇²f 在 x* 邻域 Lipschitz 且 ∇²f(x*) ≻ 0</tspan></text>
+<text x="129.33" y="82.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >最优解附近地形近似碗</tspan></text>
+<line x1="52" y1="148" x2="208" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<path d="M64 100 C69.33 104.67 85 121.33 96 128 C107 134.67 118.67 140 130 140 C141.33 140 153 134.67 164 128 C175 121.33 190.67 104.67 196 100" fill="none" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="130" cy="140" r="4.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="146" y="130.64" text-anchor="middle" font-size="5.4" fill="#2E9E5B" font-weight="600"><tspan >x*</tspan></text>
+<text x="129.33" y="164.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >Hessian 正定保证局部凸</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="193.96" text-anchor="middle" font-size="6.4" fill="#1F2933" font-weight="600"><tspan >局部条件：Lipschitz + 正定</tspan></text>
+<text x="129.33" y="235.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >Hessian 在邻域变化有界</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >x* 处 Hessian 正定</tspan></text>
+<text x="129.33" y="279.85" text-anchor="middle" font-size="6.8" fill="#2F6FD0" font-weight="600"><tspan >Newton 法有局部二次收敛</tspan></text></g></g>
+<g clip-path="url(#k495628_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >Newton 迭代公式</tspan></text>
+<rect x="4" y="24" width="250" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.99" text-anchor="middle" font-size="6.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.62" dy="1.32">k+1</tspan><tspan dy="-1.32" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.62" dy="1.32">k</tspan><tspan dy="-1.32" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-[∇</tspan><tspan font-size="4.62" dy="-2.77">2</tspan><tspan dy="2.77" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.62" dy="1.32">k</tspan><tspan dy="-1.32" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)]</tspan><tspan font-size="4.62" dy="-2.77">-1</tspan><tspan dy="2.77" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∇ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.62" dy="1.32">k</tspan><tspan dy="-1.32" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="85.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >每步计算并分解一个 Hessian 矩阵</tspan></text>
+<rect x="14" y="100" width="96" height="38" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="62" y="114.82" text-anchor="middle" font-size="5.6" fill="#2F6FD0" font-weight="600"><tspan >梯度 ∇f</tspan></text>
+<text x="62" y="132.13" text-anchor="middle" font-size="4.8" fill="#2F6FD0"><tspan >Hessian 逆</tspan></text>
+<line x1="118" y1="119" x2="131.2" y2="119" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="134,119 130.5,117.42 130.5,120.58" fill="#6B7280"/>
+<rect x="136" y="100" width="96" height="38" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="184" y="114.82" text-anchor="middle" font-size="5.6" fill="#2E9E5B" font-weight="600"><tspan >一步到位</tspan></text>
+<text x="184" y="132.13" text-anchor="middle" font-size="4.8" fill="#2E9E5B"><tspan >二次近似极小</tspan></text>
+<text x="129.33" y="157.76" text-anchor="middle" font-size="6.7" fill="#6B7280"><tspan >Newton 用曲率信息修正步长</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.09" text-anchor="middle" font-size="7.3" fill="#1F2933" font-weight="600"><tspan >Newton 迭代</tspan></text>
+<text x="129.33" y="230.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >每步解线性方程组</tspan></text>
+<text x="129.33" y="251.93" text-anchor="middle" font-size="6.9" fill="#6B7280"><tspan >计算 Hessian 与其逆</tspan></text>
+<text x="129.33" y="274.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >代价高但收敛极快</tspan></text></g></g>
+<g clip-path="url(#k495628_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >误差平方缩小，有效位数翻倍</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.9" text-anchor="middle" font-size="6" fill="#1F2933" font-weight="600"><tspan >当 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.2" dy="1.2">0</tspan><tspan dy="-1.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.2" dy="-2.52">*</tspan><tspan dy="2.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖&lt;δ</tspan><tspan > 时 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.2" dy="1.2">k+1</tspan><tspan dy="-1.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.2" dy="-2.52">*</tspan><tspan dy="2.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.2" dy="1.2">k</tspan><tspan dy="-1.2" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.2" dy="-2.52">*</tspan><tspan dy="2.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-size="4.2" dy="-2.52">2</tspan></text>
+<text x="129.33" y="82.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >误差平方级缩小</tspan></text>
+<rect x="28" y="100" width="60" height="28" rx="4" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="58" y="113.64" text-anchor="middle" font-size="5.4" fill="#2F6FD0" font-weight="600"><tspan >0.1</tspan></text>
+<rect x="94" y="100" width="60" height="28" rx="4" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="124" y="113.64" text-anchor="middle" font-size="5.4" fill="#2E9E5B" font-weight="600"><tspan >0.01</tspan></text>
+<rect x="160" y="100" width="60" height="28" rx="4" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="190" y="113.64" text-anchor="middle" font-size="5.4" fill="#E07B1F" font-weight="600"><tspan >0.0001</tspan></text>
+<text x="129.33" y="149.59" text-anchor="middle" font-size="6.5" fill="#6B7280"><tspan >误差从 10⁻¹ 到 10⁻² 到 10⁻⁴</tspan></text>
+<rect x="8" y="162" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="180.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >局部二次收敛</tspan></text>
+<text x="129.33" y="222.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >误差平方级缩小</tspan></text>
+<text x="129.33" y="244.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >有效位数每步大约翻倍</tspan></text>
+<text x="129.33" y="266.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >Newton 法局部超快</tspan></text></g></g>
+</svg>

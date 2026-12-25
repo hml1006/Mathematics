@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 393" width="880" height="393" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>可计算函数</title>
+<defs>
+<clipPath id="k86ab58_0"><rect x="22" y="86.5" width="258.67" height="292.65" rx="4"/></clipPath>
+<clipPath id="k86ab58_1"><rect x="310.67" y="86.5" width="258.67" height="292.65" rx="4"/></clipPath>
+<clipPath id="k86ab58_2"><rect x="599.33" y="86.5" width="258.67" height="292.65" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">可计算函数</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Computable Functions</text>
+<rect x="14" y="56" width="274.67" height="323.15" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >停机输出即部分可计算</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="323.15" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义域铺满才是全可计算</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="323.15" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >投进输入有限步吐输出</tspan></text>
+<g clip-path="url(#k86ab58_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >部分可计算函数：图灵机停机输出</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.91" text-anchor="middle" font-size="6.1" fill="#1F2933" font-weight="600"><tspan >存在图灵机 M：输入 n̄ 停机 ⇔ n̄∈dom(f)，且输出 f(n̄)</tspan></text>
+<text x="129.33" y="80.28" text-anchor="middle" font-size="7.3" fill="#6B7280"><tspan >有定义时停机，无定义时不停</tspan></text>
+<rect x="14" y="96" width="58" height="34" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="43" y="109.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >输入 n̄</tspan></text>
+<line x1="76" y1="113" x2="84.8" y2="113" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="88,113 84,111.2 84,114.8" fill="#6B7280"/>
+<rect x="90" y="92" width="72" height="42" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="126" y="106.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >图灵机 M</tspan></text>
+<line x1="166" y1="113" x2="174.8" y2="113" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="178,113 174,111.2 174,114.8" fill="#6B7280"/>
+<rect x="180" y="96" width="50" height="34" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="205" y="109.13" text-anchor="middle" font-size="4.8" fill="#2E9E5B" font-weight="600"><tspan >输出 f(n̄)</tspan></text>
+<text x="129.33" y="158.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >停机时输出唯一结果</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="187.96" text-anchor="middle" font-size="6.4" fill="#1F2933" font-weight="600"><tspan >部分可计算：停机当且仅当有定义</tspan></text>
+<text x="129.33" y="230.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >定义域是使 M 停机的输入</tspan></text>
+<text x="129.33" y="252.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >停机时输出唯一 f(n̄)</tspan></text>
+<text x="129.33" y="274.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >部分可计算允许无定义</tspan></text></g></g>
+<g clip-path="url(#k86ab58_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10" text-anchor="middle" font-size="9.3" fill="#6B7280"><tspan >全可计算：定义域是全部 N</tspan><tspan font-size="6.51" dy="-3.91">k</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.03" text-anchor="middle" font-size="6.9" fill="#1F2933" font-weight="600"><tspan >f 部分可计算且 dom(f)=N</tspan><tspan font-size="4.83" dy="-2.9">k</tspan><tspan dy="2.9"> ⇒ 全可计算</tspan></text>
+<text x="129.33" y="78.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >任何输入都停机</tspan></text>
+<rect x="14" y="98" width="100" height="44" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="64" y="111.5" text-anchor="middle" font-size="6.4" fill="#2F6FD0" font-weight="600"><tspan >部分可计算</tspan></text>
+<text x="64" y="128.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0"><tspan >定义域可缺</tspan></text>
+<line x1="118" y1="120" x2="127.2" y2="120" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="130,120 126.5,118.42 126.5,121.58" fill="#6B7280"/>
+<rect x="132" y="98" width="100" height="44" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="182" y="111.5" text-anchor="middle" font-size="6.4" fill="#2E9E5B" font-weight="600"><tspan >全可计算</tspan></text>
+<text x="182" y="128.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B"><tspan >定义域铺满</tspan></text>
+<text x="129.33" y="160.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >全可计算 = 处处停机</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.02" text-anchor="middle" font-size="6.8" fill="#1F2933" font-weight="600"><tspan >全可计算比部分可计算强</tspan></text>
+<text x="129.33" y="232.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >部分可计算允许发散</tspan></text>
+<text x="129.33" y="253.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >全可计算对每个输入都停机</tspan></text>
+<text x="129.33" y="276.19" text-anchor="middle" font-size="7.2" fill="#2F6FD0" font-weight="600"><tspan >两者差在定义域是否铺满</tspan></text></g></g>
+<g clip-path="url(#k86ab58_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >直观：可计算函数像自动售货机</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.01" text-anchor="middle" font-size="6.7" fill="#1F2933" font-weight="600"><tspan >投进输入，按固定规则在有限步吐出唯一输出</tspan></text>
+<text x="129.33" y="78.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >规则固定、有限步、输出唯一</tspan></text>
+<rect x="76" y="96" width="102" height="48" rx="6" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="127" y="111.5" text-anchor="middle" font-size="6.4" fill="#E07B1F" font-weight="600"><tspan >固定程序</tspan></text>
+<text x="127" y="130.99" text-anchor="middle" font-size="5.8" fill="#E07B1F"><tspan >有限步停机</tspan></text>
+<line x1="46" y1="120" x2="68.8" y2="120" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="72,120 68,118.2 68,121.8" fill="#6B7280"/>
+<text x="42" y="110.64" text-anchor="middle" font-size="5.4" fill="#6B7280"><tspan >输入</tspan></text>
+<line x1="182" y1="120" x2="202.8" y2="120" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="206,120 202,118.2 202,121.8" fill="#6B7280"/>
+<text x="206" y="110.64" text-anchor="middle" font-size="5.4" fill="#6B7280"><tspan >输出</tspan></text>
+<text x="129.33" y="160.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >投进输入，有限步吐出唯一输出</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.03" text-anchor="middle" font-size="6.9" fill="#1F2933" font-weight="600"><tspan >可计算像不迷路的售货机</tspan></text>
+<text x="129.33" y="232.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >固定规则可机械执行</tspan></text>
+<text x="129.33" y="254.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >有限步内得到唯一结果</tspan></text>
+<text x="129.33" y="276.45" text-anchor="middle" font-size="7.5" fill="#2F6FD0" font-weight="600"><tspan >这就是可计算函数的直观</tspan></text></g></g>
+</svg>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 417" width="880" height="417" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>μ-递归函数</title>
+<defs>
+<clipPath id="k752f90_0"><rect x="22" y="86.5" width="258.67" height="316.51" rx="4"/></clipPath>
+<clipPath id="k752f90_1"><rect x="310.67" y="86.5" width="258.67" height="316.51" rx="4"/></clipPath>
+<clipPath id="k752f90_2"><rect x="599.33" y="86.5" width="258.67" height="316.51" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">μ-递归函数</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">μ-Recursive Functions</text>
+<rect x="14" y="56" width="274.67" height="347.01" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >μ 算子：找最小的 y 使 g=0</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="347.01" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >无界搜索，遇 0 停否则无定义</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="347.01" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Kleene 正规形统一模板</tspan></text>
+<g clip-path="url(#k752f90_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.83" text-anchor="middle" font-size="9.1" fill="#6B7280"><tspan >μ-递归：加入无界最小化搜索</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄)=μ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> [</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄)=0]</tspan></text>
+<text x="129.33" y="80.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >取使 g(y,x̄)=0 的最小 y</tspan></text>
+<rect x="36" y="102" width="44" height="26" rx="4" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="58" y="113.13" text-anchor="middle" font-size="4.8" fill="#2F6FD0" font-weight="600"><tspan >g(0)=2</tspan></text>
+<rect x="86" y="102" width="44" height="26" rx="4" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="108" y="113.13" text-anchor="middle" font-size="4.8" fill="#2F6FD0" font-weight="600"><tspan >g(1)=1</tspan></text>
+<rect x="136" y="102" width="44" height="26" rx="4" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="158" y="113.13" text-anchor="middle" font-size="4.8" fill="#2F6FD0" font-weight="600"><tspan >g(2)=3</tspan></text>
+<rect x="186" y="102" width="44" height="26" rx="4" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="208" y="113.13" text-anchor="middle" font-size="4.8" fill="#2E9E5B" font-weight="600"><tspan >g(3)=0</tspan></text>
+<text x="129.33" y="156.11" text-anchor="middle" font-size="7.1" fill="#6B7280"><tspan >第一个 0 对应的 y 就是结果</tspan></text>
+<rect x="8" y="168" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="186.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >μ 算子取最小零点</tspan></text>
+<text x="129.33" y="228.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >找使 g(y,x̄)=0 的最小 y</tspan></text>
+<text x="129.33" y="250.11" text-anchor="middle" font-size="7.1" fill="#6B7280"><tspan >更小的 z 处 g 有定义非零</tspan></text>
+<text x="129.33" y="272.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >μ 给出最小化搜索</tspan></text></g></g>
+<g clip-path="url(#k752f90_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >无界搜索：依次算 g(0),g(1),…</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.02" text-anchor="middle" font-size="6.8" fill="#1F2933" font-weight="600"><tspan >遇到第一个 0 就停；永远没有 0 就无定义</tspan></text>
+<text x="129.33" y="78.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >无界搜索可能永不终止</tspan></text>
+<rect x="38" y="94" width="62" height="28" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="69" y="107.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >算 g(y)</tspan></text>
+<line x1="102" y1="108" x2="115.2" y2="108" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="118,108 114.5,106.42 114.5,109.58" fill="#6B7280"/>
+<polygon points="152,90 188,108 152,126 116,108" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1"/>
+<text x="152" y="108.87" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >=0?</tspan></text>
+<line x1="152" y1="128" x2="152" y2="137.2" stroke="#2E9E5B" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="152,140 153.57,136.5 150.43,136.5" fill="#2E9E5B"/>
+<rect x="110" y="142" width="84" height="24" rx="4" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="152" y="154.82" text-anchor="middle" font-size="5.6" fill="#2E9E5B" font-weight="600"><tspan >停下，输出 y</tspan></text>
+<text x="129.33" y="184.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >若不为 0 就继续算 g(y+1)</tspan></text>
+<rect x="8" y="196" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="214.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >遇 0 停，否则无定义</tspan></text>
+<text x="129.33" y="256.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >依次算 g(0),g(1),…</tspan></text>
+<text x="129.33" y="278.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >永远没有 0 就无定义</tspan></text>
+<text x="129.33" y="300.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >μ 可能给出部分函数</tspan></text></g></g>
+<g clip-path="url(#k752f90_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >Kleene 正规形：统一模板</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.97" text-anchor="middle" font-size="6.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄)≃ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(μ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> [</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)])</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan > 原始递归</tspan></text>
+<text x="129.33" y="82.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >任何部分可计算函数都有此形式</tspan></text>
+<rect x="16" y="98" width="56" height="34" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="44" y="111.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >x̄, e</tspan></text>
+<line x1="74" y1="115" x2="83.2" y2="115" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="86,115 82.5,113.42 82.5,116.58" fill="#6B7280"/>
+<rect x="88" y="98" width="66" height="34" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="121" y="111.47" text-anchor="middle" font-size="5.2" fill="#E07B1F" font-weight="600"><tspan >T(e,x̄,y)</tspan></text>
+<line x1="156" y1="115" x2="165.2" y2="115" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="168,115 164.5,113.42 164.5,116.58" fill="#6B7280"/>
+<rect x="170" y="98" width="58" height="34" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="199" y="111.82" text-anchor="middle" font-size="5.6" fill="#2E9E5B" font-weight="600"><tspan >U(μy)</tspan></text>
+<text x="129.33" y="156.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >T 判定停机，U 读出输出</tspan></text>
+<rect x="8" y="168" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="186.03" text-anchor="middle" font-size="6.9" fill="#1F2933" font-weight="600"><tspan >Kleene 正规形给出统一模板</tspan></text>
+<text x="129.33" y="228.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >T 是原始递归的停机判定</tspan></text>
+<text x="129.33" y="250.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >U 从停机计算读出结果</tspan></text>
+<text x="129.33" y="272.28" text-anchor="middle" font-size="7.3" fill="#2F6FD0" font-weight="600"><tspan >正规形刻画部分可计算函数</tspan></text></g></g>
+</svg>

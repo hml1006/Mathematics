@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>半定规划与锥规划</title>
+<defs>
+<clipPath id="k04fe2c_0"><rect x="22" y="86.5" width="258.67" height="300.22" rx="4"/></clipPath>
+<clipPath id="k04fe2c_1"><rect x="310.67" y="86.5" width="258.67" height="300.22" rx="4"/></clipPath>
+<clipPath id="k04fe2c_2"><rect x="599.33" y="86.5" width="258.67" height="300.22" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">半定规划与锥规划</text>
+<rect x="14" y="56" width="274.67" height="330.72" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >半定规划：矩阵决策变量</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="330.72" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >X 半正定：特征值全非负</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="330.72" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >锥规划统一 LP/QP/SDP</tspan></text>
+<g clip-path="url(#k04fe2c_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >半定规划：决策量升格为矩阵</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.99" text-anchor="middle" font-size="6.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">min</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Tr</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">CX</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >，s.t. </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Tr</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="4.62" dy="1.32">i</tspan><tspan dy="-1.32" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="4.62" dy="1.32">i</tspan></text>
+<text x="129.33" y="82.45" text-anchor="middle" font-size="7.5" fill="#6B7280"><tspan >决策变量 X 是对称矩阵</tspan></text>
+<rect x="46" y="96" width="60" height="34" rx="4" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<rect x="118" y="96" width="60" height="34" rx="4" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="76" y="113.5" text-anchor="middle" font-size="6.4" fill="#2F6FD0" font-weight="600"><tspan >X</tspan></text>
+<text x="148" y="112.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >X ⪰ 0</tspan></text>
+<text x="129.33" y="156.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >目标与约束都通过迹写出</tspan></text>
+<rect x="8" y="168" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="186.09" text-anchor="middle" font-size="7.3" fill="#1F2933" font-weight="600"><tspan >SDP：半定规划</tspan></text>
+<text x="129.33" y="228.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >目标 Tr(CX)</tspan></text>
+<text x="129.33" y="250.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >约束 Tr(A</tspan><tspan font-size="5.04" dy="1.44">i</tspan><tspan dy="-1.44">X)=b</tspan><tspan font-size="5.04" dy="1.44">i</tspan></text>
+<text x="129.33" y="272.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >决策量是矩阵</tspan></text></g></g>
+<g clip-path="url(#k04fe2c_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >X ⪰ 0：所有特征值非负</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.02" text-anchor="middle" font-size="6.8" fill="#1F2933" font-weight="600"><tspan >X 半正定要求所有特征值非负</tspan></text>
+<text x="129.33" y="78.45" text-anchor="middle" font-size="7.5" fill="#6B7280"><tspan >对称矩阵的二次型恒非负</tspan></text>
+<ellipse cx="130" cy="122" rx="66" ry="32" fill="#e6f3eb" stroke="#2E9E5B" stroke-width="1.2"/>
+<circle cx="104" cy="120" r="3.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="130" cy="112" r="3.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="154" cy="126" r="3.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="130" y="142.47" text-anchor="middle" font-size="5.2" fill="#2E9E5B" font-weight="600"><tspan >特征值全 ≥ 0</tspan></text>
+<text x="129.33" y="168.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >半正定是矩阵的凸锥</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.09" text-anchor="middle" font-size="7.3" fill="#1F2933" font-weight="600"><tspan >半正定矩阵锥</tspan></text>
+<text x="129.33" y="240.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >X ⪰ 0 是凸约束</tspan></text>
+<text x="129.33" y="262.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >特征值非负保证良态</tspan></text>
+<text x="129.33" y="284.19" text-anchor="middle" font-size="7.2" fill="#2F6FD0" font-weight="600"><tspan >SDP 是凸优化问题</tspan></text></g></g>
+<g clip-path="url(#k04fe2c_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >锥规划：统一框架</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.87" text-anchor="middle" font-size="5.8" fill="#1F2933" font-weight="600"><tspan >锥规划：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">min</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="4.06" dy="-2.44">⊤</tspan><tspan dy="2.44" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan >，s.t. </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ax</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan >，K 为凸锥</tspan></text>
+<text x="129.33" y="82.45" text-anchor="middle" font-size="7.5" fill="#6B7280"><tspan >LP、QP、SDP 都是特例</tspan></text>
+<rect x="12" y="98" width="68" height="38" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="46" y="111.16" text-anchor="middle" font-size="6" fill="#2F6FD0" font-weight="600"><tspan >LP</tspan></text>
+<text x="46" y="128.13" text-anchor="middle" font-size="4.8" fill="#2F6FD0"><tspan >x ≥ 0</tspan></text>
+<rect x="88" y="98" width="68" height="38" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="122" y="111.16" text-anchor="middle" font-size="6" fill="#2E9E5B" font-weight="600"><tspan >QP</tspan></text>
+<text x="122" y="128.13" text-anchor="middle" font-size="4.8" fill="#2E9E5B"><tspan >SOC</tspan></text>
+<rect x="164" y="98" width="64" height="38" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="196" y="111.16" text-anchor="middle" font-size="6" fill="#E07B1F" font-weight="600"><tspan >SDP</tspan></text>
+<text x="196" y="128.13" text-anchor="middle" font-size="4.8" fill="#E07B1F"><tspan >X ⪰ 0</tspan></text>
+<text x="129.33" y="158.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >统一成锥规划形式</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.03" text-anchor="middle" font-size="6.9" fill="#1F2933" font-weight="600"><tspan >锥规划罩住 LP/QP/SDP</tspan></text>
+<text x="129.33" y="230.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >可行变量落在凸锥内</tspan></text>
+<text x="129.33" y="252.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >内点法可统一求解</tspan></text>
+<text x="129.33" y="274.19" text-anchor="middle" font-size="7.2" fill="#2F6FD0" font-weight="600"><tspan >凸锥结构让问题可解</tspan></text></g></g>
+</svg>

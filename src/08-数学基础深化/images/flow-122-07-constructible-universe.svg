@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 411" width="880" height="411" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Gödel 可构造宇宙 L</title>
+<defs>
+<clipPath id="k014bd4_0"><rect x="22" y="86.5" width="258.67" height="310.51" rx="4"/></clipPath>
+<clipPath id="k014bd4_1"><rect x="310.67" y="86.5" width="258.67" height="310.51" rx="4"/></clipPath>
+<clipPath id="k014bd4_2"><rect x="599.33" y="86.5" width="258.67" height="310.51" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Gödel 可构造宇宙 L</text>
+<rect x="14" y="56" width="274.67" height="341.01" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >L₀ = ∅ 从最简起点出发</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="341.01" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >后继取 Def，极限取并</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="341.01" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >内模型 L 中 V=L 且 CH 成立</tspan></text>
+<g clip-path="url(#k014bd4_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >Gödel 可构造宇宙：L₀ = ∅</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="5.18" dy="1.48">0</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∅</tspan><tspan >：从空集出发</tspan></text>
+<text x="129.33" y="76.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >用超穷递归逐层构造 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="5.39" dy="1.54">α</tspan></text>
+<rect x="112" y="150" width="36" height="14" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="130" y="157.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >L0</tspan></text>
+<rect x="96" y="130" width="68" height="14" rx="3" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="130" y="137.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >L1</tspan></text>
+<rect x="76" y="110" width="108" height="14" rx="3" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="130" y="117.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >L2</tspan></text>
+<rect x="54" y="90" width="152" height="14" rx="3" fill="#ece6f6" stroke="#7A4FBF" stroke-width="0.9"/>
+<text x="130" y="97.99" text-anchor="middle" font-size="5.8" fill="#7A4FBF" font-weight="600"><tspan >…</tspan></text>
+<text x="129.33" y="178.28" text-anchor="middle" font-size="7.3" fill="#6B7280"><tspan >逐层扩大构造</tspan></text>
+<rect x="8" y="190" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="208.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >L 从空集逐层构造出来</tspan></text>
+<text x="129.33" y="250.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >L</tspan><tspan font-size="5.46" dy="1.56">0</tspan><tspan dy="-1.56"> 是空集</tspan></text>
+<text x="129.33" y="272.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >每层取可定义子集扩大</tspan></text>
+<text x="129.33" y="294.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >超穷递归造出整个 L</tspan></text></g></g>
+<g clip-path="url(#k014bd4_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >递推：后继取 Def，极限取并</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.96" text-anchor="middle" font-size="6.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="4.48" dy="1.28">α+1</tspan><tspan dy="-1.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Def</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="4.48" dy="1.28">α</tspan><tspan dy="-1.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >：一阶可定义子集</tspan></text>
+<rect x="4" y="64" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="81.05" text-anchor="middle" font-size="7" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="4.9" dy="1.4">λ</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=⋃</tspan><tspan font-size="4.9" dy="1.4">α&lt;λ</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="4.9" dy="1.4">α</tspan><tspan dy="-1.4">（极限层）</tspan></text>
+<text x="129.33" y="110.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >后继层加可定义集，极限层取并</tspan></text>
+<rect x="14" y="124" width="62" height="34" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="45" y="138.5" text-anchor="middle" font-size="6.4" fill="#2F6FD0" font-weight="600"><tspan >L</tspan><tspan font-size="4.48" dy="1.28">α</tspan></text>
+<line x1="78" y1="141" x2="88.8" y2="141" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="92,141 88,139.2 88,142.8" fill="#6B7280"/>
+<rect x="94" y="124" width="72" height="34" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="130" y="137.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >Def(L</tspan><tspan font-size="4.06" dy="1.16">α</tspan><tspan dy="-1.16">)</tspan></text>
+<line x1="168" y1="141" x2="178.8" y2="141" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="182,141 178,139.2 178,142.8" fill="#6B7280"/>
+<rect x="184" y="124" width="46" height="34" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="207" y="137.82" text-anchor="middle" font-size="5.6" fill="#2E9E5B" font-weight="600"><tspan >L</tspan><tspan font-size="3.92" dy="1.12">α+1</tspan></text>
+<text x="129.33" y="172.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >后继步加一阶可定义子集</tspan></text>
+<rect x="8" y="184" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="202.08" text-anchor="middle" font-size="7.2" fill="#1F2933" font-weight="600"><tspan >Def 只取一阶可定义子集</tspan></text>
+<text x="129.33" y="244.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >后继层用一阶定义扩张</tspan></text>
+<text x="129.33" y="266.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >极限层把之前各层并起来</tspan></text>
+<text x="129.33" y="288.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >于是 L 逐层累积</tspan></text></g></g>
+<g clip-path="url(#k014bd4_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >L = ∪ L</tspan><tspan font-size="6.44" dy="1.84">α</tspan><tspan dy="-1.84">：Gödel 内模型</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.96" text-anchor="middle" font-size="6.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=⋃</tspan><tspan font-size="4.48" dy="1.28">α∈Ord</tspan><tspan dy="-1.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="4.48" dy="1.28">α</tspan><tspan dy="-1.28">，是 ZFC 的内模型</tspan></text>
+<text x="129.33" y="72.28" text-anchor="middle" font-size="7.3" fill="#6B7280"><tspan >L 是包含全部序数的内模型</tspan></text>
+<ellipse cx="130" cy="128" rx="82" ry="34" fill="#edeef1" stroke="#6B7280" stroke-width="1.1"/>
+<ellipse cx="130" cy="128" rx="48" ry="22" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="200" y="105.5" text-anchor="middle" font-size="6.4" fill="#6B7280" font-weight="600"><tspan >V</tspan></text>
+<text x="130" y="129.14" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >L</tspan></text>
+<text x="129.33" y="176.45" text-anchor="middle" font-size="7.5" fill="#6B7280"><tspan >L 是 V 的内模型</tspan></text>
+<rect x="8" y="188" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="206.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >L ⊨ ZFC 且 CH 成立</tspan></text>
+<text x="129.33" y="248.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >L 是所有序数构成的内模型</tspan></text>
+<text x="129.33" y="270.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >在 L 中连续统假设成立</tspan></text>
+<text x="129.33" y="292.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >故 CH 与 ZFC 相对一致</tspan></text></g></g>
+</svg>

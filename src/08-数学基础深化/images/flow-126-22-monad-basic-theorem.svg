@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 393" width="880" height="393" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理5：单子的基本定理</title>
+<defs>
+<clipPath id="k980443_0"><rect x="22" y="86.5" width="258.67" height="293.08" rx="4"/></clipPath>
+<clipPath id="k980443_1"><rect x="310.67" y="86.5" width="258.67" height="293.08" rx="4"/></clipPath>
+<clipPath id="k980443_2"><rect x="599.33" y="86.5" width="258.67" height="293.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理5：单子的基本定理</text>
+<rect x="14" y="56" width="274.67" height="323.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >单子总可拆成伴随 T=U∘F</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="323.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >EM 构造：F</tspan><tspan font-size="9.1" dy="-5.46">T</tspan><tspan dy="5.46">(A)=(T(A),μ</tspan><tspan font-size="9.1" dy="2.6">A</tspan><tspan dy="-2.6">)</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="323.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Kleisli 构造也给出伴随</tspan></text>
+<g clip-path="url(#k980443_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >单子基本定理：单子来自伴随</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.9" text-anchor="middle" font-size="6" fill="#1F2933" font-weight="600"><tspan >给定单子 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,η,μ)</tspan><tspan >，它总可拆成伴随，使 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∘ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan></text>
+<text x="129.33" y="79.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >每个单子都能由一对伴随函子合成</tspan></text>
+<rect x="18" y="100" width="70" height="36" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="53" y="117.68" text-anchor="middle" font-size="6.6" fill="#2F6FD0" font-weight="600"><tspan >C</tspan></text>
+<rect x="148" y="100" width="70" height="36" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="183" y="117.68" text-anchor="middle" font-size="6.6" fill="#E07B1F" font-weight="600"><tspan >D</tspan></text>
+<line x1="92" y1="112" x2="140.8" y2="112" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="144,112 140,110.2 140,113.8" fill="#E07B1F"/>
+<text x="118" y="102.82" text-anchor="middle" font-size="5.6" fill="#E07B1F" font-weight="600"><tspan >F</tspan></text>
+<line x1="144" y1="128" x2="95.2" y2="128" stroke="#7A4FBF" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="92,128 96,129.8 96,126.2" fill="#7A4FBF"/>
+<text x="118" y="136.82" text-anchor="middle" font-size="5.6" fill="#7A4FBF" font-weight="600"><tspan >U</tspan></text>
+<text x="129.33" y="159.93" text-anchor="middle" font-size="6.9" fill="#6B7280"><tspan >T=U∘F 是合成的单子</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >单子可拆成伴随</tspan></text>
+<text x="129.33" y="232.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >T = U∘F</tspan></text>
+<text x="129.33" y="253.59" text-anchor="middle" font-size="6.5" fill="#6B7280"><tspan >η 与 μ 来自伴随单位余单位</tspan></text>
+<text x="129.33" y="276.02" text-anchor="middle" font-size="7" fill="#2F6FD0" font-weight="600"><tspan >两种标准构造：EM 与 Kleisli</tspan></text></g></g>
+<g clip-path="url(#k980443_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >Eilenberg-Moore 构造</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.91" text-anchor="middle" font-size="6.1" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="4.27" dy="-2.56">T</tspan><tspan dy="2.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">),μ</tspan><tspan font-size="4.27" dy="1.22">A</tspan><tspan dy="-1.22" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="4.27" dy="-2.56">T</tspan><tspan dy="2.56"> 为遗忘函子，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="4.27" dy="-2.56">T</tspan><tspan dy="2.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="4.27" dy="-2.56">T</tspan></text>
+<text x="129.33" y="81.76" text-anchor="middle" font-size="6.7" fill="#6B7280"><tspan >对象升级为 T-代数，遗忘函子拆回</tspan></text>
+<rect x="14" y="100" width="72" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="50" y="121.68" text-anchor="middle" font-size="6.6" fill="#2F6FD0" font-weight="600"><tspan >C</tspan></text>
+<rect x="150" y="100" width="80" height="40" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="190" y="121.68" text-anchor="middle" font-size="6.6" fill="#E07B1F" font-weight="600"><tspan >C</tspan><tspan font-size="4.62" dy="-2.77">T</tspan></text>
+<line x1="90" y1="114" x2="142.8" y2="114" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="146,114 142,112.2 142,115.8" fill="#E07B1F"/>
+<text x="118" y="104.64" text-anchor="middle" font-size="5.4" fill="#E07B1F" font-weight="600"><tspan >F</tspan><tspan font-size="3.78" dy="-2.27">T</tspan></text>
+<line x1="146" y1="128" x2="93.2" y2="128" stroke="#7A4FBF" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="90,128 94,129.8 94,126.2" fill="#7A4FBF"/>
+<text x="118" y="136.64" text-anchor="middle" font-size="5.4" fill="#7A4FBF" font-weight="600"><tspan >U</tspan><tspan font-size="3.78" dy="-2.27">T</tspan></text>
+<text x="129.33" y="159.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >EM 构造把对象变成 T-代数</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >EM 构造</tspan></text>
+<text x="129.33" y="232.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >F</tspan><tspan font-size="4.9" dy="-2.94">T</tspan><tspan dy="2.94">(A)=(T(A),μ</tspan><tspan font-size="4.9" dy="1.4">A</tspan><tspan dy="-1.4">)</tspan></text>
+<text x="129.33" y="254.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >U</tspan><tspan font-size="5.46" dy="-3.28">T</tspan><tspan dy="3.28"> 遗忘代数结构</tspan></text>
+<text x="129.33" y="276.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >T=U</tspan><tspan font-size="5.18" dy="-3.11">T</tspan><tspan dy="3.11">∘F</tspan><tspan font-size="5.18" dy="-3.11">T</tspan></text></g></g>
+<g clip-path="url(#k980443_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >Kleisli 构造：另一对伴随</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.88" text-anchor="middle" font-size="5.9" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="4.13" dy="1.18">T</tspan><tspan dy="-1.18" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:𝒞→𝒞</tspan><tspan font-size="4.13" dy="1.18">T</tspan><tspan dy="-1.18"> 与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="4.13" dy="1.18">T</tspan><tspan dy="-1.18" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:𝒞</tspan><tspan font-size="4.13" dy="1.18">T</tspan><tspan dy="-1.18" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→𝒞</tspan><tspan > 构成伴随，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-size="4.13" dy="1.18">T</tspan><tspan dy="-1.18" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="4.13" dy="1.18">T</tspan></text>
+<text x="129.33" y="82.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >用 Kleisli 范畴得到伴随</tspan></text>
+<rect x="14" y="100" width="70" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="49" y="121.68" text-anchor="middle" font-size="6.6" fill="#2F6FD0" font-weight="600"><tspan >C</tspan></text>
+<rect x="152" y="100" width="78" height="40" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="191" y="121.68" text-anchor="middle" font-size="6.6" fill="#E07B1F" font-weight="600"><tspan >C</tspan><tspan font-size="4.62" dy="1.32">T</tspan></text>
+<line x1="88" y1="114" x2="144.8" y2="114" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="148,114 144,112.2 144,115.8" fill="#E07B1F"/>
+<text x="118" y="104.64" text-anchor="middle" font-size="5.4" fill="#E07B1F" font-weight="600"><tspan >F</tspan><tspan font-size="3.78" dy="1.08">T</tspan></text>
+<line x1="148" y1="128" x2="91.2" y2="128" stroke="#7A4FBF" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="88,128 92,129.8 92,126.2" fill="#7A4FBF"/>
+<text x="118" y="136.64" text-anchor="middle" font-size="5.4" fill="#7A4FBF" font-weight="600"><tspan >U</tspan><tspan font-size="3.78" dy="1.08">T</tspan></text>
+<text x="129.33" y="159.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >Kleisli 构造也合成单子 T</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >Kleisli 构造</tspan></text>
+<text x="129.33" y="232.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >对象同 C，态射带盒子</tspan></text>
+<text x="129.33" y="254.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >F</tspan><tspan font-size="5.32" dy="1.52">T</tspan><tspan dy="-1.52"> 与 U</tspan><tspan font-size="5.32" dy="1.52">T</tspan><tspan dy="-1.52"> 构成伴随</tspan></text>
+<text x="129.33" y="276.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >EM 初始、Kleisli 终端</tspan></text></g></g>
+</svg>

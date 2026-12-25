@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 391" width="880" height="391" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>基本范畴的例子</title>
+<defs>
+<clipPath id="k751cbe_0"><rect x="22" y="86.5" width="258.67" height="290.65" rx="4"/></clipPath>
+<clipPath id="k751cbe_1"><rect x="310.67" y="86.5" width="258.67" height="290.65" rx="4"/></clipPath>
+<clipPath id="k751cbe_2"><rect x="599.33" y="86.5" width="258.67" height="290.65" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">基本范畴的例子</text>
+<rect x="14" y="56" width="274.67" height="321.15" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Set：对象集合，态射函数</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="321.15" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >群、拓扑、向量空间都是范畴</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="321.15" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >同一套对象 + 箭头的建筑规范</tspan></text>
+<g clip-path="url(#k751cbe_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >基本范畴：Set</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.03" text-anchor="middle" font-size="6.9" fill="#1F2933" font-weight="600"><tspan >Set 以集合为对象、函数为态射</tspan></text>
+<text x="129.33" y="77.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >恒等映射与复合满足单位律与结合律</tspan></text>
+<rect x="16" y="100" width="48" height="30" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="40" y="116.5" text-anchor="middle" font-size="6.4" fill="#2F6FD0" font-weight="600"><tspan >A</tspan></text>
+<line x1="66" y1="115" x2="79.6" y2="115" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="82,115 79,113.65 79,116.35" fill="#6B7280"/>
+<text x="74" y="106.3" text-anchor="middle" font-size="5" fill="#6B7280"><tspan >f</tspan></text>
+<rect x="84" y="100" width="48" height="30" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="108" y="116.5" text-anchor="middle" font-size="6.4" fill="#2E9E5B" font-weight="600"><tspan >B</tspan></text>
+<line x1="134" y1="115" x2="147.6" y2="115" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="150,115 147,113.65 147,116.35" fill="#6B7280"/>
+<text x="142" y="106.3" text-anchor="middle" font-size="5" fill="#6B7280"><tspan >g</tspan></text>
+<rect x="152" y="100" width="48" height="30" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="176" y="116.5" text-anchor="middle" font-size="6.4" fill="#E07B1F" font-weight="600"><tspan >C</tspan></text>
+<text x="129.33" y="156.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >函数复合与恒等满足公理</tspan></text>
+<rect x="8" y="168" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="186.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >Set 是范畴原型</tspan></text>
+<text x="129.33" y="228.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >对象是集合</tspan></text>
+<text x="129.33" y="250.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >态射是函数</tspan></text>
+<text x="129.33" y="272.11" text-anchor="middle" font-size="7.1" fill="#2F6FD0" font-weight="600"><tspan >恒等与复合满足单位结合律</tspan></text></g></g>
+<g clip-path="url(#k751cbe_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >并列范畴：同一规范不同对象</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.96" text-anchor="middle" font-size="6.4" fill="#1F2933" font-weight="600"><tspan >Grp、Ab、Top、Vect</tspan><tspan font-size="4.48" dy="1.28">k</tspan><tspan dy="-1.28">、Rng、Pos 各自成范畴</tspan></text>
+<rect x="14" y="88" width="68" height="36" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="48" y="99.64" text-anchor="middle" font-size="5.4" fill="#2F6FD0" font-weight="600"><tspan >Grp</tspan></text>
+<text x="48" y="114.96" text-anchor="middle" font-size="4.6" fill="#2F6FD0"><tspan >群同态</tspan></text>
+<rect x="86" y="88" width="68" height="36" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="120" y="99.64" text-anchor="middle" font-size="5.4" fill="#2E9E5B" font-weight="600"><tspan >Ab</tspan></text>
+<text x="120" y="114.96" text-anchor="middle" font-size="4.6" fill="#2E9E5B"><tspan >群同态</tspan></text>
+<rect x="158" y="88" width="68" height="36" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="192" y="99.64" text-anchor="middle" font-size="5.4" fill="#E07B1F" font-weight="600"><tspan >Top</tspan></text>
+<text x="192" y="114.96" text-anchor="middle" font-size="4.6" fill="#E07B1F"><tspan >连续映射</tspan></text>
+<rect x="14" y="130" width="68" height="36" rx="5" fill="#f4f1fa" stroke="#7A4FBF" stroke-width="1"/>
+<text x="48" y="141.64" text-anchor="middle" font-size="5.4" fill="#7A4FBF" font-weight="600"><tspan >Vect</tspan><tspan font-size="3.78" dy="1.08">k</tspan></text>
+<text x="48" y="156.96" text-anchor="middle" font-size="4.6" fill="#7A4FBF"><tspan >线性映射</tspan></text>
+<rect x="86" y="130" width="68" height="36" rx="5" fill="#ecf6f7" stroke="#14919B" stroke-width="1"/>
+<text x="120" y="141.64" text-anchor="middle" font-size="5.4" fill="#14919B" font-weight="600"><tspan >Rng</tspan></text>
+<text x="120" y="156.96" text-anchor="middle" font-size="4.6" fill="#14919B"><tspan >环同态</tspan></text>
+<rect x="158" y="130" width="68" height="36" rx="5" fill="#fbf0f0" stroke="#D14343" stroke-width="1"/>
+<text x="192" y="141.64" text-anchor="middle" font-size="5.4" fill="#D14343" font-weight="600"><tspan >Pos</tspan></text>
+<text x="192" y="156.96" text-anchor="middle" font-size="4.6" fill="#D14343"><tspan >单调函数</tspan></text>
+<text x="129.33" y="180.11" text-anchor="middle" font-size="7.1" fill="#6B7280"><tspan >不同结构各自成范畴</tspan></text>
+<rect x="8" y="192" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="210.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >不同结构各自成范畴</tspan></text>
+<text x="129.33" y="252.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >Set、Grp、Top、Vect 等</tspan></text>
+<text x="129.33" y="274.45" text-anchor="middle" font-size="7.5" fill="#2F6FD0" font-weight="600"><tspan >都以结构保持映射为态射</tspan></text></g></g>
+<g clip-path="url(#k751cbe_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.83" text-anchor="middle" font-size="9.1" fill="#6B7280"><tspan >共性：对象 + 箭头的建筑规范</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.02" text-anchor="middle" font-size="6.8" fill="#1F2933" font-weight="600"><tspan >都具备恒等态射、复合封闭与结合律</tspan></text>
+<text x="129.33" y="78.45" text-anchor="middle" font-size="7.5" fill="#6B7280"><tspan >同一套规范刻画所有范畴</tspan></text>
+<rect x="14" y="96" width="68" height="44" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="48" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >单位律</tspan></text>
+<text x="48" y="126.13" text-anchor="middle" font-size="4.8" fill="#2F6FD0"><tspan >id∘f=f</tspan></text>
+<rect x="88" y="96" width="68" height="44" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="122" y="108.82" text-anchor="middle" font-size="5.6" fill="#2E9E5B" font-weight="600"><tspan >复合封闭</tspan></text>
+<text x="122" y="125.96" text-anchor="middle" font-size="4.6" fill="#2E9E5B"><tspan >g∘f 仍在</tspan></text>
+<rect x="162" y="96" width="68" height="44" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="196" y="108.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >结合律</tspan></text>
+<text x="196" y="125.78" text-anchor="middle" font-size="4.4" fill="#E07B1F"><tspan >复合可结合</tspan></text>
+<text x="129.33" y="158.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >三件事构成范畴公理</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >对象与箭头的建筑规范</tspan></text>
+<text x="129.33" y="230.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >恒等态射像什么都不做</tspan></text>
+<text x="129.33" y="252.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >复合封闭且满足结合律</tspan></text>
+<text x="129.33" y="274.28" text-anchor="middle" font-size="7.3" fill="#2F6FD0" font-weight="600"><tspan >同一套公理贯穿所有范畴</tspan></text></g></g>
+</svg>

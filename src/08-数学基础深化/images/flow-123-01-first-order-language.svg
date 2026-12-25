@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 417" width="880" height="417" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>一阶语言</title>
+<defs>
+<clipPath id="k49e377_0"><rect x="22" y="86.5" width="258.67" height="316.51" rx="4"/></clipPath>
+<clipPath id="k49e377_1"><rect x="310.67" y="86.5" width="258.67" height="316.51" rx="4"/></clipPath>
+<clipPath id="k49e377_2"><rect x="599.33" y="86.5" width="258.67" height="316.51" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">一阶语言</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">First-Order Language</text>
+<rect x="14" y="56" width="274.67" height="347.01" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >非逻辑符号：常量、函数、关系</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="347.01" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >由变元与常量递归生成项</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="347.01" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >原子公式由项相等与关系构成</tspan></text>
+<g clip-path="url(#k49e377_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10" text-anchor="middle" font-size="9.3" fill="#6B7280"><tspan >一阶语言 L：先列符号表</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.97" text-anchor="middle" font-size="6.5" fill="#1F2933" font-weight="600"><tspan >L 固定非逻辑符号：常量 c</tspan><tspan font-size="4.55" dy="1.3">i</tspan><tspan dy="-1.3">、函数 f</tspan><tspan font-size="4.55" dy="1.3">i</tspan><tspan dy="-1.3">、关系 R</tspan><tspan font-size="4.55" dy="1.3">i</tspan></text>
+<rect x="12" y="96" width="68" height="42" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="46" y="107.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >常量 c</tspan><tspan font-size="4.06" dy="1.16">i</tspan></text>
+<text x="46" y="125.64" text-anchor="middle" font-size="5.4" fill="#2F6FD0"><tspan >元数 0</tspan></text>
+<rect x="92" y="96" width="68" height="42" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="126" y="107.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >函数 f</tspan><tspan font-size="4.06" dy="1.16">i</tspan></text>
+<text x="126" y="125.64" text-anchor="middle" font-size="5.4" fill="#E07B1F"><tspan >元数 n</tspan></text>
+<rect x="172" y="96" width="58" height="42" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="201" y="107.82" text-anchor="middle" font-size="5.6" fill="#2E9E5B" font-weight="600"><tspan >关系 R</tspan><tspan font-size="3.92" dy="1.12">i</tspan></text>
+<text x="201" y="125.64" text-anchor="middle" font-size="5.4" fill="#2E9E5B"><tspan >元数 n</tspan></text>
+<text x="129.33" y="156.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >每个符号都带固定元数</tspan></text>
+<rect x="8" y="168" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="186.05" text-anchor="middle" font-size="7" fill="#1F2933" font-weight="600"><tspan >符号表先规定语言说什么</tspan></text>
+<text x="129.33" y="228.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >常量、函数、关系各有元数</tspan></text>
+<text x="129.33" y="250.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >非逻辑符号构成语言骨架</tspan></text>
+<text x="129.33" y="272.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >一阶语言只定说什么</tspan></text></g></g>
+<g clip-path="url(#k49e377_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >项：递归生成的表达式</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.08" text-anchor="middle" font-size="7.2" fill="#1F2933" font-weight="600"><tspan >变元与常量是项；f(t₁,…,t</tspan><tspan font-size="5.04" dy="1.44">n</tspan><tspan dy="-1.44">) 是项</tspan></text>
+<rect x="100" y="86" width="100" height="20" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="150" y="98.33" text-anchor="middle" font-size="6.2" fill="#E07B1F" font-weight="600"><tspan >f(g(c), x)</tspan></text>
+<rect x="74" y="116" width="62" height="20" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="105" y="128.16" text-anchor="middle" font-size="6" fill="#2E9E5B" font-weight="600"><tspan >g(c)</tspan></text>
+<rect x="160" y="116" width="46" height="20" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="183" y="128.33" text-anchor="middle" font-size="6.2" fill="#2F6FD0" font-weight="600"><tspan >x</tspan></text>
+<line x1="132" y1="106" x2="105" y2="116" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<line x1="162" y1="106" x2="179" y2="116" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<rect x="86" y="146" width="40" height="20" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="106" y="158.33" text-anchor="middle" font-size="6.2" fill="#2F6FD0" font-weight="600"><tspan >c</tspan></text>
+<line x1="105" y1="136" x2="105" y2="146" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="184.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >项表示对象，不表示真假</tspan></text>
+<rect x="8" y="196" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="214.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >项 = 变元/常量与函数应用</tspan></text>
+<text x="129.33" y="256.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >项表示对象而非真假</tspan></text>
+<text x="129.33" y="278.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >函数符号套项得新项</tspan></text>
+<text x="129.33" y="300.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >项是原子公式的积木</tspan></text></g></g>
+<g clip-path="url(#k49e377_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >公式：原子公式 + 联结词 + 量词</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.02" text-anchor="middle" font-size="6.8" fill="#1F2933" font-weight="600"><tspan >t₁ ≈ t₂ 与 R(t₁,…,t</tspan><tspan font-size="4.76" dy="1.36">n</tspan><tspan dy="-1.36">) 是原子公式</tspan></text>
+<text x="129.33" y="73.5" text-anchor="middle" font-size="6.4" fill="#6B7280"><tspan >再由 ¬,∧,∨,→ 与 ∀,∃ 递归拼出全部公式</tspan></text>
+<rect x="90" y="86" width="80" height="20" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="130" y="98.16" text-anchor="middle" font-size="6" fill="#2E9E5B" font-weight="600"><tspan >∀x (A → B)</tspan></text>
+<rect x="56" y="114" width="56" height="20" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="84" y="125.64" text-anchor="middle" font-size="5.4" fill="#2F6FD0" font-weight="600"><tspan >A=R(x)</tspan></text>
+<rect x="134" y="114" width="56" height="20" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="162" y="125.47" text-anchor="middle" font-size="5.2" fill="#E07B1F" font-weight="600"><tspan >B=¬P(x)</tspan></text>
+<line x1="112" y1="106" x2="86" y2="114" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<line x1="148" y1="106" x2="162" y2="114" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<text x="129.33" y="154.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >由联结词与量词逐层拼公式</tspan></text>
+<rect x="8" y="166" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="184.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >原子公式起步递归生成</tspan></text>
+<text x="129.33" y="226.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >原子公式 = 项相等或关系</tspan></text>
+<text x="129.33" y="248.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >联结词与量词逐层组合</tspan></text>
+<text x="129.33" y="270.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >一阶公式可判定真假</tspan></text></g></g>
+</svg>

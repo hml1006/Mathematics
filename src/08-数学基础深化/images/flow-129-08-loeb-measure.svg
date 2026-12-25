@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 391" width="880" height="391" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Loeb测度</title>
+<defs>
+<clipPath id="ke2f42e_0"><rect x="22" y="86.5" width="258.67" height="291.08" rx="4"/></clipPath>
+<clipPath id="ke2f42e_1"><rect x="310.67" y="86.5" width="258.67" height="291.08" rx="4"/></clipPath>
+<clipPath id="ke2f42e_2"><rect x="599.33" y="86.5" width="258.67" height="291.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Loeb测度</text>
+<rect x="14" y="56" width="274.67" height="321.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >从有限内部测度空间出发</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="321.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >取标准部分得到普通测度</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="321.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Carathéodory 扩张延拓测度</tspan></text>
+<g clip-path="url(#ke2f42e_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.83" text-anchor="middle" font-size="9.1" fill="#6B7280"><tspan >Loeb 测度：内部测度取标准部分</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.9" text-anchor="middle" font-size="6" fill="#1F2933" font-weight="600"><tspan >给定内部测度空间 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,𝒜,μ)</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">μ</tspan><tspan > 是有限内部测度</tspan></text>
+<text x="129.33" y="82.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >内部测度带无穷小尾巴</tspan></text>
+<rect x="36" y="100" width="64" height="28" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="68" y="115.64" text-anchor="middle" font-size="5.4" fill="#2F6FD0" font-weight="600"><tspan >内部集 A</tspan></text>
+<line x1="104" y1="114" x2="125.2" y2="114" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="128,114 124.5,112.42 124.5,115.58" fill="#6B7280"/>
+<rect x="130" y="100" width="76" height="28" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="168" y="115.13" text-anchor="middle" font-size="4.8" fill="#E07B1F" font-weight="600"><tspan >μ(A) 内部数</tspan></text>
+<text x="129.33" y="157.76" text-anchor="middle" font-size="6.7" fill="#6B7280"><tspan >μ(A) 可能带无穷小尾巴</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >内部测度空间</tspan></text>
+<text x="129.33" y="230.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >X 是内部集合</tspan></text>
+<text x="129.33" y="252.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >A 是内部 σ-代数</tspan></text>
+<text x="129.33" y="274.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >μ 是有限内部测度</tspan></text></g></g>
+<g clip-path="url(#ke2f42e_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >标准部分：把读数规整成标准数</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.01" text-anchor="middle" font-size="6.7" fill="#1F2933" font-weight="600"><tspan >对 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈𝒜</tspan><tspan > 定义 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">μ</tspan><tspan font-size="4.69" dy="1.34">L</tspan><tspan dy="-1.34" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">st</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(μ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))</tspan></text>
+<text x="129.33" y="82.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >去掉无穷小尾巴</tspan></text>
+<rect x="16" y="100" width="100" height="38" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="66" y="117.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >s + 无穷小</tspan></text>
+<line x1="120" y1="119" x2="132.8" y2="119" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="136,119 132,117.2 132,120.8" fill="#6B7280"/>
+<rect x="138" y="100" width="92" height="38" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="184" y="117.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >标准数 s</tspan></text>
+<text x="129.33" y="156.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >st 取标准部分</tspan></text>
+<rect x="8" y="168" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="186.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >标准部分映射</tspan></text>
+<text x="129.33" y="227.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >μ</tspan><tspan font-size="4.76" dy="1.36">L</tspan><tspan dy="-1.36">(A)=st(μ(A))</tspan></text>
+<text x="129.33" y="250.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >把读数规整为标准数</tspan></text>
+<text x="129.33" y="272.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >得到普通有限测度</tspan></text></g></g>
+<g clip-path="url(#ke2f42e_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >扩张：Carathéodory 扩张</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.91" text-anchor="middle" font-size="6.1" fill="#1F2933" font-weight="600"><tspan >用 Carathéodory 扩张把 μ</tspan><tspan font-size="4.27" dy="1.22">L</tspan><tspan dy="-1.22"> 延拓到更大的 σ-代数上</tspan></text>
+<text x="129.33" y="78.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >从内部集扩到普通 σ-代数</tspan></text>
+<rect x="18" y="98" width="84" height="42" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="60" y="114.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >内部 A</tspan></text>
+<line x1="106" y1="119" x2="128.8" y2="119" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="132,119 128,117.2 128,120.8" fill="#6B7280"/>
+<text x="119" y="106.13" text-anchor="middle" font-size="4.8" fill="#6B7280"><tspan >扩张</tspan></text>
+<rect x="134" y="98" width="92" height="42" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="180" y="114.82" text-anchor="middle" font-size="5.6" fill="#2E9E5B" font-weight="600"><tspan >更大 σ-代数</tspan></text>
+<text x="129.33" y="157.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >Carathéodory 扩张延拓测度</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >Loeb 测度构造完成</tspan></text>
+<text x="129.33" y="229.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >Carathéodory 扩张 μ</tspan><tspan font-size="4.76" dy="1.36">L</tspan></text>
+<text x="129.33" y="252.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >得到普通测度</tspan></text>
+<text x="129.33" y="274.19" text-anchor="middle" font-size="7.2" fill="#2F6FD0" font-weight="600"><tspan >用于非标准概率与随机分析</tspan></text></g></g>
+</svg>

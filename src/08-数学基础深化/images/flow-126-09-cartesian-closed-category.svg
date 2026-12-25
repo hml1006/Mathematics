@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 391" width="880" height="391" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Cartesian闭范畴</title>
+<defs>
+<clipPath id="kf972e5_0"><rect x="22" y="86.5" width="258.67" height="290.51" rx="4"/></clipPath>
+<clipPath id="kf972e5_1"><rect x="310.67" y="86.5" width="258.67" height="290.51" rx="4"/></clipPath>
+<clipPath id="kf972e5_2"><rect x="599.33" y="86.5" width="258.67" height="290.51" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Cartesian闭范畴</text>
+<rect x="14" y="56" width="274.67" height="321.01" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >终对象 1 与积 A×B</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="321.01" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >指数对象是 Hom 集的对象版</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="321.01" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Hom(A×B,C) ≅ Hom(A,C</tspan><tspan font-size="9.1" dy="-5.46">B</tspan><tspan dy="5.46">)</tspan></text>
+<g clip-path="url(#kf972e5_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >Cartesian 闭范畴：终对象与积</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.02" text-anchor="middle" font-size="6.8" fill="#1F2933" font-weight="600"><tspan >存在终对象 1，且任意 A,B 存在积 A×B</tspan></text>
+<text x="129.33" y="78.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >积带投影到两个分量</tspan></text>
+<rect x="84" y="90" width="76" height="26" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="122" y="104.5" text-anchor="middle" font-size="6.4" fill="#2F6FD0" font-weight="600"><tspan >A × B</tspan></text>
+<rect x="28" y="138" width="54" height="24" rx="4" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="55" y="149.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >A</tspan></text>
+<rect x="162" y="138" width="54" height="24" rx="4" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="189" y="149.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >B</tspan></text>
+<line x1="110" y1="118" x2="66.61" y2="134.98" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="64,136 67.83,136.19 66.69,133.26" fill="#6B7280"/>
+<line x1="134" y1="118" x2="179.38" y2="135.02" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="182,136 179.28,133.3 178.17,136.25" fill="#6B7280"/>
+<text x="72" y="124.3" text-anchor="middle" font-size="5" fill="#6B7280"><tspan >π1</tspan></text>
+<text x="164" y="124.3" text-anchor="middle" font-size="5" fill="#6B7280"><tspan >π2</tspan></text>
+<text x="129.33" y="180.11" text-anchor="middle" font-size="7.1" fill="#6B7280"><tspan >积带两个投影</tspan></text>
+<rect x="8" y="192" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="210.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >终对象 + 积</tspan></text>
+<text x="129.33" y="251.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >1 是终对象：每个对象唯一到 1</tspan></text>
+<text x="129.33" y="274.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >A×B 带投影 π1,π2</tspan></text></g></g>
+<g clip-path="url(#kf972e5_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >指数对象 B</tspan><tspan font-size="6.23" dy="-3.74">A</tspan><tspan dy="3.74">：态射集的对象版</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.9" text-anchor="middle" font-size="6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Hom</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 通常只是集合，指数对象 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-size="4.2" dy="-2.52">A</tspan><tspan dy="2.52"> 把其对象化</tspan></text>
+<text x="129.33" y="81.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >B</tspan><tspan font-size="4.76" dy="-2.86">A</tspan><tspan dy="2.86"> 内部住着所有 A→B 的态射</tspan></text>
+<rect x="18" y="100" width="84" height="38" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="60" y="112.82" text-anchor="middle" font-size="5.6" fill="#E07B1F" font-weight="600"><tspan >Hom(A,B)</tspan></text>
+<text x="60" y="128.3" text-anchor="middle" font-size="5" fill="#E07B1F"><tspan >集合</tspan></text>
+<line x1="106" y1="119" x2="126.8" y2="119" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="130,119 126,117.2 126,120.8" fill="#6B7280"/>
+<text x="118" y="106.13" text-anchor="middle" font-size="4.8" fill="#6B7280"><tspan >对象化</tspan></text>
+<rect x="132" y="100" width="92" height="38" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="178" y="113.33" text-anchor="middle" font-size="6.2" fill="#2E9E5B" font-weight="600"><tspan >B</tspan><tspan font-size="4.34" dy="-2.6">A</tspan></text>
+<text x="178" y="128.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >指数对象</tspan></text>
+<text x="129.33" y="158.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >态射集升格为对象</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >指数对象 B</tspan><tspan font-size="5.32" dy="-3.19">A</tspan></text>
+<text x="129.33" y="230.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >B</tspan><tspan font-size="4.9" dy="-2.94">A</tspan><tspan dy="2.94"> 表示所有 A→B 态射</tspan></text>
+<text x="129.33" y="252.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >对象化让求值可内部进行</tspan></text>
+<text x="129.33" y="274.19" text-anchor="middle" font-size="7.2" fill="#2F6FD0" font-weight="600"><tspan >指数是 Cartesian 闭的核心</tspan></text></g></g>
+<g clip-path="url(#kf972e5_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >柯里化：Hom(A×B,C) ≅ Hom(A,C</tspan><tspan font-size="5.95" dy="-3.57">B</tspan><tspan dy="3.57">)</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.99" text-anchor="middle" font-size="6.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Hom</tspan><tspan font-size="4.62" dy="1.32">𝒞</tspan><tspan dy="-1.32" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">× </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≅</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Hom</tspan><tspan font-size="4.62" dy="1.32">𝒞</tspan><tspan dy="-1.32" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="4.62" dy="-2.77">B</tspan><tspan dy="2.77" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="82.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >二元函数 ↔ 返回函数的函数</tspan></text>
+<rect x="14" y="100" width="98" height="34" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="63" y="116.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >f: A×B→C</tspan></text>
+<rect x="138" y="100" width="90" height="34" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="183" y="116.82" text-anchor="middle" font-size="5.6" fill="#2E9E5B" font-weight="600"><tspan >f</tspan><tspan font-size="3.92" dy="-2.35">:</tspan><tspan dy="2.35"> A→C</tspan><tspan font-size="3.92" dy="-2.35">B</tspan></text>
+<line x1="116" y1="117" x2="131.2" y2="117" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="134,117 130.5,115.42 130.5,118.58" fill="#6B7280"/>
+<line x1="116" y1="117" x2="118.8" y2="117" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="116,117 119.5,118.58 119.5,115.42" fill="#6B7280"/>
+<text x="125" y="105.5" text-anchor="middle" font-size="6.4" fill="#6B7280" font-weight="600"><tspan >≅</tspan></text>
+<text x="129.33" y="156.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >柯里化把二元输入拆开</tspan></text>
+<rect x="8" y="168" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="186.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >Hom 同构体现柯里化</tspan></text>
+<text x="129.33" y="228.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >A×B→C 对应 A→C</tspan><tspan font-size="5.18" dy="-3.11">B</tspan></text>
+<text x="129.33" y="250.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >求值映射 ε: C</tspan><tspan font-size="4.9" dy="-2.94">B</tspan><tspan dy="2.94">×B→C</tspan></text>
+<text x="129.33" y="272.02" text-anchor="middle" font-size="7" fill="#2F6FD0" font-weight="600"><tspan >Cartesian 闭范畴支持 λ 演算</tspan></text></g></g>
+</svg>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 393" width="880" height="393" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>量词消去</title>
+<defs>
+<clipPath id="kd79861_0"><rect x="22" y="86.5" width="258.67" height="292.65" rx="4"/></clipPath>
+<clipPath id="kd79861_1"><rect x="310.67" y="86.5" width="258.67" height="292.65" rx="4"/></clipPath>
+<clipPath id="kd79861_2"><rect x="599.33" y="86.5" width="258.67" height="292.65" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">量词消去</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Quantifier Elimination</text>
+<rect x="14" y="56" width="274.67" height="323.15" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >每个公式等价于无量词公式</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="323.15" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >存在与否改写成朴素条件</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="323.15" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >量词消去利好完备性与判定</tspan></text>
+<g clip-path="url(#kd79861_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >量词消去：公式里不再有量词</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.9" text-anchor="middle" font-size="6" fill="#1F2933" font-weight="600"><tspan >每个 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">φ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄)</tspan><tspan > 有无量词 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ψ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄)</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">T</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊨∀</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̄(φ↔ψ)</tspan></text>
+<text x="129.33" y="80.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >公式真假只看无量词条件</tspan></text>
+<rect x="24" y="98" width="90" height="38" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="69" y="111.33" text-anchor="middle" font-size="6.2" fill="#2F6FD0" font-weight="600"><tspan >∃x ∀y φ</tspan></text>
+<text x="69" y="128.64" text-anchor="middle" font-size="5.4" fill="#2F6FD0"><tspan >含量词</tspan></text>
+<line x1="118" y1="117" x2="136.8" y2="117" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="140,117 136,115.2 136,118.8" fill="#6B7280"/>
+<text x="129" y="107.47" text-anchor="middle" font-size="5.2" fill="#6B7280"><tspan >消去</tspan></text>
+<rect x="144" y="98" width="84" height="38" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="186" y="111.33" text-anchor="middle" font-size="6.2" fill="#2E9E5B" font-weight="600"><tspan >ψ(x̄)</tspan></text>
+<text x="186" y="128.64" text-anchor="middle" font-size="5.4" fill="#2E9E5B"><tspan >无量词</tspan></text>
+<text x="129.33" y="160.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >量词被无量词条件替代</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="189.97" text-anchor="middle" font-size="6.5" fill="#1F2933" font-weight="600"><tspan >消去后等价性在 T 中成立</tspan></text>
+<text x="129.33" y="232.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >每个公式都有无量词等价式</tspan></text>
+<text x="129.33" y="254.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >量词不再出现在公式里</tspan></text>
+<text x="129.33" y="276.45" text-anchor="middle" font-size="7.5" fill="#2F6FD0" font-weight="600"><tspan >量词消去是强化简性质</tspan></text></g></g>
+<g clip-path="url(#kd79861_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.83" text-anchor="middle" font-size="9.1" fill="#6B7280"><tspan >直观：方程有解 ↔ 系数满足条件</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.96" text-anchor="middle" font-size="6.4" fill="#1F2933" font-weight="600"><tspan >把“有没有解”改写成“只看系数满足几条不等式”</tspan></text>
+<text x="129.33" y="78.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >不再动用存在或所有</tspan></text>
+<rect x="16" y="96" width="100" height="42" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="66" y="109.85" text-anchor="middle" font-size="6.8" fill="#2F6FD0" font-weight="600"><tspan >方程组</tspan></text>
+<text x="66" y="126.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0"><tspan >有没有解？</tspan></text>
+<line x1="120" y1="117" x2="138.8" y2="117" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="142,117 138,115.2 138,118.8" fill="#6B7280"/>
+<rect x="146" y="96" width="86" height="42" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="189" y="109.85" text-anchor="middle" font-size="6.8" fill="#2E9E5B" font-weight="600"><tspan >系数条件</tspan></text>
+<text x="189" y="126.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B"><tspan >几条不等式</tspan></text>
+<text x="129.33" y="158.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >存在量词被朴素判据替代</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.03" text-anchor="middle" font-size="6.9" fill="#1F2933" font-weight="600"><tspan >量词消去把存在变成判据</tspan></text>
+<text x="129.33" y="230.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >例如线性方程有解看行列式</tspan></text>
+<text x="129.33" y="252.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >不等式条件只涉及系数</tspan></text>
+<text x="129.33" y="274.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >无需再问存在或所有</tspan></text></g></g>
+<g clip-path="url(#kd79861_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >量词消去：完备性与判定的钥匙</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.02" text-anchor="middle" font-size="6.8" fill="#1F2933" font-weight="600"><tspan >消去量词后公式变成朴素的无量词条件</tspan></text>
+<rect x="16" y="88" width="100" height="46" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="66" y="101.85" text-anchor="middle" font-size="6.8" fill="#2E9E5B" font-weight="600"><tspan >完备性</tspan></text>
+<text x="66" y="118.82" text-anchor="middle" font-size="5.6" fill="#2E9E5B"><tspan >句子可真假判定</tspan></text>
+<rect x="132" y="88" width="100" height="46" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="182" y="101.85" text-anchor="middle" font-size="6.8" fill="#E07B1F" font-weight="600"><tspan >可判定性</tspan></text>
+<text x="182" y="118.82" text-anchor="middle" font-size="5.6" fill="#E07B1F"><tspan >算法逐层化简</tspan></text>
+<text x="129.33" y="153.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >使完备性与判定问题更好处理</tspan></text>
+<rect x="8" y="166" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="184.02" text-anchor="middle" font-size="6.8" fill="#1F2933" font-weight="600"><tspan >量词消去让判定变得可操作</tspan></text>
+<text x="129.33" y="226.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >完备性：句子真假可判</tspan></text>
+<text x="129.33" y="248.11" text-anchor="middle" font-size="7.1" fill="#6B7280"><tspan >可判定性：有算法逐层化简</tspan></text>
+<text x="129.33" y="270.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >量词消去是模型论利器</tspan></text></g></g>
+</svg>

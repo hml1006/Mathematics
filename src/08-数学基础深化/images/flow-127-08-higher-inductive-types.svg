@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 406" width="880" height="406" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>高阶归纳类型</title>
+<defs>
+<clipPath id="k3eb7a2_0"><rect x="22" y="86.5" width="258.67" height="306.22" rx="4"/></clipPath>
+<clipPath id="k3eb7a2_1"><rect x="310.67" y="86.5" width="258.67" height="306.22" rx="4"/></clipPath>
+<clipPath id="k3eb7a2_2"><rect x="599.33" y="86.5" width="258.67" height="306.22" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">高阶归纳类型</text>
+<rect x="14" y="56" width="274.67" height="336.72" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >高阶归纳类型允许路径构造子</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="336.72" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >圆类型：base 与 loop</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="336.72" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >普通归纳列零件，高阶加走线</tspan></text>
+<g clip-path="url(#k3eb7a2_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.48" text-anchor="middle" font-size="8.7" fill="#6B7280"><tspan >高阶归纳类型：构造子 + 路径构造子</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.95" text-anchor="middle" font-size="6.3" fill="#1F2933" font-weight="600"><tspan >除普通构造子外还允许路径构造子，即等式公理</tspan></text>
+<text x="129.33" y="78.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >造类型时同时规定点和路</tspan></text>
+<rect x="44" y="96" width="148" height="52" rx="6" fill="#edeef1" stroke="#6B7280" stroke-width="1"/>
+<circle cx="90" cy="132" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="156" cy="112" r="4.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<polyline points="90,132 108,116 132,108 156,112" fill="none" stroke="#2E9E5B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="78" y="144.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >点</tspan></text>
+<text x="168" y="118.3" text-anchor="middle" font-size="5" fill="#E07B1F"><tspan >路</tspan></text>
+<text x="129.33" y="168.11" text-anchor="middle" font-size="7.1" fill="#6B7280"><tspan >构造点与构造路径</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >高阶归纳类型</tspan></text>
+<text x="129.33" y="240.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >普通构造子给出点</tspan></text>
+<text x="129.33" y="262.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >路径构造子给出等式</tspan></text>
+<text x="129.33" y="284.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >类型自带几何结构</tspan></text></g></g>
+<g clip-path="url(#k3eb7a2_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >圆类型 S¹：base 与 loop</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.86" text-anchor="middle" font-size="5.7" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">𝕊</tspan><tspan font-size="3.99" dy="-2.39">1</tspan><tspan dy="2.39"> 由 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">base</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:𝕊</tspan><tspan font-size="3.99" dy="-2.39">1</tspan><tspan dy="2.39"> 与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">loop</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">base</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-size="3.99" dy="1.14">𝕊¹</tspan><tspan dy="-1.14" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">base</tspan></text>
+<text x="129.33" y="81.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >一个点加一个从它回到自身的环</tspan></text>
+<circle cx="128" cy="126" r="34" fill="none" stroke="#2F6FD0" stroke-width="2"/>
+<circle cx="128" cy="92" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="146" y="90.64" text-anchor="middle" font-size="5.4" fill="#E07B1F" font-weight="600"><tspan >base</tspan></text>
+<text x="168" y="132.64" text-anchor="middle" font-size="5.4" fill="#2F6FD0" font-weight="600"><tspan >loop</tspan></text>
+<text x="129.33" y="174.02" text-anchor="middle" font-size="7" fill="#6B7280"><tspan >base 与 loop 定义圆类型</tspan></text>
+<rect x="8" y="186" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="204.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >圆类型 S¹</tspan></text>
+<text x="129.33" y="246.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >base 是点构造子</tspan></text>
+<text x="129.33" y="267.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >loop 是 base 到自身的路径</tspan></text>
+<text x="129.33" y="290.19" text-anchor="middle" font-size="7.2" fill="#2F6FD0" font-weight="600"><tspan >路径构造子写入类型定义</tspan></text></g></g>
+<g clip-path="url(#k3eb7a2_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan >解释：普通归纳给清单，高阶给走线</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.88" text-anchor="middle" font-size="5.9" fill="#1F2933" font-weight="600"><tspan >普通归纳只规定零件清单；高阶归纳还规定零件间绑定走线</tspan></text>
+<text x="129.33" y="78.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >路径构造子就是绑定走线</tspan></text>
+<rect x="16" y="98" width="100" height="46" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="66" y="111.16" text-anchor="middle" font-size="6" fill="#2F6FD0" font-weight="600"><tspan >普通归纳类型</tspan></text>
+<text x="66" y="128.64" text-anchor="middle" font-size="5.4" fill="#2F6FD0"><tspan >零件清单</tspan></text>
+<rect x="132" y="98" width="100" height="46" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="182" y="111.16" text-anchor="middle" font-size="6" fill="#E07B1F" font-weight="600"><tspan >高阶归纳类型</tspan></text>
+<text x="182" y="128.3" text-anchor="middle" font-size="5" fill="#E07B1F"><tspan >清单 + 走线</tspan></text>
+<text x="129.33" y="158.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >走线即路径构造子</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >高阶归纳类型</tspan></text>
+<text x="129.33" y="230.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >普通归纳列零件</tspan></text>
+<text x="129.33" y="252.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >高阶归纳加绑定走线</tspan></text>
+<text x="129.33" y="274.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >类型定义自带几何</tspan></text></g></g>
+</svg>

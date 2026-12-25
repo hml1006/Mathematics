@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 401" width="880" height="401" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>算术的不可判定性</title>
+<defs>
+<clipPath id="kfb9d0c_0"><rect x="22" y="86.5" width="258.67" height="301.37" rx="4"/></clipPath>
+<clipPath id="kfb9d0c_1"><rect x="310.67" y="86.5" width="258.67" height="301.37" rx="4"/></clipPath>
+<clipPath id="kfb9d0c_2"><rect x="599.33" y="86.5" width="258.67" height="301.37" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">算术的不可判定性</text>
+<rect x="14" y="56" width="274.67" height="331.87" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >不存在判定算术真理的算法</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="331.87" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Gödel 与 Tarski 结果的推论</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="331.87" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >自指撞上说谎者悖论</tspan></text>
+<g clip-path="url(#kfb9d0c_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >算术真理不可判定</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.88" text-anchor="middle" font-size="5.9" fill="#1F2933" font-weight="600"><tspan >不存在算法判定任意一阶算术语句在标准模型中是否为真</tspan></text>
+<text x="129.33" y="80.45" text-anchor="middle" font-size="7.5" fill="#6B7280"><tspan >真值问题超出算法能力</tspan></text>
+<rect x="14" y="98" width="72" height="36" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="50" y="110.82" text-anchor="middle" font-size="5.6" fill="#2F6FD0" font-weight="600"><tspan >算术语句 φ</tspan></text>
+<line x1="90" y1="116" x2="101.2" y2="116" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="104,116 100.5,114.42 100.5,117.58" fill="#6B7280"/>
+<rect x="106" y="98" width="74" height="36" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="143" y="110.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >判定器?</tspan></text>
+<line x1="184" y1="116" x2="193.2" y2="116" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="196,116 192.5,114.42 192.5,117.58" fill="#6B7280"/>
+<rect x="198" y="102" width="38" height="28" rx="4" fill="#fbf0f0" stroke="#D14343" stroke-width="1"/>
+<text x="217" y="114.47" text-anchor="middle" font-size="5.2" fill="#D14343" font-weight="600"><tspan >真/假</tspan></text>
+<text x="129.33" y="157.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >没有任何算法能判所有真理</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >算术真理不可判定</tspan></text>
+<text x="129.33" y="230.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >不存在通用判定算法</tspan></text>
+<text x="129.33" y="251.33" text-anchor="middle" font-size="6.2" fill="#6B7280"><tspan >一阶算术真值不可机械判定</tspan></text>
+<text x="129.33" y="274.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >不可判定性核心命题</tspan></text></g></g>
+<g clip-path="url(#kfb9d0c_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >来源：Gödel 与 Tarski 定理</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.88" text-anchor="middle" font-size="5.9" fill="#1F2933" font-weight="600"><tspan >Gödel 不完全性定理与 Tarski 真理不可定义性的推论</tspan></text>
+<text x="129.33" y="78.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >两条基石共同推出不可判定</tspan></text>
+<rect x="18" y="96" width="84" height="36" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="60" y="108.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >Gödel</tspan></text>
+<text x="60" y="125.3" text-anchor="middle" font-size="5" fill="#2F6FD0"><tspan >不完全性</tspan></text>
+<rect x="140" y="96" width="84" height="36" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="182" y="108.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >Tarski</tspan></text>
+<text x="182" y="124.78" text-anchor="middle" font-size="4.4" fill="#E07B1F"><tspan >真理不可定义</tspan></text>
+<line x1="60" y1="134" x2="101.25" y2="141.5" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="104,142 100.84,139.82 100.27,142.92" fill="#6B7280"/>
+<line x1="182" y1="134" x2="146.74" y2="141.42" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="144,142 147.75,142.82 147.1,139.74" fill="#6B7280"/>
+<rect x="76" y="144" width="108" height="28" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="130" y="156.64" text-anchor="middle" font-size="5.4" fill="#2E9E5B" font-weight="600"><tspan >算术真理不可判定</tspan></text>
+<text x="129.33" y="188.11" text-anchor="middle" font-size="7.1" fill="#6B7280"><tspan >两条定理都指向不可判定</tspan></text>
+<rect x="8" y="200" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="218.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >两条定理指向不可判定</tspan></text>
+<text x="129.33" y="260.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >Gödel：系统不完全</tspan></text>
+<text x="129.33" y="282.45" text-anchor="middle" font-size="7.5" fill="#2F6FD0" font-weight="600"><tspan >Tarski：真理不可定义</tspan></text></g></g>
+<g clip-path="url(#kfb9d0c_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >类比：说谎者悖论</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.87" text-anchor="middle" font-size="5.8" fill="#1F2933" font-weight="600"><tspan >命题可让自身卷入真假，机器宣称“这句为假”即矛盾</tspan></text>
+<text x="129.33" y="77.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >自指是悖论与不可判定性的共同根源</tspan></text>
+<rect x="24" y="100" width="78" height="34" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="63" y="117.16" text-anchor="middle" font-size="6" fill="#E07B1F" font-weight="600"><tspan >本句为假</tspan></text>
+<line x1="104" y1="108" x2="127.32" y2="100.82" stroke="#2E9E5B" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="130,100 126.19,99.52 127.12,102.53" fill="#2E9E5B"/>
+<rect x="132" y="90" width="90" height="22" rx="4" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="177" y="100.47" text-anchor="middle" font-size="5.2" fill="#2E9E5B" font-weight="600"><tspan >若真 ⇒ 则假</tspan></text>
+<line x1="130" y1="138" x2="106.54" y2="127.17" stroke="#D14343" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="104,126 106.52,128.9 107.84,126.04" fill="#D14343"/>
+<rect x="132" y="126" width="90" height="22" rx="4" fill="#fbf0f0" stroke="#D14343" stroke-width="1"/>
+<text x="177" y="136.47" text-anchor="middle" font-size="5.2" fill="#D14343" font-weight="600"><tspan >若假 ⇒ 则真</tspan></text>
+<text x="129.33" y="170.19" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >真假互相推出矛盾</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.09" text-anchor="middle" font-size="7.3" fill="#1F2933" font-weight="600"><tspan >自指导致说谎者悖论</tspan></text>
+<text x="129.33" y="241.59" text-anchor="middle" font-size="6.5" fill="#6B7280"><tspan >这句话为假：真则假，假则真</tspan></text>
+<text x="129.33" y="263.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >机器宣称真假都会撞上矛盾</tspan></text>
+<text x="129.33" y="285.68" text-anchor="middle" font-size="6.6" fill="#2F6FD0" font-weight="600"><tspan >自指是悖论和不可判定性根源</tspan></text></g></g>
+</svg>
