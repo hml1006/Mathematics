@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 403" width="880" height="403" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>同质空间</title>
+<defs>
+<clipPath id="kc0338a_0"><rect x="22" y="86.5" width="258.67" height="303.04" rx="4"/></clipPath>
+<clipPath id="kc0338a_1"><rect x="310.67" y="86.5" width="258.67" height="303.04" rx="4"/></clipPath>
+<clipPath id="kc0338a_2"><rect x="599.33" y="86.5" width="258.67" height="303.04" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">同质空间</text>
+<rect x="14" y="56" width="274.67" height="333.54" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：G/H 是陪集空间</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="333.54" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >直觉：处处形状相同，可递搬运</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="333.54" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >例子：球面上任一点可由旋转搬动</tspan></text>
+<g clip-path="url(#kc0338a_0)"><g transform="translate(22 86.5)"><text x="129.33" y="16.9" text-anchor="middle" font-size="15" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">gH</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">: </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan >}</tspan></text>
+<rect x="20" y="50" width="130" height="154" rx="8" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.6"/>
+<text x="30" y="65.18" text-anchor="start" font-size="13" fill="#2F6FD0" font-weight="700"><tspan >G</tspan></text>
+<rect x="32" y="82" width="106" height="32" rx="5" fill="#f4d1b1" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="40" y="99.88" text-anchor="start" font-size="12.5" fill="#9d5616"><tspan >g₁H</tspan></text>
+<rect x="32" y="122" width="106" height="32" rx="5" fill="#f4d1b1" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="40" y="139.88" text-anchor="start" font-size="12.5" fill="#9d5616"><tspan >g₂H</tspan></text>
+<rect x="32" y="162" width="106" height="32" rx="5" fill="#f4d1b1" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="40" y="179.88" text-anchor="start" font-size="12.5" fill="#9d5616"><tspan >g₃H</tspan></text>
+<line x1="154" y1="128" x2="184" y2="128" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="190,128 182.5,124.62 182.5,131.38" fill="#E07B1F"/>
+<text x="172" y="125.61" text-anchor="middle" font-size="13.5" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">π</tspan></text>
+<line x1="222" y1="74" x2="222" y2="184" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="222" cy="92" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="222" cy="128" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="222" cy="164" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="222" y="63.61" text-anchor="middle" font-size="13.5" fill="#2F6FD0" font-weight="700"><tspan >G/H</tspan></text>
+<text x="129.33" y="232.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan >H 闭子群 ⇒ G/H 有自然流形结构</tspan></text>
+<text x="129.33" y="258.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0" font-weight="600"><tspan >G 在陪集空间上可递作用</tspan></text></g></g>
+<g clip-path="url(#kc0338a_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan >对称群 G 把任一点搬到任一点</tspan></text>
+<rect x="39" y="36" width="30" height="30" rx="0" fill="#d1dff5" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="69" y="36" width="30" height="30" rx="0" fill="#f9e7d7" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="99" y="36" width="30" height="30" rx="0" fill="#d1dff5" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="129" y="36" width="30" height="30" rx="0" fill="#f9e7d7" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="159" y="36" width="30" height="30" rx="0" fill="#d1dff5" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="189" y="36" width="30" height="30" rx="0" fill="#f9e7d7" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="39" y="66" width="30" height="30" rx="0" fill="#f9e7d7" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="69" y="66" width="30" height="30" rx="0" fill="#96cead" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="99" y="66" width="30" height="30" rx="0" fill="#f9e7d7" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="129" y="66" width="30" height="30" rx="0" fill="#d1dff5" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="159" y="66" width="30" height="30" rx="0" fill="#f9e7d7" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="189" y="66" width="30" height="30" rx="0" fill="#d1dff5" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="39" y="96" width="30" height="30" rx="0" fill="#d1dff5" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="69" y="96" width="30" height="30" rx="0" fill="#f9e7d7" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="99" y="96" width="30" height="30" rx="0" fill="#d1dff5" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="129" y="96" width="30" height="30" rx="0" fill="#f9e7d7" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="159" y="96" width="30" height="30" rx="0" fill="#d1dff5" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="189" y="96" width="30" height="30" rx="0" fill="#f9e7d7" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="39" y="126" width="30" height="30" rx="0" fill="#f9e7d7" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="69" y="126" width="30" height="30" rx="0" fill="#d1dff5" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="99" y="126" width="30" height="30" rx="0" fill="#f9e7d7" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="129" y="126" width="30" height="30" rx="0" fill="#d1dff5" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="159" y="126" width="30" height="30" rx="0" fill="#96cead" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="189" y="126" width="30" height="30" rx="0" fill="#d1dff5" stroke="#E5E7EB" stroke-width="1"/>
+<circle cx="54" cy="51" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="84" cy="51" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="114" cy="51" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="144" cy="51" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="174" cy="51" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="204" cy="51" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="54" cy="81" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="84" cy="81" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="114" cy="81" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="144" cy="81" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="174" cy="81" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="204" cy="81" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="54" cy="111" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="84" cy="111" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="114" cy="111" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="144" cy="111" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="174" cy="111" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="204" cy="111" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="54" cy="141" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="84" cy="141" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="114" cy="141" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="144" cy="141" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="174" cy="141" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="204" cy="141" r="3" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<path d="M84 81 Q138.98 96.02 170.31 136.27" fill="none" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="174,141 172.06,133.01 166.73,137.16" fill="#D14343"/>
+<text x="138.98" y="97.9" text-anchor="middle" font-size="12.5" fill="#D14343" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan></text>
+<text x="129.33" y="183.18" text-anchor="middle" font-size="13" fill="#2E9E5B" font-weight="700"><tspan >同质空间处处形状相同</tspan></text>
+<text x="129.33" y="208.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >取一点 x，稳定子为 H</tspan></text>
+<text x="129.33" y="234.75" text-anchor="middle" font-size="12.5" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≅ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan >，任一点 = </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">· </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<text x="129.33" y="260.75" text-anchor="middle" font-size="12.5" fill="#6B7280"><tspan >花纹被对称群搬到每一块</tspan></text></g></g>
+<g clip-path="url(#kc0338a_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >S² 上任一点都能经旋转搬到另一点</tspan></text>
+<circle cx="129.33" cy="128" r="78" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.8"/>
+<ellipse cx="129.33" cy="128" rx="78" ry="20" fill="none" stroke="#2F6FD0" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="84" y="133.18" text-anchor="middle" font-size="13" fill="#2F6FD0" font-weight="600"><tspan >S²</tspan></text>
+<circle cx="72.65" cy="80.43" r="6" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="196.99" cy="103.37" r="6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="62.65" y="78.38" text-anchor="end" font-size="13" fill="#D14343"><tspan >p</tspan></text>
+<text x="206.99" y="101.32" text-anchor="start" font-size="13" fill="#2E9E5B"><tspan >q</tspan></text>
+<path d="M84.65 92.43 Q140.71 60.34 180.88 103.01" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="184.99,107.37 182.31,99.6 177.39,104.23" fill="#E07B1F"/>
+<text x="139.35" y="71.31" text-anchor="middle" font-size="12.5" fill="#E07B1F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">SO</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(3)</tspan></text>
+<text x="129.33" y="234.9" text-anchor="middle" font-size="15" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="10.5" dy="-6.3">2</tspan><tspan dy="6.3" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">SO</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(3)/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">SO</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(2)</tspan></text>
+<text x="129.33" y="258.75" text-anchor="middle" font-size="12.5" fill="#1F2933"><tspan >模板只需看一个代表点</tspan></text>
+<text x="129.33" y="284.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >每个几何位置由陪集给出</tspan></text></g></g>
+</svg>
