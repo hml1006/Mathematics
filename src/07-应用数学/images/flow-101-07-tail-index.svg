@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 416" width="880" height="416" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>极值指标估计</title>
+<defs>
+<clipPath id="kb60221_0"><rect x="22" y="86.5" width="258.67" height="315.93" rx="4"/></clipPath>
+<clipPath id="kb60221_1"><rect x="310.67" y="86.5" width="258.67" height="315.93" rx="4"/></clipPath>
+<clipPath id="kb60221_2"><rect x="599.33" y="86.5" width="258.67" height="315.93" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">极值指标估计</text>
+<rect x="14" y="56" width="274.67" height="346.43" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：极值指数 ξ 描述尾部厚薄</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="346.43" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >操作：Hill 估计量</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="346.43" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：只用最极端的若干点</tspan></text>
+<g clip-path="url(#kb60221_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >极值指数 ξ 描述尾部厚度</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ξ&gt;0</tspan><tspan >：尾部厚，越容易冒出极端值</tspan></text>
+<line x1="50" y1="148" x2="50" y2="82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="148" x2="214" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,86 62.8,86 67.6,86 72.4,86 77.2,86 82,86 86.8,95.69 91.6,103.84 96.4,110 101.2,114.8 106,118.61 110.8,121.71 115.6,124.27 120.4,126.4 125.2,128.21 130,129.76 134.8,131.09 139.6,132.25 144.4,133.27 149.2,134.17 154,134.97 158.8,135.68 163.6,136.32 168.4,136.89 173.2,137.41 178,137.89 182.8,138.32 187.6,138.71 192.4,139.07 197.2,139.4 202,139.71" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58,86 62.8,86 67.6,86 72.4,86 77.2,86 82,86 86.8,86 91.6,99.15 96.4,110 101.2,117.63 106,123.18 110.8,127.32 115.6,130.48 120.4,132.94 125.2,134.88 130,136.45 134.8,137.72 139.6,138.77 144.4,139.64 149.2,140.37 154,140.99 158.8,141.51 163.6,141.97 168.4,142.36 173.2,142.7 178,142.99 182.8,143.26 187.6,143.49 192.4,143.69 197.2,143.87 202,144.03" fill="none" stroke="#E07B1F" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140" y="102.54" text-anchor="middle" font-size="7.6" fill="#E07B1F"><tspan >厚尾</tspan></text>
+<text x="140" y="118.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0"><tspan >薄尾</tspan></text>
+<text x="129.33" y="170.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >ξ 越大，尾部越厚</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >极值指数反映极端风险</tspan></text>
+<text x="129.33" y="242.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >ξ&gt;0 时尾部为幂律型</tspan></text>
+<text x="129.33" y="264.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >从数据估计 ξ 是核心任务</tspan></text>
+<text x="129.33" y="287.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >尾部指标由对数间隔读出</tspan></text></g></g>
+<g clip-path="url(#kb60221_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >Hill 估计量（适用 ξ&gt;0）</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ξ̂</tspan><tspan font-size="5.32" dy="-3.19">(H)</tspan><tspan dy="3.19" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∑</tspan><tspan font-size="5.32" dy="1.52">i=1</tspan><tspan font-size="5.32" dy="-4.71">k</tspan><tspan dy="3.19" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="5.32" dy="1.52">(n-i+1)</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="5.32" dy="1.52">(n-k)</tspan></text>
+<line x1="44" y1="128" x2="212" y2="128" stroke="#E5E7EB" stroke-width="1.1" stroke-linecap="round"/>
+<rect x="43" y="113" width="18" height="15" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="71" y="107" width="18" height="21" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="99" y="100" width="18" height="28" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<rect x="127" y="91" width="18" height="37" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<rect x="155" y="80" width="18" height="48" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<rect x="183" y="65" width="18" height="63" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<line x1="44" y1="100" x2="212" y2="100" stroke="#D14343" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 2"/>
+<text x="160" y="94.19" text-anchor="middle" font-size="7.2" fill="#D14343" font-weight="600"><tspan >X</tspan><tspan font-size="5.04" dy="1.44">(</tspan><tspan dy="-1.44">n−k)</tspan></text>
+<text x="129.33" y="150.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >取最大的 k 个样本算对数间隔</tspan></text>
+<rect x="8" y="162" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="180.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >Hill 估计量只依赖最大的 k 个点</tspan></text>
+<text x="129.33" y="222.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >对数把幂律尾部变成指数间隔</tspan></text>
+<text x="129.33" y="244.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >平均对数间隔给出 ξ 估计</tspan></text>
+<text x="129.33" y="267.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Hill 是厚尾估计的经典工具</tspan></text></g></g>
+<g clip-path="url(#kb60221_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >矩估计与 Pickands 估计</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >本质都只对最极端的几十个点敏感</tspan></text>
+<rect x="18" y="76" width="222" height="30" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="56" y="92.23" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >Hill</tspan></text>
+<text x="108" y="92.2" text-anchor="start" font-size="8" fill="#2F6FD0"><tspan >对数间隔均值</tspan></text>
+<rect x="18" y="114" width="222" height="30" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="56" y="130.23" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >矩估计</tspan></text>
+<text x="108" y="130.2" text-anchor="start" font-size="8" fill="#2E9E5B"><tspan >用一、二阶矩</tspan></text>
+<rect x="18" y="152" width="222" height="30" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="56" y="168.23" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >Pickands</tspan></text>
+<text x="108" y="168.2" text-anchor="start" font-size="8" fill="#E07B1F"><tspan >分位数间距</tspan></text>
+<text x="129.33" y="204.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >估计量对尾部极值高度敏感</tspan></text>
+<rect x="8" y="216" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="234.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >尾部指标估计需谨慎选 k</tspan></text>
+<text x="129.33" y="276.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >k 太小方差大，太大有偏</tspan></text>
+<text x="129.33" y="299.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >极值指标估计是极值统计核心</tspan></text></g></g>
+</svg>

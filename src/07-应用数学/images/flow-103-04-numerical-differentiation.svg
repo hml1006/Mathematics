@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 404" width="880" height="404" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>数值微分</title>
+<defs>
+<clipPath id="k072efe_0"><rect x="22" y="86.5" width="258.67" height="304.07" rx="4"/></clipPath>
+<clipPath id="k072efe_1"><rect x="310.67" y="86.5" width="258.67" height="304.07" rx="4"/></clipPath>
+<clipPath id="k072efe_2"><rect x="599.33" y="86.5" width="258.67" height="304.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">数值微分</text>
+<rect x="14" y="56" width="274.67" height="334.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：用差商近似导数</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="334.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >中心差分更对称更准</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="334.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >步长过大过小都失真</tspan></text>
+<g clip-path="url(#k072efe_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >前向差分近似导数</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.29" text-anchor="middle" font-size="8.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≈(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan></text>
+<line x1="48" y1="146" x2="48" y2="80" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="146" x2="214" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,136 61.65,135.97 65.3,135.9 68.95,135.78 72.6,135.6 76.25,135.38 79.9,135.1 83.55,134.78 87.2,134.4 90.85,133.97 94.5,133.5 98.15,132.97 101.8,132.4 105.45,131.78 109.1,131.1 112.75,130.38 116.4,129.6 120.05,128.78 123.7,127.9 127.35,126.97 131,126 134.65,124.97 138.3,123.9 141.95,122.78 145.6,121.6 149.25,120.38 152.9,119.1 156.55,117.78 160.2,116.4 163.85,114.97 167.5,113.5 171.15,111.97 174.8,110.4 178.45,108.78 182.1,107.1 185.75,105.38 189.4,103.6 193.05,101.78 196.7,99.9 200.35,97.97 204,96" fill="none" stroke="#2F6FD0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="120" cy="128.4" r="4.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="160" cy="116" r="4.8" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<line x1="120" y1="128" x2="160" y2="116" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round"/>
+<text x="140" y="106.36" text-anchor="middle" font-size="7.4" fill="#E07B1F"><tspan >差商斜率</tspan></text>
+<text x="129.33" y="168.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >用两点连线斜率近似切线</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >差商是导数的近似</tspan></text>
+<text x="129.33" y="240.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >前向差分只有一阶精度</tspan></text>
+<text x="129.33" y="262.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >误差 O(h) 随 h 线性下降</tspan></text>
+<text x="129.33" y="285.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >差商是数值微分基础</tspan></text></g></g>
+<g clip-path="url(#k072efe_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >中心差分：对称且更准</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≈(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))/2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan></text>
+<circle cx="100" cy="124" r="4.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="160" cy="104" r="4.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="100" y1="124" x2="160" y2="104" stroke="#2E9E5B" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="130" cy="114" r="5.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="130" y1="114" x2="130" y2="140" stroke="#b5b8c0" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<text x="132" y="106.71" text-anchor="middle" font-size="7.8" fill="#D14343" font-weight="600"><tspan >x</tspan></text>
+<text x="129.33" y="166.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >对称取点抵消一阶误差项</tspan></text>
+<rect x="8" y="178" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="196.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >中心差分精度 O(h²)</tspan></text>
+<text x="129.33" y="238.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >相同步长下中心差分更精确</tspan></text>
+<text x="129.33" y="261.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >优先使用中心差分</tspan></text>
+<text x="129.33" y="283.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >对称性是高精度来源</tspan></text></g></g>
+<g clip-path="url(#k072efe_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >步长两难：太大太小都不好</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >截断误差   h²，舍入误差   ε/h</tspan></text>
+<line x1="52" y1="148" x2="52" y2="80" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="52" y1="148" x2="214" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="60,144.71 63.7,144.83 67.4,144.93 71.1,145.01 74.8,145.07 78.5,145.11 82.2,145.12 85.9,145.11 89.6,145.07 93.3,145 97,144.89 100.7,144.73 104.4,144.51 108.1,144.22 111.8,143.83 115.5,143.33 119.2,142.69 122.9,141.86 126.6,140.79 130.3,139.44 134,137.7 137.7,135.49 141.4,132.68 145.1,129.1 148.8,124.55 152.5,118.76 156.2,111.39 159.9,102.02 163.6,90.11 167.3,86 171,86 174.7,86 178.4,86 182.1,86 185.8,86 189.5,86 193.2,86 196.9,86 200.6,86 204.3,86 208,86" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112" y="98.71" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >总误差</tspan></text>
+<text x="129.33" y="170.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >存在最优步长约 √ε 附近</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >步长 h 太大截断大，太小舍入大</tspan></text>
+<text x="129.33" y="242.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >有限精度下 f(x+h) 与 f(x) 会撞车</tspan></text>
+<text x="129.33" y="264.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >数值微分要权衡截断与舍入</tspan></text>
+<text x="129.33" y="287.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >步长选择是数值微分关键</tspan></text></g></g>
+</svg>

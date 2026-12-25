@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 432" width="880" height="432" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>QR 分解</title>
+<defs>
+<clipPath id="kcb90f9_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kcb90f9_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kcb90f9_2"><rect x="599.33" y="105" width="258.67" height="313" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">QR 分解</text>
+<rect x="14" y="56" width="274.67" height="362.36" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：一般矩阵 A 的 QR 分解</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="362.36" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >分解：Q 正交，R 上三角</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="362.36" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="49" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >实</tspan><tspan >现</tspan><tspan >：</tspan><tspan >Gram-Schmidt</tspan><tspan > </tspan><tspan >与</tspan><tspan > </tspan></text>
+<text x="625.33" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >Householder</tspan></text>
+<g clip-path="url(#kcb90f9_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >QR 分解：A = Q R</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℝ</tspan><tspan font-size="5.74" dy="-3.44">m× n</tspan><tspan dy="3.44">（</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan >），</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">QR</tspan></text>
+<text x="129.33" y="80.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >m≥n 时分解一个列满秩矩阵</tspan></text>
+<text x="129.33" y="102.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >Q 正交、R 上三角</tspan></text>
+<rect x="8" y="114" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="132.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >QR 是矩阵正交三角分解</tspan></text>
+<text x="129.33" y="174.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >QR 用于最小二乘与特征值</tspan></text>
+<text x="129.33" y="196.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >避免显式求逆, 数值稳定</tspan></text>
+<text x="129.33" y="219.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >QR 是数值线性代数主力</tspan></text></g></g>
+<g clip-path="url(#kcb90f9_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >Q 正交，R 上三角</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.29" text-anchor="middle" font-size="8.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-size="6.02" dy="-3.61">⊤</tspan><tspan dy="3.61" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan > 上三角</tspan></text>
+<rect x="40" y="78" width="70" height="66" rx="4" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1"/>
+<text x="75" y="97.74" text-anchor="middle" font-size="9" fill="#2E9E5B" font-weight="700"><tspan >Q</tspan></text>
+<rect x="152" y="78" width="70" height="66" rx="4" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="187" y="97.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="700"><tspan >R</tspan></text>
+<line x1="52" y1="132" x2="71.6" y2="132" stroke="#b0dac1" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="74,132 71,130.65 71,133.35" fill="#b0dac1"/>
+<line x1="52" y1="116" x2="71.6" y2="116" stroke="#b0dac1" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="74,116 71,114.65 71,117.35" fill="#b0dac1"/>
+<line x1="52" y1="100" x2="71.6" y2="100" stroke="#b0dac1" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="74,100 71,98.65 71,101.35" fill="#b0dac1"/>
+<rect x="160" y="96" width="13" height="11" rx="1" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="0.5"/>
+<rect x="176" y="96" width="13" height="11" rx="1" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="0.5"/>
+<rect x="192" y="96" width="13" height="11" rx="1" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="0.5"/>
+<rect x="176" y="110" width="13" height="11" rx="1" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="0.5"/>
+<rect x="192" y="110" width="13" height="11" rx="1" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="0.5"/>
+<rect x="192" y="124" width="13" height="11" rx="1" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="0.5"/>
+<text x="90" y="166.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >Q 列正交</tspan></text>
+<text x="190" y="166.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0"><tspan >R 上三角</tspan></text>
+<rect x="8" y="178" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="196.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >Q 正交、R 上三角</tspan></text>
+<text x="129.33" y="238.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >正交列保证数值稳定</tspan></text>
+<text x="129.33" y="261.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >上三角便于回代</tspan></text>
+<text x="129.33" y="283.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >QR 结构清晰易用</tspan></text></g></g>
+<g clip-path="url(#kcb90f9_2)"><g transform="translate(599.33 105)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >三种实现方法</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >Gram-Schmidt / Householder / Givens</tspan></text>
+<rect x="16" y="74" width="226" height="30" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="56" y="90.14" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >Gram-Schmidt</tspan></text>
+<text x="124" y="90.14" text-anchor="start" font-size="7.6" fill="#2F6FD0"><tspan >逐列正交化</tspan></text>
+<rect x="16" y="112" width="226" height="30" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="56" y="128.14" text-anchor="middle" font-size="7.6" fill="#2E9E5B" font-weight="600"><tspan >Householder</tspan></text>
+<text x="124" y="128.14" text-anchor="start" font-size="7.6" fill="#2E9E5B"><tspan >反射变换消元</tspan></text>
+<rect x="16" y="150" width="226" height="30" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="56" y="166.14" text-anchor="middle" font-size="7.6" fill="#E07B1F" font-weight="600"><tspan >Givens</tspan></text>
+<text x="124" y="166.14" text-anchor="start" font-size="7.6" fill="#E07B1F"><tspan >旋转消元</tspan></text>
+<text x="129.33" y="202.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >Householder 最稳、Givens 适合稀疏</tspan></text>
+<rect x="8" y="214" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="232.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >三种实现各有擅长</tspan></text>
+<text x="129.33" y="274.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >QR 分解广泛用于最小二乘</tspan></text>
+<text x="129.33" y="296.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >QR 迭代也是特征值算法核心</tspan></text></g></g>
+</svg>

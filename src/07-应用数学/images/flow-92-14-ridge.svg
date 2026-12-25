@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 414" width="880" height="414" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3.4：岭回归的统计性质</title>
+<defs>
+<clipPath id="k2bbc55_0"><rect x="22" y="86.5" width="258.67" height="313.93" rx="4"/></clipPath>
+<clipPath id="k2bbc55_1"><rect x="310.67" y="86.5" width="258.67" height="313.93" rx="4"/></clipPath>
+<clipPath id="k2bbc55_2"><rect x="599.33" y="86.5" width="258.67" height="313.93" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3.4：岭回归的统计性质</text>
+<rect x="14" y="56" width="274.67" height="344.43" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >有偏：岭估计带惩罚项</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="344.43" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >方差：比 OLS 更小</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="344.43" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >权衡：存在 λ 使 MSE 更小</tspan></text>
+<g clip-path="url(#k2bbc55_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >岭估计：有偏但稳定</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">β̂</tspan><tspan font-size="5.6" dy="1.6">R</tspan><tspan dy="-1.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="5.6" dy="-3.36">⊤</tspan><tspan dy="3.36" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+λ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="5.6" dy="-3.36">-1</tspan><tspan dy="3.36" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="5.6" dy="-3.36">⊤</tspan><tspan dy="3.36" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan></text>
+<line x1="62" y1="120" x2="190" y2="120" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="66" cy="120" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="122" cy="120" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="68" y1="104" x2="114.8" y2="104" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="118,104 114,102.2 114,105.8" fill="#6B7280"/>
+<text x="70" y="96.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >OLS</tspan></text>
+<text x="128" y="96.71" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >岭估计</tspan></text>
+<text x="129.33" y="150.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >λ 把系数往零方向拉</tspan></text>
+<rect x="8" y="162" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="180.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >岭估计是有偏估计</tspan></text>
+<text x="129.33" y="222.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >λ&gt;0 时 E[β̂</tspan><tspan font-size="5.67" dy="1.62">R</tspan><tspan dy="-1.62">]≠β</tspan></text>
+<text x="129.33" y="245.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >偏差随 λ 增大</tspan></text>
+<text x="129.33" y="267.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >岭回归用偏差换稳定</tspan></text></g></g>
+<g clip-path="url(#k2bbc55_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >岭估计方差小于 OLS</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >惩罚越强方差越小</tspan></text>
+<line x1="52" y1="146" x2="52" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="52" y1="146" x2="212" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<rect x="78" y="94" width="34" height="50" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<rect x="142" y="114" width="34" height="30" rx="3" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1"/>
+<text x="95" y="162.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0"><tspan >OLS</tspan></text>
+<text x="159" y="162.54" text-anchor="middle" font-size="7.6" fill="#2E9E5B"><tspan >岭</tspan></text>
+<text x="129.33" y="180.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >岭估计方差更小</tspan></text>
+<rect x="8" y="192" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="210.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >惩罚抑制系数波动</tspan></text>
+<text x="129.33" y="252.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >λ 越大方差越小但偏差越大</tspan></text>
+<text x="129.33" y="274.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >方差下降是稳定性来源</tspan></text>
+<text x="129.33" y="297.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >岭估计方差-偏差权衡</tspan></text></g></g>
+<g clip-path="url(#k2bbc55_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >存在 λ 使均方误差更小</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >MSE = 偏差² + 方差</tspan></text>
+<line x1="50" y1="146" x2="50" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="146" x2="212" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,140.46 61.6,142.56 65.2,142.58 68.8,142.16 72.4,141.47 76,140.54 79.6,139.39 83.2,138.03 86.8,136.46 90.4,134.68 94,132.71 97.6,130.52 101.2,128.14 104.8,125.55 108.4,122.76 112,119.78 115.6,116.58 119.2,113.19 122.8,109.6 126.4,105.81 130,101.81 133.6,97.62 137.2,93.22 140.8,88.62 144.4,83.82 148,78.83 151.6,73.63 155.2,68.23 158.8,62.63 162.4,56.83 166,50.83 169.6,44.62 173.2,38.22 176.8,31.62 180.4,24.81 184,17.81 187.6,10.6 191.2,3.2 194.8,-4.41 198.4,-12.21 202,-20.22" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="102.71" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >MSE 曲线</tspan></text>
+<text x="129.33" y="170.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >λ 太小方差大，太大偏差大</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >适当 λ 使 MSE 小于 OLS</tspan></text>
+<text x="129.33" y="242.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >最优 λ 由交叉验证选取</tspan></text>
+<text x="129.33" y="265.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >偏差换方差值得</tspan></text>
+<text x="129.33" y="287.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >岭回归统计性质完整</tspan></text></g></g>
+</svg>

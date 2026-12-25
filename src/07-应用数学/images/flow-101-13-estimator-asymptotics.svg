@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3.4：极值指标估计的渐近性质</title>
+<defs>
+<clipPath id="k07d272_0"><rect x="22" y="86.5" width="258.67" height="310.07" rx="4"/></clipPath>
+<clipPath id="k07d272_1"><rect x="310.67" y="86.5" width="258.67" height="310.07" rx="4"/></clipPath>
+<clipPath id="k07d272_2"><rect x="599.33" y="86.5" width="258.67" height="310.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3.4：极值指标估计的渐近性质</text>
+<rect x="14" y="56" width="274.67" height="340.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：对数间隔与 Hill 估计</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="340.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >操作：Pareto 尾与指数超额</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="340.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：相合且渐近正态</tspan></text>
+<g clip-path="url(#k07d272_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >Hill 估计量的渐近性质</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="38.63" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-size="5.46" dy="1.56">i</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="5.46" dy="1.56">i</tspan><tspan dy="-1.56">，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Z</tspan><tspan font-size="5.46" dy="1.56">i</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-size="5.46" dy="1.56">(n-i+1)</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-size="5.46" dy="1.56">(n-k)</tspan></text>
+<text x="129" y="49.71" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ξ̂</tspan><tspan font-size="5.46" dy="1.56">n</tspan><tspan font-size="5.46" dy="-4.84">(H)</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∑</tspan><tspan font-size="5.46" dy="1.56">i=1</tspan><tspan font-size="5.46" dy="-4.84">k</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Z</tspan><tspan font-size="5.46" dy="1.56">i</tspan></text>
+<line x1="46" y1="132" x2="212" y2="132" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<rect x="56" y="114" width="18" height="18" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="86" y="104" width="18" height="28" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="116" y="92" width="18" height="40" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<rect x="146" y="78" width="18" height="54" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<rect x="176" y="62" width="18" height="70" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="129.33" y="156.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >最大的 k 个样本的对数间隔</tspan></text>
+<rect x="8" y="168" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="186.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >Hill 估计 = 平均对数间隔</tspan></text>
+<text x="129.33" y="228.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >间隔越大，尾部越厚</tspan></text>
+<text x="129.33" y="250.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >Hill 适用于 ξ&gt;0 的厚尾</tspan></text>
+<text x="129.33" y="273.14" text-anchor="middle" font-size="8.3" fill="#2F6FD0" font-weight="600"><tspan >估计量依赖最极端的 k 个点</tspan></text></g></g>
+<g clip-path="url(#k07d272_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >Pareto 尾 ⇒ 对数超额近似指数</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="38.63" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.46" dy="-3.28">-1/ξ</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129" y="49.71" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Z</tspan><tspan font-size="5.46" dy="1.56">i</tspan><tspan dy="-1.56"> 近似服从参数 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ξ</tspan><tspan > 的指数分布</tspan></text>
+<text x="129.33" y="84.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >F∈MDA(G</tspan><tspan font-size="5.6" dy="1.6">ξ</tspan><tspan dy="-1.6">)，ξ&gt;0</tspan></text>
+<text x="129.33" y="106.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >条件超额量在极限下是指数</tspan></text>
+<rect x="24" y="120" width="202" height="40" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="125" y="141.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >指数分布：E[Z]=ξ</tspan></text>
+<text x="125" y="156.54" text-anchor="middle" font-size="7.6" fill="#E07B1F"><tspan >所以 Hill 的平均间隔≈ξ</tspan></text>
+<text x="129.33" y="186.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >指数化解释让估计有直观依据</tspan></text>
+<rect x="8" y="198" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="216.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >对数把 Pareto 尾拉成指数</tspan></text>
+<text x="129.33" y="258.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >尾部越厚，对数间隔越大</tspan></text>
+<text x="129.33" y="281.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >Hill 是厚尾估计的经典估计</tspan></text></g></g>
+<g clip-path="url(#k07d272_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >相合性与渐近正态</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="37.63" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ξ̂</tspan><tspan font-size="5.46" dy="1.56">n</tspan><tspan font-size="5.46" dy="-4.84">(H)</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→</tspan><tspan font-size="5.46" dy="-3.28">p</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ξ</tspan></text>
+<text x="129" y="48.71" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">√</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(ξ̂</tspan><tspan font-size="5.46" dy="1.56">n</tspan><tspan font-size="5.46" dy="-4.84">(H)</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-ξ)→</tspan><tspan font-size="5.46" dy="-3.28">d</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(0,ξ</tspan><tspan font-size="5.46" dy="-3.28">2</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="50" y1="152" x2="50" y2="82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="152" x2="214" y2="152" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="19.2,149.09 24.24,148.63 29.28,148 34.32,147.13 39.36,145.98 44.4,144.47 49.44,142.54 54.48,140.15 59.52,137.27 64.56,133.87 69.6,129.98 74.64,125.66 79.68,121.01 84.72,116.17 89.76,111.33 94.8,106.7 99.84,102.5 104.88,98.95 109.92,96.26 114.96,94.57 120,94 125.04,94.57 130.08,96.26 135.12,98.95 140.16,102.5 145.2,106.7 150.24,111.33 155.28,116.17 160.32,121.01 165.36,125.66 170.4,129.98 175.44,133.87 180.48,137.27 185.52,140.15 190.56,142.54 195.6,144.47 200.64,145.98 205.68,147.13 210.72,148 215.76,148.63 220.8,149.09" fill="none" stroke="#2E9E5B" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="120" y1="90" x2="120" y2="152" stroke="#E07B1F" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 2"/>
+<text x="128" y="104.88" text-anchor="middle" font-size="8" fill="#E07B1F" font-weight="600"><tspan >ξ</tspan></text>
+<text x="129.33" y="176.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >估计量围绕真值 ξ 正态波动</tspan></text>
+<rect x="8" y="188" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="206.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >相合 + 根号 k 渐近正态</tspan></text>
+<text x="129.33" y="248.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >方差为 ξ²，估计精度随 k 提高</tspan></text>
+<text x="129.33" y="270.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >渐近理论给置信区间依据</tspan></text>
+<text x="129.33" y="293.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Hill 估计的统计性质完整</tspan></text></g></g>
+</svg>

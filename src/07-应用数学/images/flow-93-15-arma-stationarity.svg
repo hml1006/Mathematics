@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 404" width="880" height="404" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3.1：ARMA过程的平稳性条件</title>
+<defs>
+<clipPath id="k0b49cd_0"><rect x="22" y="86.5" width="258.67" height="303.64" rx="4"/></clipPath>
+<clipPath id="k0b49cd_1"><rect x="310.67" y="86.5" width="258.67" height="303.64" rx="4"/></clipPath>
+<clipPath id="k0b49cd_2"><rect x="599.33" y="86.5" width="258.67" height="303.64" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3.1：ARMA过程的平稳性条件</text>
+<rect x="14" y="56" width="274.67" height="334.14" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >目标：特征多项式根全在单位圆外</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="334.14" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >推导：写成白噪声的滑动和</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="334.14" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：根外平稳，根内/圆上发散</tspan></text>
+<g clip-path="url(#k0b49cd_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >ARMA 平稳性的充要条件</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ϕ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=1-ϕ</tspan><tspan font-size="5.32" dy="1.52">1</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-⋯-ϕ</tspan><tspan font-size="5.32" dy="1.52">p</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-size="5.32" dy="-3.19">p</tspan><tspan dy="3.19"> 根模全 &gt;1</tspan></text>
+<line x1="48" y1="128" x2="48" y2="82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="128" x2="212" y2="128" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<circle cx="129" cy="110" r="38" fill="none" stroke="#2E9E5B" stroke-width="1.4"/>
+<circle cx="96" cy="96" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="160" cy="128" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="104" cy="136" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="174" y="120.36" text-anchor="middle" font-size="7.4" fill="#2E9E5B"><tspan >单位圆</tspan></text>
+<text x="129.33" y="152.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >所有根落在单位圆外</tspan></text>
+<rect x="8" y="164" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="182.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >根模大于 1 是平稳条件</tspan></text>
+<text x="129.33" y="224.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >根模等于 1 边界，可能发散</tspan></text>
+<text x="129.33" y="246.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >根在圆内则不稳定</tspan></text>
+<text x="129.33" y="269.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >平稳性判定看特征根位置</tspan></text></g></g>
+<g clip-path="url(#k0b49cd_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >写成白噪声的滑动和</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="5.18" dy="1.48">t</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=ψ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)ε</tspan><tspan font-size="5.18" dy="1.48">t</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∑</tspan><tspan font-size="5.18" dy="1.48">j=0</tspan><tspan font-size="5.18" dy="-4.59">∞</tspan><tspan dy="3.11" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ψ</tspan><tspan font-size="5.18" dy="1.48">j</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ε</tspan><tspan font-size="5.18" dy="1.48">t-j</tspan></text>
+<text x="129.33" y="80.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >平稳要求 ∑|ψ</tspan><tspan font-size="5.67" dy="1.62">j</tspan><tspan dy="-1.62">| &lt; ∞</tspan></text>
+<line x1="50" y1="146" x2="50" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="146" x2="212" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,88 62.87,96.22 67.73,103.23 72.6,109.22 77.47,114.32 82.33,118.68 87.2,122.4 92.07,125.57 96.93,128.27 101.8,130.58 106.67,132.55 111.53,134.23 116.4,135.67 121.27,136.89 126.13,137.93 131,138.82 135.87,139.58 140.73,140.23 145.6,140.79 150.47,141.26 155.33,141.66 160.2,142 165.07,142.3 169.93,142.55 174.8,142.76 179.67,142.94 184.53,143.1 189.4,143.23 194.27,143.34 199.13,143.44 204,143.52" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150" y="102.54" text-anchor="middle" font-size="7.6" fill="#E07B1F" font-weight="600"><tspan >几何衰减</tspan></text>
+<text x="129.33" y="170.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >ψ</tspan><tspan font-size="5.6" dy="1.6">j</tspan><tspan dy="-1.6"> 按几何速度衰减才可和</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >平稳要求滑动系数绝对可和</tspan></text>
+<text x="129.33" y="243.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >根在单位圆外保证衰减</tspan></text>
+<text x="129.33" y="265.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >圆内系数指数发散</tspan></text>
+<text x="129.33" y="287.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >根位置决定 ψ</tspan><tspan font-size="5.74" dy="1.64">j</tspan><tspan dy="-1.64"> 行为</tspan></text></g></g>
+<g clip-path="url(#k0b49cd_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >根在圆外等价于 |λ|&lt;1</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ψ</tspan><tspan font-size="5.32" dy="1.52">j</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∑ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="5.32" dy="1.52">k</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">λ</tspan><tspan font-size="5.32" dy="1.52">k</tspan><tspan font-size="5.32" dy="-4.71">j</tspan><tspan dy="3.19">，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|λ</tspan><tspan font-size="5.32" dy="1.52">k</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|&lt;1</tspan><tspan > 几何衰减</tspan></text>
+<rect x="20" y="76" width="206" height="42" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="123" y="97.05" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >根外 ⇒ 平稳，系数可和</tspan></text>
+<text x="123" y="114.54" text-anchor="middle" font-size="7.6" fill="#2E9E5B"><tspan >序列收敛有良好性质</tspan></text>
+<text x="129.33" y="148.88" text-anchor="middle" font-size="8" fill="#D14343" font-weight="600"><tspan >根内或圆上 ⇒ 序列发散</tspan></text>
+<rect x="8" y="160" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="178.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >根位置与平稳性等价</tspan></text>
+<text x="129.33" y="220.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >AR 部分决定平稳性</tspan></text>
+<text x="129.33" y="242.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >MA 部分只影响相关性</tspan></text>
+<text x="129.33" y="264.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >平稳性条件刻画 ARMA 稳定性</tspan></text></g></g>
+</svg>

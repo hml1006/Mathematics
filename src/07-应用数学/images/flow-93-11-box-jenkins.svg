@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 414" width="880" height="414" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Box-Jenkins方法</title>
+<defs>
+<clipPath id="kdac5a2_0"><rect x="22" y="105" width="258.67" height="295.93" rx="4"/></clipPath>
+<clipPath id="kdac5a2_1"><rect x="310.67" y="86.5" width="258.67" height="314.43" rx="4"/></clipPath>
+<clipPath id="kdac5a2_2"><rect x="599.33" y="86.5" width="258.67" height="314.43" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Box-Jenkins方法</text>
+<rect x="14" y="56" width="274.67" height="344.93" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="49" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >识</tspan><tspan >别</tspan><tspan >：</tspan><tspan >ACF</tspan><tspan >/</tspan><tspan >PACF</tspan><tspan > </tspan><tspan >定</tspan><tspan >阶</tspan><tspan >并</tspan><tspan >比</tspan><tspan >较</tspan><tspan >信</tspan><tspan >息</tspan><tspan >准</tspan></text>
+<text x="48" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >则</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="344.93" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >估计：MLE 或条件最小二乘</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="344.93" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >诊断：残差白噪声检验，循环推进</tspan></text>
+<g clip-path="url(#kdac5a2_0)"><g transform="translate(22 105)"><text x="129.33" y="9.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >Box–Jenkins：识别 → 估计 → 诊断 → 预测</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >第一步：由 ACF/PACF 定 p,d,q 阶数</tspan></text>
+<text x="40" y="95.08" text-anchor="start" font-size="7.2" fill="#2F6FD0"><tspan >ACF 拖尾</tspan></text>
+<rect x="98" y="82" width="12" height="22" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="118" y="90" width="12" height="14" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="138" y="92" width="12" height="12" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="158" y="94" width="12" height="10" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="178" y="95" width="12" height="9" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.8"/>
+<text x="40" y="129.08" text-anchor="start" font-size="7.2" fill="#E07B1F"><tspan >PACF 截尾</tspan></text>
+<rect x="98" y="112" width="12" height="26" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.8"/>
+<rect x="118" y="122" width="12" height="16" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.8"/>
+<rect x="138" y="134" width="12" height="4" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.8"/>
+<rect x="158" y="135" width="12" height="3" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.8"/>
+<rect x="178" y="136" width="12" height="2" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.8"/>
+<text x="129.33" y="162.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >阶数选择还需 AIC/BIC 比较</tspan></text>
+<rect x="8" y="174" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="192.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >识别阶段确定候选模型</tspan></text>
+<text x="129.33" y="234.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >结合信息准则选模型</tspan></text>
+<text x="129.33" y="256.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >诊断不满意回到识别</tspan></text>
+<text x="129.33" y="279.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >Box-Jenkins 是循环方法论</tspan></text></g></g>
+<g clip-path="url(#kdac5a2_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >第二步：参数估计</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.16" text-anchor="middle" font-size="7.7" fill="#1F2933" font-weight="600"><tspan >最大似然或条件最小二乘估计系数</tspan></text>
+<rect x="22" y="74" width="206" height="42" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="123" y="95.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >MLE / 条件最小二乘</tspan></text>
+<text x="123" y="112.54" text-anchor="middle" font-size="7.6" fill="#E07B1F"><tspan >估计 φ、θ 等参数</tspan></text>
+<text x="129.33" y="146.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >条件最小二乘只优化条件似然</tspan></text>
+<text x="129.33" y="168.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >MLE 用全部似然更精确</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >参数估计靠优化似然</tspan></text>
+<text x="129.33" y="240.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >参数必须满足平稳/可逆约束</tspan></text>
+<text x="129.33" y="262.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >估计后进入诊断环节</tspan></text>
+<text x="129.33" y="285.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >估计与模型选择联合进行</tspan></text></g></g>
+<g clip-path="url(#kdac5a2_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >第三步：诊断与预测</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >检验残差是否为白噪声</tspan></text>
+<rect x="20" y="76" width="206" height="42" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="123" y="97.05" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >残差白噪声 ⇒ 模型合格</tspan></text>
+<text x="123" y="114.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >可进入预测</tspan></text>
+<text x="129.33" y="148.88" text-anchor="middle" font-size="8" fill="#E07B1F" font-weight="600"><tspan >残差仍有结构 ⇒ 回识别调阶</tspan></text>
+<rect x="8" y="160" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="178.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >诊断残差决定是否重新定阶</tspan></text>
+<text x="129.33" y="220.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >循环直至残差无规律</tspan></text>
+<text x="129.33" y="242.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >最后用条件期望预测</tspan></text>
+<text x="129.33" y="264.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >四环节循环是时间序列方法论</tspan></text></g></g>
+</svg>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 397" width="880" height="397" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>随机积分表示定理</title>
+<defs>
+<clipPath id="k120861_0"><rect x="22" y="86.5" width="258.67" height="297.08" rx="4"/></clipPath>
+<clipPath id="k120861_1"><rect x="310.67" y="86.5" width="258.67" height="297.08" rx="4"/></clipPath>
+<clipPath id="k120861_2"><rect x="599.33" y="86.5" width="258.67" height="297.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">随机积分表示定理</text>
+<rect x="14" y="56" width="274.67" height="327.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >鞅可表为 Itô 积分</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="327.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >M</tspan><tspan font-size="9.1" dy="2.6">t</tspan><tspan dy="-2.6"> = M</tspan><tspan font-size="9.1" dy="2.6">0</tspan><tspan dy="-2.6"> + ∫ φ</tspan><tspan font-size="9.1" dy="2.6">s</tspan><tspan dy="-2.6"> dW</tspan><tspan font-size="9.1" dy="2.6">s</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="327.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对冲复制与市场完备性</tspan></text>
+<g clip-path="url(#k120861_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >布朗运动生成的流下</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.05" text-anchor="middle" font-size="7" fill="#1F2933" font-weight="600"><tspan >任何鞅都可表示为布朗运动的 Itô 积分</tspan></text>
+<rect x="14" y="98" width="66" height="38" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="47" y="111.33" text-anchor="middle" font-size="6.2" fill="#2F6FD0" font-weight="600"><tspan >布朗流</tspan></text>
+<text x="47" y="127.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0"><tspan >F</tspan><tspan font-size="4.06" dy="1.16">t</tspan></text>
+<line x1="82" y1="117" x2="90.8" y2="117" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="94,117 90,115.2 90,118.8" fill="#6B7280"/>
+<rect x="96" y="98" width="66" height="38" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="129" y="111.33" text-anchor="middle" font-size="6.2" fill="#E07B1F" font-weight="600"><tspan >鞅 M</tspan><tspan font-size="4.34" dy="1.24">t</tspan></text>
+<line x1="164" y1="117" x2="172.8" y2="117" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="176,117 172,115.2 172,118.8" fill="#6B7280"/>
+<rect x="178" y="98" width="52" height="38" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="204" y="110.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >Itô 积分</tspan></text>
+<text x="129.33" y="156.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >在布朗流下鞅不神秘</tspan></text>
+<rect x="8" y="168" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="186.09" text-anchor="middle" font-size="7.3" fill="#1F2933" font-weight="600"><tspan >布朗流让鞅可表为随机积分</tspan></text>
+<text x="129.33" y="228.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >流由布朗运动历史生成</tspan></text>
+<text x="129.33" y="250.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >鞅捕捉公平随机部分</tspan></text>
+<text x="129.33" y="272.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >Itô 积分给出表示工具</tspan></text></g></g>
+<g clip-path="url(#k120861_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >表示定理：M</tspan><tspan font-size="6.3" dy="1.8">t</tspan><tspan dy="-1.8"> = M</tspan><tspan font-size="6.3" dy="1.8">0</tspan><tspan dy="-1.8"> + ∫ φ dW</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="5.6" dy="1.6">t</tspan><tspan dy="-1.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-size="5.6" dy="1.6">0</tspan><tspan dy="-1.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+∫</tspan><tspan font-size="5.6" dy="1.6">0</tspan><tspan font-size="5.6" dy="-4.96">t</tspan><tspan dy="3.36" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="5.6" dy="1.6">s</tspan><tspan dy="-1.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dW</tspan><tspan font-size="5.6" dy="1.6">s</tspan></text>
+<text x="129.33" y="80.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="5.46" dy="1.56">s</tspan><tspan dy="-1.56"> 是适应可料过程</tspan></text>
+<line x1="52" y1="148" x2="210" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="54" y1="124" x2="206" y2="124" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polyline points="64,124 78,116 92,128 106,118 120,130 134,120 148,126 162,114 176,122 190,116 200,120" fill="none" stroke="#2F6FD0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="184" y="109.5" text-anchor="middle" font-size="6.4" fill="#2F6FD0" font-weight="600"><tspan >M</tspan><tspan font-size="4.48" dy="1.28">t</tspan></text>
+<text x="129.33" y="164.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >初值加随机积分表示整个鞅</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.09" text-anchor="middle" font-size="7.3" fill="#1F2933" font-weight="600"><tspan >M</tspan><tspan font-size="5.11" dy="1.46">t</tspan><tspan dy="-1.46"> 由初值与随机积分构成</tspan></text>
+<text x="129.33" y="236.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >M</tspan><tspan font-size="5.46" dy="1.56">0</tspan><tspan dy="-1.56"> 是可测初值</tspan></text>
+<text x="129.33" y="258.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >φ</tspan><tspan font-size="5.18" dy="1.48">s</tspan><tspan dy="-1.48"> 由鞅的方差结构确定</tspan></text>
+<text x="129.33" y="280.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >表示唯一到不可区分</tspan></text></g></g>
+<g clip-path="url(#k120861_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >市场完备性的数学依据</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.08" text-anchor="middle" font-size="7.2" fill="#1F2933" font-weight="600"><tspan >任何衍生品价格都能用对冲策略复制</tspan></text>
+<rect x="18" y="92" width="98" height="40" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="67" y="105.33" text-anchor="middle" font-size="6.2" fill="#2F6FD0" font-weight="600"><tspan >衍生品 payoff</tspan></text>
+<text x="67" y="123.85" text-anchor="middle" font-size="6.8" fill="#2F6FD0"><tspan >H</tspan><tspan font-size="4.76" dy="1.36">T</tspan></text>
+<text x="128" y="117.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >=</tspan></text>
+<rect x="140" y="92" width="94" height="40" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="187" y="105.68" text-anchor="middle" font-size="6.6" fill="#E07B1F" font-weight="600"><tspan >对冲组合</tspan></text>
+<text x="187" y="122.99" text-anchor="middle" font-size="5.8" fill="#E07B1F"><tspan >φ·S + bond</tspan></text>
+<text x="129.33" y="154.45" text-anchor="middle" font-size="7.5" fill="#6B7280"><tspan >表示定理给出复制权重 φ</tspan><tspan font-size="5.25" dy="1.5">s</tspan></text>
+<rect x="8" y="166" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="184.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >完备市场：任何收益都可复制</tspan></text>
+<text x="129.33" y="226.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >φ</tspan><tspan font-size="5.46" dy="1.56">s</tspan><tspan dy="-1.56"> 就是动态对冲比例</tspan></text>
+<text x="129.33" y="248.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >布朗流下市场是完备的</tspan></text>
+<text x="129.33" y="270.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >表示定理是定价理论基石</tspan></text></g></g>
+</svg>

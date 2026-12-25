@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 413" width="880" height="413" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3.3：Malliavin导数的基本性质（链式法则）</title>
+<defs>
+<clipPath id="k3049a1_0"><rect x="22" y="86.5" width="258.67" height="312.51" rx="4"/></clipPath>
+<clipPath id="k3049a1_1"><rect x="310.67" y="86.5" width="258.67" height="312.51" rx="4"/></clipPath>
+<clipPath id="k3049a1_2"><rect x="599.33" y="86.5" width="258.67" height="312.51" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3.3：Malliavin导数的基本性质（链式法则）</text>
+<rect x="14" y="56" width="274.67" height="343.01" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >光滑复合与梯度增长条件</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="343.01" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >柱函数上逐项求偏导</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="343.01" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >继承经典链式法则</tspan></text>
+<g clip-path="url(#k3049a1_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >定理 3.3：Malliavin 链式法则条件</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.02" text-anchor="middle" font-size="6.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">φ∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="4.76" dy="-2.86">1</tspan><tspan dy="2.86" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,  |∇φ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)|≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1+‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖)</tspan></text>
+<text x="129.33" y="80.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >φ 光滑且梯度线性增长</tspan></text>
+<rect x="4" y="92" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="110.06" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="4.97" dy="1.42">i</tspan><tspan dy="-1.42" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈𝔻</tspan><tspan font-size="4.97" dy="-2.98">1,2</tspan><tspan dy="2.98">（Malliavin 可微）</tspan></text>
+<rect x="14" y="148" width="70" height="36" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="49" y="162.85" text-anchor="middle" font-size="6.8" fill="#2F6FD0" font-weight="600"><tspan >F</tspan><tspan font-size="4.76" dy="1.36">i</tspan></text>
+<line x1="86" y1="166" x2="94.8" y2="166" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="98,166 94,164.2 94,167.8" fill="#6B7280"/>
+<rect x="100" y="148" width="66" height="36" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="133" y="162.68" text-anchor="middle" font-size="6.6" fill="#E07B1F" font-weight="600"><tspan >φ(F)</tspan></text>
+<line x1="168" y1="166" x2="176.8" y2="166" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="180,166 176,164.2 176,167.8" fill="#6B7280"/>
+<rect x="182" y="148" width="46" height="36" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="205" y="162.33" text-anchor="middle" font-size="6.2" fill="#2E9E5B" font-weight="600"><tspan >实值</tspan></text>
+<text x="129.33" y="200.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >先保证 F</tspan><tspan font-size="5.32" dy="1.52">i</tspan><tspan dy="-1.52"> 可微、φ 光滑</tspan></text>
+<rect x="8" y="212" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="230.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >条件保证复合可微</tspan></text>
+<text x="129.33" y="272.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >φ 属于 C¹</tspan></text>
+<text x="129.33" y="294.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >梯度至多线性增长</tspan></text></g></g>
+<g clip-path="url(#k3049a1_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >证明：柱函数逐项求偏导</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.09" text-anchor="middle" font-size="7.3" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="5.11" dy="1.46">i</tspan><tspan dy="-1.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="5.11" dy="1.46">i</tspan><tspan dy="-1.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">W</tspan><tspan font-size="5.11" dy="1.46">s₁</tspan><tspan dy="-1.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">W</tspan><tspan font-size="5.11" dy="1.46">sₘ</tspan><tspan dy="-1.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="4" y="64" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="82.05" text-anchor="middle" font-size="7" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-size="4.9" dy="1.4">t</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="4.9" dy="1.4">i</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∑</tspan><tspan font-size="4.9" dy="1.4">j</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂</tspan><tspan font-size="4.9" dy="1.4">j</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="4.9" dy="1.4">i</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> 1</tspan><tspan font-size="4.9" dy="1.4">[0,sⱼ]</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="114.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >逐项偏导得 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-size="5.32" dy="1.52">t</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="5.32" dy="1.52">i</tspan></text>
+<rect x="18" y="130" width="90" height="34" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="63" y="144.68" text-anchor="middle" font-size="6.6" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂</tspan><tspan font-size="4.62" dy="1.32">i</tspan><tspan dy="-1.32" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">φ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="120" y="147.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >×</tspan></text>
+<rect x="134" y="130" width="94" height="34" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="181" y="144.85" text-anchor="middle" font-size="6.8" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-size="4.76" dy="1.36">t</tspan><tspan dy="-1.36" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="4.76" dy="1.36">i</tspan></text>
+<text x="129.33" y="180.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >对各分量套标准链式法则</tspan></text>
+<rect x="8" y="192" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="210.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >柱函数上逐项求偏导</tspan></text>
+<text x="129.33" y="252.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >先写出每个 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-size="5.39" dy="1.54">t</tspan><tspan dy="-1.54" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="5.39" dy="1.54">i</tspan></text>
+<text x="129.33" y="274.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >再按经典链式法则组合</tspan></text>
+<text x="129.33" y="296.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >柱函数情形证明完成</tspan></text></g></g>
+<g clip-path="url(#k3049a1_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >链式法则：继承经典求导规律</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.08" text-anchor="middle" font-size="7.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-size="5.04" dy="1.44">t</tspan><tspan dy="-1.44" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">φ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=∑</tspan><tspan font-size="5.04" dy="1.44">i=1</tspan><tspan font-size="5.04" dy="-4.46">n</tspan><tspan dy="3.02" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∂</tspan><tspan font-size="5.04" dy="1.44">i</tspan><tspan dy="-1.44" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">φ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">) </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan><tspan font-size="5.04" dy="1.44">t</tspan><tspan dy="-1.44" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="5.04" dy="1.44">i</tspan></text>
+<text x="129.33" y="80.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >形式与普通多元链式法则相同</tspan></text>
+<line x1="122" y1="94" x2="56" y2="104" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="122" y1="94" x2="124" y2="104" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="122" y1="94" x2="192" y2="104" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<rect x="26" y="106" width="60" height="30" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="56" y="118.64" text-anchor="middle" font-size="5.4" fill="#2F6FD0" font-weight="600"><tspan >∂₁φ D</tspan><tspan font-size="3.78" dy="1.08">t</tspan><tspan dy="-1.08">F₁</tspan></text>
+<rect x="94" y="106" width="60" height="30" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="124" y="118.64" text-anchor="middle" font-size="5.4" fill="#2E9E5B" font-weight="600"><tspan >∂₂φ D</tspan><tspan font-size="3.78" dy="1.08">t</tspan><tspan dy="-1.08">F₂</tspan></text>
+<rect x="162" y="106" width="60" height="30" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="192" y="118.64" text-anchor="middle" font-size="5.4" fill="#E07B1F" font-weight="600"><tspan >∂₃φ D</tspan><tspan font-size="3.78" dy="1.08">t</tspan><tspan dy="-1.08">F₃</tspan></text>
+<text x="129.33" y="154.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >每个分量贡献一项</tspan></text>
+<rect x="8" y="166" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="184.08" text-anchor="middle" font-size="7.2" fill="#1F2933" font-weight="600"><tspan >Malliavin 导数继承链式法则</tspan></text>
+<text x="129.33" y="226.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >经典求导规律照常使用</tspan></text>
+<text x="129.33" y="248.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >可迭代计算高阶导数</tspan></text>
+<text x="129.33" y="270.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >链式法则是计算基石</tspan></text></g></g>
+</svg>

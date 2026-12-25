@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3</title>
+<defs>
+<clipPath id="k5f412f_0"><rect x="22" y="86.5" width="258.67" height="290.07" rx="4"/></clipPath>
+<clipPath id="k5f412f_1"><rect x="310.67" y="86.5" width="258.67" height="290.07" rx="4"/></clipPath>
+<clipPath id="k5f412f_2"><rect x="599.33" y="86.5" width="258.67" height="290.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Buchberger 准则</text>
+<rect x="14" y="56" width="274.67" height="320.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：G 生成理想 I 与单项式序</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="320.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >操作：所有 S-多项式约化</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="320.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：余式全零 ⇔ G 是 Gröbner 基</tspan></text>
+<g clip-path="url(#k5f412f_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >Buchberger 准则：判断 Gröbner 基</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-size="5.6" dy="1.6">1</tspan><tspan dy="-1.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-size="5.6" dy="1.6">t</tspan><tspan dy="-1.6">}，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=⟨ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟩</tspan><tspan >，序固定</tspan></text>
+<text x="129.33" y="80.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >G 已生成理想 I</tspan></text>
+<text x="129.33" y="102.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >要判断它是否为 Gröbner 基</tspan></text>
+<rect x="8" y="114" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="132.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >固定生成元集合与单项式序</tspan></text>
+<text x="129.33" y="174.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >只需检查有限对 S-多项式</tspan></text>
+<text x="129.33" y="196.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >不用检验无穷多个理想元素</tspan></text>
+<text x="129.33" y="219.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >准则把判定变有限计算</tspan></text></g></g>
+<g clip-path="url(#k5f412f_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >对每一对计算 S-多项式并约化</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.08" text-anchor="middle" font-size="7.2" fill="#1F2933" font-weight="600"><tspan >对 i≠j，计算 S(g</tspan><tspan font-size="5.04" dy="1.44">i</tspan><tspan dy="-1.44">,g</tspan><tspan font-size="5.04" dy="1.44">j</tspan><tspan dy="-1.44">) 再对 G 约化</tspan></text>
+<rect x="98" y="80" width="17" height="14" rx="2" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.6"/>
+<rect x="118" y="80" width="17" height="14" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.6"/>
+<rect x="138" y="80" width="17" height="14" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.6"/>
+<rect x="98" y="98" width="17" height="14" rx="2" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.6"/>
+<rect x="118" y="98" width="17" height="14" rx="2" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.6"/>
+<rect x="138" y="98" width="17" height="14" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.6"/>
+<rect x="98" y="116" width="17" height="14" rx="2" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.6"/>
+<rect x="118" y="116" width="17" height="14" rx="2" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.6"/>
+<rect x="138" y="116" width="17" height="14" rx="2" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.6"/>
+<text x="129.33" y="156.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >每一对都要算余式看是否为零</tspan></text>
+<rect x="8" y="168" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="186.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >S-多项式约化是判据核心</tspan></text>
+<text x="129.33" y="228.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >只需处理上三角配对</tspan></text>
+<text x="129.33" y="250.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >有限次约化检查</tspan></text>
+<text x="129.33" y="273.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >准则把无限检查变有限</tspan></text></g></g>
+<g clip-path="url(#k5f412f_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >余式全零是充要条件</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.07" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">reduce</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-size="4.97" dy="1.42">i</tspan><tspan dy="-1.42" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-size="4.97" dy="1.42">j</tspan><tspan dy="-1.42" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">),</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=0 ∀ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≠ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">j</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟺ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan > 是 GB</tspan></text>
+<rect x="20" y="74" width="206" height="42" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="123" y="95.05" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >所有配对余式为 0</tspan></text>
+<text x="123" y="111.85" text-anchor="middle" font-size="6.8" fill="#2E9E5B"><tspan >则任意 f∈I 的首项被某 LT(g</tspan><tspan font-size="4.76" dy="1.36">i</tspan><tspan dy="-1.36">) 整除</tspan></text>
+<text x="129.33" y="148.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >这是 Buchberger 准则的充分性</tspan></text>
+<rect x="8" y="160" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="178.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >Buchberger 准则：有限判定法</tspan></text>
+<text x="129.33" y="220.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >准则让 Buchberger 算法有终止判据</tspan></text>
+<text x="129.33" y="242.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >Gröbner 基判定彻底算法化</tspan></text>
+<text x="129.33" y="264.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >准则证明只需多项式理想结构</tspan></text></g></g>
+</svg>

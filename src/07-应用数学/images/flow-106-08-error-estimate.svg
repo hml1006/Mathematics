@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 404" width="880" height="404" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>误差估计</title>
+<defs>
+<clipPath id="ke7b069_0"><rect x="22" y="86.5" width="258.67" height="304.07" rx="4"/></clipPath>
+<clipPath id="ke7b069_1"><rect x="310.67" y="86.5" width="258.67" height="304.07" rx="4"/></clipPath>
+<clipPath id="ke7b069_2"><rect x="599.33" y="86.5" width="258.67" height="304.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">误差估计</text>
+<rect x="14" y="56" width="274.67" height="334.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >先验：h 与 p 事前预报</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="334.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >后验：残差和跳跃指路</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="334.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >用途：自适应加密网格</tspan></text>
+<g clip-path="url(#ke7b069_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >先验误差估计：事前预报趋势</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="5.74" dy="1.64">h</tspan><tspan dy="-1.64" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ch</tspan><tspan font-size="5.74" dy="-3.44">p</tspan><tspan dy="3.44" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-size="5.74" dy="1.64">Hᵖ⁺¹</tspan></text>
+<line x1="50" y1="148" x2="50" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="148" x2="214" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="60,96 104,114 148,128 200,140" fill="none" stroke="#2F6FD0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140" y="114.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >O(h</tspan><tspan font-size="5.46" dy="-3.28">p</tspan><tspan dy="3.28">)</tspan></text>
+<text x="129.33" y="170.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >网格越小误差按 h</tspan><tspan font-size="5.6" dy="-3.36">p</tspan><tspan dy="3.36"> 下降</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >先验估计只依赖 h 与 p</tspan></text>
+<text x="129.33" y="242.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >多项式次数 p 决定收敛阶</tspan></text>
+<text x="129.33" y="264.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >先验估计预测整体趋势</tspan></text>
+<text x="129.33" y="287.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >光滑解时 h</tspan><tspan font-size="5.95" dy="-3.57">p</tspan><tspan dy="3.57"> 收敛</tspan></text></g></g>
+<g clip-path="url(#ke7b069_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.34" text-anchor="middle" font-size="9.7" fill="#6B7280"><tspan >后验误差估计：算出解再判断</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >用残差与梯度跳跃判断局部误差</tspan></text>
+<rect x="64" y="82" width="28" height="22" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="64" y="108" width="28" height="22" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="64" y="134" width="28" height="22" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="96" y="82" width="28" height="22" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="96" y="108" width="28" height="22" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="96" y="134" width="28" height="22" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="128" y="82" width="28" height="22" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="128" y="108" width="28" height="22" rx="3" fill="#f9e5e5" stroke="#D14343" stroke-width="0.9"/>
+<rect x="128" y="134" width="28" height="22" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="160" y="82" width="28" height="22" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="160" y="108" width="28" height="22" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="160" y="134" width="28" height="22" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="156" y="105.19" text-anchor="middle" font-size="7.2" fill="#D14343" font-weight="600"><tspan >误差大</tspan></text>
+<text x="129.33" y="164.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >每个单元有自己的误差指示子</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >后验估计指出误差大的位置</tspan></text>
+<text x="129.33" y="236.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >残差：方程不满足程度</tspan></text>
+<text x="129.33" y="258.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >跳跃：跨单元梯度不连续</tspan></text>
+<text x="129.33" y="281.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >后验估计驱动自适应</tspan></text></g></g>
+<g clip-path="url(#ke7b069_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >用途：自适应网格细化</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >误差大的单元细化，小的保留</tspan></text>
+<polygon points="54,80 130,80 190,80 190,148 124,148 54,148" fill="none" stroke="#2F6FD0" stroke-width="1.3"/>
+<rect x="124" y="80" width="66" height="68" rx="0" fill="#faecec" stroke="#D14343" stroke-width="1.2" stroke-dasharray="3 2"/>
+<line x1="157" y1="80" x2="157" y2="148" stroke="#D14343" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="124" y1="114" x2="190" y2="114" stroke="#D14343" stroke-width="1.1" stroke-linecap="round"/>
+<text x="157" y="76.36" text-anchor="middle" font-size="7.4" fill="#D14343" font-weight="600"><tspan >局部细化</tspan></text>
+<text x="129.33" y="168.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >算力集中在误差最大处</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >自适应加密以少算多</tspan></text>
+<text x="129.33" y="240.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >错误被均匀化在粗网格上</tspan></text>
+<text x="129.33" y="262.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >显著降低自由度规模</tspan></text>
+<text x="129.33" y="285.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >自适应有限元是工程法宝</tspan></text></g></g>
+</svg>

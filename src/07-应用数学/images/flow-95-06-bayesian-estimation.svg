@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 409" width="880" height="409" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>贝叶斯估计</title>
+<defs>
+<clipPath id="k036f8d_0"><rect x="22" y="86.5" width="258.67" height="309.22" rx="4"/></clipPath>
+<clipPath id="k036f8d_1"><rect x="310.67" y="86.5" width="258.67" height="309.22" rx="4"/></clipPath>
+<clipPath id="k036f8d_2"><rect x="599.33" y="86.5" width="258.67" height="309.22" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">贝叶斯估计</text>
+<rect x="14" y="56" width="274.67" height="339.72" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >后验均值：平方损失下最优</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="339.72" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >后验中位数：绝对损失下最优</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="339.72" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >后验众数 MAP：0-1 损失</tspan></text>
+<g clip-path="url(#k036f8d_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >点估计一：后验均值（重心）</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ̂</tspan><tspan font-size="5.74" dy="1.64">PM</tspan><tspan dy="-1.64" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=𝔼[θ∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan></text>
+<text x="129.33" y="78.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >后验分布的重心</tspan></text>
+<line x1="52" y1="146" x2="210" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<path d="M58 144 C61.33 142 71.33 137 78 132 C84.67 127 91.33 119.67 98 114 C104.67 108.33 111.33 101.33 118 98 C124.67 94.67 131.33 93.33 138 94 C144.67 94.67 151.33 98 158 102 C164.67 106 171.33 112.67 178 118 C184.67 123.33 194.67 131.33 198 134" fill="none" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="134" y1="96" x2="134" y2="146" stroke="#D14343" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 2"/>
+<circle cx="134" cy="96" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="152" y="98.19" text-anchor="middle" font-size="7.2" fill="#D14343" font-weight="600"><tspan >均值</tspan></text>
+<text x="129.33" y="164.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >平方损失下最优</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >后验均值 = 后验重心</tspan></text>
+<text x="129.33" y="236.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >平方损失放大偏差惩罚</tspan></text>
+<text x="129.33" y="258.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >均值对尾部敏感</tspan></text>
+<text x="129.33" y="280.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >平方损失选后验均值</tspan></text></g></g>
+<g clip-path="url(#k036f8d_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.34" text-anchor="middle" font-size="9.7" fill="#6B7280"><tspan >点估计二：后验中位数</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ̂</tspan><tspan font-size="5.46" dy="1.56">PMd</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">median</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(π(θ∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))</tspan></text>
+<text x="129.33" y="78.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >后验面积对半分</tspan></text>
+<line x1="52" y1="146" x2="210" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,144.69 61,144.24 64,143.68 67,142.98 70,142.11 73,141.05 76,139.77 79,138.27 82,136.53 85,134.53 88,132.28 91,129.79 94,127.09 97,124.2 100,121.19 103,118.1 106,115.01 109,112.01 112,109.17 115,106.58 118,104.33 121,102.49 124,101.12 127,100.28 130,100 133,100.28 136,101.12 139,102.49 142,104.33 145,106.58 148,109.17 151,112.01 154,115.01 157,118.1 160,121.19 163,124.2 166,127.09 169,129.79 172,132.28 175,134.53 178,136.53 181,138.27 184,139.77 187,141.05 190,142.11 193,142.98 196,143.68 199,144.24 202,144.69" fill="none" stroke="#2F6FD0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="130" y1="100" x2="130" y2="146" stroke="#D14343" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 2"/>
+<circle cx="130" cy="100" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="96" y="159.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >左 50%</tspan></text>
+<text x="150" y="159.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >右 50%</tspan></text>
+<text x="129.33" y="176.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >绝对损失下最优</tspan></text>
+<rect x="8" y="188" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="206.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >后验中位数 = 面积平分点</tspan></text>
+<text x="129.33" y="248.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >绝对损失不放大极端误差</tspan></text>
+<text x="129.33" y="270.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >中位数对异常后验更稳</tspan></text>
+<text x="129.33" y="292.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >绝对损失选后验中位数</tspan></text></g></g>
+<g clip-path="url(#k036f8d_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >点估计三：后验众数（MAP）</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ̂</tspan><tspan font-size="5.46" dy="1.56">MAP</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">argmax</tspan><tspan font-size="5.46" dy="1.56">θ</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">π(θ∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="78.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >后验峰顶</tspan></text>
+<line x1="52" y1="148" x2="210" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<path d="M58 144 C60.67 140.67 68.67 130.33 74 124 C79.33 117.67 85 111.67 90 106 C95 100.33 99.33 90 104 90 C108.67 90 113.33 99.67 118 106 C122.67 112.33 127.33 127.33 132 128 C136.67 128.67 141.33 115.33 146 110 C150.67 104.67 155.33 96 160 96 C164.67 96 169 104 174 110 C179 116 185.33 126.33 190 132 C194.67 137.67 200 142 202 144" fill="none" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="104" y1="90" x2="104" y2="148" stroke="#D14343" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 2"/>
+<circle cx="104" cy="90" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="116" y="90.02" text-anchor="middle" font-size="7" fill="#D14343" font-weight="600"><tspan >全局峰顶</tspan></text>
+<text x="129.33" y="166.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >0-1 损失下最优</tspan></text>
+<rect x="8" y="178" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="196.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >MAP = 后验密度最大点</tspan></text>
+<text x="129.33" y="238.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >只取峰顶，丢弃形状信息</tspan></text>
+<text x="129.33" y="260.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >MAP 依赖参数化方式</tspan></text>
+<text x="129.33" y="282.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >0-1 损失选后验众数</tspan></text></g></g>
+</svg>

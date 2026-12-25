@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 416" width="880" height="416" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>单元分析与整体组装</title>
+<defs>
+<clipPath id="k9b847f_0"><rect x="22" y="86.5" width="258.67" height="315.93" rx="4"/></clipPath>
+<clipPath id="k9b847f_1"><rect x="310.67" y="86.5" width="258.67" height="315.93" rx="4"/></clipPath>
+<clipPath id="k9b847f_2"><rect x="599.33" y="86.5" width="258.67" height="315.93" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">单元分析与整体组装</text>
+<rect x="14" y="56" width="274.67" height="346.43" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >单元分析：先算局部矩阵</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="346.43" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >映射：局部到全局自由度</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="346.43" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >组装：共享节点累加贡献</tspan></text>
+<g clip-path="url(#k9b847f_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >单元分析：在单元 K 上算局部量</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-size="5.32" dy="-3.19">(e)</tspan><tspan font-size="5.32" dy="4.71">ij</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∫</tspan><tspan font-size="5.32" dy="1.52">K</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∇ϕ</tspan><tspan font-size="5.32" dy="-3.19">(e)</tspan><tspan font-size="5.32" dy="4.71">j</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">·∇ϕ</tspan><tspan font-size="5.32" dy="-3.19">(e)</tspan><tspan font-size="5.32" dy="4.71">i</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan></text>
+<polygon points="96,84 190,106 132,160" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.3"/>
+<circle cx="96" cy="84" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="190" cy="106" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="132" cy="160" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="129" y="182.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >在单个单元上计算局部矩阵</tspan></text>
+<rect x="8" y="194" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="212.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >单元分析得到局部刚度矩阵</tspan></text>
+<text x="129.33" y="254.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >局部矩阵很小且规则</tspan></text>
+<text x="129.33" y="276.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >可在参考单元上统一计算</tspan></text>
+<text x="129.33" y="299.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >单元分析是并行友好的</tspan></text></g></g>
+<g clip-path="url(#k9b847f_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >节点映射：局部到全局</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >由单元与全局自由度对应关系搬运贡献</tspan></text>
+<circle cx="66" cy="90" r="13" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="66" y="91.17" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >1</tspan></text>
+<circle cx="120" cy="90" r="13" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="120" y="91.17" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >2</tspan></text>
+<circle cx="93" cy="130" r="13" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="93" y="131.17" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >3</tspan></text>
+<line x1="146" y1="110" x2="172.8" y2="110" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="176,110 172,108.2 172,111.8" fill="#6B7280"/>
+<text x="160" y="104.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >映射</tspan></text>
+<circle cx="200" cy="82" r="13" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1"/>
+<text x="200" y="83.17" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >4</tspan></text>
+<circle cx="222" cy="108" r="13" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1"/>
+<text x="222" y="109.17" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >7</tspan></text>
+<circle cx="190" cy="136" r="13" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1"/>
+<text x="190" y="137.17" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >9</tspan></text>
+<text x="129.33" y="172.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >局部自由度映到全局自由度</tspan></text>
+<rect x="8" y="184" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="202.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >映射矩阵把局部贡献搬到全局</tspan></text>
+<text x="129.33" y="244.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >映射由网格拓扑决定</tspan></text>
+<text x="129.33" y="266.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >节点编号对应关系很清楚</tspan></text></g></g>
+<g clip-path="url(#k9b847f_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >整体组装：共享节点累加</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >共享节点处各单元贡献相加</tspan></text>
+<polygon points="58,86 128,86 94,136" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.1"/>
+<polygon points="128,86 198,86 162,136" fill="#fbede0" stroke="#E07B1F" stroke-width="1.1"/>
+<circle cx="58" cy="86" r="5.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="128" cy="86" r="5.2" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="198" cy="86" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="94" cy="136" r="5.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="162" cy="136" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="128" y="84.36" text-anchor="middle" font-size="7.4" fill="#2E9E5B" font-weight="600"><tspan >共享节点</tspan></text>
+<text x="129.33" y="160.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >相邻单元共享节点贡献累加</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >组装得到全局稀疏矩阵与载荷</tspan></text>
+<text x="129.33" y="232.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >全局刚度矩阵由局部矩阵拼成</tspan></text>
+<text x="129.33" y="254.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >载荷向量同样组装</tspan></text>
+<text x="129.33" y="276.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >单元分析 + 组装 = 有限元离散</tspan></text></g></g>
+</svg>

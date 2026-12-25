@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 401" width="880" height="401" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>解的存在唯一性</title>
+<defs>
+<clipPath id="keb391a_0"><rect x="22" y="86.5" width="258.67" height="301.08" rx="4"/></clipPath>
+<clipPath id="keb391a_1"><rect x="310.67" y="86.5" width="258.67" height="301.08" rx="4"/></clipPath>
+<clipPath id="keb391a_2"><rect x="599.33" y="86.5" width="258.67" height="301.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">解的存在唯一性</text>
+<rect x="14" y="56" width="274.67" height="331.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >不是任意 SDE 都有解</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="331.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Lipschitz 条件管差距</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="331.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >线性增长防爆破，得唯一强解</tspan></text>
+<g clip-path="url(#keb391a_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >不是任意 SDE 都有解</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >需要对漂移 μ 与扩散 σ 施加条件</tspan></text>
+<line x1="52" y1="132" x2="122" y2="132" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="52" y1="132" x2="52" y2="82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,128 78,120 94,108 106,90 112,78" fill="none" stroke="#D14343" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="150" y1="132" x2="212" y2="132" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="150" y1="132" x2="150" y2="82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="156,128 172,118 186,104 198,88 206,82" fill="none" stroke="#2F6FD0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="156,128 172,120 186,114 198,106 206,102" fill="none" stroke="#E07B1F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="88" y="141.5" text-anchor="middle" font-size="6.4" fill="#D14343"><tspan >爆破解</tspan></text>
+<text x="180" y="141.5" text-anchor="middle" font-size="6.4" fill="#E07B1F"><tspan >多解</tspan></text>
+<rect x="8" y="156" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="174.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >无条件下解可能不存在</tspan></text>
+<text x="129.33" y="216.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >系数增长太快会爆破解</tspan></text>
+<text x="129.33" y="238.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >系数不光滑可能不唯一</tspan></text>
+<text x="129.33" y="260.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >于是需要存在唯一性条件</tspan></text></g></g>
+<g clip-path="url(#keb391a_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan >Lipschitz 条件：相邻入力差距受控</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.96" text-anchor="middle" font-size="6.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|μ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)-μ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)|+|σ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)-σ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)|≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan></text>
+<text x="129.33" y="82.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >相邻两点的系数差不超过距离的 K 倍</tspan></text>
+<line x1="52" y1="146" x2="208" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="52" y1="146" x2="52" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="130" y1="116" x2="86" y2="146" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="130" y1="116" x2="174" y2="86" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polyline points="82,134 108,124 130,116 158,104 182,90" fill="none" stroke="#2F6FD0" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="116" r="3.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="156" y="95.5" text-anchor="middle" font-size="6.4" fill="#6B7280"><tspan >斜率 ≤ K</tspan></text>
+<text x="129.33" y="166.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >输入相差不远，输出也不会远</tspan></text>
+<rect x="8" y="178" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="196.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >Lipschitz 保证解唯一</tspan></text>
+<text x="129.33" y="238.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >K 是 Lipschitz 常数</tspan></text>
+<text x="129.33" y="260.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >对 μ 与 σ 同时要求</tspan></text>
+<text x="129.33" y="282.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >Lipschitz 是 Picard 迭代基础</tspan></text></g></g>
+<g clip-path="url(#keb391a_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan >线性增长防爆破，存在唯一强解</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|μ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)|+|σ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)|≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1+|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|)</tspan></text>
+<text x="129.33" y="80.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >线性增长条件防止解爆走</tspan></text>
+<line x1="52" y1="148" x2="208" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="52" y1="148" x2="52" y2="88" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,138 196,98" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58,138 110,132 150,118 176,98 190,82" fill="none" stroke="#D14343" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="144" y="95.33" text-anchor="middle" font-size="6.2" fill="#D14343"><tspan >超线性</tspan></text>
+<text x="92" y="127.33" text-anchor="middle" font-size="6.2" fill="#2F6FD0"><tspan >线性界</tspan></text>
+<text x="129.33" y="168.45" text-anchor="middle" font-size="7.5" fill="#6B7280"><tspan >超线性增长会越过线性界爆破</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198" text-anchor="middle" font-size="6.7" fill="#1F2933" font-weight="600"><tspan >线性增长 + Lipschitz ⇒ 唯一强解</tspan></text>
+<text x="129.33" y="240.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >两个条件缺一不可</tspan></text>
+<text x="129.33" y="262.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >解存在唯一且矩有界</tspan></text>
+<text x="129.33" y="284.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >存在唯一性让 SDE 可计算</tspan></text></g></g>
+</svg>

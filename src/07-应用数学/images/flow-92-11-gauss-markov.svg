@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 386" width="880" height="386" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3.1：Gauss-Markov 定理</title>
+<defs>
+<clipPath id="k81fd50_0"><rect x="22" y="86.5" width="258.67" height="286.07" rx="4"/></clipPath>
+<clipPath id="k81fd50_1"><rect x="310.67" y="86.5" width="258.67" height="286.07" rx="4"/></clipPath>
+<clipPath id="k81fd50_2"><rect x="599.33" y="86.5" width="258.67" height="286.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3.1：Gauss-Markov 定理</text>
+<rect x="14" y="56" width="274.67" height="316.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：OLS 是最优线性无偏估计</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="316.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >无偏：AX=I 约束</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="316.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >比较方差：OLS 最小，无需正态</tspan></text>
+<g clip-path="url(#k81fd50_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >Gauss–Markov：OLS 是 BLUE</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">β̂</tspan><tspan font-size="5.46" dy="1.56">OLS</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="5.46" dy="-3.28">⊤</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="5.46" dy="-3.28">-1</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="5.46" dy="-3.28">⊤</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan > 是 BLUE</tspan></text>
+<circle cx="90" cy="106" r="5.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="168" cy="106" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="90" y1="106" x2="168" y2="106" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<text x="90" y="99.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >OLS</tspan></text>
+<text x="168" y="98.19" text-anchor="middle" font-size="7.2" fill="#E07B1F"><tspan >其他线性无偏</tspan></text>
+<text x="129" y="128.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >方差比较</tspan></text>
+<text x="129.33" y="152.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >所有线性无偏估计中 OLS 方差最小</tspan></text>
+<rect x="8" y="164" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="182.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >BLUE：最佳线性无偏估计</tspan></text>
+<text x="129.33" y="224.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >线性性、无偏性、最小方差</tspan></text>
+<text x="129.33" y="246.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >三个词概括 OLS 优良性</tspan></text>
+<text x="129.33" y="268.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >Gauss-Markov 是回归理论支柱</tspan></text></g></g>
+<g clip-path="url(#k81fd50_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >线性估计无偏的条件</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">β̃=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">AY</tspan><tspan >，无偏需 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">AX</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-size="5.74" dy="1.64">p+1</tspan></text>
+<text x="129.33" y="80.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >E[AY]=AXβ=β 对所有 β 成立</tspan></text>
+<rect x="22" y="94" width="206" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="125" y="112.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[β̃]=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">AX</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">β=β</tspan></text>
+<text x="129.33" y="152.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >AX=I 是线性无偏的必要条件</tspan></text>
+<rect x="8" y="164" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="182.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >无偏性把估计矩阵约束为 AX=I</tspan></text>
+<text x="129.33" y="224.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >OLS 的 A=(XᵀX)⁻¹Xᵀ 满足</tspan></text>
+<text x="129.33" y="246.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >其他线性无偏估计也须满足</tspan></text>
+<text x="129.33" y="269.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >无偏约束是比较起点</tspan></text></g></g>
+<g clip-path="url(#k81fd50_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >比较方差：OLS 方差最小</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Var</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(β̃)-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Var</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(β̂</tspan><tspan font-size="5.18" dy="1.48">OLS</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 半正定</tspan></text>
+<rect x="20" y="76" width="206" height="42" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="123" y="96.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B" font-weight="600"><tspan >差值矩阵半正定 ⇒ OLS 方差更小</tspan></text>
+<text x="123" y="114.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >证明只用到二阶矩</tspan></text>
+<text x="129.33" y="148.88" text-anchor="middle" font-size="8" fill="#E07B1F" font-weight="600"><tspan >关键：不需要误差服从正态</tspan></text>
+<rect x="8" y="160" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="178.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >Gauss-Markov 不要求正态假设</tspan></text>
+<text x="129.33" y="220.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >只需经典线性模型二阶条件</tspan></text>
+<text x="129.33" y="242.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >正态只用于精确分布推断</tspan></text>
+<text x="129.33" y="264.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >Gauss-Markov 是 OLS 优良性保证</tspan></text></g></g>
+</svg>

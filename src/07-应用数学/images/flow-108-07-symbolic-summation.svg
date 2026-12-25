@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 388" width="880" height="388" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>符号求和</title>
+<defs>
+<clipPath id="k7214a3_0"><rect x="22" y="86.5" width="258.67" height="288.29" rx="4"/></clipPath>
+<clipPath id="k7214a3_1"><rect x="310.67" y="86.5" width="258.67" height="288.29" rx="4"/></clipPath>
+<clipPath id="k7214a3_2"><rect x="599.33" y="105" width="258.67" height="269.79" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">符号求和</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Gosper 算法、Zeilberger 算法</text>
+<rect x="14" y="56" width="274.67" height="318.79" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：超几何项的相邻比 bp</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="318.79" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Gosper：找差分闭形式 S</tspan><tspan font-size="9.1" dy="2.6">k+1</tspan><tspan dy="-2.6">−S</tspan><tspan font-size="9.1" dy="2.6">k</tspan><tspan dy="-2.6">=a</tspan><tspan font-size="9.1" dy="2.6">k</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="318.79" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="49" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Zeilberger</tspan><tspan >：</tspan><tspan >望</tspan><tspan >远</tspan><tspan >镜</tspan><tspan >相</tspan><tspan >消</tspan><tspan >自</tspan><tspan >动</tspan><tspan >证</tspan><tspan >明</tspan><tspan >恒</tspan><tspan >等</tspan></text>
+<text x="625.33" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >式</tspan></text>
+<g clip-path="url(#k7214a3_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >超几何项：相邻比是有理函数</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₖ₊₁/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₖ=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℚ[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan></text>
+<rect x="50" y="100" width="24" height="20" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="62" y="125.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >a0</tspan></text>
+<rect x="90" y="90" width="24" height="30" rx="3" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="102" y="125.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >a1</tspan></text>
+<rect x="130" y="80" width="24" height="40" rx="3" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="142" y="125.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >a2</tspan></text>
+<rect x="170" y="70" width="24" height="50" rx="3" fill="#ece6f6" stroke="#7A4FBF" stroke-width="0.9"/>
+<text x="182" y="125.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >a3</tspan></text>
+<text x="129.33" y="146.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >相邻比是有理函数</tspan></text>
+<rect x="8" y="158" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="176.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >超几何项是符号求和常见对象</tspan></text>
+<text x="129.33" y="218.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >阶乘、二项系数都是超几何项</tspan></text>
+<text x="129.33" y="240.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >相邻比有规律可循</tspan></text>
+<text x="129.33" y="263.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >符号求和先识别超几何性</tspan></text></g></g>
+<g clip-path="url(#k7214a3_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >Gosper 算法：不定和</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan >求 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="5.88" dy="1.68">k</tspan><tspan dy="-1.68"> 使 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="5.88" dy="1.68">k+1</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="5.88" dy="1.68">k</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="5.88" dy="1.68">k</tspan></text>
+<text x="129.33" y="80.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >令 S</tspan><tspan font-size="5.6" dy="1.6">k</tspan><tspan dy="-1.6">=s(k)a</tspan><tspan font-size="5.6" dy="1.6">k</tspan><tspan dy="-1.6">，化为有理方程</tspan></text>
+<rect x="22" y="94" width="206" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="125" y="112.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="150.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >对 p,r 做公因子分解求 u,v</tspan></text>
+<rect x="8" y="162" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="180.15" text-anchor="middle" font-size="7.7" fill="#1F2933" font-weight="600"><tspan >Gosper 有限步判定并输出闭形式</tspan></text>
+<text x="129.33" y="222.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >若 s(k) 存在则给出精确和</tspan></text>
+<text x="129.33" y="244.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >否则判定不存在超几何闭形式</tspan></text>
+<text x="129.33" y="266.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >Gosper 把求和变有理方程求解</tspan></text></g></g>
+<g clip-path="url(#k7214a3_2)"><g transform="translate(599.33 105)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >Zeilberger：自动望远镜相消</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >多个相邻项组合使望远镜相消</tspan></text>
+<rect x="54" y="84" width="20" height="22" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="86" y="84" width="20" height="22" rx="3" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="0.9"/>
+<rect x="118" y="84" width="20" height="22" rx="3" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<rect x="150" y="84" width="20" height="22" rx="3" fill="#ece6f6" stroke="#7A4FBF" stroke-width="0.9"/>
+<line x1="58" y1="112" x2="204" y2="112" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 2"/>
+<text x="129.33" y="136.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >相邻项首尾抵消导出递推</tspan></text>
+<rect x="8" y="148" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="166.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >Zeilberger 自动证明组合恒等式</tspan></text>
+<text x="129.33" y="208.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >得到关于 n 的递推关系</tspan></text>
+<text x="129.33" y="230.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >然后求递推即得闭形式</tspan></text>
+<text x="129.33" y="253.14" text-anchor="middle" font-size="8.3" fill="#2F6FD0" font-weight="600"><tspan >Zeilberger 是组合恒等式利器</tspan></text></g></g>
+</svg>

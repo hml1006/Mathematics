@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 5</title>
+<defs>
+<clipPath id="k495628_0"><rect x="22" y="86.5" width="258.67" height="319.64" rx="4"/></clipPath>
+<clipPath id="k495628_1"><rect x="310.67" y="86.5" width="258.67" height="319.64" rx="4"/></clipPath>
+<clipPath id="k495628_2"><rect x="599.33" y="86.5" width="258.67" height="319.64" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 5</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Rayleigh 商迭代的收敛性</text>
+<rect x="14" y="56" width="274.67" height="350.14" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：Rayleigh 商作位移</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="350.14" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >逆迭代：更新向量</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="350.14" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >误差：三次收敛速度</tspan></text>
+<g clip-path="url(#k495628_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >Rayleigh 商迭代：动态位移</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ρ</tspan><tspan font-size="5.74" dy="1.64">k</tspan><tspan dy="-1.64" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=((</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⁽ᵏ⁾)^(⊤) </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ax</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⁽ᵏ⁾)/((</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⁽ᵏ⁾)^(⊤) </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⁽ᵏ⁾)</tspan></text>
+<line x1="50" y1="116" x2="210" y2="116" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="84" cy="116" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="152" cy="116" r="5.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="184" cy="116" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="84" y="136.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0"><tspan >λ₁</tspan></text>
+<text x="152" y="136.54" text-anchor="middle" font-size="7.6" fill="#D14343" font-weight="600"><tspan >ρ</tspan><tspan font-size="5.32" dy="1.52">k</tspan></text>
+<text x="184" y="136.54" text-anchor="middle" font-size="7.6" fill="#E07B1F"><tspan >λ₂</tspan></text>
+<text x="129.33" y="158.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >每步用 Rayleigh 商作位移</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >Rayleigh 商给出特征值近似</tspan></text>
+<text x="129.33" y="230.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >ρ</tspan><tspan font-size="5.67" dy="1.62">k</tspan><tspan dy="-1.62"> 逐步逼近目标特征值</tspan></text>
+<text x="129.33" y="252.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >位移随迭代自动更新</tspan></text>
+<text x="129.33" y="275.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Rayleigh 商是自适应位移</tspan></text></g></g>
+<g clip-path="url(#k495628_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >逆迭代更新向量</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.32" dy="-3.19">(k+1)</tspan><tspan dy="3.19" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=((</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-ρₖ</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)⁻¹</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⁽ᵏ⁾)/(‖(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-ρₖ</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)⁻¹</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⁽ᵏ⁾‖)</tspan></text>
+<text x="129.33" y="84.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >用当前位移解一个线性系统</tspan></text>
+<text x="129.33" y="106.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >再归一化得到新向量</tspan></text>
+<rect x="24" y="120" width="202" height="40" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="125" y="141.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >位移越准，逆迭代越快</tspan></text>
+<text x="125" y="156.36" text-anchor="middle" font-size="7.4" fill="#E07B1F"><tspan >向量迅速对齐目标特征向量</tspan></text>
+<text x="129.33" y="186.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >每步解线性系统 (A−ρ</tspan><tspan font-size="5.6" dy="1.6">k</tspan><tspan dy="-1.6">I)y=x</tspan></text>
+<rect x="8" y="198" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="216.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >Rayleigh 商 + 逆迭代联动</tspan></text>
+<text x="129.33" y="258.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >收敛后 ρ</tspan><tspan font-size="5.53" dy="1.58">k</tspan><tspan dy="-1.58"> 极快逼近特征值</tspan></text>
+<text x="129.33" y="280.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >是求单个特征对的高效方法</tspan></text>
+<text x="129.33" y="303.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >Rayleigh 商迭代是幂法加速</tspan></text></g></g>
+<g clip-path="url(#k495628_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >收敛速度：三次速率</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|ρ</tspan><tspan font-size="5.74" dy="1.64">k</tspan><tspan dy="-1.64" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-λ|=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">O</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sin</tspan><tspan font-size="5.74" dy="-3.44">2</tspan><tspan dy="3.44" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan><tspan font-size="5.74" dy="1.64">k</tspan><tspan dy="-1.64" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="80.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >正交分解 u</tspan><tspan font-size="5.6" dy="-3.36">(</tspan><tspan dy="3.36">k)=x+ε</tspan><tspan font-size="5.6" dy="-3.36">(</tspan><tspan dy="3.36">k)</tspan></text>
+<polyline points="60,136 104,112 142,96 176,88 204,84" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150" y="98.71" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >三次收敛</tspan></text>
+<text x="129.33" y="162.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >末段误差立方下降</tspan></text>
+<rect x="8" y="174" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="192.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >Rayleigh 商迭代末段三次收敛</tspan></text>
+<text x="129.33" y="234.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >每次迭代成本是解线性系统</tspan></text>
+<text x="129.33" y="256.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >适合高精度求单个特征对</tspan></text>
+<text x="129.33" y="278.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >Rayleigh 商迭代是高效特征值法</tspan></text></g></g>
+</svg>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>线性方程组求解</title>
+<defs>
+<clipPath id="k75cf04_0"><rect x="22" y="86.5" width="258.67" height="310.07" rx="4"/></clipPath>
+<clipPath id="k75cf04_1"><rect x="310.67" y="86.5" width="258.67" height="310.07" rx="4"/></clipPath>
+<clipPath id="k75cf04_2"><rect x="599.33" y="86.5" width="258.67" height="310.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">线性方程组求解</text>
+<rect x="14" y="56" width="274.67" height="340.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：矩阵方程 Ax=b</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="340.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >操作：消元、LU 与 Cholesky</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="340.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：主元与迭代法防误差</tspan></text>
+<g clip-path="url(#k75cf04_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >线性方程组：A x = b</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.35" text-anchor="middle" font-size="9" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ax</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan></text>
+<rect x="66" y="78" width="36" height="26" rx="3" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="84" y="92.02" text-anchor="middle" font-size="6.8" fill="#2F6FD0"><tspan >a11</tspan></text>
+<rect x="108" y="78" width="36" height="26" rx="3" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="126" y="92.02" text-anchor="middle" font-size="6.8" fill="#2F6FD0"><tspan >a12</tspan></text>
+<rect x="66" y="108" width="36" height="26" rx="3" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="84" y="122.02" text-anchor="middle" font-size="6.8" fill="#2F6FD0"><tspan >a21</tspan></text>
+<rect x="108" y="108" width="36" height="26" rx="3" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="126" y="122.02" text-anchor="middle" font-size="6.8" fill="#2F6FD0"><tspan >a22</tspan></text>
+<text x="146" y="111.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >×</tspan></text>
+<rect x="166" y="80" width="28" height="56" rx="3" fill="#fcf2e9" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="180" y="109.26" text-anchor="middle" font-size="8.4" fill="#E07B1F" font-weight="600"><tspan >x</tspan></text>
+<text x="203" y="111.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >=</tspan></text>
+<rect x="218" y="80" width="20" height="56" rx="3" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="228" y="109.26" text-anchor="middle" font-size="8.4" fill="#2E9E5B" font-weight="600"><tspan >b</tspan></text>
+<text x="129.33" y="154.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >成百上千个未知数交给矩阵</tspan></text>
+<rect x="8" y="166" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="184.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >线性系统统一写成矩阵形式</tspan></text>
+<text x="129.33" y="226.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >矩阵运算系统处理方程</tspan></text>
+<text x="129.33" y="249.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >消元与分解是基本套路</tspan></text>
+<text x="129.33" y="271.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Ax=b 是科学计算核心</tspan></text></g></g>
+<g clip-path="url(#k75cf04_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >消元与三角分解</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >Gauss 消元：行变换化为上三角</tspan></text>
+<rect x="4" y="60" width="250" height="32" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="77.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >LU 分解：A=LU，换右端只需前代回代</tspan></text>
+<rect x="4" y="96" width="250" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="114.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >Cholesky：对称正定 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">LL</tspan><tspan font-size="5.53" dy="-3.32">⊤</tspan></text>
+<text x="129.33" y="154.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >一次分解可解多个右端项</tspan></text>
+<text x="129.33" y="176.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >三角系统回代很快</tspan></text>
+<rect x="8" y="188" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="206.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >LU/Cholesky 是直接法核心</tspan></text>
+<text x="129.33" y="248.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >对称正定矩阵用 Cholesky 更省</tspan></text>
+<text x="129.33" y="270.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >消元过程可检测奇异性</tspan></text>
+<text x="129.33" y="293.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >矩阵分解把求解模块化</tspan></text></g></g>
+<g clip-path="url(#k75cf04_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >主元与迭代法</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >主元过小会放大舍入误差</tspan></text>
+<rect x="18" y="74" width="108" height="54" rx="6" fill="#fbf0f0" stroke="#D14343" stroke-width="1"/>
+<text x="72" y="96.88" text-anchor="middle" font-size="8" fill="#D14343" font-weight="600"><tspan >主元过小</tspan></text>
+<text x="72" y="114.54" text-anchor="middle" font-size="7.6" fill="#D14343"><tspan >误差放大</tspan></text>
+<rect x="132" y="74" width="108" height="54" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="186" y="96.88" text-anchor="middle" font-size="8" fill="#2E9E5B" font-weight="600"><tspan >部分主元</tspan></text>
+<text x="186" y="114.54" text-anchor="middle" font-size="7.6" fill="#2E9E5B"><tspan >选大主元稳</tspan></text>
+<text x="129.33" y="148.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >大规模稀疏系统用迭代法</tspan></text>
+<rect x="8" y="160" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="178.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >Jacobi / Gauss-Seidel / SOR 迭代</tspan></text>
+<text x="129.33" y="220.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >直接法 vs 迭代法各有适用</tspan></text>
+<text x="129.33" y="242.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >主元策略保证数值稳定</tspan></text>
+<text x="129.33" y="264.97" text-anchor="middle" font-size="8.1" fill="#2F6FD0" font-weight="600"><tspan >线性系统求解兼顾效率与稳定</tspan></text></g></g>
+</svg>

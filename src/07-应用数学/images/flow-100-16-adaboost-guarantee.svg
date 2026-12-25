@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 406" width="880" height="406" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3.4：Boosting 算法的理论保证</title>
+<defs>
+<clipPath id="k5f144c_0"><rect x="22" y="86.5" width="258.67" height="306.07" rx="4"/></clipPath>
+<clipPath id="k5f144c_1"><rect x="310.67" y="86.5" width="258.67" height="306.07" rx="4"/></clipPath>
+<clipPath id="k5f144c_2"><rect x="599.33" y="86.5" width="258.67" height="306.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3.4：Boosting 算法的理论保证</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">AdaBoost</text>
+<rect x="14" y="56" width="274.67" height="336.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：AdaBoost 最小化指数损失</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="336.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >操作：样本加权与学习器系数</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="336.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：训练误差指数衰减</tspan></text>
+<g clip-path="url(#k5f144c_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >AdaBoost 隐式最小化指数损失</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="5.6" dy="-3.36">-yF(x)</tspan><tspan dy="3.36">，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="5.6" dy="1.6">T</tspan><tspan dy="-1.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∑</tspan><tspan font-size="5.6" dy="1.6">t</tspan><tspan dy="-1.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">α</tspan><tspan font-size="5.6" dy="1.6">t</tspan><tspan dy="-1.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-size="5.6" dy="1.6">t</tspan></text>
+<line x1="48" y1="146" x2="48" y2="78" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="146" x2="214" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="64,84 67.4,84 70.8,84 74.2,84 77.6,84 81,84 84.4,84 87.8,84.38 91.2,91.26 94.6,97.28 98,102.57 101.4,107.19 104.8,111.25 108.2,114.81 111.6,117.92 115,120.65 118.4,123.04 121.8,125.14 125.2,126.98 128.6,128.59 132,130 135.4,131.24 138.8,132.32 142.2,133.27 145.6,134.1 149,134.83 152.4,135.47 155.8,136.03 159.2,136.52 162.6,136.95 166,137.33 169.4,137.66 172.8,137.95 176.2,138.2 179.6,138.42 183,138.62 186.4,138.79 189.8,138.94 193.2,139.07 196.6,139.19 200,139.29" fill="none" stroke="#2F6FD0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="166" y="102.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >e</tspan><tspan font-size="5.46" dy="-3.28">-yF</tspan></text>
+<text x="129.33" y="168.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >间隔 yF 越大，损失越小</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >指数损失惩罚错分样本很重</tspan></text>
+<text x="129.33" y="240.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >AdaBoost 是前向分步加法模型</tspan></text>
+<text x="129.33" y="262.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >每轮加一个弱学习器 h</tspan><tspan font-size="5.67" dy="1.62">t</tspan></text>
+<text x="129.33" y="284.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >指数损失对数几率与AdaBoost联系</tspan></text></g></g>
+<g clip-path="url(#k5f144c_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >每轮加重错分样本，弱学习器权重</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">w</tspan><tspan font-size="5.6" dy="1.6">i</tspan><tspan font-size="5.6" dy="-4.96">(t+1)</tspan><tspan dy="3.36" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∝ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">w</tspan><tspan font-size="5.6" dy="1.6">i</tspan><tspan font-size="5.6" dy="-4.96">(t)</tspan><tspan dy="3.36" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="5.6" dy="-3.36">-αₜyᵢhₜ(xᵢ)</tspan></text>
+<rect x="4" y="68" width="250" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="86.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">α</tspan><tspan font-size="5.74" dy="1.64">t</tspan><tspan dy="-1.64" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1/2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1-εₜ)/εₜ</tspan></text>
+<circle cx="60" cy="96" r="10" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1"/>
+<text x="60" y="97.2" text-anchor="middle" font-size="8" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<circle cx="92" cy="96" r="10" fill="#f9e5e5" stroke="#D14343" stroke-width="1"/>
+<text x="92" y="97.2" text-anchor="middle" font-size="8" fill="#D14343" font-weight="700"><tspan >✗</tspan></text>
+<circle cx="124" cy="96" r="10" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1"/>
+<text x="124" y="97.2" text-anchor="middle" font-size="8" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<circle cx="160" cy="96" r="10" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1"/>
+<text x="160" y="97.2" text-anchor="middle" font-size="8" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<text x="129.33" y="134.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >错分样本权重 ω</tspan><tspan font-size="5.46" dy="1.56">i</tspan><tspan dy="-1.56"> 变大，下一轮重点练习</tspan></text>
+<rect x="8" y="146" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="164.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >权重更新把注意力集中到难样本</tspan></text>
+<text x="129.33" y="206.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >ε</tspan><tspan font-size="5.67" dy="1.62">t</tspan><tspan dy="-1.62">&lt;1/2 则 α</tspan><tspan font-size="5.67" dy="1.62">t</tspan><tspan dy="-1.62">&gt;0</tspan></text>
+<text x="129.33" y="228.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >误差越小，该学习器话语权越大</tspan></text>
+<text x="129.33" y="251.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >α</tspan><tspan font-size="5.95" dy="1.7">t</tspan><tspan dy="-1.7"> 由加权错误率决定</tspan></text></g></g>
+<g clip-path="url(#k5f144c_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >训练误差指数衰减</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="38.63" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂</tspan><tspan font-size="5.46" dy="1.56">n</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">H</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">exp</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(-2∑</tspan><tspan font-size="5.46" dy="1.56">t</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">γ</tspan><tspan font-size="5.46" dy="1.56">t</tspan><tspan font-size="5.46" dy="-4.84">2</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129" y="49.71" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">γ</tspan><tspan font-size="5.46" dy="1.56">t</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥γ&gt;0⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="5.46" dy="-3.28">-2γ²T</tspan></text>
+<line x1="48" y1="150" x2="48" y2="78" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="150" x2="216" y2="150" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,132 61.8,133.98 65.6,135.63 69.4,137.01 73.2,138.16 77,139.12 80.8,139.92 84.6,140.6 88.4,141.16 92.2,141.63 96,142.02 99.8,142.34 103.6,142.62 107.4,142.84 111.2,143.03 115,143.19 118.8,143.33 122.6,143.44 126.4,143.53 130.2,143.61 134,143.67 137.8,143.73 141.6,143.77 145.4,143.81 149.2,143.84 153,143.87 156.8,143.89 160.6,143.91 164.4,143.92 168.2,143.94 172,143.95 175.8,143.95 179.6,143.96 183.4,143.97 187.2,143.97 191,143.98 194.8,143.98 198.6,143.98 202.4,143.99 206.2,143.99 210,143.99" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="152" y="102.71" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >e</tspan><tspan font-size="5.46" dy="-3.28">-2γ²T</tspan></text>
+<text x="129.33" y="172.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >弱学习者略优随机猜测即可指数收敛</tspan></text>
+<rect x="8" y="184" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="202.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >训练误差指数衰减：Boosting 理论保证</tspan></text>
+<text x="129.33" y="244.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >只要求每轮比随机猜测好一点</tspan></text>
+<text x="129.33" y="266.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >弱学习器可以被放大成强学习器</tspan></text>
+<text x="129.33" y="289.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >AdaBoost 把“弱”聚成“强”</tspan></text></g></g>
+</svg>

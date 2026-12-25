@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 411" width="880" height="411" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3.3：后验分布的正则性</title>
+<defs>
+<clipPath id="kc05a6e_0"><rect x="22" y="86.5" width="258.67" height="311.08" rx="4"/></clipPath>
+<clipPath id="kc05a6e_1"><rect x="310.67" y="86.5" width="258.67" height="311.08" rx="4"/></clipPath>
+<clipPath id="kc05a6e_2"><rect x="599.33" y="86.5" width="258.67" height="311.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3.3：后验分布的正则性</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Doob一致性定理</text>
+<rect x="14" y="56" width="274.67" height="341.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >数据 iid，先验定义在参数空间</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="341.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >似然比过程是鞅</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="341.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >后验集中真值，洗掉先验分歧</tspan></text>
+<g clip-path="url(#kc05a6e_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >Doob 一致性：设定</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.32" dy="1.52">n</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.32" dy="1.52">1</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.32" dy="1.52">n</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > iid </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∼ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="5.32" dy="1.52">θ₀</tspan></text>
+<text x="129.33" y="80.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >先验 π 定义在参数空间 Θ 上</tspan></text>
+<ellipse cx="130" cy="118" rx="74" ry="40" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.3"/>
+<circle cx="148" cy="118" r="15" fill="#fbede0" stroke="#E07B1F" stroke-width="1.2" stroke-dasharray="4 2"/>
+<circle cx="148" cy="118" r="4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="158" y="96.02" text-anchor="middle" font-size="7" fill="#E07B1F" font-weight="600"><tspan >U</tspan></text>
+<text x="164" y="119.85" text-anchor="middle" font-size="6.8" fill="#D14343" font-weight="600"><tspan >θ0</tspan></text>
+<text x="76" y="114.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >Θ</tspan></text>
+<text x="129.33" y="178.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >θ0 是数据真实生成参数</tspan></text>
+<rect x="8" y="190" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="208.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >先验在 Θ 上，后验存在</tspan></text>
+<text x="129.33" y="250.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >独立同分布数据逐步累积</tspan></text>
+<text x="129.33" y="272.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >后验一致性保证大样本有效</tspan></text>
+<text x="129.33" y="294.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >先验分歧会被数据洗掉</tspan></text></g></g>
+<g clip-path="url(#kc05a6e_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >似然比过程满足鞅性质</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">𝔼</tspan><tspan font-size="5.18" dy="1.48">θ₀</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="5.18" dy="1.48">n</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(θ)∣ℱ</tspan><tspan font-size="5.18" dy="1.48">n-1</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="5.18" dy="1.48">n-1</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(θ)</tspan></text>
+<text x="129.33" y="80.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >相邻两步似然比的条件期望不变</tspan></text>
+<line x1="54" y1="148" x2="208" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="54" y1="112" x2="208" y2="112" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="184" y="105.5" text-anchor="middle" font-size="6.4" fill="#6B7280"><tspan >E[M</tspan><tspan font-size="4.48" dy="1.28">n</tspan><tspan dy="-1.28">]=1</tspan></text>
+<polyline points="64,112 79,118 94,106 109,124 124,104 139,116 154,100 169,120 184,110 199,126 214,114" fill="none" stroke="#2F6FD0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="112" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="79" cy="118" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="94" cy="106" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="109" cy="124" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="124" cy="104" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="139" cy="116" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="154" cy="100" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="169" cy="120" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="184" cy="110" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="199" cy="126" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="214" cy="114" r="2.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="168.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >似然比随 n 波动但期望不变</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >似然比过程是鞅</tspan></text>
+<text x="129.33" y="240.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >鞅收敛定理给出极限存在</tspan></text>
+<text x="129.33" y="262.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >极限位置对应后验收缩</tspan></text>
+<text x="129.33" y="284.62" text-anchor="middle" font-size="7.7" fill="#2F6FD0" font-weight="600"><tspan >鞅构造连接后验与频率</tspan></text></g></g>
+<g clip-path="url(#kc05a6e_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >后验一致于真值</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.05" text-anchor="middle" font-size="7" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">π(θ∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">U</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="4.9" dy="1.4">n</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)→1</tspan><tspan > 对几乎所有 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan><tspan font-size="4.9" dy="1.4">0</tspan></text>
+<line x1="52" y1="148" x2="210" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,141.24 61,140.59 64,139.88 67,139.12 70,138.31 73,137.45 76,136.55 79,135.61 82,134.64 85,133.66 88,132.66 91,131.66 94,130.67 97,129.71 100,128.78 103,127.9 106,127.09 109,126.35 112,125.69 115,125.13 118,124.68 121,124.33 124,124.11 127,124.01 130,124.03 133,124.17 136,124.44 139,124.82 142,125.31 145,125.9 148,126.59 151,127.35 154,128.19 157,129.08 160,130.02 163,131 166,131.99 169,132.99 172,133.99 175,134.97 178,135.93 181,136.85 184,137.74 187,138.59 190,139.38 193,140.12 196,140.81 199,141.45 202,142.03" fill="none" stroke="#2F6FD0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58,146 61,146 64,146 67,146 70,146 73,146 76,146 79,146 82,145.99 85,145.99 88,145.98 91,145.95 94,145.91 97,145.83 100,145.68 103,145.44 106,145.04 109,144.42 112,143.5 115,142.16 118,140.32 121,137.87 124,134.78 127,131.05 130,126.77 133,122.12 136,117.36 139,112.84 142,108.94 145,106 148,104.33 151,104.08 154,105.29 157,107.83 160,111.45 163,115.81 166,120.53 169,125.25 172,129.68 175,133.61 178,136.92 181,139.57 184,141.61 187,143.1 190,144.15 193,144.87 196,145.33 199,145.61 202,145.79" fill="none" stroke="#2E9E5B" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="150" y1="102" x2="150" y2="148" stroke="#D14343" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 2"/>
+<text x="164" y="105.85" text-anchor="middle" font-size="6.8" fill="#D14343" font-weight="600"><tspan >θ0</tspan></text>
+<text x="129.33" y="166.45" text-anchor="middle" font-size="7.5" fill="#6B7280"><tspan >样本越多后验越集中在 θ0 附近</tspan></text>
+<rect x="8" y="178" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="196.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >后验质量集中到任意邻域 U</tspan></text>
+<text x="129.33" y="238.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >对任意邻域 U 概率趋于 1</tspan></text>
+<text x="129.33" y="260.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >只要先验合理就会被洗掉</tspan></text>
+<text x="129.33" y="282.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >Doob 保证贝叶斯大样本有效</tspan></text></g></g>
+</svg>

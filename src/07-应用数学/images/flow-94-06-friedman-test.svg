@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 394" width="880" height="394" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Friedman检验</title>
+<defs>
+<clipPath id="k5a88ab_0"><rect x="22" y="86.5" width="258.67" height="293.79" rx="4"/></clipPath>
+<clipPath id="k5a88ab_1"><rect x="310.67" y="86.5" width="258.67" height="293.79" rx="4"/></clipPath>
+<clipPath id="k5a88ab_2"><rect x="599.33" y="86.5" width="258.67" height="293.79" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Friedman检验</text>
+<rect x="14" y="56" width="274.67" height="324.29" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >配伍组设计：同个体反复测量</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="324.29" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >区组内排名次，再汇总比较</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="324.29" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >隔离个体差异，只看处理差别</tspan></text>
+<g clip-path="url(#k5a88ab_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >配伍组：同一个体反复接受多种处理</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >同一病人/地块反复测，数据彼此相关</tspan></text>
+<text x="82" y="71.68" text-anchor="middle" font-size="6.6" fill="#2F6FD0"><tspan >处理A</tspan></text>
+<text x="128" y="71.68" text-anchor="middle" font-size="6.6" fill="#2E9E5B"><tspan >处理B</tspan></text>
+<text x="174" y="71.68" text-anchor="middle" font-size="6.6" fill="#E07B1F"><tspan >处理C</tspan></text>
+<text x="36" y="89.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >B1</tspan></text>
+<circle cx="82" cy="88" r="7" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1"/>
+<circle cx="128" cy="88" r="7" fill="#e0f0e6" stroke="#2E9E5B" stroke-width="1"/>
+<circle cx="174" cy="88" r="7" fill="#faebdd" stroke="#E07B1F" stroke-width="1"/>
+<text x="36" y="109.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >B2</tspan></text>
+<circle cx="82" cy="108" r="7" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1"/>
+<circle cx="128" cy="108" r="7" fill="#e0f0e6" stroke="#2E9E5B" stroke-width="1"/>
+<circle cx="174" cy="108" r="7" fill="#faebdd" stroke="#E07B1F" stroke-width="1"/>
+<text x="36" y="129.85" text-anchor="middle" font-size="6.8" fill="#6B7280"><tspan >B3</tspan></text>
+<circle cx="82" cy="128" r="7" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1"/>
+<circle cx="128" cy="128" r="7" fill="#e0f0e6" stroke="#2E9E5B" stroke-width="1"/>
+<circle cx="174" cy="128" r="7" fill="#faebdd" stroke="#E07B1F" stroke-width="1"/>
+<text x="129.33" y="152.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >每个区组内部条件相同</tspan></text>
+<rect x="8" y="164" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="182.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >个体差异被区组隔离开</tspan></text>
+<text x="129.33" y="224.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >同一区组内比较不同处理</tspan></text>
+<text x="129.33" y="246.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >不把个体差异混进误差</tspan></text>
+<text x="129.33" y="269.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >配伍设计用 Friedman 检验</tspan></text></g></g>
+<g clip-path="url(#k5a88ab_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >每个区组内部先给处理排名次</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-size="5.46" dy="1.56">j</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∑</tspan><tspan font-size="5.46" dy="1.56">i=1</tspan><tspan font-size="5.46" dy="-4.84">b</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-size="5.46" dy="1.56">ij</tspan><tspan dy="-1.56">：同一处理的名次和</tspan></text>
+<text x="90" y="74.02" text-anchor="middle" font-size="7" fill="#2F6FD0" font-weight="600"><tspan >A</tspan></text>
+<text x="134" y="74.02" text-anchor="middle" font-size="7" fill="#2E9E5B" font-weight="600"><tspan >B</tspan></text>
+<text x="178" y="74.02" text-anchor="middle" font-size="7" fill="#E07B1F" font-weight="600"><tspan >C</tspan></text>
+<text x="44" y="95.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >B1</tspan></text>
+<rect x="74" y="86" width="32" height="18" rx="3" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="0.8"/>
+<text x="90" y="95.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >1</tspan></text>
+<rect x="118" y="86" width="32" height="18" rx="3" fill="#e0f0e6" stroke="#2E9E5B" stroke-width="0.8"/>
+<text x="134" y="95.36" text-anchor="middle" font-size="7.4" fill="#2E9E5B" font-weight="600"><tspan >2</tspan></text>
+<rect x="162" y="86" width="32" height="18" rx="3" fill="#faebdd" stroke="#E07B1F" stroke-width="0.8"/>
+<text x="178" y="95.36" text-anchor="middle" font-size="7.4" fill="#E07B1F" font-weight="600"><tspan >3</tspan></text>
+<text x="44" y="117.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >B2</tspan></text>
+<rect x="74" y="108" width="32" height="18" rx="3" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="0.8"/>
+<text x="90" y="117.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >2</tspan></text>
+<rect x="118" y="108" width="32" height="18" rx="3" fill="#e0f0e6" stroke="#2E9E5B" stroke-width="0.8"/>
+<text x="134" y="117.36" text-anchor="middle" font-size="7.4" fill="#2E9E5B" font-weight="600"><tspan >1</tspan></text>
+<rect x="162" y="108" width="32" height="18" rx="3" fill="#faebdd" stroke="#E07B1F" stroke-width="0.8"/>
+<text x="178" y="117.36" text-anchor="middle" font-size="7.4" fill="#E07B1F" font-weight="600"><tspan >3</tspan></text>
+<text x="44" y="139.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >B3</tspan></text>
+<rect x="74" y="130" width="32" height="18" rx="3" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="0.8"/>
+<text x="90" y="139.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >3</tspan></text>
+<rect x="118" y="130" width="32" height="18" rx="3" fill="#e0f0e6" stroke="#2E9E5B" stroke-width="0.8"/>
+<text x="134" y="139.36" text-anchor="middle" font-size="7.4" fill="#2E9E5B" font-weight="600"><tspan >1</tspan></text>
+<rect x="162" y="130" width="32" height="18" rx="3" fill="#faebdd" stroke="#E07B1F" stroke-width="0.8"/>
+<text x="178" y="139.36" text-anchor="middle" font-size="7.4" fill="#E07B1F" font-weight="600"><tspan >2</tspan></text>
+<text x="129.33" y="160.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >每行是 1,2,3 的一个排列</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >同名次相加得处理秩和 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan font-size="5.53" dy="1.58">j</tspan></text>
+<text x="129.33" y="232.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >秩和差异大 ⇒ 处理效果不同</tspan></text>
+<text x="129.33" y="254.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >小样本可查 Friedman 精确分布</tspan></text>
+<text x="129.33" y="277.14" text-anchor="middle" font-size="8.3" fill="#2F6FD0" font-weight="600"><tspan >比较各处理的名次和</tspan></text></g></g>
+<g clip-path="url(#k5a88ab_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >结论：非参数的随机区组方差分析</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >只看同一背景下不同处理的差别</tspan></text>
+<rect x="20" y="76" width="206" height="44" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="123" y="95.05" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >把个体差异隔离在外</tspan></text>
+<text x="123" y="114.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >只留下处理效应</tspan></text>
+<text x="129.33" y="146.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >每个区组自成一摊，互不干扰</tspan></text>
+<rect x="8" y="158" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="176.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >相当于非参数随机区组 ANOVA</tspan></text>
+<text x="129.33" y="218.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >结果不受个体基线高低影响</tspan></text>
+<text x="129.33" y="240.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >配对与重复测量常用</tspan></text>
+<text x="129.33" y="263.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >Friedman 是区组设计首选</tspan></text></g></g>
+</svg>

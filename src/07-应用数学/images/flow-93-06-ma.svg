@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 384" width="880" height="384" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>MA模型</title>
+<defs>
+<clipPath id="k5162b9_0"><rect x="22" y="86.5" width="258.67" height="284.07" rx="4"/></clipPath>
+<clipPath id="k5162b9_1"><rect x="310.67" y="86.5" width="258.67" height="284.07" rx="4"/></clipPath>
+<clipPath id="k5162b9_2"><rect x="599.33" y="86.5" width="258.67" height="284.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">MA模型</text>
+<rect x="14" y="56" width="274.67" height="314.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：近期随机冲击按权重叠加</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="314.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >解读：不靠过去数值只靠冲击</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="314.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：总是平稳，记忆有限 q 期</tspan></text>
+<g clip-path="url(#k5162b9_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >MA(q)：移动平均模型</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.05" text-anchor="middle" font-size="7" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="4.9" dy="1.4">t</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=ε</tspan><tspan font-size="4.9" dy="1.4">t</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+θ</tspan><tspan font-size="4.9" dy="1.4">1</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ε</tspan><tspan font-size="4.9" dy="1.4">t-1</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+⋯+θ</tspan><tspan font-size="4.9" dy="1.4">q</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ε</tspan><tspan font-size="4.9" dy="1.4">t-q</tspan></text>
+<rect x="47" y="88" width="22" height="26" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="58" y="102.93" text-anchor="middle" font-size="6.2" fill="#2F6FD0" font-weight="600"><tspan >ε4</tspan></text>
+<rect x="85" y="91" width="22" height="26" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="96" y="105.93" text-anchor="middle" font-size="6.2" fill="#2F6FD0" font-weight="600"><tspan >ε3</tspan></text>
+<rect x="123" y="94" width="22" height="26" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="134" y="108.93" text-anchor="middle" font-size="6.2" fill="#2F6FD0" font-weight="600"><tspan >ε2</tspan></text>
+<rect x="161" y="97" width="22" height="26" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="172" y="111.93" text-anchor="middle" font-size="6.2" fill="#2F6FD0" font-weight="600"><tspan >ε1</tspan></text>
+<rect x="199" y="100" width="22" height="26" rx="3" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="210" y="114.93" text-anchor="middle" font-size="6.2" fill="#E07B1F" font-weight="600"><tspan >ε0</tspan></text>
+<text x="129.33" y="150.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >最近 q 期冲击按 θ 加权</tspan></text>
+<rect x="8" y="162" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="180.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >MA 把近期冲击组合成今天</tspan></text>
+<text x="129.33" y="222.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >不依赖过去 X 数值</tspan></text>
+<text x="129.33" y="245.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >θ 是冲击权重</tspan></text>
+<text x="129.33" y="267.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >MA 模型是冲击记忆</tspan></text></g></g>
+<g clip-path="url(#k5162b9_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >MA 只记冲击不记数值</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.16" text-anchor="middle" font-size="7.7" fill="#1F2933" font-weight="600"><tspan >X</tspan><tspan font-size="5.39" dy="1.54">t</tspan><tspan dy="-1.54"> 由 ε</tspan><tspan font-size="5.39" dy="1.54">t</tspan><tspan dy="-1.54">,ε</tspan><tspan font-size="5.39" dy="1.54">t−1</tspan><tspan dy="-1.54">,… 加权组成</tspan></text>
+<text x="129.33" y="80.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >权重 θ</tspan><tspan font-size="5.6" dy="1.6">j</tspan><tspan dy="-1.6"> 衡量各期冲击影响</tspan></text>
+<text x="129.33" y="102.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >冲击最多影响 q 期</tspan></text>
+<rect x="8" y="114" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="132.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >MA 描述外生冲击的传导</tspan></text>
+<text x="129.33" y="174.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >数值本身不被直接记忆</tspan></text>
+<text x="129.33" y="196.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >只看近期冲击叠加</tspan></text>
+<text x="129.33" y="219.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >MA 是冲击记忆模型</tspan></text></g></g>
+<g clip-path="url(#k5162b9_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >有限冲击 ⇒ 无论 θ 都平稳</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >白噪声有限线性组合必平稳</tspan></text>
+<rect x="20" y="76" width="206" height="42" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="123" y="96.45" text-anchor="middle" font-size="7.5" fill="#2E9E5B"><tspan >均值 0、方差有限、协方差只依赖 h</tspan></text>
+<text x="123" y="114.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >任意 θ 参数都平稳</tspan></text>
+<text x="129.33" y="148.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >MA 没有稳定性限制</tspan></text>
+<rect x="8" y="160" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="178.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >MA 永远平稳、记忆有限 q 期</tspan></text>
+<text x="129.33" y="220.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >ACF 在 q 阶后截尾</tspan></text>
+<text x="129.33" y="242.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >MA 与 AR 是时间序列双基石</tspan></text>
+<text x="129.33" y="265.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >MA 模型刻画冲击传导</tspan></text></g></g>
+</svg>

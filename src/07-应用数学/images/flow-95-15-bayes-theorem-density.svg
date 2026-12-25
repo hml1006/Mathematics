@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 403" width="880" height="403" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3.1：贝叶斯定理的密度形式</title>
+<defs>
+<clipPath id="kf03df4_0"><rect x="22" y="86.5" width="258.67" height="303.22" rx="4"/></clipPath>
+<clipPath id="kf03df4_1"><rect x="310.67" y="86.5" width="258.67" height="303.22" rx="4"/></clipPath>
+<clipPath id="kf03df4_2"><rect x="599.33" y="86.5" width="258.67" height="303.22" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3.1：贝叶斯定理的密度形式</text>
+<rect x="14" y="56" width="274.67" height="333.72" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >联合密度 = 似然 × 先验</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="333.72" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >边际密度只是归一化常数</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="333.72" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >后验密度非负且积分为 1</tspan></text>
+<g clip-path="url(#kf03df4_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >联合密度：似然乘先验</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,θ)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣θ)π(θ)</tspan></text>
+<rect x="10" y="90" width="66" height="46" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="43" y="104.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >似然</tspan></text>
+<text x="43" y="121.33" text-anchor="middle" font-size="6.2" fill="#2F6FD0"><tspan >f(x|θ)</tspan></text>
+<text x="86" y="116.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >×</tspan></text>
+<rect x="98" y="90" width="66" height="46" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="131" y="104.71" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >先验</tspan></text>
+<text x="131" y="121.5" text-anchor="middle" font-size="6.4" fill="#E07B1F"><tspan >π(θ)</tspan></text>
+<text x="174" y="115.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >=</tspan></text>
+<rect x="186" y="90" width="48" height="46" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="210" y="104.36" text-anchor="middle" font-size="7.4" fill="#2E9E5B" font-weight="600"><tspan >联合</tspan></text>
+<text x="210" y="120.73" text-anchor="middle" font-size="5.5" fill="#2E9E5B"><tspan >f(x,θ)</tspan></text>
+<text x="129.33" y="158.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >条件密度定义直接相乘</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >联合 = 似然 × 先验</tspan></text>
+<text x="129.33" y="230.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >联合密度同时看数据与参数</tspan></text>
+<text x="129.33" y="252.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >它是贝叶斯公式的分子</tspan></text>
+<text x="129.33" y="274.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >贝叶斯定理从联合出发</tspan></text></g></g>
+<g clip-path="url(#kf03df4_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.34" text-anchor="middle" font-size="9.7" fill="#6B7280"><tspan >边际密度：对 θ 积分</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=∫</tspan><tspan font-size="5.32" dy="1.52">Θ</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣θ)π(θ)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">θ</tspan></text>
+<text x="129.33" y="80.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >把 θ 积掉，只剩 x 的边际</tspan></text>
+<line x1="52" y1="148" x2="210" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polygon points="58,144.07 61,143.49 64,142.77 67,141.9 70,140.85 73,139.61 76,138.16 79,136.48 82,134.59 85,132.47 88,130.14 91,127.62 94,124.95 97,122.16 100,119.31 103,116.46 106,113.69 109,111.05 112,108.63 115,106.5 118,104.72 121,103.35 124,102.45 127,102.03 130,102.11 133,102.7 136,103.76 139,105.27 142,107.17 145,109.41 148,111.91 151,114.6 154,117.41 157,120.27 160,123.1 163,125.86 166,128.48 169,130.94 172,133.2 175,135.24 178,137.07 181,138.66 184,140.05 187,141.22 190,142.21 193,143.03 196,143.69 199,144.23 202,144.66 206,146 58,146" fill="#faeadb" stroke="none" stroke-width="1.2"/>
+<polyline points="58,144.07 61,143.49 64,142.77 67,141.9 70,140.85 73,139.61 76,138.16 79,136.48 82,134.59 85,132.47 88,130.14 91,127.62 94,124.95 97,122.16 100,119.31 103,116.46 106,113.69 109,111.05 112,108.63 115,106.5 118,104.72 121,103.35 124,102.45 127,102.03 130,102.11 133,102.7 136,103.76 139,105.27 142,107.17 145,109.41 148,111.91 151,114.6 154,117.41 157,120.27 160,123.1 163,125.86 166,128.48 169,130.94 172,133.2 175,135.24 178,137.07 181,138.66 184,140.05 187,141.22 190,142.21 193,143.03 196,143.69 199,144.23 202,144.66" fill="none" stroke="#E07B1F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="158" y="110.19" text-anchor="middle" font-size="7.2" fill="#E07B1F" font-weight="600"><tspan >对 θ 积分</tspan></text>
+<text x="129.33" y="166.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >积分结果只是 x 的函数</tspan></text>
+<rect x="8" y="178" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="196.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >边际密度是归一化常数</tspan></text>
+<text x="129.33" y="238.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >与 θ 无关可提到分母外</tspan></text>
+<text x="129.33" y="260.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >只负责让后验积分为 1</tspan></text>
+<text x="129.33" y="282.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >边际似然是模型比较关键</tspan></text></g></g>
+<g clip-path="url(#kf03df4_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="9.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >后验密度：分子除以归一化常数</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">π(θ∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣θ)π(θ))/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))</tspan></text>
+<rect x="22" y="86" width="96" height="36" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="70" y="100.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B" font-weight="600"><tspan >非负</tspan></text>
+<text x="70" y="115.5" text-anchor="middle" font-size="6.4" fill="#2E9E5B"><tspan >π(θ|x) ≥ 0</tspan></text>
+<rect x="128" y="86" width="96" height="36" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="176" y="100.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >积分 1</tspan></text>
+<text x="176" y="115.5" text-anchor="middle" font-size="6.4" fill="#2F6FD0"><tspan >∫π dθ = 1</tspan></text>
+<text x="129.33" y="138.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >分子定形状，分母定总面积</tspan></text>
+<line x1="60" y1="178" x2="200" y2="178" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polygon points="66,176.74 70,176.19 74,175.44 78,174.48 82,173.27 86,171.79 90,170.04 94,168.03 98,165.81 102,163.44 106,161.02 110,158.66 114,156.49 118,154.63 122,153.2 126,152.31 130,152 134,152.31 138,153.2 142,154.63 146,156.49 150,158.66 154,161.02 158,163.44 162,165.81 166,168.03 170,170.04 174,171.79 178,173.27 182,174.48 186,175.44 190,176.19 194,176.74 194,178 66,178" fill="#e2f1e8" stroke="none" stroke-width="1.2"/>
+<polyline points="66,176.74 70,176.19 74,175.44 78,174.48 82,173.27 86,171.79 90,170.04 94,168.03 98,165.81 102,163.44 106,161.02 110,158.66 114,156.49 118,154.63 122,153.2 126,152.31 130,152 134,152.31 138,153.2 142,154.63 146,156.49 150,158.66 154,161.02 158,163.44 162,165.81 166,168.03 170,170.04 174,171.79 178,173.27 182,174.48 186,175.44 190,176.19 194,176.74" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="129.33" y="192.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >合法后验密度</tspan></text>
+<rect x="8" y="204" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="222.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >后验 = 似然×先验 / 边际</tspan></text>
+<text x="129.33" y="264.28" text-anchor="middle" font-size="7.3" fill="#6B7280"><tspan >后验是非负且积分为 1 的密度</tspan></text>
+<text x="129.33" y="286.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >贝叶斯定理的密度形式</tspan></text></g></g>
+</svg>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 412" width="880" height="412" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>单位根检验与ADF检验</title>
+<defs>
+<clipPath id="k91e1de_0"><rect x="22" y="86.5" width="258.67" height="311.93" rx="4"/></clipPath>
+<clipPath id="k91e1de_1"><rect x="310.67" y="86.5" width="258.67" height="311.93" rx="4"/></clipPath>
+<clipPath id="k91e1de_2"><rect x="599.33" y="86.5" width="258.67" height="311.93" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">单位根检验与ADF检验</text>
+<rect x="14" y="56" width="274.67" height="342.43" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >问题：真趋势还是随机游走单位根</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="342.43" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >ADF 回归：ΔX 对水平与差分回归</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="342.43" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：拒绝原假设则平稳，否则差分</tspan></text>
+<g clip-path="url(#k91e1de_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >先分清真趋势还是单位根</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >随机游走也会往上爬，容易伪回归</tspan></text>
+<line x1="48" y1="138" x2="48" y2="82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="138" x2="212" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,126 100,112 142,102 200,88" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58,126 60,124.21 64.6,120.17 69.2,122.63 73.8,117.57 78.4,118.54 83,117.3 87.6,112.05 92.2,112.65 96.8,107.13 101.4,106.77 106,101.68 110.6,96.86 115.2,96.38 119.8,101.13 124.4,96.74 129,93.64 133.6,95.79 138.2,102.11 142.8,103.62 147.4,102.77 152,109.46 156.6,104.07 161.2,109.23 165.8,107 170.4,102.87 175,98.4 179.6,96.41 184.2,101.02 188.8,97.37 193.4,98.93" fill="none" stroke="#E07B1F" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160" y="108.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0"><tspan >真趋势</tspan></text>
+<text x="154" y="124.36" text-anchor="middle" font-size="7.4" fill="#E07B1F"><tspan >随机游走</tspan></text>
+<text x="129.33" y="164.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >肉眼看图难以区分</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >单位根检验必须靠统计量</tspan></text>
+<text x="129.33" y="236.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >直接回归可能落入伪回归</tspan></text>
+<text x="129.33" y="258.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >先检验再建模</tspan></text>
+<text x="129.33" y="281.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >单位根检验是时间序列第一步</tspan></text></g></g>
+<g clip-path="url(#k91e1de_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >ADF 回归方程</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.93" text-anchor="middle" font-size="6.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="4.34" dy="1.24">t</tspan><tspan dy="-1.24" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=α+β </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+γ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="4.34" dy="1.24">t-1</tspan><tspan dy="-1.24" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+∑</tspan><tspan font-size="4.34" dy="1.24">i=1</tspan><tspan font-size="4.34" dy="-3.84">p</tspan><tspan dy="2.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">δ</tspan><tspan font-size="4.34" dy="1.24">i</tspan><tspan dy="-1.24" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="4.34" dy="1.24">t-i</tspan><tspan dy="-1.24" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+ε</tspan><tspan font-size="4.34" dy="1.24">t</tspan></text>
+<text x="129.33" y="84.79" text-anchor="middle" font-size="7.9" fill="#D14343" font-weight="600"><tspan >原假设 H₀: γ=0（存在单位根）</tspan></text>
+<text x="129.33" y="106.88" text-anchor="middle" font-size="8" fill="#2E9E5B" font-weight="600"><tspan >备择：γ&lt;0（平稳）</tspan></text>
+<rect x="22" y="120" width="206" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="125" y="138.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >ADF 统计量 = γ̂ / SE(γ̂)</tspan></text>
+<text x="129.33" y="178.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >检验水平项 X</tspan><tspan font-size="5.6" dy="1.6">t−1</tspan><tspan dy="-1.6"> 的显著性</tspan></text>
+<rect x="8" y="190" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="208.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >ADF 用回归系数判断单位根</tspan></text>
+<text x="129.33" y="250.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >τ 统计量有专门临界值表</tspan></text>
+<text x="129.33" y="272.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >滞后差分项吸收短期相关</tspan></text>
+<text x="129.33" y="295.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >ADF 是单位根检验主力</tspan></text></g></g>
+<g clip-path="url(#k91e1de_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >判读与处理</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.16" text-anchor="middle" font-size="7.7" fill="#1F2933" font-weight="600"><tspan >统计量 &lt; 临界值 ⇒ 拒绝 H₀ ⇒ 平稳</tspan></text>
+<rect x="20" y="76" width="206" height="42" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="123" y="97.05" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >拒绝 H₀：序列平稳</tspan></text>
+<text x="123" y="114.54" text-anchor="middle" font-size="7.6" fill="#2E9E5B"><tspan >可直接建 ARMA</tspan></text>
+<text x="129.33" y="148.88" text-anchor="middle" font-size="8" fill="#E07B1F" font-weight="600"><tspan >不能拒绝：先差分再建模</tspan></text>
+<rect x="8" y="160" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="178.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >不靠肉眼，只靠统计量</tspan></text>
+<text x="129.33" y="220.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >差分后复核平稳性</tspan></text>
+<text x="129.33" y="242.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >避免伪回归与虚假相关</tspan></text>
+<text x="129.33" y="265.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >ADF 为建模把好平稳关</tspan></text></g></g>
+</svg>

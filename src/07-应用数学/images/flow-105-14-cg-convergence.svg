@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 418" width="880" height="418" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3（共轭梯度法的收敛性）</title>
+<defs>
+<clipPath id="k4f3011_0"><rect x="22" y="86.5" width="258.67" height="318.07" rx="4"/></clipPath>
+<clipPath id="k4f3011_1"><rect x="310.67" y="86.5" width="258.67" height="318.07" rx="4"/></clipPath>
+<clipPath id="k4f3011_2"><rect x="599.33" y="86.5" width="258.67" height="318.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3（共轭梯度法的收敛性）</text>
+<rect x="14" y="56" width="274.67" height="348.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >条件：A 对称正定，条件数 κ</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="348.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >最优性：Krylov 子空间能量范数最优</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="348.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >多项式：误差 p</tspan><tspan font-size="9.1" dy="2.6">k</tspan><tspan dy="-2.6">(A)e⁰，p</tspan><tspan font-size="9.1" dy="2.6">k</tspan><tspan dy="-2.6">(0)=1</tspan></text>
+<g clip-path="url(#k4f3011_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >共轭梯度法的收敛性条件</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan > 对称正定，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">κ=λ</tspan><tspan font-size="5.74" dy="1.64">max</tspan><tspan dy="-1.64" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/λ</tspan><tspan font-size="5.74" dy="1.64">min</tspan></text>
+<line x1="50" y1="116" x2="210" y2="116" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="78" cy="116" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="184" cy="116" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="78" y="136.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0"><tspan >λ</tspan><tspan font-size="5.32" dy="1.52">m</tspan><tspan dy="-1.52">in</tspan></text>
+<text x="184" y="136.54" text-anchor="middle" font-size="7.6" fill="#E07B1F"><tspan >λ</tspan><tspan font-size="5.32" dy="1.52">m</tspan><tspan dy="-1.52">ax</tspan></text>
+<text x="131" y="110.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >谱区间</tspan></text>
+<text x="129.33" y="158.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >条件数决定谱区间宽度</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >CG 面向对称正定系统</tspan></text>
+<text x="129.33" y="230.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >条件数越大收敛越慢</tspan></text>
+<text x="129.33" y="253.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >κ 控制收敛速率</tspan></text>
+<text x="129.33" y="275.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >CG 分析以条件数为核心</tspan></text></g></g>
+<g clip-path="url(#k4f3011_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >Krylov 子空间中的能量范数最优</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="38.63" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.46" dy="-3.28">(k)</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.46" dy="-3.28">(0)</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+𝒦</tspan><tspan font-size="5.46" dy="1.56">k</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-size="5.46" dy="-3.28">(0)</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129" y="49.71" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >最小化 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.46" dy="-3.28">(k)</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.46" dy="-3.28">*</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-size="5.46" dy="1.56">A</tspan></text>
+<text x="129.33" y="84.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >A-范数：‖e‖</tspan><tspan font-size="5.6" dy="1.6">A</tspan><tspan dy="-1.6"> = (eᵀAe)</tspan><tspan font-size="5.6" dy="-3.36">1/2</tspan></text>
+<text x="129.33" y="106.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >CG 是在 Krylov 子空间中找最优解</tspan></text>
+<rect x="24" y="120" width="202" height="38" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="125" y="141.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >能量范数误差最小</tspan></text>
+<text x="125" y="156.54" text-anchor="middle" font-size="7.6" fill="#E07B1F"><tspan >沿共轭方向搜索</tspan></text>
+<text x="129.33" y="184.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >CG 的每步都是子空间最优</tspan></text>
+<rect x="8" y="196" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="214.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >CG：Krylov 子空间能量最优</tspan></text>
+<text x="129.33" y="256.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >不需要显式求逆</tspan></text>
+<text x="129.33" y="278.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >共轭方向保证高效搜索</tspan></text>
+<text x="129.33" y="301.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >CG 是最优 Krylov 方法</tspan></text></g></g>
+<g clip-path="url(#k4f3011_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >误差多项式刻画</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="5.88" dy="-3.53">(k)</tspan><tspan dy="3.53" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="5.88" dy="1.68">k</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="5.88" dy="-3.53">(0)</tspan><tspan dy="3.53">，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="5.88" dy="1.68">k</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(0)=1</tspan></text>
+<text x="129.33" y="80.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >k 步误差由 k 次多项式作用</tspan></text>
+<line x1="50" y1="148" x2="50" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="148" x2="212" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,113.1 61.7,115.58 65.4,117.92 69.1,120.13 72.8,122.21 76.5,124.17 80.2,126.01 83.9,127.73 87.6,129.34 91.3,130.83 95,132.22 98.7,133.51 102.4,134.71 106.1,135.8 109.8,136.81 113.5,137.73 117.2,138.57 120.9,139.33 124.6,140.02 128.3,140.64 132,141.18 135.7,141.67 139.4,142.1 143.1,142.47 146.8,142.79 150.5,143.06 154.2,143.28 157.9,143.47 161.6,143.62 165.3,143.74 169,143.83 172.7,143.9 176.4,143.95 180.1,143.98 183.8,143.99 187.5,144 191.2,144 194.9,144 198.6,144 202.3,144.01 206,144.03" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140" y="114.71" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >p</tspan><tspan font-size="5.46" dy="1.56">k</tspan><tspan dy="-1.56">(0)=1</tspan></text>
+<text x="129.33" y="170.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >选多项式使谱区间上作用小</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >误差由 Chebyshev 多项式界控制</tspan></text>
+<text x="129.33" y="242.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >收敛界   ((√κ−1)/(√κ+1))</tspan><tspan font-size="5.46" dy="-3.28">k</tspan></text>
+<text x="129.33" y="264.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >条件数控制收敛速度</tspan></text>
+<text x="129.33" y="286.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >多项式视角给出 CG 收敛率</tspan></text></g></g>
+</svg>

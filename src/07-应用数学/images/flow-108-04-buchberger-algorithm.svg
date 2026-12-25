@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 393" width="880" height="393" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Buchberger 算法</title>
+<defs>
+<clipPath id="kdb0206_0"><rect x="22" y="86.5" width="258.67" height="293.22" rx="4"/></clipPath>
+<clipPath id="kdb0206_1"><rect x="310.67" y="86.5" width="258.67" height="293.22" rx="4"/></clipPath>
+<clipPath id="kdb0206_2"><rect x="599.33" y="86.5" width="258.67" height="293.22" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Buchberger 算法</text>
+<rect x="14" y="56" width="274.67" height="323.72" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：从生成元集合 F 出发</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="323.72" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >操作：算 S-多项式并约化</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="323.72" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >判断：余式非零就补入 F</tspan></text>
+<g clip-path="url(#kdb0206_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >Buchberger 算法：逐步补漏</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan >从 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="5.88" dy="1.68">1</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="5.88" dy="1.68">m</tspan><tspan dy="-1.68">} 开始</tspan></text>
+<rect x="50" y="82" width="40" height="30" rx="5" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="70" y="98.17" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >f1</tspan></text>
+<rect x="102" y="82" width="40" height="30" rx="5" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="122" y="98.17" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >f2</tspan></text>
+<rect x="154" y="82" width="40" height="30" rx="5" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="174" y="98.17" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >f3</tspan></text>
+<text x="129.33" y="134.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >先把给定生成元当作候选基</tspan></text>
+<rect x="8" y="146" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="164.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >输入：理想生成元集合</tspan></text>
+<text x="129.33" y="206.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >算法交替检查所有配对</tspan></text>
+<text x="129.33" y="228.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >直到所有配对余式为零</tspan></text>
+<text x="129.33" y="251.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Buchberger 算法是构造过程</tspan></text></g></g>
+<g clip-path="url(#kdb0206_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.83" text-anchor="middle" font-size="9.1" fill="#6B7280"><tspan >S-多项式：消去首项的最小组合</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >S(f</tspan><tspan font-size="5.18" dy="1.48">i</tspan><tspan dy="-1.48">,f</tspan><tspan font-size="5.18" dy="1.48">j</tspan><tspan dy="-1.48">) 消去两首项的最大公因子</tspan></text>
+<rect x="24" y="64" width="210" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="82.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">lcm</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">LT</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">lcm</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">LT</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">))</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan></text>
+<text x="129.33" y="122.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >S-多项式检验首项整除性缺口</tspan></text>
+<text x="129.33" y="144.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >用当前集合 F 对 S 做约化</tspan></text>
+<rect x="8" y="156" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="174.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >S-多项式是补漏探针</tspan></text>
+<text x="129.33" y="216.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >所有配对都要检查</tspan></text>
+<text x="129.33" y="238.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >约化余式揭示缺失项</tspan></text>
+<text x="129.33" y="260.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >S-多项式刻画 Buchberger 准则</tspan></text></g></g>
+<g clip-path="url(#kdb0206_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >判断：余式非零就补入</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >r = reduce(S(f</tspan><tspan font-size="5.74" dy="1.64">i</tspan><tspan dy="-1.64">,f</tspan><tspan font-size="5.74" dy="1.64">j</tspan><tspan dy="-1.64">), F)</tspan></text>
+<rect x="16" y="72" width="108" height="50" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="70" y="95.05" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >r = 0</tspan></text>
+<text x="70" y="112.54" text-anchor="middle" font-size="7.6" fill="#2E9E5B"><tspan >当前配对通过</tspan></text>
+<rect x="132" y="72" width="108" height="50" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="186" y="95.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >r ≠ 0</tspan></text>
+<text x="186" y="112.54" text-anchor="middle" font-size="7.6" fill="#E07B1F"><tspan >把 r 加入 F</tspan></text>
+<line x1="186" y1="126" x2="186" y2="138.8" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="186,142 187.8,138 184.2,138" fill="#6B7280"/>
+<text x="129.33" y="160.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >重复检查新配对</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >余式非零 ⇒ 补入继续迭代</tspan></text>
+<text x="129.33" y="232.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >首项理想严格增大保证终止</tspan></text>
+<text x="129.33" y="255.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >有限步得 Gröbner 基</tspan></text>
+<text x="129.33" y="276.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >Buchberger 是代数计算经典算法</tspan></text></g></g>
+</svg>

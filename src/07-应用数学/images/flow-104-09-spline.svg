@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 402" width="880" height="402" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>样条逼近</title>
+<defs>
+<clipPath id="kb64afa_0"><rect x="22" y="86.5" width="258.67" height="302.07" rx="4"/></clipPath>
+<clipPath id="kb64afa_1"><rect x="310.67" y="86.5" width="258.67" height="302.07" rx="4"/></clipPath>
+<clipPath id="kb64afa_2"><rect x="599.33" y="86.5" width="258.67" height="302.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">样条逼近</text>
+<rect x="14" y="56" width="274.67" height="332.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：高次多项式 Runge 现象</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="332.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >操作：分段低次且节点处光滑连接</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="332.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：样条既光滑又局部</tspan></text>
+<g clip-path="url(#kb64afa_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >单个高次多项式易顾此失彼</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >高次插值在端点附近剧烈振荡（Runge）</tspan></text>
+<line x1="48" y1="144" x2="48" y2="80" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="144" x2="214" y2="144" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="65,136.38 67.2,136.28 69.4,136.16 71.6,136.02 73.8,135.88 76,135.71 78.2,135.53 80.4,135.32 82.6,135.09 84.8,134.83 87,134.53 89.2,134.19 91.4,133.8 93.6,133.35 95.8,132.82 98,132.21 100.2,131.48 102.4,130.62 104.6,129.6 106.8,128.37 109,126.88 111.2,125.08 113.4,122.88 115.6,120.21 117.8,117 120,113.21 122.2,108.92 124.4,104.4 126.6,100.2 128.8,97.14 131,96 133.2,97.14 135.4,100.2 137.6,104.4 139.8,108.92 142,113.21 144.2,117 146.4,120.21 148.6,122.88 150.8,125.08 153,126.88 155.2,128.37 157.4,129.6 159.6,130.62 161.8,131.48 164,132.21 166.2,132.82 168.4,133.35 170.6,133.8 172.8,134.19 175,134.53 177.2,134.83 179.4,135.09 181.6,135.32 183.8,135.53 186,135.71 188.2,135.88 190.4,136.02 192.6,136.16 194.8,136.28 197,136.38" fill="none" stroke="#2F6FD0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="65,136.38 67.2,142.58 69.4,147.07 71.6,148.62 73.8,146.79 76,142.01 78.2,135.53 80.4,129.02 82.6,124.18 84.8,134.83 87,134.53 89.2,134.19 91.4,133.8 93.6,133.35 95.8,132.82 98,132.21 100.2,131.48 102.4,130.62 104.6,129.6 106.8,128.37 109,126.88 111.2,125.08 113.4,122.88 115.6,120.21 117.8,117 120,113.21 122.2,108.92 124.4,104.4 126.6,100.2 128.8,97.14 131,96 133.2,97.14 135.4,100.2 137.6,104.4 139.8,108.92 142,113.21 144.2,117 146.4,120.21 148.6,122.88 150.8,125.08 153,126.88 155.2,128.37 157.4,129.6 159.6,130.62 161.8,131.48 164,132.21 166.2,132.82 168.4,133.35 170.6,133.8 172.8,134.19 175,134.53 177.2,134.83 179.4,146 181.6,141.62 183.8,135.53 186,129.41 188.2,124.96 190.4,123.42 192.6,125.24 194.8,129.98 197,136.38" fill="none" stroke="#E07B1F" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 2"/>
+<text x="170" y="102.36" text-anchor="middle" font-size="7.4" fill="#E07B1F"><tspan >Runge</tspan></text>
+<text x="129.33" y="166.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >高次多项式在端点附近剧烈振荡</tspan></text>
+<rect x="8" y="178" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="196.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >高次全局多项式不稳定</tspan></text>
+<text x="129.33" y="238.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >Runge 现象说明需要分段</tspan></text>
+<text x="129.33" y="261.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >分段低次多项式更稳</tspan></text>
+<text x="129.33" y="283.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >样条是解决之道</tspan></text></g></g>
+<g clip-path="url(#kb64afa_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >k 次样条：分段低次 + 节点光滑</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >每段低次多项式，节点处 k−1 阶连续导数</tspan></text>
+<line x1="48" y1="144" x2="48" y2="82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="144" x2="214" y2="144" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,122 100,96 142,118 184,90 208,104" fill="none" stroke="#2E9E5B" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="58" y1="86" x2="58" y2="144" stroke="#a6aab3" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="100" y1="86" x2="100" y2="144" stroke="#a6aab3" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="142" y1="86" x2="142" y2="144" stroke="#a6aab3" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="184" y1="86" x2="184" y2="144" stroke="#a6aab3" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 2"/>
+<line x1="208" y1="86" x2="208" y2="144" stroke="#a6aab3" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="58" cy="122" r="4.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="100" cy="96" r="4.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="142" cy="118" r="4.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="184" cy="90" r="4.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="208" cy="104" r="4.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="168.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >节点处曲线光滑相连，分段局部</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >样条：分段多项式光滑拼接</tspan></text>
+<text x="129.33" y="240.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >k 阶导数决定光滑程度</tspan></text>
+<text x="129.33" y="262.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >节点加密可提高精度</tspan></text>
+<text x="129.33" y="285.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >样条是工程最常用逼近</tspan></text></g></g>
+<g clip-path="url(#kb64afa_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >整体光滑 + 局部性</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >改动一段只影响附近</tspan></text>
+<rect x="54" y="86" width="38" height="30" rx="4" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="73" y="102.11" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >段1</tspan></text>
+<rect x="96" y="86" width="38" height="30" rx="4" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1"/>
+<text x="115" y="102.11" text-anchor="middle" font-size="7.4" fill="#E07B1F" font-weight="600"><tspan >段2</tspan></text>
+<rect x="138" y="86" width="38" height="30" rx="4" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="157" y="102.11" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >段3</tspan></text>
+<rect x="180" y="86" width="38" height="30" rx="4" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="199" y="102.11" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >段4</tspan></text>
+<text x="129.33" y="138.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >局部修改波及其他段有限</tspan></text>
+<rect x="8" y="150" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="168.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >样条兼顾整体光滑与局部性</tspan></text>
+<text x="129.33" y="210.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >B 样条基具有局部支撑</tspan></text>
+<text x="129.33" y="233.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >数值稳定且计算高效</tspan></text>
+<text x="129.33" y="255.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >样条用于曲线曲面设计</tspan></text></g></g>
+</svg>

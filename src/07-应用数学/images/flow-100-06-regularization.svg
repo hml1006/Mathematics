@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 425" width="880" height="425" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>正则化与交叉验证</title>
+<defs>
+<clipPath id="k7ccf58_0"><rect x="22" y="86.5" width="258.67" height="325.22" rx="4"/></clipPath>
+<clipPath id="k7ccf58_1"><rect x="310.67" y="86.5" width="258.67" height="325.22" rx="4"/></clipPath>
+<clipPath id="k7ccf58_2"><rect x="599.33" y="86.5" width="258.67" height="325.22" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">正则化与交叉验证</text>
+<rect x="14" y="56" width="274.67" height="355.72" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >正则化：加惩罚防止过拟合</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="355.72" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >L1 稀疏、L2 压小、Dropout</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="355.72" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >交叉验证：K 折轮换评估</tspan></text>
+<g clip-path="url(#k7ccf58_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >正则化：损失函数加惩罚项</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">w</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)+λΩ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">w</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >：压制复杂权重</tspan></text>
+<line x1="48" y1="150" x2="48" y2="78" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="150" x2="214" y2="150" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,140 88,112 112,96 130,116 166,142 202,150" fill="none" stroke="#D14343" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 2"/>
+<polyline points="58,140 92,118 128,108 164,104 202,100" fill="none" stroke="#2E9E5B" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150" y="92.36" text-anchor="middle" font-size="7.4" fill="#D14343"><tspan >训练损失</tspan></text>
+<text x="150" y="122.36" text-anchor="middle" font-size="7.4" fill="#2E9E5B"><tspan >加惩罚</tspan></text>
+<text x="129.33" y="178.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >惩罚项阻止模型死记训练噪声</tspan></text>
+<rect x="8" y="190" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="208.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >正则化逼模型学通用规律</tspan></text>
+<text x="129.33" y="250.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >复杂权重被压制</tspan></text>
+<text x="129.33" y="272.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >防过拟合是机器学习核心问题</tspan></text>
+<text x="129.33" y="295.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >正则化用惩罚换泛化</tspan></text></g></g>
+<g clip-path="url(#k7ccf58_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >三种常用正则化手段</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.07" text-anchor="middle" font-size="7.1" fill="#1F2933" font-weight="600"><tspan >L1 得稀疏解；L2 压小权重；Dropout 随机丢弃</tspan></text>
+<rect x="16" y="76" width="226" height="34" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="42" y="94.14" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >L1（Lasso）</tspan></text>
+<text x="110" y="94.11" text-anchor="start" font-size="7.4" fill="#2F6FD0"><tspan >λ|w|₁ 得稀疏解</tspan></text>
+<rect x="16" y="118" width="226" height="34" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="42" y="136.14" text-anchor="middle" font-size="7.6" fill="#2E9E5B" font-weight="600"><tspan >L2（Ridge）</tspan></text>
+<text x="110" y="136.11" text-anchor="start" font-size="7.4" fill="#2E9E5B"><tspan >λ/2 |w|₂² 压小权重</tspan></text>
+<rect x="16" y="160" width="226" height="34" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="42" y="178.14" text-anchor="middle" font-size="7.6" fill="#E07B1F" font-weight="600"><tspan >Dropout</tspan></text>
+<text x="110" y="178.11" text-anchor="start" font-size="7.4" fill="#E07B1F"><tspan >随机丢弃神经元</tspan></text>
+<text x="129.33" y="214.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >L1 让许多权重变成 0（特征选择）</tspan></text>
+<rect x="8" y="226" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="244.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >正则化手段各有所长</tspan></text>
+<text x="129.33" y="286.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >L1 稀疏、L2 平滑、Dropout 抗过拟合</tspan></text>
+<text x="129.33" y="308.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >惩罚项与结构随机性共同作用</tspan></text></g></g>
+<g clip-path="url(#k7ccf58_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >K 折交叉验证：轮换训练与验证</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.16" text-anchor="middle" font-size="7.7" fill="#1F2933" font-weight="600"><tspan >数据分 K 份，轮流 K−1 份训练、1 份验证</tspan></text>
+<rect x="38" y="72" width="38" height="20" rx="3" fill="#fbefe4" stroke="#E07B1F" stroke-width="0.9"/>
+<rect x="82" y="72" width="38" height="20" rx="3" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="126" y="72" width="38" height="20" rx="3" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="170" y="72" width="38" height="20" rx="3" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="30" y="83.08" text-anchor="end" font-size="7.2" fill="#6B7280"><tspan >折1</tspan></text>
+<rect x="38" y="98" width="38" height="20" rx="3" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="82" y="98" width="38" height="20" rx="3" fill="#fbefe4" stroke="#E07B1F" stroke-width="0.9"/>
+<rect x="126" y="98" width="38" height="20" rx="3" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="170" y="98" width="38" height="20" rx="3" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="30" y="109.08" text-anchor="end" font-size="7.2" fill="#6B7280"><tspan >折2</tspan></text>
+<rect x="38" y="124" width="38" height="20" rx="3" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="82" y="124" width="38" height="20" rx="3" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="126" y="124" width="38" height="20" rx="3" fill="#fbefe4" stroke="#E07B1F" stroke-width="0.9"/>
+<rect x="170" y="124" width="38" height="20" rx="3" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="30" y="135.08" text-anchor="end" font-size="7.2" fill="#6B7280"><tspan >折3</tspan></text>
+<rect x="38" y="150" width="38" height="20" rx="3" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="82" y="150" width="38" height="20" rx="3" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="126" y="150" width="38" height="20" rx="3" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="170" y="150" width="38" height="20" rx="3" fill="#fbefe4" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="30" y="161.08" text-anchor="end" font-size="7.2" fill="#6B7280"><tspan >折4</tspan></text>
+<text x="60" y="188.36" text-anchor="middle" font-size="7.4" fill="#E07B1F"><tspan >橙：验证</tspan></text>
+<text x="132" y="188.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0"><tspan >蓝：训练</tspan></text>
+<text x="129.33" y="204.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >每份都当一次验证集，成绩取平均</tspan></text>
+<rect x="8" y="216" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="234.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >交叉验证评估稳定性</tspan></text>
+<text x="129.33" y="276.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >避免碰巧撞题带来的偏差</tspan></text>
+<text x="129.33" y="299.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >K 折平均成绩更可靠</tspan></text></g></g>
+</svg>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 404" width="880" height="404" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>谱方法</title>
+<defs>
+<clipPath id="k6ee28f_0"><rect x="22" y="86.5" width="258.67" height="303.93" rx="4"/></clipPath>
+<clipPath id="k6ee28f_1"><rect x="310.67" y="86.5" width="258.67" height="303.93" rx="4"/></clipPath>
+<clipPath id="k6ee28f_2"><rect x="599.33" y="86.5" width="258.67" height="303.93" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">谱方法</text>
+<rect x="14" y="56" width="274.67" height="334.43" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：全局光滑基展开解</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="334.43" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >求解：变换空间解系数方程</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="334.43" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：光滑解误差指数衰减</tspan></text>
+<g clip-path="url(#k6ee28f_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >谱方法：全局基函数展开解</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >解展开为 Fourier 级数或 Chebyshev 多项式</tspan></text>
+<text x="129.33" y="81.57" text-anchor="middle" font-size="8.8" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≈∑</tspan><tspan font-size="6.16" dy="1.76">k=0</tspan><tspan font-size="6.16" dy="-5.46">N</tspan><tspan dy="3.7" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="6.16" dy="1.76">k</tspan><tspan dy="-1.76" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="6.16" dy="1.76">k</tspan><tspan dy="-1.76" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="50" y1="142" x2="50" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="142" x2="214" y2="142" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,126 61.7,123.4 65.4,120.83 69.1,118.32 72.8,115.88 76.5,113.53 80.2,111.32 83.9,109.25 87.6,107.35 91.3,105.63 95,104.12 98.7,102.83 102.4,101.77 106.1,100.95 109.8,100.38 113.5,100.07 117.2,100.01 120.9,100.22 124.6,100.68 128.3,101.4 132,102.36 135.7,103.56 139.4,104.98 143.1,106.61 146.8,108.44 150.5,110.44 154.2,112.6 157.9,114.89 161.6,117.29 165.3,119.78 169,122.33 172.7,124.92 176.4,127.52 180.1,130.1 183.8,132.64 187.5,135.12 191.2,137.51 194.9,139.78 198.6,141.91 202.3,143.88 206,145.68" fill="none" stroke="#2F6FD0" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="129.33" y="166.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >用少量全局光滑基逼近整条曲线</tspan></text>
+<rect x="8" y="178" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="196.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >谱方法用全局基展开</tspan></text>
+<text x="129.33" y="238.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >基函数光滑且覆盖整个区域</tspan></text>
+<text x="129.33" y="261.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >不同于局部网格方法</tspan></text>
+<text x="129.33" y="283.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >谱方法适合光滑解</tspan></text></g></g>
+<g clip-path="url(#k6ee28f_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >代入方程在变换空间解系数</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >把展开式代入 PDE 得代数方程组</tspan></text>
+<rect x="20" y="74" width="206" height="42" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="123" y="94.97" text-anchor="middle" font-size="8.1" fill="#E07B1F" font-weight="600"><tspan >变换空间：系数成为未知数</tspan></text>
+<text x="123" y="112.71" text-anchor="middle" font-size="7.8" fill="#E07B1F"><tspan >求解代数方程得 a</tspan><tspan font-size="5.46" dy="1.56">k</tspan></text>
+<text x="129.33" y="142.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >Fourier 空间直接按模态求解</tspan></text>
+<text x="129.33" y="164.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >Chebyshev 空间用递推关系</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >变换空间让微分变代数</tspan></text>
+<text x="129.33" y="236.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >系数方程规模小但稠密</tspan></text>
+<text x="129.33" y="258.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >求解器可用快速变换加速</tspan></text>
+<text x="129.33" y="281.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >谱方法是高精度数值方法</tspan></text></g></g>
+<g clip-path="url(#k6ee28f_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >光滑解时误差指数衰减</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >u 光滑 ⇒ 误差   e</tspan><tspan font-size="5.74" dy="-3.44">−cN</tspan></text>
+<line x1="50" y1="146" x2="50" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="146" x2="212" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,144 62.87,135.4 67.73,128.13 72.6,121.97 77.47,116.75 82.33,112.34 87.2,108.6 92.07,105.44 96.93,102.76 101.8,100.5 106.67,98.58 111.53,96.95 116.4,95.58 121.27,94.42 126.13,93.43 131,92.6 135.87,91.89 140.73,91.29 145.6,90.79 150.47,90.36 155.33,90 160.2,89.69 165.07,89.43 169.93,89.21 174.8,89.03 179.67,88.87 184.53,88.73 189.4,88.62 194.27,88.53 199.13,88.45 204,88.38" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="152" y="100.71" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >e</tspan><tspan font-size="5.46" dy="-3.28">-cN</tspan></text>
+<text x="129.33" y="170.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >N 稍增误差就急剧下降</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >谱方法：光滑解指数收敛</tspan></text>
+<text x="129.33" y="242.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >只需较少基函数达高精度</tspan></text>
+<text x="129.33" y="264.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >非光滑解收敛退化</tspan></text>
+<text x="129.33" y="287.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >谱方法在光滑问题极快</tspan></text></g></g>
+</svg>

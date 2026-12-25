@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 421" width="880" height="421" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>速率函数与水平集</title>
+<defs>
+<clipPath id="ke8e924_0"><rect x="22" y="86.5" width="258.67" height="321.08" rx="4"/></clipPath>
+<clipPath id="ke8e924_1"><rect x="310.67" y="86.5" width="258.67" height="321.08" rx="4"/></clipPath>
+<clipPath id="ke8e924_2"><rect x="599.33" y="86.5" width="258.67" height="321.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">速率函数与水平集</text>
+<rect x="14" y="56" width="274.67" height="351.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：速率函数 I 是稀有价目表</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="351.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >性质：水平集闭 = 下界半连续</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="351.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >好速率函数：水平集紧</tspan></text>
+<g clip-path="url(#ke8e924_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >速率函数：负对数衰减速率</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.32" text-anchor="middle" font-size="8.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:𝒳→[0,∞]</tspan></text>
+<line x1="48" y1="146" x2="48" y2="82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="146" x2="214" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,102.23 61.6,103.57 65.2,105.1 68.8,106.84 72.4,108.79 76,110.93 79.6,113.26 83.2,115.76 86.8,118.39 90.4,121.12 94,123.9 97.6,126.68 101.2,129.4 104.8,132 108.4,134.42 112,136.59 115.6,138.46 119.2,139.98 122.8,141.09 126.4,141.77 130,142 133.6,141.77 137.2,141.09 140.8,139.98 144.4,138.46 148,136.59 151.6,134.42 155.2,132 158.8,129.4 162.4,126.68 166,123.9 169.6,121.12 173.2,118.39 176.8,115.76 180.4,113.26 184,110.93 187.6,108.79 191.2,106.84 194.8,105.1 198.4,103.57 202,102.23" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="152" y="103.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >I(x)</tspan></text>
+<text x="129.33" y="168.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >代价低的点更常见，代价高的更稀有</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >I 刻画概率衰减的负对数速率</tspan></text>
+<text x="129.33" y="240.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >I≥0，代价越低越常见</tspan></text>
+<text x="129.33" y="262.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >I(x)=∞ 表示不可能靠近</tspan></text>
+<text x="129.33" y="285.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >速率函数是稀有事件价目表</tspan></text></g></g>
+<g clip-path="url(#ke8e924_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >下界半连续：水平集为闭集</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∀ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥0</tspan><tspan >，{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan >} 是闭集</tspan></text>
+<circle cx="129" cy="116" r="58" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.1" fill-opacity="0.3"/>
+<circle cx="129" cy="116" r="44" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.1" fill-opacity="0.3"/>
+<circle cx="129" cy="116" r="28" fill="#fbede0" stroke="#E07B1F" stroke-width="1.1" fill-opacity="0.3"/>
+<text x="129" y="117.17" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >I≤c</tspan></text>
+<text x="129.33" y="188.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >水平集套叠且都是闭集</tspan></text>
+<rect x="8" y="200" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="218.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >下界半连续保证极小值可达</tspan></text>
+<text x="129.33" y="260.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >代价不出现突然向下跳</tspan></text>
+<text x="129.33" y="283.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >水平集刻画代价等高线</tspan></text>
+<text x="129.33" y="304.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >下界半连续是速率函数基本要求</tspan></text></g></g>
+<g clip-path="url(#ke8e924_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >好速率函数：水平集是紧集</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.16" text-anchor="middle" font-size="7.7" fill="#1F2933" font-weight="600"><tspan >所有 {</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan >} 紧致 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒</tspan><tspan > 好速率函数</tspan></text>
+<rect x="26" y="78" width="206" height="50" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="129" y="101.4" text-anchor="middle" font-size="8.6" fill="#2E9E5B" font-weight="600"><tspan >水平集紧致</tspan></text>
+<text x="129" y="118.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >变分问题 inf I 的解存在</tspan></text>
+<text x="129.33" y="152.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >紧致性保证代价最小点不会逃到无穷</tspan></text>
+<rect x="8" y="164" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="182.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >好速率函数：水平集紧</tspan></text>
+<text x="129.33" y="224.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >变分问题 inf I 有解</tspan></text>
+<text x="129.33" y="246.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >稀有事件主导点由最小代价给出</tspan></text>
+<text x="129.33" y="269.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >水平集是套叠的等高线</tspan></text></g></g>
+</svg>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 411" width="880" height="411" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>可信区间</title>
+<defs>
+<clipPath id="k59f1a3_0"><rect x="22" y="86.5" width="258.67" height="311.08" rx="4"/></clipPath>
+<clipPath id="k59f1a3_1"><rect x="310.67" y="86.5" width="258.67" height="311.08" rx="4"/></clipPath>
+<clipPath id="k59f1a3_2"><rect x="599.33" y="86.5" width="258.67" height="311.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">可信区间</text>
+<rect x="14" y="56" width="274.67" height="341.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >可信区间：后验面积 1−α</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="341.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >置信与可信解释不能互换</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="341.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >HPDI 同覆盖下长度最短</tspan></text>
+<g clip-path="url(#k59f1a3_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >可信区间：后验分布下的面积</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.05" text-anchor="middle" font-size="7" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(θ∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=∫</tspan><tspan font-size="4.9" dy="1.4">a</tspan><tspan font-size="4.9" dy="-4.34">b</tspan><tspan dy="2.94" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">π(θ∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ=1-α</tspan></text>
+<line x1="52" y1="148" x2="210" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polygon points="100,121.19 103,118.1 106,115.01 109,112.01 112,109.17 115,106.58 118,104.33 121,102.49 124,101.12 127,100.28 130,100 133,100.28 136,101.12 139,102.49 142,104.33 145,106.58 148,109.17 151,112.01 154,115.01 157,118.1 160,121.19 163,124.2 164,146 100,146" fill="#dee8f7" stroke="none" stroke-width="1.2"/>
+<polyline points="58,144.69 61,144.24 64,143.68 67,142.98 70,142.11 73,141.05 76,139.77 79,138.27 82,136.53 85,134.53 88,132.28 91,129.79 94,127.09 97,124.2 100,121.19 103,118.1 106,115.01 109,112.01 112,109.17 115,106.58 118,104.33 121,102.49 124,101.12 127,100.28 130,100 133,100.28 136,101.12 139,102.49 142,104.33 145,106.58 148,109.17 151,112.01 154,115.01 157,118.1 160,121.19 163,124.2 166,127.09 169,129.79 172,132.28 175,134.53 178,136.53 181,138.27 184,139.77 187,141.05 190,142.11 193,142.98 196,143.68 199,144.24 202,144.69" fill="none" stroke="#2F6FD0" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="100" y1="121" x2="100" y2="148" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="164" y1="121" x2="164" y2="148" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<text x="100" y="156.5" text-anchor="middle" font-size="6.4" fill="#6B7280"><tspan >a</tspan></text>
+<text x="164" y="156.5" text-anchor="middle" font-size="6.4" fill="#6B7280"><tspan >b</tspan></text>
+<text x="129.33" y="178.45" text-anchor="middle" font-size="7.5" fill="#6B7280"><tspan >可直接说 θ 落在区间内概率 1−α</tspan></text>
+<rect x="8" y="190" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="208.05" text-anchor="middle" font-size="7" fill="#1F2933" font-weight="600"><tspan >可信区间是对参数本身的概率陈述</tspan></text>
+<text x="129.33" y="250.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >区间端点由后验分位数定</tspan></text>
+<text x="129.33" y="272.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >α 常用 0.05</tspan></text>
+<text x="129.33" y="294.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >可信区间可直接读参数概率</tspan></text></g></g>
+<g clip-path="url(#k59f1a3_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >置信区间 vs 可信区间</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.03" text-anchor="middle" font-size="6.9" fill="#1F2933" font-weight="600"><tspan >置信：反复抽样中约 1−α 区间盖住真值</tspan></text>
+<rect x="4" y="64" width="250" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="82.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >可信：对参数本身的概率陈述</tspan></text>
+<line x1="64" y1="90" x2="200" y2="90" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="64" y1="108" x2="154" y2="108" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="72" y1="118" x2="158" y2="118" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="70" y1="128" x2="150" y2="128" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="76" y1="138" x2="156" y2="138" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="68" y1="148" x2="152" y2="148" stroke="#2F6FD0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="78" y1="158" x2="162" y2="158" stroke="#E07B1F" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="132" y1="102" x2="132" y2="162" stroke="#D14343" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 2"/>
+<text x="150" y="95.5" text-anchor="middle" font-size="6.4" fill="#D14343"><tspan >真值</tspan></text>
+<text x="129.33" y="182.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >置信区间解释的是覆盖率</tspan></text>
+<rect x="8" y="194" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="212.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >二者不能互换解释</tspan></text>
+<text x="129.33" y="254.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >置信依赖重复抽样</tspan></text>
+<text x="129.33" y="276.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >可信直接对参数下判断</tspan></text></g></g>
+<g clip-path="url(#k59f1a3_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.34" text-anchor="middle" font-size="9.7" fill="#6B7280"><tspan >HPDI：最高后验密度区间</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.08" text-anchor="middle" font-size="7.2" fill="#1F2933" font-weight="600"><tspan >区间内每点密度不低于区间外任一点</tspan></text>
+<line x1="52" y1="148" x2="210" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polygon points="85,116.83 88,112.63 91,108.52 94,104.67 97,101.24 100,98.39 103,96.27 106,94.96 109,94.53 112,94.98 115,96.27 118,98.31 121,100.98 124,104.12 127,107.57 130,111.17 133,114.76 136,118.21 136,120 85,120" fill="#e2f1e8" stroke="none" stroke-width="1.2"/>
+<polyline points="58,142.21 61,140.88 64,139.21 67,137.16 70,134.71 73,131.83 76,128.55 79,124.91 82,120.96 85,116.83 88,112.63 91,108.52 94,104.67 97,101.24 100,98.39 103,96.27 106,94.96 109,94.53 112,94.98 115,96.27 118,98.31 121,100.98 124,104.12 127,107.57 130,111.17 133,114.76 136,118.21 139,121.43 142,124.35 145,126.91 148,129.13 151,131 154,132.56 157,133.86 160,134.94 163,135.85 166,136.63 169,137.33 172,137.98 175,138.59 178,139.18 181,139.76 184,140.33 187,140.9 190,141.45 193,141.98 196,142.48 199,142.96 202,143.4" fill="none" stroke="#2F6FD0" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="58" y1="120" x2="206" y2="120" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="188" y="129.33" text-anchor="middle" font-size="6.2" fill="#6B7280"><tspan >密度阈值</tspan></text>
+<text x="129.33" y="170.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >同覆盖概率下区间长度最短</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >HPDI 排除低密度尾部</tspan></text>
+<text x="129.33" y="242.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >高密度区优先入选</tspan></text>
+<text x="129.33" y="264.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >尾部密度低被排除在外</tspan></text>
+<text x="129.33" y="286.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >HPDI 同覆盖下长度最短</tspan></text></g></g>
+</svg>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 396" width="880" height="396" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Cramér-von Mises检验</title>
+<defs>
+<clipPath id="kfb32ab_0"><rect x="22" y="86.5" width="258.67" height="295.64" rx="4"/></clipPath>
+<clipPath id="kfb32ab_1"><rect x="310.67" y="86.5" width="258.67" height="295.64" rx="4"/></clipPath>
+<clipPath id="kfb32ab_2"><rect x="599.33" y="86.5" width="258.67" height="295.64" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Cramér-von Mises检验</text>
+<rect x="14" y="56" width="274.67" height="326.14" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >K-S 只看最远处，忽略别处</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="326.14" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >把偏差平方后处处累加积分</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="326.14" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对整体形状漂移更敏感</tspan></text>
+<g clip-path="url(#kfb32ab_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >K-S 只盯最大裂缝一处</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.16" text-anchor="middle" font-size="7.7" fill="#1F2933" font-weight="600"><tspan >最远处醒目，其余差异都被忽略</tspan></text>
+<line x1="48" y1="138" x2="212" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="138" x2="48" y2="74" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<path d="M58 136 C63.67 133.67 80.67 126.67 92 122 C103.33 117.33 114.67 112.5 126 108 C137.33 103.5 148 99.33 160 95 C172 90.67 191.67 84.17 198 82" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 120 C63.67 118.17 80.67 112.33 92 109 C103.33 105.67 114.67 102.83 126 100 C137.33 97.17 148 94.5 160 92 C172 89.5 191.67 86.17 198 85" fill="none" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="72" y1="129" x2="72" y2="121.2" stroke="#D14343" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="72,118 70.2,122 73.8,122" fill="#D14343"/>
+<line x1="72" y1="129" x2="72" y2="125.8" stroke="#D14343" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="72,129 73.8,125 70.2,125" fill="#D14343"/>
+<text x="110" y="125.68" text-anchor="middle" font-size="6.6" fill="#D14343"><tspan >K-S 只盯此处</tspan></text>
+<text x="66" y="70.02" text-anchor="middle" font-size="7" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="4.9" dy="1.4">0</tspan></text>
+<text x="114" y="70.02" text-anchor="middle" font-size="7" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂</tspan><tspan font-size="4.9" dy="1.4">n</tspan></text>
+<text x="129.33" y="154.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >别的曲线段也存在差异</tspan></text>
+<rect x="8" y="166" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="184.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >只取最大点会漏掉整体漂移</tspan></text>
+<text x="129.33" y="226.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >分布整体慢慢偏移时</tspan></text>
+<text x="129.33" y="248.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >最大裂缝未必明显</tspan></text>
+<text x="129.33" y="271.14" text-anchor="middle" font-size="8.3" fill="#2F6FD0" font-weight="600"><tspan >需要看全局的度量</tspan></text></g></g>
+<g clip-path="url(#kfb32ab_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >把各处的平方偏差累加起来</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">W</tspan><tspan font-size="5.46" dy="1.56">n</tspan><tspan font-size="5.46" dy="-4.84">2</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫</tspan><tspan font-size="5.46" dy="1.56">-∞</tspan><tspan font-size="5.46" dy="-4.84">∞</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂</tspan><tspan font-size="5.46" dy="1.56">n</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-size="5.46" dy="1.56">0</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="5.46" dy="-3.28">2</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dF</tspan><tspan font-size="5.46" dy="1.56">0</tspan></text>
+<path d="M58 134 C62.67 132.33 76.33 127.67 86 124 C95.67 120.33 106 116 116 112 C126 108 136.33 103.67 146 100 C155.67 96.33 165.33 93 174 90 C182.67 87 194 83.33 198 82" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 123 C62.67 121.17 76.33 115.67 86 112 C95.67 108.33 106 104.33 116 101 C126 97.67 136.33 94.5 146 92 C155.67 89.5 165.33 87.33 174 86 C182.67 84.67 194 84.33 198 84" fill="none" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="76" y1="127.57" x2="76" y2="115.93" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="94" y1="120.8" x2="94" y2="109.07" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="114" y1="112.8" x2="114" y2="101.73" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="136" y1="104" x2="136" y2="95" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="156" y1="96.43" x2="156" y2="89.86" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="176" y1="89.33" x2="176" y2="85.83" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<line x1="192" y1="84" x2="192" y2="84.5" stroke="#D14343" stroke-width="2" stroke-linecap="round"/>
+<text x="129.33" y="162.45" text-anchor="middle" font-size="7.5" fill="#6B7280"><tspan >每处偏差平方后按 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dF</tspan><tspan font-size="5.25" dy="1.5">0</tspan><tspan dy="-1.5"> 加权累加</tspan></text>
+<rect x="8" y="174" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="192.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >积分把整条曲线的账算清</tspan></text>
+<text x="129.33" y="234.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >小偏差多处累积也不放过</tspan></text>
+<text x="129.33" y="256.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >权重 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dF</tspan><tspan font-size="5.53" dy="1.58">0</tspan><tspan dy="-1.58"> 按分布计</tspan></text>
+<text x="129.33" y="279.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >Cramér-von Mises 看全局</tspan></text></g></g>
+<g clip-path="url(#kfb32ab_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.34" text-anchor="middle" font-size="9.7" fill="#6B7280"><tspan >对整体形状漂移更敏感</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.16" text-anchor="middle" font-size="7.7" fill="#1F2933" font-weight="600"><tspan >K-S 只看一处，C-vM 看整条曲线</tspan></text>
+<rect x="20" y="76" width="206" height="42" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="123" y="95.88" text-anchor="middle" font-size="8" fill="#2E9E5B" font-weight="600"><tspan >整体漂移 ⇒ 多处偏差累加</tspan></text>
+<text x="123" y="113.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >检验更敏感</tspan></text>
+<text x="129.33" y="146.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >K-S 只看单点，检验较保守</tspan></text>
+<rect x="8" y="158" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="176.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >代价：临界值不如 K-S 简单常用</tspan></text>
+<text x="129.33" y="218.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >统计量计算需积分所有偏差</tspan></text>
+<text x="129.33" y="240.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >两样本版同样适用</tspan></text>
+<text x="129.33" y="262.97" text-anchor="middle" font-size="8.1" fill="#2F6FD0" font-weight="600"><tspan >C-vM 是 K-S 的平方积分版</tspan></text></g></g>
+</svg>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 423" width="880" height="423" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>最大似然估计</title>
+<defs>
+<clipPath id="k278b56_0"><rect x="22" y="105" width="258.67" height="304.07" rx="4"/></clipPath>
+<clipPath id="k278b56_1"><rect x="310.67" y="86.5" width="258.67" height="322.57" rx="4"/></clipPath>
+<clipPath id="k278b56_2"><rect x="599.33" y="86.5" width="258.67" height="322.57" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">最大似然估计</text>
+<rect x="14" y="56" width="274.67" height="353.07" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="49" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >思</tspan><tspan >想</tspan><tspan >：</tspan><tspan >数</tspan><tspan >据</tspan><tspan >已</tspan><tspan >定</tspan><tspan >，</tspan><tspan >找</tspan><tspan >最</tspan><tspan >顺</tspan><tspan >理</tspan><tspan >成</tspan><tspan >章</tspan><tspan >的</tspan><tspan >参</tspan></text>
+<text x="48" y="94.68" font-size="13" fill="#1F2933" font-weight="600"><tspan >数</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="353.07" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >正态误差：MLE 与 OLS 相同</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="353.07" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：同一条回归线</tspan></text>
+<g clip-path="url(#k278b56_0)"><g transform="translate(22 105)"><text x="129.33" y="10.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >最大似然：让已见数据最顺理成章</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >在已观测数据下，选使似然最大的参数</tspan></text>
+<line x1="50" y1="146" x2="50" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="146" x2="212" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="56,142.14 59.6,141.43 63.2,140.51 66.8,139.32 70.4,137.84 74,136.03 77.6,133.85 81.2,131.28 84.8,128.34 88.4,125.03 92,121.4 95.6,117.52 99.2,113.49 102.8,109.43 106.4,105.48 110,101.78 113.6,98.49 117.2,95.76 120.8,93.7 124.4,92.43 128,92 131.6,92.43 135.2,93.7 138.8,95.76 142.4,98.49 146,101.78 149.6,105.48 153.2,109.43 156.8,113.49 160.4,117.52 164,121.4 167.6,125.03 171.2,128.34 174.8,131.28 178.4,133.85 182,136.03 185.6,137.84 189.2,139.32 192.8,140.51 196.4,141.43 200,142.14" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="128" y1="90" x2="128" y2="146" stroke="#D14343" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 2"/>
+<text x="134" y="104.54" text-anchor="middle" font-size="7.6" fill="#D14343" font-weight="600"><tspan >最大似然点</tspan></text>
+<text x="129.33" y="170.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >似然函数在 MLE 处取最大</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >MLE：数据已定反过来找参数</tspan></text>
+<text x="129.33" y="242.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >最大似然是参数估计框架</tspan></text>
+<text x="129.33" y="264.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >在正态误差下尤其实用</tspan></text>
+<text x="129.33" y="287.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >MLE 思想反客为主</tspan></text></g></g>
+<g clip-path="url(#k278b56_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >正态误差下 MLE = OLS</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.29" text-anchor="middle" font-size="8.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ε∼ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(0,σ</tspan><tspan font-size="6.02" dy="-3.61">2</tspan><tspan dy="3.61" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="80.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >对数似然含残差平方和</tspan></text>
+<rect x="22" y="94" width="206" height="36" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="125" y="113.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1/(2σ²)‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">β‖</tspan><tspan font-size="5.46" dy="-3.28">2</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+⋯</tspan></text>
+<text x="129.33" y="152.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >最大化似然 ⇔ 最小化残差平方和</tspan></text>
+<rect x="8" y="164" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="182.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >正态似然与最小二乘等价</tspan></text>
+<text x="129.33" y="224.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >因此 MLE 系数与 OLS 一致</tspan></text>
+<text x="129.33" y="246.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >正态假设下两条路殊途同归</tspan></text>
+<text x="129.33" y="269.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >极大似然给出统计解释</tspan></text></g></g>
+<g clip-path="url(#k278b56_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >闭式解：同一条回归线</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">β̂</tspan><tspan font-size="5.74" dy="1.64">MLE</tspan><tspan dy="-1.64" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="5.74" dy="-3.44">⊤</tspan><tspan dy="3.44" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="5.74" dy="-3.44">-1</tspan><tspan dy="3.44" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="5.74" dy="-3.44">⊤</tspan><tspan dy="3.44" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Y</tspan></text>
+<text x="129.33" y="80.97" text-anchor="middle" font-size="8.1" fill="#E07B1F" font-weight="600"><tspan >与最小二乘估计完全一致</tspan></text>
+<rect x="22" y="94" width="206" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="125" y="112.29" text-anchor="middle" font-size="8.6" fill="#1F2933" font-weight="600"><tspan >同一条回归线</tspan></text>
+<text x="129.33" y="150.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >MLE 额外给出 σ² 的估计</tspan></text>
+<rect x="8" y="162" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="180.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >MLE 与 OLS 在正态下统一</tspan></text>
+<text x="129.33" y="222.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >参数估计有概率解释</tspan></text>
+<text x="129.33" y="245.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >统计推断由此展开</tspan></text>
+<text x="129.33" y="266.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >MLE 正规化最小二乘的理论背书</tspan></text></g></g>
+</svg>

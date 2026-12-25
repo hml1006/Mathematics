@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 406" width="880" height="406" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Krylov 子空间方法</title>
+<defs>
+<clipPath id="k5b8b82_0"><rect x="22" y="86.5" width="258.67" height="305.64" rx="4"/></clipPath>
+<clipPath id="k5b8b82_1"><rect x="310.67" y="86.5" width="258.67" height="305.64" rx="4"/></clipPath>
+<clipPath id="k5b8b82_2"><rect x="599.33" y="86.5" width="258.67" height="305.64" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Krylov 子空间方法</text>
+<rect x="14" y="56" width="274.67" height="336.14" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：Krylov 子空间的定义</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="336.14" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >操作：Arnoldi 与 Lanczos 迭代</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="336.14" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >求解：GMRES 最小化残差</tspan></text>
+<g clip-path="url(#k5b8b82_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >Krylov 子空间：反复乘 A 张成</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">𝒦</tspan><tspan font-size="5.53" dy="1.58">k</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">span</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ab</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="5.53" dy="-3.32">k-1</tspan><tspan dy="3.32" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan >}</tspan></text>
+<circle cx="58" cy="98" r="14" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="58" y="98.99" text-anchor="middle" font-size="6.6" fill="#2F6FD0" font-weight="600"><tspan >b</tspan></text>
+<line x1="74" y1="98" x2="83.6" y2="98" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="86,98 83,96.65 83,99.35" fill="#6B7280"/>
+<circle cx="102" cy="98" r="14" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1"/>
+<text x="102" y="98.99" text-anchor="middle" font-size="6.6" fill="#2E9E5B" font-weight="600"><tspan >A</tspan><tspan font-size="4.62" dy="-2.77">1</tspan><tspan dy="2.77"> b</tspan></text>
+<line x1="118" y1="98" x2="127.6" y2="98" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="130,98 127,96.65 127,99.35" fill="#6B7280"/>
+<circle cx="146" cy="98" r="14" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1"/>
+<text x="146" y="98.99" text-anchor="middle" font-size="6.6" fill="#E07B1F" font-weight="600"><tspan >A</tspan><tspan font-size="4.62" dy="-2.77">2</tspan><tspan dy="2.77"> b</tspan></text>
+<line x1="162" y1="98" x2="171.6" y2="98" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="174,98 171,96.65 171,99.35" fill="#6B7280"/>
+<circle cx="190" cy="98" r="14" fill="#f2edf9" stroke="#7A4FBF" stroke-width="1"/>
+<text x="190" y="98.99" text-anchor="middle" font-size="6.6" fill="#7A4FBF" font-weight="600"><tspan >A</tspan><tspan font-size="4.62" dy="-2.77">3</tspan><tspan dy="2.77"> b</tspan></text>
+<text x="129.33" y="138.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >只需矩阵向量乘积即可生成</tspan></text>
+<rect x="8" y="150" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="168.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >Krylov 子空间由 b 与 A 生成</tspan></text>
+<text x="129.33" y="210.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >子空间维数逐步升高</tspan></text>
+<text x="129.33" y="233.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >在其中搜索近似解</tspan></text>
+<text x="129.33" y="254.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >Krylov 方法只需矩阵-向量乘</tspan></text></g></g>
+<g clip-path="url(#k5b8b82_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >Arnoldi 迭代与 Lanczos 简化</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >Arnoldi：一般矩阵化为 Hessenberg 形</tspan></text>
+<rect x="4" y="64" width="250" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="82.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >Lanczos：对称矩阵的简化版</tspan></text>
+<rect x="88" y="110" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<rect x="110" y="110" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<rect x="132" y="110" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<rect x="154" y="110" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<rect x="88" y="126" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<rect x="110" y="126" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<rect x="132" y="126" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<rect x="154" y="126" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<rect x="88" y="142" width="18" height="13" rx="2" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.6"/>
+<rect x="110" y="142" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<rect x="132" y="142" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<rect x="154" y="142" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<rect x="88" y="158" width="18" height="13" rx="2" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.6"/>
+<rect x="110" y="158" width="18" height="13" rx="2" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.6"/>
+<rect x="132" y="158" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<rect x="154" y="158" width="18" height="13" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.6"/>
+<text x="129.33" y="194.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >Hessenberg 形：次对角线以下为零</tspan></text>
+<rect x="8" y="206" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="224.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >Arnoldi 构造 Krylov 标准正交基</tspan></text>
+<text x="129.33" y="266.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >Lanczos 用三项递推省内存</tspan></text>
+<text x="129.33" y="289.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >Arnoldi 是 GMRES 的基础</tspan></text></g></g>
+<g clip-path="url(#k5b8b82_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >GMRES：子空间内最小化残差</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">min</tspan><tspan font-size="5.74" dy="1.64">x∈ x₀+𝒦ₖ</tspan><tspan dy="-1.64" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ax</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan><tspan font-size="5.74" dy="1.64">2</tspan></text>
+<text x="129.33" y="80.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >在 Krylov 子空间中找残差最小解</tspan></text>
+<line x1="50" y1="148" x2="50" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="148" x2="212" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,144 62.87,138.67 67.73,133.85 72.6,129.49 77.47,125.54 82.33,121.97 87.2,118.73 92.07,115.81 96.93,113.16 101.8,110.77 106.67,108.6 111.53,106.64 116.4,104.87 121.27,103.26 126.13,101.81 131,100.5 135.87,99.31 140.73,98.23 145.6,97.26 150.47,96.38 155.33,95.58 160.2,94.86 165.07,94.2 169.93,93.61 174.8,93.08 179.67,92.6 184.53,92.16 189.4,91.76 194.27,91.41 199.13,91.08 204,90.79" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150" y="106.71" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >残差下降</tspan></text>
+<text x="129.33" y="170.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >迭代中残差范数单调下降</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >GMRES 是非对称系统主力</tspan></text>
+<text x="129.33" y="242.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >重启动控制内存开销</tspan></text>
+<text x="129.33" y="264.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >GMRES 适合大规模稀疏求解</tspan></text>
+<text x="129.33" y="287.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Krylov 方法是迭代法核心</tspan></text></g></g>
+</svg>

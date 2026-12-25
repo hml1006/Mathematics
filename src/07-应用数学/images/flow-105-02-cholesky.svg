@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 402" width="880" height="402" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Cholesky 分解</title>
+<defs>
+<clipPath id="kfa7ab1_0"><rect x="22" y="86.5" width="258.67" height="302.07" rx="4"/></clipPath>
+<clipPath id="kfa7ab1_1"><rect x="310.67" y="86.5" width="258.67" height="302.07" rx="4"/></clipPath>
+<clipPath id="kfa7ab1_2"><rect x="599.33" y="86.5" width="258.67" height="302.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Cholesky 分解</text>
+<rect x="14" y="56" width="274.67" height="332.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：对称正定矩阵</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="332.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >分解：A = G Gᵀ</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="332.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >优势：计算量减半且稳定</tspan></text>
+<g clip-path="url(#kfa7ab1_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >对称正定矩阵：A = Aᵀ 且 xᵀAx &gt; 0</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="5.88" dy="-3.53">⊤</tspan><tspan dy="3.53">，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∀ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≠0: </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.88" dy="-3.53">⊤</tspan><tspan dy="3.53" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Ax</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&gt;0</tspan></text>
+<line x1="50" y1="144" x2="50" y2="82" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="144" x2="212" y2="144" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="67,78 70.2,80.53 73.4,82.94 76.6,85.22 79.8,87.36 83,89.38 86.2,91.26 89.4,93.02 92.6,94.64 95.8,96.14 99,97.5 102.2,98.73 105.4,99.84 108.6,100.81 111.8,101.66 115,102.38 118.2,102.96 121.4,103.42 124.6,103.74 127.8,103.94 131,104 134.2,103.94 137.4,103.74 140.6,103.41 143.8,102.96 147,102.38 150.2,101.66 153.4,100.81 156.6,99.84 159.8,98.73 163,97.5 166.2,96.14 169.4,94.64 172.6,93.02 175.8,91.26 179,89.38 182.2,87.36 185.4,85.22 188.6,82.94 191.8,80.53 195,78" fill="none" stroke="#2F6FD0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="154" y="100.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >xᵀAx</tspan></text>
+<text x="129.33" y="168.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >二次型在原点取唯一最小值 0</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >对称正定是重要矩阵类</tspan></text>
+<text x="129.33" y="240.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >二次型正定对应碗状</tspan></text>
+<text x="129.33" y="262.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >协方差矩阵、刚度矩阵都正定</tspan></text>
+<text x="129.33" y="285.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >正定矩阵有特殊分解</tspan></text></g></g>
+<g clip-path="url(#kfa7ab1_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >Cholesky 分解：A = G Gᵀ</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">GG</tspan><tspan font-size="5.67" dy="-3.4">⊤</tspan><tspan dy="3.4">，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan > 下三角，对角元为正</tspan></text>
+<rect x="58" y="80" width="70" height="66" rx="4" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="93" y="99.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="700"><tspan >G</tspan></text>
+<rect x="66" y="100" width="13" height="11" rx="1" fill="#d5ecde" stroke="#2F6FD0" stroke-width="0.5"/>
+<rect x="66" y="114" width="13" height="11" rx="1" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="0.5"/>
+<rect x="82" y="114" width="13" height="11" rx="1" fill="#d5ecde" stroke="#2F6FD0" stroke-width="0.5"/>
+<rect x="66" y="128" width="13" height="11" rx="1" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="0.5"/>
+<rect x="82" y="128" width="13" height="11" rx="1" fill="#cbdbf3" stroke="#2F6FD0" stroke-width="0.5"/>
+<rect x="98" y="128" width="13" height="11" rx="1" fill="#d5ecde" stroke="#2F6FD0" stroke-width="0.5"/>
+<text x="174" y="111.74" text-anchor="middle" font-size="9" fill="#E07B1F" font-weight="700"><tspan >Gᵀ</tspan></text>
+<text x="129.33" y="166.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >G 的对角线元素为正</tspan></text>
+<rect x="8" y="178" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="196.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >Cholesky：正定矩阵的三角分解</tspan></text>
+<text x="129.33" y="238.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >只需存 G 不必存 A</tspan></text>
+<text x="129.33" y="260.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >分解计算量约为 LU 一半</tspan></text>
+<text x="129.33" y="283.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Cholesky 是正定系统首选</tspan></text></g></g>
+<g clip-path="url(#kfa7ab1_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >优势：工作量减半且数值稳定</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >对称性让计算量减半</tspan></text>
+<rect x="16" y="76" width="108" height="54" rx="6" fill="#fbf0f0" stroke="#D14343" stroke-width="1.1"/>
+<text x="70" y="99.57" text-anchor="middle" font-size="8.8" fill="#D14343" font-weight="700"><tspan >LU</tspan></text>
+<text x="70" y="116.71" text-anchor="middle" font-size="7.8" fill="#D14343"><tspan >标准工作量</tspan></text>
+<rect x="132" y="76" width="108" height="54" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="186" y="99.22" text-anchor="middle" font-size="8.4" fill="#2E9E5B" font-weight="700"><tspan >Cholesky</tspan></text>
+<text x="186" y="116.54" text-anchor="middle" font-size="7.6" fill="#2E9E5B"><tspan >约一半工作量</tspan></text>
+<text x="129.33" y="154.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >正定保证分解稳定存在</tspan></text>
+<rect x="8" y="166" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="184.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >Cholesky：快且数值稳定</tspan></text>
+<text x="129.33" y="226.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >对称正定系统优先 Cholesky</tspan></text>
+<text x="129.33" y="248.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >分解过程可判稳定性</tspan></text>
+<text x="129.33" y="271.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >Cholesky 是矩阵分解明星</tspan></text></g></g>
+</svg>

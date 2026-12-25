@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 418" width="880" height="418" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>决策树与随机森林</title>
+<defs>
+<clipPath id="k4bd625_0"><rect x="22" y="86.5" width="258.67" height="318.07" rx="4"/></clipPath>
+<clipPath id="k4bd625_1"><rect x="310.67" y="86.5" width="258.67" height="318.07" rx="4"/></clipPath>
+<clipPath id="k4bd625_2"><rect x="599.33" y="86.5" width="258.67" height="318.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">决策树与随机森林</text>
+<rect x="14" y="56" width="274.67" height="348.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >决策树：按特征层层提问</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="348.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >随机森林：Bootstrap + 随机特征</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="348.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：投票平均抵消过拟合</tspan></text>
+<g clip-path="url(#k4bd625_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >决策树：递归划分特征空间</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >内部节点做特征测试，叶节点给预测</tspan></text>
+<line x1="129" y1="68" x2="78" y2="108" stroke="#b0c8ed" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129" y1="68" x2="180" y2="108" stroke="#b0c8ed" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="78" y1="108" x2="46" y2="152" stroke="#b0c8ed" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="78" y1="108" x2="108" y2="152" stroke="#b0c8ed" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="180" y1="108" x2="152" y2="152" stroke="#b0c8ed" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="180" y1="108" x2="212" y2="152" stroke="#b0c8ed" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="129" cy="68" r="16" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="129" y="69.11" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >x₁?</tspan></text>
+<circle cx="78" cy="108" r="16" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="78" y="109.11" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >x₂?</tspan></text>
+<circle cx="180" cy="108" r="16" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="180" y="109.11" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >x₃?</tspan></text>
+<rect x="30" y="143" width="32" height="18" rx="4" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="46" y="153.05" text-anchor="middle" font-size="7" fill="#2E9E5B" font-weight="600"><tspan >叶</tspan></text>
+<rect x="92" y="143" width="32" height="18" rx="4" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="108" y="153.05" text-anchor="middle" font-size="7" fill="#2E9E5B" font-weight="600"><tspan >叶</tspan></text>
+<rect x="136" y="143" width="32" height="18" rx="4" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="152" y="153.05" text-anchor="middle" font-size="7" fill="#2E9E5B" font-weight="600"><tspan >叶</tspan></text>
+<rect x="196" y="143" width="32" height="18" rx="4" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="212" y="153.05" text-anchor="middle" font-size="7" fill="#2E9E5B" font-weight="600"><tspan >叶</tspan></text>
+<text x="129.33" y="184.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >按信息增益 / Gini 系数选特征</tspan></text>
+<rect x="8" y="196" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="214.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >决策树 = 递归特征划分</tspan></text>
+<text x="129.33" y="256.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >每个叶节点给出预测值</tspan></text>
+<text x="129.33" y="279.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >单棵树容易过拟合</tspan></text>
+<text x="129.33" y="301.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >需要集成方法提升泛化</tspan></text></g></g>
+<g clip-path="url(#k4bd625_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >随机森林：Bootstrap 采样 + 随机特征</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.16" text-anchor="middle" font-size="7.7" fill="#1F2933" font-weight="600"><tspan >对数据有放回采样，每节点随机选特征子集</tspan></text>
+<rect x="40" y="80" width="48" height="46" rx="5" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="64" y="102.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >树 1</tspan></text>
+<text x="64" y="117.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >Bootstrap</tspan></text>
+<rect x="106" y="80" width="48" height="46" rx="5" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1"/>
+<text x="130" y="102.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B" font-weight="600"><tspan >树 2</tspan></text>
+<text x="130" y="117.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >Bootstrap</tspan></text>
+<rect x="172" y="80" width="48" height="46" rx="5" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1"/>
+<text x="196" y="102.71" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >树 3</tspan></text>
+<text x="196" y="117.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >Bootstrap</tspan></text>
+<text x="129.33" y="148.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >多棵树在不同样本/特征子集上训练</tspan></text>
+<rect x="8" y="160" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="178.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >随机性让树之间彼此不同</tspan></text>
+<text x="129.33" y="220.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >Bootstrap 增加样本多样性</tspan></text>
+<text x="129.33" y="242.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >随机特征降低树间相关性</tspan></text>
+<text x="129.33" y="265.14" text-anchor="middle" font-size="8.3" fill="#2F6FD0" font-weight="600"><tspan >随机森林把多棵树集成为整体</tspan></text></g></g>
+<g clip-path="url(#k4bd625_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >分类投票、回归平均</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >单棵树的过拟合与偏见在集成中抵消</tspan></text>
+<rect x="24" y="74" width="92" height="20" rx="4" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="70" y="85.11" text-anchor="middle" font-size="7.4" fill="#2F6FD0"><tspan >预测 1</tspan></text>
+<line x1="120" y1="84" x2="145.31" y2="100.27" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="148,102 145.61,98.32 143.66,101.35" fill="#6B7280"/>
+<rect x="24" y="100" width="92" height="20" rx="4" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="70" y="111.11" text-anchor="middle" font-size="7.4" fill="#2E9E5B"><tspan >预测 2</tspan></text>
+<line x1="120" y1="110" x2="144.92" y2="102.88" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="148,102 143.66,101.37 144.65,104.83" fill="#6B7280"/>
+<rect x="24" y="126" width="92" height="20" rx="4" fill="#fcf2e9" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="70" y="137.11" text-anchor="middle" font-size="7.4" fill="#E07B1F"><tspan >预测 3</tspan></text>
+<line x1="120" y1="136" x2="145.97" y2="104.47" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="148,102 144.07,103.94 146.85,106.23" fill="#6B7280"/>
+<circle cx="172" cy="102" r="22" fill="#f2edf9" stroke="#7A4FBF" stroke-width="1.2"/>
+<text x="172" y="103.17" text-anchor="middle" font-size="7.8" fill="#7A4FBF" font-weight="600"><tspan >集成</tspan></text>
+<text x="129.33" y="170.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >多棵树投票/平均得到最终输出</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >集成抵消单树的过拟合</tspan></text>
+<text x="129.33" y="242.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >分类：多数投票</tspan></text>
+<text x="129.33" y="265.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >回归：取平均</tspan></text>
+<text x="129.33" y="287.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >随机森林是实用集成利器</tspan></text></g></g>
+</svg>

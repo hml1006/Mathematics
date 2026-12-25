@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 404" width="880" height="404" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>刚性方程</title>
+<defs>
+<clipPath id="kdc3fef_0"><rect x="22" y="86.5" width="258.67" height="304.07" rx="4"/></clipPath>
+<clipPath id="kdc3fef_1"><rect x="310.67" y="86.5" width="258.67" height="304.07" rx="4"/></clipPath>
+<clipPath id="kdc3fef_2"><rect x="599.33" y="86.5" width="258.67" height="304.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">刚性方程</text>
+<rect x="14" y="56" width="274.67" height="334.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：特征值尺度悬殊</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="334.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >困难：显式步长被最快分量卡死</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="334.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >出路：隐式方法稳定大步长</tspan></text>
+<g clip-path="url(#kdc3fef_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >刚性方程：快慢尺度悬殊</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">max</tspan><tspan font-size="5.46" dy="1.56">i</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Re</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">λ</tspan><tspan font-size="5.46" dy="1.56">i</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|≫</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">min</tspan><tspan font-size="5.46" dy="1.56">i</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Re</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">λ</tspan><tspan font-size="5.46" dy="1.56">i</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan></text>
+<line x1="52" y1="118" x2="208" y2="118" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<circle cx="78" cy="118" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="184" cy="118" r="5.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="78" y="138.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0"><tspan >慢模态</tspan></text>
+<text x="184" y="138.36" text-anchor="middle" font-size="7.4" fill="#D14343"><tspan >快模态</tspan></text>
+<line x1="90" y1="102" x2="166" y2="102" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="170,102 165,99.75 165,104.25" fill="#E07B1F"/>
+<text x="130" y="96.54" text-anchor="middle" font-size="7.6" fill="#E07B1F" font-weight="600"><tspan >尺度悬殊</tspan></text>
+<text x="129.33" y="160.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >快分量衰减极快，慢分量演化缓慢</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >刚性：特征值尺度差很大</tspan></text>
+<text x="129.33" y="232.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >刚性系统在化学/电路常见</tspan></text>
+<text x="129.33" y="254.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >快模态只是短暂瞬态</tspan></text>
+<text x="129.33" y="277.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >刚性带来稳定性挑战</tspan></text></g></g>
+<g clip-path="url(#kdc3fef_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >显式方法的步长困境</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >显式法稳定要求 |1+hλ|≤1</tspan></text>
+<line x1="52" y1="148" x2="52" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="52" y1="148" x2="212" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="64,96 96,102 128,106 160,114 200,134" fill="none" stroke="#D14343" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150" y="110.54" text-anchor="middle" font-size="7.6" fill="#D14343" font-weight="600"><tspan >最快衰减</tspan></text>
+<text x="129.33" y="170.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >步长被迫压到极小浪费算力</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >显式步长受最快模态限制</tspan></text>
+<text x="129.33" y="242.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >慢分量还在慢慢变</tspan></text>
+<text x="129.33" y="264.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >却被迫用小步长推进</tspan></text>
+<text x="129.33" y="287.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >效率被刚性拖垮</tspan></text></g></g>
+<g clip-path="url(#kdc3fef_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >隐式方法：大步长仍稳定</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.16" text-anchor="middle" font-size="7.7" fill="#1F2933" font-weight="600"><tspan >后向 Euler / 隐式 RK 不受显式限制</tspan></text>
+<rect x="18" y="76" width="106" height="56" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="71" y="99.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >后向 Euler</tspan></text>
+<text x="71" y="117.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0"><tspan >无条件稳定</tspan></text>
+<rect x="132" y="76" width="106" height="56" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="185" y="99.05" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >隐式 RK</tspan></text>
+<text x="185" y="117.54" text-anchor="middle" font-size="7.6" fill="#2E9E5B"><tspan >大步长稳定</tspan></text>
+<text x="129.33" y="152.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >隐式可跨过快速瞬态</tspan></text>
+<rect x="8" y="164" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="182.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >隐式方法适合刚性系统</tspan></text>
+<text x="129.33" y="224.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >每步需求解隐式方程</tspan></text>
+<text x="129.33" y="247.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >但步长能大很多</tspan></text>
+<text x="129.33" y="268.97" text-anchor="middle" font-size="8.1" fill="#2F6FD0" font-weight="600"><tspan >隐式法是刚性系统标准兵器</tspan></text></g></g>
+</svg>

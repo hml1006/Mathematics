@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 409" width="880" height="409" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 5</title>
+<defs>
+<clipPath id="k495628_0"><rect x="22" y="86.5" width="258.67" height="309.22" rx="4"/></clipPath>
+<clipPath id="k495628_1"><rect x="310.67" y="86.5" width="258.67" height="309.22" rx="4"/></clipPath>
+<clipPath id="k495628_2"><rect x="599.33" y="86.5" width="258.67" height="309.22" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 5</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">CFL 条件</text>
+<rect x="14" y="56" width="274.67" height="339.72" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：精确解沿特征线确定</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="339.72" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >迎风：数值依赖域必须罩住物理点</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="339.72" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >化简：|a|Δt/Δx ≤ 1</tspan></text>
+<g clip-path="url(#k495628_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >CFL 条件：特征线决定依赖点</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >u(x,t) 沿 x−at=const 确定</tspan></text>
+<line x1="48" y1="140" x2="48" y2="80" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="140" x2="214" y2="140" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="120" y1="136" x2="74" y2="90" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="120" cy="136" r="4.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="74" cy="90" r="4.8" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="126" y="143.85" text-anchor="middle" font-size="6.8" fill="#E07B1F"><tspan >(x</tspan><tspan font-size="4.76" dy="1.36">j</tspan><tspan dy="-1.36">,t</tspan><tspan font-size="4.76" dy="1.36">n+1</tspan><tspan dy="-1.36">)</tspan></text>
+<text x="64" y="87.85" text-anchor="middle" font-size="6.8" fill="#2E9E5B"><tspan >物理依赖点</tspan></text>
+<text x="129.33" y="168.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >精确解由特征线拉回初值</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >物理依赖点由特征线确定</tspan></text>
+<text x="129.33" y="240.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >数值必须能看到这个点</tspan></text>
+<text x="129.33" y="263.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >否则信息传不到</tspan></text>
+<text x="129.33" y="285.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >依赖域包含关系是 CFL 本质</tspan></text></g></g>
+<g clip-path="url(#k495628_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >迎风格式的数值依赖域</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >依赖区间 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.32" dy="1.52">j-(n+1)</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.32" dy="1.52">j</tspan><tspan dy="-1.52" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan></text>
+<polygon points="170,84 100,140 196,140" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="172" cy="88" r="4.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="178" y="86.19" text-anchor="middle" font-size="7.2" fill="#E07B1F"><tspan >目标点</tspan></text>
+<text x="148" y="158.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0"><tspan >数值依赖域</tspan></text>
+<text x="129.33" y="176.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >迎风格式只看左下方网格值</tspan></text>
+<rect x="8" y="188" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="206.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >数值依赖域需包含物理依赖点</tspan></text>
+<text x="129.33" y="248.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >物理点落在扇形内才收敛</tspan></text>
+<text x="129.33" y="270.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >否则数值解追不上物理传播</tspan></text>
+<text x="129.33" y="292.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >迎风依赖域对应 CFL 限制</tspan></text></g></g>
+<g clip-path="url(#k495628_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >化简得到 Courant 数上限</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤Δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟺(|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|Δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)/(Δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤1</tspan></text>
+<text x="129.33" y="82.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >步长内传播距离不超过网格间距</tspan></text>
+<rect x="20" y="96" width="206" height="42" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="123" y="117.4" text-anchor="middle" font-size="8.6" fill="#2E9E5B" font-weight="700"><tspan >Courant 数 C ≤ 1</tspan></text>
+<text x="123" y="134.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >CFL 是显式格式红线</tspan></text>
+<text x="129.33" y="160.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >一阶迎风格式严格满足 CFL</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >物理依赖域 ⊂ 数值依赖域 ⇒ CFL</tspan></text>
+<text x="129.33" y="232.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >高维也推广为 Courant 数条件</tspan></text>
+<text x="129.33" y="254.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >CFL 条件保证信息传播正确</tspan></text>
+<text x="129.33" y="276.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >依赖域包含关系给出 Courant 红线</tspan></text></g></g>
+</svg>

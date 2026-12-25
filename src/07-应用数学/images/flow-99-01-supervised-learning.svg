@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 401" width="880" height="401" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>监督学习框架</title>
+<defs>
+<clipPath id="k3338ab_0"><rect x="22" y="86.5" width="258.67" height="300.79" rx="4"/></clipPath>
+<clipPath id="k3338ab_1"><rect x="310.67" y="86.5" width="258.67" height="300.79" rx="4"/></clipPath>
+<clipPath id="k3338ab_2"><rect x="599.33" y="86.5" width="258.67" height="300.79" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">监督学习框架</text>
+<rect x="14" y="56" width="274.67" height="331.29" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >样本 iid 抽自联合分布 P</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="331.29" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >假设空间 H 选最优映射 h</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="331.29" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >损失函数度量预测差异</tspan></text>
+<g clip-path="url(#k3338ab_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >监督学习：从数据学映射</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >样本 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.18" dy="1.48">i</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="5.18" dy="1.48">i</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >}</tspan><tspan font-size="5.18" dy="1.48">i=1</tspan><tspan font-size="5.18" dy="-4.59">n</tspan><tspan dy="3.11"> iid </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∼ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan></text>
+<text x="129.33" y="80.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >输入空间 X，输出空间 Y</tspan></text>
+<line x1="56" y1="146" x2="206" y2="146" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="56" y1="146" x2="56" y2="96" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<circle cx="74" cy="134" r="3.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="92" cy="126" r="3.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="110" cy="118" r="3.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="128" cy="110" r="3.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="146" cy="102" r="3.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="164" cy="94" r="3.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="182" cy="88" r="3.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="164.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >每个点是一对输入输出</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.08" text-anchor="middle" font-size="7.2" fill="#1F2933" font-weight="600"><tspan >监督学习从带标签样本出发</tspan></text>
+<text x="129.33" y="236.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >x 是输入，y 是标签</tspan></text>
+<text x="129.33" y="258.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >样本独立同分布于 P</tspan></text>
+<text x="129.33" y="280.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >学习目标是找映射 h:X→Y</tspan></text></g></g>
+<g clip-path="url(#k3338ab_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >假设空间：候选映射的集合</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >H 是一族从 X 到 Y 的映射</tspan></text>
+<text x="129.33" y="80.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >学习就是从 H 中选最优假设 h</tspan></text>
+<ellipse cx="130" cy="118" rx="80" ry="36" fill="#eeeff2" stroke="#6B7280" stroke-width="1.1"/>
+<text x="76" y="104.19" text-anchor="middle" font-size="7.2" fill="#6B7280" font-weight="600"><tspan >H</tspan></text>
+<rect x="76" y="110" width="36" height="20" rx="4" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="94" y="120.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >h1</tspan></text>
+<rect x="120" y="106" width="40" height="20" rx="4" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="140" y="117.16" text-anchor="middle" font-size="6" fill="#2E9E5B" font-weight="600"><tspan >h*</tspan></text>
+<rect x="166" y="110" width="36" height="20" rx="4" fill="#fcf2e9" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="184" y="120.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >h3</tspan></text>
+<text x="129.33" y="168.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >从众多候选映射中挑选</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >学习在假设空间里搜索</tspan></text>
+<text x="129.33" y="240.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >H 包含所有候选映射</tspan></text>
+<text x="129.33" y="262.28" text-anchor="middle" font-size="7.3" fill="#6B7280"><tspan >选最优假设 h 最小化风险</tspan></text>
+<text x="129.33" y="284.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >假设空间决定学习能力</tspan></text></g></g>
+<g clip-path="url(#k3338ab_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >损失函数：给预测打分</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:𝒴×𝒴→ℝ</tspan><tspan font-size="5.32" dy="1.52">+</tspan></text>
+<text x="129.33" y="80.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >三种常用损失</tspan></text>
+<rect x="14" y="96" width="68" height="54" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="48" y="106.99" text-anchor="middle" font-size="5.8" fill="#2F6FD0" font-weight="600"><tspan >0-1 损失</tspan></text>
+<text x="48" y="124.47" text-anchor="middle" font-size="5.2" fill="#2F6FD0"><tspan >只看对错</tspan></text>
+<text x="48" y="140.47" text-anchor="middle" font-size="5.2" fill="#2F6FD0"><tspan >0, 1</tspan></text>
+<rect x="88" y="96" width="68" height="54" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="122" y="106.99" text-anchor="middle" font-size="5.8" fill="#2E9E5B" font-weight="600"><tspan >平方损失</tspan></text>
+<text x="122" y="124.3" text-anchor="middle" font-size="5" fill="#2E9E5B"><tspan >越离谱罚越多</tspan></text>
+<text x="122" y="140.47" text-anchor="middle" font-size="5.2" fill="#2E9E5B"><tspan >(y−ŷ)²</tspan></text>
+<rect x="162" y="96" width="66" height="54" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="195" y="106.99" text-anchor="middle" font-size="5.8" fill="#E07B1F" font-weight="600"><tspan >铰链损失</tspan></text>
+<text x="195" y="124.47" text-anchor="middle" font-size="5.2" fill="#E07B1F"><tspan >专为 SVM</tspan></text>
+<text x="195" y="139.96" text-anchor="middle" font-size="4.6" fill="#E07B1F"><tspan >max(0,1−yŷ)</tspan></text>
+<text x="129.33" y="162.28" text-anchor="middle" font-size="7.3" fill="#6B7280"><tspan >损失度量预测与真值的差异</tspan></text>
+<rect x="8" y="174" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="192.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >损失函数是学习目标</tspan></text>
+<text x="129.33" y="234.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >0-1 损失适合分类</tspan></text>
+<text x="129.33" y="256.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >平方损失适合回归</tspan></text>
+<text x="129.33" y="278.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >铰链损失专为 SVM</tspan></text></g></g>
+</svg>

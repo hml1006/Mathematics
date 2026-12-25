@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 404" width="880" height="404" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>偏自相关函数</title>
+<defs>
+<clipPath id="k2c5165_0"><rect x="22" y="86.5" width="258.67" height="303.93" rx="4"/></clipPath>
+<clipPath id="k2c5165_1"><rect x="310.67" y="86.5" width="258.67" height="303.93" rx="4"/></clipPath>
+<clipPath id="k2c5165_2"><rect x="599.33" y="86.5" width="258.67" height="303.93" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">偏自相关函数</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">PACF</text>
+<rect x="14" y="56" width="274.67" height="334.43" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：远隔相关多是中间传话</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="334.43" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >偏自相关：把中间时刻请出去</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="334.43" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >判断：AR(p) 的 PACF 在 p 阶截尾</tspan></text>
+<g clip-path="url(#k2c5165_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.83" text-anchor="middle" font-size="9.1" fill="#6B7280"><tspan >ACF 的远隔相关可能由中间传导</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >X</tspan><tspan font-size="5.32" dy="1.52">t</tspan><tspan dy="-1.52"> 与 X</tspan><tspan font-size="5.32" dy="1.52">t+h</tspan><tspan dy="-1.52"> 相关，可能经由中间时刻</tspan></text>
+<circle cx="54" cy="104" r="12" fill="#fbefe4" stroke="#E07B1F" stroke-width="1"/>
+<text x="54" y="104.9" text-anchor="middle" font-size="6" fill="#E07B1F" font-weight="600"><tspan >t</tspan></text>
+<line x1="68" y1="104" x2="81.6" y2="104" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="84,104 81,102.65 81,105.35" fill="#6B7280"/>
+<circle cx="88" cy="104" r="12" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1"/>
+<text x="88" y="105.05" text-anchor="middle" font-size="7" fill="#2F6FD0" font-weight="600"><tspan >+1</tspan></text>
+<line x1="102" y1="104" x2="115.6" y2="104" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="118,104 115,102.65 115,105.35" fill="#6B7280"/>
+<circle cx="122" cy="104" r="12" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1"/>
+<text x="122" y="105.05" text-anchor="middle" font-size="7" fill="#2F6FD0" font-weight="600"><tspan >+2</tspan></text>
+<line x1="136" y1="104" x2="149.6" y2="104" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="152,104 149,102.65 149,105.35" fill="#6B7280"/>
+<circle cx="156" cy="104" r="12" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1"/>
+<text x="156" y="105.05" text-anchor="middle" font-size="7" fill="#2F6FD0" font-weight="600"><tspan >+3</tspan></text>
+<line x1="170" y1="104" x2="183.6" y2="104" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="186,104 183,102.65 183,105.35" fill="#6B7280"/>
+<circle cx="190" cy="104" r="12" fill="#fbefe4" stroke="#E07B1F" stroke-width="1"/>
+<text x="190" y="104.9" text-anchor="middle" font-size="6" fill="#E07B1F" font-weight="600"><tspan >t+h</tspan></text>
+<text x="129.33" y="140.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >中间时刻一层层传话</tspan></text>
+<rect x="8" y="152" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="170.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >表面相关不等于直接相关</tspan></text>
+<text x="129.33" y="212.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >ACF 含间接传导成分</tspan></text>
+<text x="129.33" y="234.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >远隔相关被中间放大</tspan></text>
+<text x="129.33" y="257.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >需剔除中间时刻影响</tspan></text></g></g>
+<g clip-path="url(#k2c5165_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >偏自相关：控制中间时刻后的相关</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.05" text-anchor="middle" font-size="7" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ϕ</tspan><tspan font-size="4.9" dy="1.4">hh</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Corr</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="4.9" dy="1.4">t</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="4.9" dy="1.4">t+h</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∣ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="4.9" dy="1.4">t+1</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="4.9" dy="1.4">t+h-1</tspan><tspan dy="-1.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="84.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >把中间变量条件化后剩下直接联系</tspan></text>
+<line x1="70" y1="112" x2="188" y2="112" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="70" cy="112" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="188" cy="112" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="129" y="106.54" text-anchor="middle" font-size="7.6" fill="#E07B1F" font-weight="600"><tspan >直接联系</tspan></text>
+<text x="129" y="138.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >中间被控制</tspan></text>
+<text x="129.33" y="156.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >只保留两端直接相关</tspan></text>
+<rect x="8" y="168" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="186.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >PACF 度量直接联系</tspan></text>
+<text x="129.33" y="228.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >控制中间时刻后计算相关</tspan></text>
+<text x="129.33" y="250.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >PACF 是诊断 AR 阶数的工具</tspan></text>
+<text x="129.33" y="273.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >偏自相关排除间接传导</tspan></text></g></g>
+<g clip-path="url(#k2c5165_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >AR(p) 的 PACF 在 p 阶后截尾</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan >AR(p) 的 PACF p 阶后为零，ACF 拖尾</tspan></text>
+<line x1="50" y1="140" x2="50" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="140" x2="212" y2="140" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<rect x="57" y="90" width="18" height="48" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="66" y="155.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >h=1</tspan></text>
+<rect x="87" y="104" width="18" height="34" rx="2" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="96" y="155.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >h=2</tspan></text>
+<rect x="117" y="126" width="18" height="12" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="126" y="155.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >h=3</tspan></text>
+<rect x="147" y="134" width="18" height="4" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="156" y="155.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >h=4</tspan></text>
+<rect x="177" y="135" width="18" height="3" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="186" y="155.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >h=5</tspan></text>
+<text x="158" y="104.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0" font-weight="600"><tspan >p=2 后截尾</tspan></text>
+<text x="129.33" y="170.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >PACF 截尾阶数 = AR 阶数 p</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >PACF 截尾判 AR 阶数</tspan></text>
+<text x="129.33" y="242.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >ACF 拖尾是 AR 的另一特征</tspan></text>
+<text x="129.33" y="264.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >两者结合识别 AR/MA 阶数</tspan></text>
+<text x="129.33" y="287.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >PACF 是时间序列辨识工具</tspan></text></g></g>
+</svg>

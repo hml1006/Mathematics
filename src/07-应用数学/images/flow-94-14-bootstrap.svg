@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 391" width="880" height="391" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>自助法</title>
+<defs>
+<clipPath id="k1dfd7f_0"><rect x="22" y="86.5" width="258.67" height="290.93" rx="4"/></clipPath>
+<clipPath id="k1dfd7f_1"><rect x="310.67" y="86.5" width="258.67" height="290.93" rx="4"/></clipPath>
+<clipPath id="k1dfd7f_2"><rect x="599.33" y="86.5" width="258.67" height="290.93" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">自助法</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Bootstrap</text>
+<rect x="14" y="56" width="274.67" height="321.43" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >把样本当作微型总体重抽</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="321.43" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >重复 B 次有放回抽 n 个</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="321.43" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >自助分布给标准误与置信区间</tspan></text>
+<g clip-path="url(#k1dfd7f_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >Bootstrap：把样本当作微型总体</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >样本是总体的代表，就此再抽样</tspan></text>
+<text x="62" y="71.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >原样本 n=6</tspan></text>
+<text x="182" y="71.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >有放回再抽</tspan></text>
+<rect x="16" y="80" width="92" height="56" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<rect x="134" y="80" width="96" height="56" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<circle cx="34" cy="96" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="56" cy="92" r="5" fill="#7A4FBF" stroke="none" stroke-width="1.2"/>
+<circle cx="78" cy="96" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="40" cy="114" r="5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="64" cy="116" r="5" fill="#14919B" stroke="none" stroke-width="1.2"/>
+<circle cx="86" cy="112" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="150" cy="96" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="172" cy="92" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="192" cy="96" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="154" cy="114" r="5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="176" cy="116" r="5" fill="#14919B" stroke="none" stroke-width="1.2"/>
+<circle cx="196" cy="112" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="114" y1="108" x2="124.4" y2="108" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="128,108 123.5,105.97 123.5,110.03" fill="#6B7280"/>
+<text x="129.33" y="154.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >有放回抽样，某些观测被重复抽中</tspan></text>
+<rect x="8" y="166" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="184.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >用样本经验分布代替总体分布</tspan></text>
+<text x="129.33" y="226.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >不用假设总体分布形式</tspan></text>
+<text x="129.33" y="248.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >只用手里的这一份样本</tspan></text>
+<text x="129.33" y="270.97" text-anchor="middle" font-size="8.1" fill="#2F6FD0" font-weight="600"><tspan >样本经验分布估计总体分布</tspan></text></g></g>
+<g clip-path="url(#k1dfd7f_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >重复 B 次：有放回重抽并算统计量</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ̂</tspan><tspan font-size="5.88" dy="-3.53">*</tspan><tspan font-size="5.88" dy="5.21">b</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=θ̂(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="5.88" dy="1.68">1</tspan><tspan font-size="5.88" dy="-5.21">*</tspan><tspan dy="3.53" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">X</tspan><tspan font-size="5.88" dy="1.68">n</tspan><tspan font-size="5.88" dy="-5.21">*</tspan><tspan dy="3.53" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="82.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=1,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan >，每次独立重抽 n 个</tspan></text>
+<rect x="16" y="100" width="64" height="34" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="48" y="117.33" text-anchor="middle" font-size="6.2" fill="#2F6FD0" font-weight="600"><tspan >重抽 n 个</tspan></text>
+<rect x="96" y="100" width="64" height="34" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="128" y="117.33" text-anchor="middle" font-size="6.2" fill="#2E9E5B" font-weight="600"><tspan >算统计量</tspan></text>
+<rect x="176" y="100" width="54" height="34" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="203" y="117.33" text-anchor="middle" font-size="6.2" fill="#E07B1F" font-weight="600"><tspan >记录 θ*</tspan></text>
+<line x1="82" y1="117" x2="90.8" y2="117" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="94,117 90,115.2 90,118.8" fill="#6B7280"/>
+<line x1="162" y1="117" x2="170.8" y2="117" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="174,117 170,115.2 170,118.8" fill="#6B7280"/>
+<text x="129.33" y="154.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >重复 B 次得到 B 个统计量</tspan></text>
+<rect x="8" y="166" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="184.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >自助分布由 B 个 θ* 构成</tspan></text>
+<text x="129.33" y="226.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >B 常取几百到几千</tspan></text>
+<text x="129.33" y="248.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >每次抽 n 个、允许重复</tspan></text>
+<text x="129.33" y="270.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >Bootstrap 用重抽样近似分布</tspan></text></g></g>
+<g clip-path="url(#k1dfd7f_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.34" text-anchor="middle" font-size="9.7" fill="#6B7280"><tspan >用自助分布度量不确定性</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >样本标准差给标准误，分位数给区间</tspan></text>
+<line x1="60" y1="140" x2="208" y2="140" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<rect x="77" y="130" width="14" height="10" rx="2" fill="#faebdd" stroke="#E07B1F" stroke-width="0.8"/>
+<rect x="95" y="120" width="14" height="20" rx="2" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="113" y="108" width="14" height="32" rx="2" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="131" y="96" width="14" height="44" rx="2" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="149" y="108" width="14" height="32" rx="2" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="167" y="120" width="14" height="20" rx="2" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="0.8"/>
+<rect x="185" y="130" width="14" height="10" rx="2" fill="#faebdd" stroke="#E07B1F" stroke-width="0.8"/>
+<line x1="92" y1="92" x2="92" y2="140" stroke="#D14343" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 2"/>
+<line x1="184" y1="92" x2="184" y2="140" stroke="#D14343" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 2"/>
+<text x="92" y="81.5" text-anchor="middle" font-size="6.4" fill="#D14343"><tspan >2.5%</tspan></text>
+<text x="184" y="81.5" text-anchor="middle" font-size="6.4" fill="#D14343"><tspan >97.5%</tspan></text>
+<text x="129.33" y="158.62" text-anchor="middle" font-size="7.7" fill="#6B7280"><tspan >中间 95% 的自助值构成置信区间</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >标准差给标准误，分位数给区间</tspan></text>
+<text x="129.33" y="230.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >分位数法得置信区间</tspan></text>
+<text x="129.33" y="252.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >无需正态近似公式</tspan></text>
+<text x="129.33" y="274.62" text-anchor="middle" font-size="7.7" fill="#2F6FD0" font-weight="600"><tspan >Bootstrap 是万能不确定性工具</tspan></text></g></g>
+</svg>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 418" width="880" height="418" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>降维</title>
+<defs>
+<clipPath id="k2b6379_0"><rect x="22" y="86.5" width="258.67" height="317.64" rx="4"/></clipPath>
+<clipPath id="k2b6379_1"><rect x="310.67" y="86.5" width="258.67" height="317.64" rx="4"/></clipPath>
+<clipPath id="k2b6379_2"><rect x="599.33" y="86.5" width="258.67" height="317.64" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">降维</text>
+<rect x="14" y="56" width="274.67" height="348.14" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：高维数据可压缩</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="348.14" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >PCA：找方差最大的主方向投影</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="348.14" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >t-SNE：保持邻域关系的可视化</tspan></text>
+<g clip-path="url(#k2b6379_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >高维数据只需少数新变量概括大半信息</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >降维既省空间又能可视化</tspan></text>
+<polygon points="70,86 176,78 202,128 118,142" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="92" cy="98" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="140" cy="92" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="160" cy="116" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="116" cy="124" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="164.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >高维点集投影到低维平面</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >降维保留主要结构信息</tspan></text>
+<text x="129.33" y="236.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >高维数据往往存在低维结构</tspan></text>
+<text x="129.33" y="258.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >压缩表示便于存储与理解</tspan></text>
+<text x="129.33" y="281.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >降维是数据科学常用预处理</tspan></text></g></g>
+<g clip-path="url(#k2b6379_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >PCA：特征值分解找主方向</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >投影到方差最大的低维子空间</tspan></text>
+<circle cx="58" cy="112" r="4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="76" cy="104" r="4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="94" cy="96" r="4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="112" cy="90" r="4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="132" cy="96" r="4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="150" cy="92" r="4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="170" cy="98" r="4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="188" cy="94" r="4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="44" y1="134" x2="212" y2="78" stroke="#2F6FD0" stroke-width="2" stroke-linecap="round"/>
+<line x1="129" y1="94" x2="174.2" y2="79.24" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="178,78 172.55,77.41 173.95,81.69" fill="#2F6FD0"/>
+<text x="184" y="78.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >主方向</tspan></text>
+<text x="129.33" y="158.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >第一主成分沿方差最大方向</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >PCA = 协方差特征值分解</tspan></text>
+<text x="129.33" y="230.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >特征值大小对应方差大小</tspan></text>
+<text x="129.33" y="252.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >保留前 k 个主成分即降维</tspan></text>
+<text x="129.33" y="275.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >PCA 前应先标准化数据</tspan></text></g></g>
+<g clip-path="url(#k2b6379_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >t-SNE：非线性邻域保持可视化</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >保持高维邻域关系，适合二维可视化</tspan></text>
+<circle cx="64" cy="86" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="78" cy="74" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="52" cy="100" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="90" cy="96" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="72" cy="110" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="166" cy="124" r="4.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="184" cy="112" r="4.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="154" cy="140" r="4.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="196" cy="138" r="4.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="176" cy="150" r="4.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="68" y="130.36" text-anchor="middle" font-size="7.4" fill="#2F6FD0"><tspan >簇 1</tspan></text>
+<text x="172" y="172.36" text-anchor="middle" font-size="7.4" fill="#E07B1F"><tspan >簇 2</tspan></text>
+<text x="129.33" y="184.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >相似样本在低维中保持靠近</tspan></text>
+<rect x="8" y="196" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="214.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >t-SNE 保持局部邻域结构</tspan></text>
+<text x="129.33" y="256.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >坐标与距离无统计意义</tspan></text>
+<text x="129.33" y="278.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >t-SNE 主要用于可视化</tspan></text>
+<text x="129.33" y="301.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >线性 PCA 与非线性 t-SNE 互补</tspan></text></g></g>
+</svg>

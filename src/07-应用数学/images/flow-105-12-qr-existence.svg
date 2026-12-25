@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 414" width="880" height="414" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 1</title>
+<defs>
+<clipPath id="k7a2356_0"><rect x="22" y="86.5" width="258.67" height="314.07" rx="4"/></clipPath>
+<clipPath id="k7a2356_1"><rect x="310.67" y="86.5" width="258.67" height="314.07" rx="4"/></clipPath>
+<clipPath id="k7a2356_2"><rect x="599.33" y="86.5" width="258.67" height="314.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 1</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">QR 分解的存在唯一性</text>
+<rect x="14" y="56" width="274.67" height="344.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >条件：列满秩，各列线性无关</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="344.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构造：Gram-Schmidt 正交化</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="344.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >矩阵形式：A = QR 且 r</tspan><tspan font-size="9.1" dy="2.6">k</tspan><tspan dy="-2.6">k &gt; 0</tspan></text>
+<g clip-path="url(#k7a2356_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >QR 分解存在唯一性条件</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ℝ</tspan><tspan font-size="5.74" dy="-3.44">m× n</tspan><tspan dy="3.44">，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">rank</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan></text>
+<rect x="86" y="82" width="19" height="15" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="108" y="82" width="19" height="15" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="130" y="82" width="19" height="15" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="86" y="100" width="19" height="15" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="108" y="100" width="19" height="15" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="130" y="100" width="19" height="15" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="86" y="118" width="19" height="15" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="108" y="118" width="19" height="15" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.7"/>
+<rect x="130" y="118" width="19" height="15" rx="2" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.7"/>
+<text x="164" y="113.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >列满秩</tspan></text>
+<text x="129.33" y="162.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >各列线性无关</tspan></text>
+<rect x="8" y="174" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="192.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >列满秩保证分解存在</tspan></text>
+<text x="129.33" y="234.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >m≥n 且列无关</tspan></text>
+<text x="129.33" y="257.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >此时 QR 分解唯一</tspan></text>
+<text x="129.33" y="278.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >Gram-Schmidt 构造证明存在</tspan></text></g></g>
+<g clip-path="url(#k7a2356_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >Gram-Schmidt 正交化</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="5.88" dy="1.68">k</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="5.88" dy="1.68">k</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-∑</tspan><tspan font-size="5.88" dy="1.68">j=1</tspan><tspan font-size="5.88" dy="-5.21">k-1</tspan><tspan dy="3.53" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟨ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="5.88" dy="1.68">k</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-size="5.88" dy="1.68">j</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⟩ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-size="5.88" dy="1.68">j</tspan></text>
+<rect x="4" y="66" width="250" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="84.29" text-anchor="middle" font-size="8.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-size="6.02" dy="1.72">k</tspan><tspan dy="-1.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="6.02" dy="1.72">k</tspan><tspan dy="-1.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="6.02" dy="1.72">k</tspan><tspan dy="-1.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖</tspan></text>
+<line x1="60" y1="148" x2="84" y2="148" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="88,148 83,145.75 83,150.25" fill="#2F6FD0"/>
+<line x1="60" y1="148" x2="60" y2="94" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="60,90 57.75,95 62.25,95" fill="#2E9E5B"/>
+<line x1="60" y1="148" x2="156.17" y2="119.15" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="160,118 154.56,117.28 155.86,121.59" fill="#E07B1F"/>
+<line x1="160" y1="118" x2="88" y2="148" stroke="#b5b8c0" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<text x="96" y="166.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >a</tspan><tspan font-size="5.18" dy="1.48">k</tspan><tspan dy="-1.48"> 投影到已正交方向</tspan></text>
+<text x="129.33" y="180.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >减去在已有 q</tspan><tspan font-size="5.6" dy="1.6">j</tspan><tspan dy="-1.6"> 上的投影</tspan></text>
+<rect x="8" y="192" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="210.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >Gram-Schmidt 逐列正交化</tspan></text>
+<text x="129.33" y="252.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >得到标准正交列 q</tspan><tspan font-size="5.67" dy="1.62">k</tspan></text>
+<text x="129.33" y="275.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >同时记录投影系数</tspan></text>
+<text x="129.33" y="297.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >构造同时给出QR分解</tspan></text></g></g>
+<g clip-path="url(#k7a2356_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >矩阵形式：A = Q R</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="5.53" dy="1.58">k</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∑</tspan><tspan font-size="5.53" dy="1.58">j=1</tspan><tspan font-size="5.53" dy="-4.9">k</tspan><tspan dy="3.32" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-size="5.53" dy="1.58">jk</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-size="5.53" dy="1.58">j</tspan><tspan dy="-1.58">，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-size="5.53" dy="1.58">kk</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=‖</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="5.53" dy="1.58">k</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">‖&gt;0</tspan></text>
+<rect x="24" y="76" width="202" height="42" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="125" y="97.91" text-anchor="middle" font-size="9.2" fill="#2E9E5B" font-weight="700"><tspan >A = Q R</tspan></text>
+<text x="125" y="114.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >QᵀQ = I</tspan><tspan font-size="5.46" dy="1.56">n</tspan><tspan dy="-1.56">，R 上三角</tspan></text>
+<text x="129.33" y="148.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >r</tspan><tspan font-size="5.6" dy="1.6">k</tspan><tspan dy="-1.6">k &gt; 0 保证唯一性</tspan></text>
+<rect x="8" y="160" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="178.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >唯一性来自 r</tspan><tspan font-size="5.67" dy="1.62">k</tspan><tspan dy="-1.62">k 正定约定</tspan></text>
+<text x="129.33" y="220.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >a</tspan><tspan font-size="5.67" dy="1.62">k</tspan><tspan dy="-1.62"> 由前 k 个 q</tspan><tspan font-size="5.67" dy="1.62">j</tspan><tspan dy="-1.62"> 表示</tspan></text>
+<text x="129.33" y="243.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >系数构成上三角 R</tspan></text>
+<text x="129.33" y="265.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >Gram-Schmidt 给出唯一 QR</tspan></text></g></g>
+</svg>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 431" width="880" height="431" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>非线性方程求解</title>
+<defs>
+<clipPath id="k36b9ef_0"><rect x="22" y="86.5" width="258.67" height="331.22" rx="4"/></clipPath>
+<clipPath id="k36b9ef_1"><rect x="310.67" y="86.5" width="258.67" height="331.22" rx="4"/></clipPath>
+<clipPath id="k36b9ef_2"><rect x="599.33" y="86.5" width="258.67" height="331.22" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">非线性方程求解</text>
+<rect x="14" y="56" width="274.67" height="361.72" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：从初值迭代逼近根</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="361.72" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >操作：二分、Newton、割线</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="361.72" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：三种方法各有取舍</tspan></text>
+<g clip-path="url(#k36b9ef_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >非线性方程求解：f(x)=0</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >猜初值 x₀，按规则反复修正</tspan></text>
+<line x1="48" y1="144" x2="48" y2="80" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="144" x2="214" y2="144" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="64,216 67.4,192.47 70.8,171.8 74.2,153.82 77.6,138.4 81,125.38 84.4,114.6 87.8,105.92 91.2,99.2 94.6,94.28 98,91 101.4,89.22 104.8,88.8 108.2,89.58 111.6,91.4 115,94.12 118.4,97.6 121.8,101.68 125.2,106.2 128.6,111.03 132,116 135.4,120.98 138.8,125.8 142.2,130.33 145.6,134.4 149,137.88 152.4,140.6 155.8,142.43 159.2,143.2 162.6,142.78 166,141 169.4,137.72 172.8,132.8 176.2,126.07 179.6,117.4 183,106.62 186.4,93.6 189.8,78.17 193.2,60.2 196.6,39.52 200,16" fill="none" stroke="#2F6FD0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="152" cy="144" r="4.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="160" y="138.71" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >根 x*</tspan></text>
+<text x="129.33" y="168.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >曲线与 x 轴交点就是根</tspan></text>
+<rect x="8" y="180" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="198.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >迭代法逐步逼近根</tspan></text>
+<text x="129.33" y="240.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >收敛速度与稳健性需权衡</tspan></text>
+<text x="129.33" y="263.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >不同方法适合不同场景</tspan></text>
+<text x="129.33" y="285.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >求根是数值分析基本问题</tspan></text></g></g>
+<g clip-path="url(#k36b9ef_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >二分法、Newton 法与割线法</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >二分：区间减半，稳但慢</tspan></text>
+<rect x="4" y="60" width="250" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="78.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >Newton：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.53" dy="1.58">k+1</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.53" dy="1.58">k</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₖ))/(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">'(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₖ))</tspan></text>
+<rect x="4" y="98" width="250" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="116.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >割线：两点连线代替切线，超线性</tspan></text>
+<text x="129.33" y="154.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >二分靠介值定理，从不迷路</tspan></text>
+<text x="129.33" y="176.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >Newton 局部二次收敛但挑初值</tspan></text>
+<text x="129.33" y="198.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >割线法省去导数，收敛超线性</tspan></text>
+<rect x="8" y="210" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="228.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >三者互补：稳健 vs 速度</tspan></text>
+<text x="129.33" y="270.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >实际常用二分 + Newton 混合</tspan></text>
+<text x="129.33" y="293.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >初值选择影响收敛</tspan></text>
+<text x="129.33" y="314.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >求根算法体现稳健与速度权衡</tspan></text></g></g>
+<g clip-path="url(#k36b9ef_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >收敛速度对比</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >误差随迭代次数的下降</tspan></text>
+<line x1="52" y1="148" x2="52" y2="80" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="52" y1="148" x2="214" y2="148" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="60,136 96,122 132,108 168,96 204,86" fill="none" stroke="#2F6FD0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60,136 96,112 132,98 168,90 204,84" fill="none" stroke="#2E9E5B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60,136 90,104 116,92 138,86 154,84" fill="none" stroke="#E07B1F" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="152" y="102.19" text-anchor="middle" font-size="7.2" fill="#2E9E5B"><tspan >Newton</tspan></text>
+<text x="152" y="118.19" text-anchor="middle" font-size="7.2" fill="#E07B1F"><tspan >割线</tspan></text>
+<text x="152" y="86.19" text-anchor="middle" font-size="7.2" fill="#2F6FD0"><tspan >二分</tspan></text>
+<text x="129.33" y="170.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >Newton 二次收敛最快，二分最慢</tspan></text>
+<rect x="8" y="182" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="200.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >Newton 局部二次收敛</tspan></text>
+<text x="129.33" y="242.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >二分每步误差减半</tspan></text>
+<text x="129.33" y="264.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >割线超线性收敛</tspan></text>
+<text x="129.33" y="286.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >收敛阶：二分 &lt; 割线 &lt; Newton</tspan></text></g></g>
+</svg>

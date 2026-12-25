@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Runge-Kutta 方法</title>
+<defs>
+<clipPath id="k887bc2_0"><rect x="22" y="86.5" width="258.67" height="300.07" rx="4"/></clipPath>
+<clipPath id="k887bc2_1"><rect x="310.67" y="86.5" width="258.67" height="300.07" rx="4"/></clipPath>
+<clipPath id="k887bc2_2"><rect x="599.33" y="86.5" width="258.67" height="300.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Runge-Kutta 方法</text>
+<rect x="14" y="56" width="274.67" height="330.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：区间内多个中间斜率</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="330.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >公式：k</tspan><tspan font-size="9.1" dy="2.6">i</tspan><tspan dy="-2.6"> 与加权平均</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="330.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >RK4：四次试探四阶精度</tspan></text>
+<g clip-path="url(#k887bc2_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >Runge–Kutta：一步内多点取样</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.12" text-anchor="middle" font-size="7.5" fill="#1F2933" font-weight="600"><tspan >在 [t</tspan><tspan font-size="5.25" dy="1.5">n</tspan><tspan dy="-1.5">,t</tspan><tspan font-size="5.25" dy="1.5">n+1</tspan><tspan dy="-1.5">] 内取 s 个中间点探斜率</tspan></text>
+<line x1="52" y1="138" x2="52" y2="84" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="72" y1="132" x2="72" y2="121.2" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="72,118 70.2,122 73.8,122" fill="#2F6FD0"/>
+<text x="72" y="118.19" text-anchor="middle" font-size="7.2" fill="#2F6FD0" font-weight="600"><tspan >k1</tspan></text>
+<line x1="108" y1="118" x2="108" y2="107.2" stroke="#2E9E5B" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="108,104 106.2,108 109.8,108" fill="#2E9E5B"/>
+<text x="108" y="104.19" text-anchor="middle" font-size="7.2" fill="#2E9E5B" font-weight="600"><tspan >k2</tspan></text>
+<line x1="142" y1="126" x2="142" y2="115.2" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="142,112 140.2,116 143.8,116" fill="#E07B1F"/>
+<text x="142" y="112.19" text-anchor="middle" font-size="7.2" fill="#E07B1F" font-weight="600"><tspan >k3</tspan></text>
+<line x1="178" y1="110" x2="178" y2="99.2" stroke="#7A4FBF" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="178,96 176.2,100 179.8,100" fill="#7A4FBF"/>
+<text x="178" y="96.19" text-anchor="middle" font-size="7.2" fill="#7A4FBF" font-weight="600"><tspan >k4</tspan></text>
+<text x="129.33" y="166.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >一步内多次试探斜率</tspan></text>
+<rect x="8" y="178" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="196.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >多点斜率提高精度</tspan></text>
+<text x="129.33" y="238.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >不用历史值只需当前步</tspan></text>
+<text x="129.33" y="261.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >RK 方法是一步法</tspan></text>
+<text x="129.33" y="283.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >中间斜率采样是思路</tspan></text></g></g>
+<g clip-path="url(#k887bc2_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >Runge–Kutta 公式结构</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.11" text-anchor="middle" font-size="7.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="5.18" dy="1.48">i</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">t</tspan><tspan font-size="5.18" dy="1.48">n</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="5.18" dy="1.48">i</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="5.18" dy="1.48">n</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∑</tspan><tspan font-size="5.18" dy="1.48">j</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="5.18" dy="1.48">ij</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="5.18" dy="1.48">j</tspan><tspan dy="-1.48" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="4" y="66" width="250" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="84.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="5.46" dy="1.56">n+1</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="5.46" dy="1.56">n</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∑</tspan><tspan font-size="5.46" dy="1.56">i</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="5.46" dy="1.56">i</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="5.46" dy="1.56">i</tspan></text>
+<text x="129.33" y="122.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >a</tspan><tspan font-size="5.6" dy="1.6">i</tspan><tspan dy="-1.6">j 与 b</tspan><tspan font-size="5.6" dy="1.6">i</tspan><tspan dy="-1.6"> 是方法系数</tspan></text>
+<text x="129.33" y="144.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >由阶条件确定系数</tspan></text>
+<rect x="8" y="156" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="174.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >RK 由系数表 Butcher 表确定</tspan></text>
+<text x="129.33" y="216.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >显式 RK 只需前继 k</tspan><tspan font-size="5.6" dy="1.6">j</tspan></text>
+<text x="129.33" y="238.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >隐式 RK 含未知 k</tspan><tspan font-size="5.67" dy="1.62">i</tspan></text>
+<text x="129.33" y="261.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >RK 家族庞大且灵活</tspan></text></g></g>
+<g clip-path="url(#k887bc2_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >经典四阶 RK4</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="5.53" dy="1.58">n+1</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="5.53" dy="1.58">n</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/6(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="5.53" dy="1.58">1</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="5.53" dy="1.58">2</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="5.53" dy="1.58">3</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="5.53" dy="1.58">4</tspan><tspan dy="-1.58" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<rect x="46" y="84" width="28" height="22" rx="4" fill="#e6eef9" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="60" y="96.17" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >k₁</tspan></text>
+<text x="60" y="121.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >权重1</tspan></text>
+<rect x="90" y="84" width="28" height="22" rx="4" fill="#e6f3eb" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="104" y="96.17" text-anchor="middle" font-size="7.8" fill="#2E9E5B" font-weight="600"><tspan >k₂</tspan></text>
+<text x="104" y="121.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >权重2</tspan></text>
+<rect x="134" y="84" width="28" height="22" rx="4" fill="#fbefe4" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="148" y="96.17" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >k₃</tspan></text>
+<text x="148" y="121.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >权重2</tspan></text>
+<rect x="178" y="84" width="28" height="22" rx="4" fill="#efeaf7" stroke="#7A4FBF" stroke-width="0.9"/>
+<text x="192" y="96.17" text-anchor="middle" font-size="7.8" fill="#7A4FBF" font-weight="600"><tspan >k₄</tspan></text>
+<text x="192" y="121.68" text-anchor="middle" font-size="6.6" fill="#6B7280"><tspan >权重1</tspan></text>
+<text x="129.33" y="144.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >四次试探得到四阶精度</tspan></text>
+<rect x="8" y="156" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="174.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >RK4 是数值 ODE 经典方法</tspan></text>
+<text x="129.33" y="216.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >误差 O(h⁴) 且每步只需算函数</tspan></text>
+<text x="129.33" y="238.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >经典 RK4 长期作为基准</tspan></text>
+<text x="129.33" y="261.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >RK4 兼顾精度与实现简单</tspan></text></g></g>
+</svg>

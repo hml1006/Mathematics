@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 414" width="880" height="414" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 3.2：Gärtner-Ellis 定理</title>
+<defs>
+<clipPath id="k2f3a3f_0"><rect x="22" y="86.5" width="258.67" height="314.07" rx="4"/></clipPath>
+<clipPath id="k2f3a3f_1"><rect x="310.67" y="86.5" width="258.67" height="314.07" rx="4"/></clipPath>
+<clipPath id="k2f3a3f_2"><rect x="599.33" y="86.5" width="258.67" height="314.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 3.2：Gärtner-Ellis 定理</text>
+<rect x="14" y="56" width="274.67" height="344.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >上界：指数不等式与压缩分解</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="344.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >下界：倾斜测度与单点下界</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="344.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：夹逼得 Gärtner-Ellis</tspan></text>
+<g clip-path="url(#k2f3a3f_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >上界：Markov 指数不等式</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Z</tspan><tspan font-size="5.6" dy="1.6">n</tspan><tspan dy="-1.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="5.6" dy="-3.36">-nθ a</tspan><tspan dy="3.36" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">E</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="5.6" dy="-3.36">nθ Zₙ</tspan><tspan dy="3.36" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]</tspan></text>
+<text x="129.33" y="80.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ&gt;0</tspan><tspan >，取对数除以 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > 令 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→∞</tspan></text>
+<rect x="24" y="96" width="210" height="36" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="115.08" text-anchor="middle" font-size="7.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">limsup</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Z</tspan><tspan font-size="5.04" dy="1.44">n</tspan><tspan dy="-1.44" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">sup</tspan><tspan font-size="5.04" dy="1.44">θ&gt;0</tspan><tspan dy="-1.44">{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">θ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-Λ(θ)</tspan><tspan >}</tspan></text>
+<text x="129.33" y="154.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >指数矩控制大偏差上界</tspan></text>
+<text x="129.33" y="176.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >这就是 Chernoff 型上界</tspan></text>
+<rect x="8" y="188" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="206.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >上界由指数不等式给出</tspan></text>
+<text x="129.33" y="248.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >对闭集需分解成有限区间</tspan></text>
+<text x="129.33" y="270.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >紧致性让分解成为可能</tspan></text>
+<text x="129.33" y="293.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >上界证明框架清晰</tspan></text></g></g>
+<g clip-path="url(#k2f3a3f_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >上界推广：闭集按紧致性分解</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.14" text-anchor="middle" font-size="7.6" fill="#1F2933" font-weight="600"><tspan >闭集 C 分解为有限个区间并逐段用指数不等式</tspan></text>
+<line x1="38" y1="132" x2="214" y2="132" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<rect x="52" y="112" width="32" height="20" rx="3" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="104" y="112" width="24" height="20" rx="3" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="0.9"/>
+<rect x="156" y="112" width="38" height="20" rx="3" fill="#fbede0" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="129.33" y="160.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >每个小段分别用 Chernoff 上界</tspan></text>
+<text x="129.33" y="180.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >有限段取最大收缩速率</tspan></text>
+<rect x="8" y="192" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="210.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >闭集 C 的上界逐段得到</tspan></text>
+<text x="129.33" y="252.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >若 C 含 I=0 的点则上界平凡</tspan></text>
+<text x="129.33" y="274.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >紧致性保证分段有限</tspan></text>
+<text x="129.33" y="297.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >整体上界由最速下降控制</tspan></text></g></g>
+<g clip-path="url(#k2f3a3f_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >下界：改变测度做倾斜</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dQ</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ₙ/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dP</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="5.74" dy="-3.44">nθ Zₙ-nΛₙ(θ)</tspan></text>
+<rect x="18" y="76" width="206" height="42" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="121" y="96.79" text-anchor="middle" font-size="7.9" fill="#E07B1F" font-weight="600"><tspan >Q</tspan><tspan font-size="5.53" dy="1.58">n</tspan><tspan dy="-1.58"> 下 Z</tspan><tspan font-size="5.53" dy="1.58">n</tspan><tspan dy="-1.58"> 集中在 θ 对应点</tspan></text>
+<text x="121" y="114.71" text-anchor="middle" font-size="7.8" fill="#E07B1F"><tspan >用 Q</tspan><tspan font-size="5.46" dy="1.56">n</tspan><tspan dy="-1.56"> 概率反推 P 概率</tspan></text>
+<line x1="129.33" y1="122" x2="129.33" y2="134.8" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="129.33,138 131.13,134 127.53,134" fill="#6B7280"/>
+<rect x="18" y="142" width="206" height="40" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="121" y="162.88" text-anchor="middle" font-size="8" fill="#2E9E5B" font-weight="600"><tspan >先证单点下界再推广开集</tspan></text>
+<text x="121" y="178.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >倾斜测度是下界引擎</tspan></text>
+<text x="129.33" y="202.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >上下界夹逼得到 Gärtner-Ellis 定理</tspan></text>
+<rect x="8" y="214" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="232.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >上下界夹逼完成证明</tspan></text>
+<text x="129.33" y="274.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >上界指数不等式 + 下界倾斜测度</tspan></text>
+<text x="129.33" y="296.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >Gärtner-Ellis 处理非独立情形</tspan></text></g></g>
+</svg>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 409" width="880" height="409" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理 4</title>
+<defs>
+<clipPath id="k63c972_0"><rect x="22" y="86.5" width="258.67" height="309.08" rx="4"/></clipPath>
+<clipPath id="k63c972_1"><rect x="310.67" y="86.5" width="258.67" height="309.08" rx="4"/></clipPath>
+<clipPath id="k63c972_2"><rect x="599.33" y="86.5" width="258.67" height="309.08" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理 4</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">符号积分的基本定理——Risch 算法</text>
+<rect x="14" y="56" width="274.67" height="339.58" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >起点：微分域 F 与待积分 f</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="339.58" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >关键：Liouville 形式限定原函数</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="339.58" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >操作：沿微分域塔逐层解系数</tspan></text>
+<g clip-path="url(#k63c972_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >Risch 算法基本定理：微分域框架</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan > 微分域，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Const</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=ℂ</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan></text>
+<text x="129.33" y="80.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >f 属于微分域 F</tspan></text>
+<text x="129.33" y="102.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >常数域是复数域 C</tspan></text>
+<rect x="8" y="114" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="132.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >在微分域中讨论初等积分</tspan></text>
+<text x="129.33" y="174.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >初等函数由指数、对数、代数扩展生成</tspan></text>
+<text x="129.33" y="196.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >微分域塔描述这些扩展</tspan></text>
+<text x="129.33" y="219.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >微分域是符号积分舞台</tspan></text></g></g>
+<g clip-path="url(#k63c972_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >Liouville 定理：初等原函数的形状</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∫ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">dx</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+∑</tspan><tspan font-size="5.46" dy="1.56">j=1</tspan><tspan font-size="5.46" dy="-4.84">m</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="5.46" dy="1.56">j</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="5.46" dy="1.56">j</tspan><tspan dy="-1.56">，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-size="5.46" dy="1.56">j</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan></text>
+<text x="129.33" y="82.36" text-anchor="middle" font-size="7.4" fill="#6B7280"><tspan >f 有初等原函数 ⇒ 原函数必为这种形式</tspan></text>
+<text x="129.33" y="104.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >v 是有理部分，log u</tspan><tspan font-size="5.32" dy="1.52">j</tspan><tspan dy="-1.52"> 是对数部分</tspan></text>
+<rect x="22" y="118" width="206" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="125" y="136.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >待定 v 与 u</tspan><tspan font-size="5.6" dy="1.6">j</tspan></text>
+<text x="129.33" y="176.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >Liouville 定理极大限定搜索空间</tspan></text>
+<rect x="8" y="188" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="206.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >Liouville 形式是 Risch 起点</tspan></text>
+<text x="129.33" y="248.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >只需在限定形式中找系数</tspan></text>
+<text x="129.33" y="271.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >这把积分化为代数求解</tspan></text>
+<text x="129.33" y="292.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >Liouville 定理是 Risch 理论核心</tspan></text></g></g>
+<g clip-path="url(#k63c972_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >沿微分域塔逐层解系数方程</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.09" text-anchor="middle" font-size="7.3" fill="#1F2933" font-weight="600"><tspan >指数 / 对数 / 代数扩展逐层化代数方程</tspan></text>
+<rect x="20" y="76" width="96" height="26" rx="4" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="68" y="90.14" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >指数扩展</tspan></text>
+<line x1="120" y1="89" x2="139.6" y2="89" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="142,89 139,87.65 139,90.35" fill="#6B7280"/>
+<rect x="146" y="76" width="90" height="26" rx="4" fill="#eef3fb" stroke="#2F6FD0" stroke-width="0.8"/>
+<text x="191" y="90.05" text-anchor="middle" font-size="7" fill="#2F6FD0"><tspan >代数方程组</tspan></text>
+<rect x="20" y="110" width="96" height="26" rx="4" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="68" y="124.14" text-anchor="middle" font-size="7.6" fill="#2E9E5B" font-weight="600"><tspan >对数扩展</tspan></text>
+<line x1="120" y1="123" x2="139.6" y2="123" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="142,123 139,121.65 139,124.35" fill="#6B7280"/>
+<rect x="146" y="110" width="90" height="26" rx="4" fill="#eef7f2" stroke="#2E9E5B" stroke-width="0.8"/>
+<text x="191" y="124.05" text-anchor="middle" font-size="7" fill="#2E9E5B"><tspan >代数方程组</tspan></text>
+<rect x="20" y="144" width="96" height="26" rx="4" fill="#fcf2e9" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="68" y="158.14" text-anchor="middle" font-size="7.6" fill="#E07B1F" font-weight="600"><tspan >代数扩展</tspan></text>
+<line x1="120" y1="157" x2="139.6" y2="157" stroke="#6B7280" stroke-width="1" stroke-linecap="round"/>
+<polygon points="142,157 139,155.65 139,158.35" fill="#6B7280"/>
+<rect x="146" y="144" width="90" height="26" rx="4" fill="#fdf4ed" stroke="#E07B1F" stroke-width="0.8"/>
+<text x="191" y="158.05" text-anchor="middle" font-size="7" fill="#E07B1F"><tspan >代数方程组</tspan></text>
+<text x="129.33" y="192.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >每层待定系数构成方程组</tspan></text>
+<rect x="8" y="204" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="222.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >逐层求解决定原函数</tspan></text>
+<text x="129.33" y="264.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >有解拼出初等原函数</tspan></text>
+<text x="129.33" y="286.97" text-anchor="middle" font-size="8.1" fill="#2F6FD0" font-weight="600"><tspan >无解判定不可初等积分</tspan></text></g></g>
+</svg>
