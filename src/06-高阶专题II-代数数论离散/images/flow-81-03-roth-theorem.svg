@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Roth定理</title>
+<defs>
+<clipPath id="kc45a5ae_1"><rect x="30" y="78" width="212" height="80"/></clipPath>
+<clipPath id="k45a5ae_0"><rect x="22" y="86.5" width="258.67" height="330.2" rx="4"/></clipPath>
+<clipPath id="k45a5ae_1"><rect x="310.67" y="86.5" width="258.67" height="330.2" rx="4"/></clipPath>
+<clipPath id="k45a5ae_2"><rect x="599.33" y="86.5" width="258.67" height="330.2" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Roth定理</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Roth's Theorem</text>
+<rect x="14" y="56" width="274.67" height="360.7" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >设定：A 占 [1,N] 的正密度 δ</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="360.7" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >阈值：N&gt;N(δ) 必有结构</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="360.7" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：必含非平凡 3-AP</tspan></text>
+<g clip-path="url(#k45a5ae_0)"><g transform="translate(22 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >集合 A 在 [1,N] 中占正密度 δ</tspan></text>
+<rect x="8" y="28" width="242" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="46.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊆</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan >}</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,   |</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|≥δ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan></text>
+<rect x="14" y="78" width="36" height="24" rx="4" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="32" y="91.32" text-anchor="middle" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<rect x="54" y="78" width="36" height="24" rx="4" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="72" y="91.32" text-anchor="middle" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan >2</tspan></text>
+<rect x="94" y="78" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="112" y="91.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >3</tspan></text>
+<rect x="134" y="78" width="36" height="24" rx="4" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="152" y="91.32" text-anchor="middle" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan >4</tspan></text>
+<rect x="174" y="78" width="36" height="24" rx="4" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="192" y="91.32" text-anchor="middle" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan >5</tspan></text>
+<rect x="214" y="78" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="232" y="91.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >6</tspan></text>
+<rect x="14" y="106" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="32" y="119.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >7</tspan></text>
+<rect x="54" y="106" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="72" y="119.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >8</tspan></text>
+<rect x="94" y="106" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="112" y="119.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >9</tspan></text>
+<rect x="134" y="106" width="36" height="24" rx="4" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="152" y="119.32" text-anchor="middle" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan >10</tspan></text>
+<rect x="174" y="106" width="36" height="24" rx="4" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="192" y="119.32" text-anchor="middle" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan >11</tspan></text>
+<rect x="214" y="106" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="232" y="119.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >12</tspan></text>
+<rect x="14" y="134" width="36" height="24" rx="4" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="32" y="147.32" text-anchor="middle" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan >13</tspan></text>
+<rect x="54" y="134" width="36" height="24" rx="4" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="72" y="147.32" text-anchor="middle" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan >14</tspan></text>
+<rect x="94" y="134" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="112" y="147.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >15</tspan></text>
+<rect x="134" y="134" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="152" y="147.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >16</tspan></text>
+<rect x="174" y="134" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="192" y="147.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >17</tspan></text>
+<rect x="214" y="134" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="232" y="147.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >18</tspan></text>
+<rect x="14" y="162" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="32" y="175.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >19</tspan></text>
+<rect x="54" y="162" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="72" y="175.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >20</tspan></text>
+<rect x="94" y="162" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="112" y="175.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >21</tspan></text>
+<rect x="134" y="162" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="152" y="175.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >22</tspan></text>
+<rect x="174" y="162" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="192" y="175.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >23</tspan></text>
+<rect x="214" y="162" width="36" height="24" rx="4" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="232" y="175.32" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >24</tspan></text>
+<text x="129.33" y="210.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=8, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=24, δ=1/3</tspan></text>
+<rect x="24" y="222" width="200" height="14" rx="4" fill="#f0f1f2" stroke="#6B7280" stroke-width="1"/>
+<rect x="24" y="222" width="66.67" height="14" rx="4" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1"/>
+<text x="57" y="230.23" text-anchor="middle" font-size="8.2" fill="#E07B1F"><tspan >8/24</tspan></text>
+<text x="129.33" y="269.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >正密度：数量随 N 线性增长</tspan></text>
+<text x="129.33" y="292.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >不是稀疏集合，而是一条“厚带”</tspan></text></g></g>
+<g clip-path="url(#k45a5ae_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="11.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >阈值：N 足够大后结构必然出现</tspan></text>
+<rect x="8" y="28" width="242" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="46.47" text-anchor="middle" font-size="9.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∀δ&gt;0, ∃ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(δ):</tspan><tspan > 超过则含 3-AP</tspan></text>
+<line x1="30" y1="158" x2="242" y2="158" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="30" y1="158" x2="30" y2="78" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="242,158 235,154.85 235,161.15" fill="#1F2933"/>
+<polygon points="30,78 26.85,85 33.15,85" fill="#1F2933"/>
+<g clip-path="url(#kc45a5ae_1)">
+<polyline points="40.6,66.57 41.44,68 42.28,69.38 43.12,70.72 43.96,72.02 44.8,73.28 45.64,74.5 46.47,75.69 47.31,76.85 48.15,77.97 48.99,79.07 49.83,80.13 50.67,81.17 51.51,82.18 52.35,83.16 53.19,84.12 54.03,85.05 54.87,85.96 55.7,86.85 56.54,87.72 57.38,88.56 58.22,89.39 59.06,90.19 59.9,90.98 60.74,91.75 61.58,92.5 62.42,93.23 63.26,93.95 64.1,94.65 64.94,95.34 65.78,96.01 66.61,96.67 67.45,97.32 68.29,97.95 69.13,98.57 69.97,99.17 70.81,99.77 71.65,100.35 72.49,100.92 73.33,101.48 74.17,102.02 75.01,102.56 75.84,103.09 76.68,103.61 77.52,104.11 78.36,104.61 79.2,105.1 80.04,105.58 80.88,106.05 81.72,106.52 82.56,106.97 83.4,107.42 84.24,107.86 85.08,108.29 85.92,108.71 86.75,109.13 87.59,109.54 88.43,109.94 89.27,110.34 90.11,110.73 90.95,111.11 91.79,111.49 92.63,111.86 93.47,112.23 94.31,112.59 95.15,112.94 95.98,113.29 96.82,113.64 97.66,113.97 98.5,114.31 99.34,114.63 100.18,114.96 101.02,115.28 101.86,115.59 102.7,115.9 103.54,116.2 104.38,116.5 105.22,116.8 106.06,117.09 106.89,117.38 107.73,117.66 108.57,117.94 109.41,118.22 110.25,118.49 111.09,118.76 111.93,119.03 112.77,119.29 113.61,119.54 114.45,119.8 115.29,120.05 116.12,120.3 116.96,120.54 117.8,120.78 118.64,121.02 119.48,121.26 120.32,121.49 121.16,121.72 122,121.95 122.84,122.17 123.68,122.39 124.52,122.61 125.36,122.82 126.19,123.04 127.03,123.25 127.87,123.46 128.71,123.66 129.55,123.86 130.39,124.06 131.23,124.26 132.07,124.46 132.91,124.65 133.75,124.84 134.59,125.03 135.43,125.22 136.26,125.41 137.1,125.59 137.94,125.77 138.78,125.95 139.62,126.12 140.46,126.3 141.3,126.47 142.14,126.64 142.98,126.81 143.82,126.98 144.66,127.15 145.5,127.31 146.33,127.47 147.17,127.63 148.01,127.79 148.85,127.95 149.69,128.11 150.53,128.26 151.37,128.41 152.21,128.56 153.05,128.71 153.89,128.86 154.73,129.01 155.57,129.15 156.41,129.29 157.24,129.44 158.08,129.58 158.92,129.72 159.76,129.85 160.6,129.99 161.44,130.13 162.28,130.26 163.12,130.39 163.96,130.52 164.8,130.65 165.64,130.78 166.48,130.91 167.31,131.04 168.15,131.16 168.99,131.29 169.83,131.41 170.67,131.53 171.51,131.65 172.35,131.77 173.19,131.89 174.03,132.01 174.87,132.12 175.71,132.24 176.54,132.35 177.38,132.47 178.22,132.58 179.06,132.69 179.9,132.8 180.74,132.91 181.58,133.02 182.42,133.13 183.26,133.23 184.1,133.34 184.94,133.44 185.78,133.55 186.62,133.65 187.45,133.75 188.29,133.86 189.13,133.96 189.97,134.06 190.81,134.15 191.65,134.25 192.49,134.35 193.33,134.45 194.17,134.54 195.01,134.64 195.85,134.73 196.69,134.82 197.52,134.92 198.36,135.01 199.2,135.1 200.04,135.19 200.88,135.28 201.72,135.37 202.56,135.46 203.4,135.55 204.24,135.63 205.08,135.72 205.92,135.8 206.75,135.89 207.59,135.97 208.43,136.06 209.27,136.14 210.11,136.22 210.95,136.3 211.79,136.39 212.63,136.47 213.47,136.55 214.31,136.63 215.15,136.7 215.99,136.78 216.82,136.86 217.66,136.94 218.5,137.01 219.34,137.09 220.18,137.17 221.02,137.24 221.86,137.31 222.7,137.39 223.54,137.46 224.38,137.53 225.22,137.61 226.06,137.68 226.89,137.75 227.73,137.82 228.57,137.89 229.41,137.96 230.25,138.03 231.09,138.1 231.93,138.17 232.77,138.24 233.61,138.3 234.45,138.37 235.29,138.44 236.13,138.5 236.97,138.57 237.8,138.63 238.64,138.7 239.48,138.76 240.32,138.83 241.16,138.89 242,138.95" fill="none" stroke="#E07B1F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<line x1="30" y1="130" x2="242" y2="130" stroke="#2F6FD0" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="160.59" y1="130" x2="160.59" y2="158" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<text x="160.59" y="170.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(δ)</tspan></text>
+<text x="225.04" y="119.34" text-anchor="end" font-size="9" fill="#E07B1F"><tspan >阈值曲线</tspan></text>
+<text x="214.44" y="151.77" text-anchor="middle" font-size="9.5" fill="#2E9E5B" font-weight="600"><tspan >必有 AP</tspan></text>
+<text x="129.33" y="196.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >固定 δ&gt;0，N 超过阈值后必含 3-AP</tspan></text>
+<rect x="14" y="212" width="230" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="230.5" text-anchor="middle" font-size="10" fill="#1F2933" font-weight="600"><tspan >N(δ) 只依赖 δ，不依赖具体 A</tspan></text>
+<text x="129.33" y="277.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >阈值可能巨大，但有限存在</tspan></text>
+<text x="129.33" y="300.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >“结构必然出现”的定量版</tspan></text></g></g>
+<g clip-path="url(#k45a5ae_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="11.29" text-anchor="middle" font-size="10.8" fill="#6B7280"><tspan >结论：A 必含非平凡三项等差数列</tspan></text>
+<rect x="8" y="28" width="242" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="47.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∃ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≠0: </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan></text>
+<rect x="10" y="86" width="18" height="24" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="19" y="99.28" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >1</tspan></text>
+<rect x="30" y="86" width="18" height="24" rx="3" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="39" y="99.28" text-anchor="middle" font-size="8.5" fill="#E07B1F" font-weight="600"><tspan >2</tspan></text>
+<rect x="50" y="86" width="18" height="24" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="59" y="99.28" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >3</tspan></text>
+<rect x="70" y="86" width="18" height="24" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="79" y="99.28" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >4</tspan></text>
+<rect x="90" y="86" width="18" height="24" rx="3" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="99" y="99.28" text-anchor="middle" font-size="8.5" fill="#E07B1F" font-weight="600"><tspan >5</tspan></text>
+<rect x="110" y="86" width="18" height="24" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="119" y="99.28" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >6</tspan></text>
+<rect x="130" y="86" width="18" height="24" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="139" y="99.28" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >7</tspan></text>
+<rect x="150" y="86" width="18" height="24" rx="3" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="159" y="99.28" text-anchor="middle" font-size="8.5" fill="#E07B1F" font-weight="600"><tspan >8</tspan></text>
+<rect x="170" y="86" width="18" height="24" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="179" y="99.28" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >9</tspan></text>
+<rect x="190" y="86" width="18" height="24" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="199" y="99.28" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >10</tspan></text>
+<rect x="210" y="86" width="18" height="24" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="219" y="99.28" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >11</tspan></text>
+<rect x="230" y="86" width="18" height="24" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="1.1"/>
+<text x="239" y="99.28" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >12</tspan></text>
+<circle cx="39" cy="120" r="3.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="99" cy="120" r="3.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="159" cy="120" r="3.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="39" y1="120" x2="159" y2="120" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round"/>
+<text x="69" y="137.91" text-anchor="middle" font-size="9.2" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan></text>
+<text x="129" y="137.91" text-anchor="middle" font-size="9.2" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan></text>
+<text x="129.33" y="164.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≠0</tspan><tspan >：三点互不相同且等距</tspan></text>
+<rect x="8" y="180" width="112" height="38" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3" stroke-dasharray="3 3"/>
+<text x="64" y="193.68" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0: </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<text x="64" y="207.17" text-anchor="middle" font-size="9.5" fill="#1F2933"><tspan >平凡，不算</tspan></text>
+<rect x="134" y="180" width="116" height="38" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="192" y="200.5" text-anchor="middle" font-size="10" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≠0</tspan><tspan >：非平凡 3-AP</tspan></text>
+<text x="129.33" y="248.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >三项等差是加性组合的最基本模式</tspan></text>
+<rect x="18" y="262" width="222" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="280.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan >正密度集合躲不开三项等差数列</tspan></text>
+<text x="129.33" y="312.6" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="600"><tspan >Roth 定理（1975）</tspan></text></g></g>
+</svg>

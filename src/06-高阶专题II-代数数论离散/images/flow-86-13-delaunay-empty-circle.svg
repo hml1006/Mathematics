@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 428" width="880" height="428" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Delaunay三角剖分的空圆性质</title>
+<defs>
+<clipPath id="k653c67_0"><rect x="22" y="86.5" width="258.67" height="328.07" rx="4"/></clipPath>
+<clipPath id="k653c67_1"><rect x="310.67" y="86.5" width="258.67" height="328.07" rx="4"/></clipPath>
+<clipPath id="k653c67_2"><rect x="599.33" y="86.5" width="258.67" height="328.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Delaunay三角剖分的空圆性质</text>
+<rect x="14" y="56" width="274.67" height="358.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >条件：三角形外接圆内部为空</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="358.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >必要性：外心是三片 Voronoi 交点</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="358.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >推论：最大化最小角</tspan></text>
+<g clip-path="url(#k653c67_0)"><g transform="translate(22 86.5)"><text x="129.33" y="9.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >Delaunay 剖分 ⇔ 每个三角形外接圆内无点</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >空圆条件：外接圆内部不含 S 中其他点</tspan></text>
+<circle cx="129" cy="112" r="52" fill="none" stroke="#2E9E5B" stroke-width="1.4" stroke-dasharray="5 3"/>
+<polygon points="107.02,64.87 99.17,154.6 180.8,116.53" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1.6"/>
+<circle cx="107.02" cy="64.87" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="99.17" cy="154.6" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="180.8" cy="116.53" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="60" cy="78" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="198" cy="76" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="50" cy="150" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="204" cy="152" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="129" cy="52" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="186.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >绿虚线外接圆内只有三角形三个顶点</tspan></text>
+<rect x="8" y="198" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="216.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >空圆性质刻画 Delaunay 剖分</tspan></text>
+<text x="129.33" y="259.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >外接圆内不能包含其他站点</tspan></text>
+<text x="129.33" y="281.14" text-anchor="middle" font-size="8.3" fill="#6B7280"><tspan >否则可翻边改善剖分</tspan></text>
+<text x="129.33" y="303.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >空圆是局部最优的判定标准</tspan></text></g></g>
+<g clip-path="url(#k653c67_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >必要性：外心是三个 Voronoi 区域交点</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >外心到三点等距，且比其他站点更近</tspan></text>
+<circle cx="129" cy="126" r="5.6" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="129" y="118.97" text-anchor="middle" font-size="8.1" fill="#2E9E5B" font-weight="600"><tspan >外心 O</tspan></text>
+<polygon points="72,88 186,88 129,166" fill="#fbefe4" stroke="#E07B1F" stroke-width="1.4"/>
+<circle cx="72" cy="88" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="129" y1="126" x2="72" y2="88" stroke="#abd8bd" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="186" cy="88" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="129" y1="126" x2="186" y2="88" stroke="#abd8bd" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<circle cx="129" cy="166" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<line x1="129" y1="126" x2="129" y2="166" stroke="#abd8bd" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="129" y1="126" x2="54" y2="130" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129" y1="126" x2="204" y2="130" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129" y1="126" x2="129" y2="64" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round"/>
+<text x="88" y="106.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-size="5.32" dy="1.52">1</tspan></text>
+<text x="166" y="106.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">r</tspan><tspan font-size="5.32" dy="1.52">2</tspan></text>
+<text x="129.33" y="194.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >外接圆半径相等：Voronoi 图的三岔点</tspan></text>
+<rect x="8" y="206" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="224.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >三角形 ↔ Voronoi 顶点对偶</tspan></text>
+<text x="129.33" y="267.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >三片 Voronoi 区域交于外心</tspan></text>
+<text x="129.33" y="289.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >这解释了空圆条件的必要性</tspan></text>
+<text x="129.33" y="310.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >Delaunay 是 Voronoi 的对偶三角剖分</tspan></text></g></g>
+<g clip-path="url(#k653c67_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >推论：Delaunay 剖分最大化最小角</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >在凸四边形所有剖分中，Delaunay 最优</tspan></text>
+<line x1="70" y1="76" x2="190" y2="76" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="190" y1="76" x2="200" y2="152" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="200" y1="152" x2="46" y2="144" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="46" y1="144" x2="70" y2="76" stroke="#2F6FD0" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="70" y1="76" x2="200" y2="152" stroke="#2E9E5B" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="190" y1="76" x2="46" y2="144" stroke="#D14343" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="128" y="76.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B" font-weight="600"><tspan >绿：Delaunay 剖分</tspan></text>
+<text x="128" y="174.71" text-anchor="middle" font-size="7.8" fill="#D14343"><tspan >红：另一剖分（最小角更小）</tspan></text>
+<text x="129.33" y="194.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >翻边使最小角变大：Delaunay 最优</tspan></text>
+<rect x="8" y="206" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="224.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >Delaunay 最大化最小角</tspan></text>
+<text x="129.33" y="266.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >避免狭长三角形，网格质量高</tspan></text>
+<text x="129.33" y="289.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >有限元网格生成偏爱 Delaunay</tspan></text>
+<text x="129.33" y="311.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >空圆性质 = 局部最优翻边</tspan></text></g></g>
+</svg>

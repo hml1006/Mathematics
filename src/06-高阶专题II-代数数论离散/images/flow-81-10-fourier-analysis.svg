@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 426" width="880" height="426" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>傅立叶分析在加性组合中的应用</title>
+<defs>
+<clipPath id="ke05cb0_0"><rect x="22" y="86.5" width="258.67" height="325.92" rx="4"/></clipPath>
+<clipPath id="ke05cb0_1"><rect x="310.67" y="86.5" width="258.67" height="325.92" rx="4"/></clipPath>
+<clipPath id="ke05cb0_2"><rect x="599.33" y="86.5" width="258.67" height="325.92" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">傅立叶分析在加性组合中的应用</text>
+<rect x="14" y="56" width="274.67" height="356.42" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对象：Z</tspan><tspan font-size="9.1" dy="2.6">N</tspan><tspan dy="-2.6"> 上的复值函数 f(x)</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="356.42" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >变换：对每个频率 ξ 加权求和</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="356.42" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >含义：零频是总量，其他频率看振荡</tspan></text>
+<g clip-path="url(#ke05cb0_0)"><g transform="translate(22 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >对象：Z</tspan><tspan font-size="8.05" dy="2.3">N</tspan><tspan dy="-2.3"> 上的复值函数 f(x)</tspan></text>
+<rect x="8" y="28" width="242" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="46.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:ℤ</tspan><tspan font-size="8.4" dy="2.4">N</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→ℂ</tspan></text>
+<line x1="12" y1="146" x2="248" y2="146" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="13" y="88" width="18" height="58" rx="2" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="22" y="159.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="43" y="88" width="18" height="58" rx="2" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="52" y="159.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >1</tspan></text>
+<rect x="73" y="88" width="18" height="58" rx="2" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="82" y="159.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >2</tspan></text>
+<line x1="103" y1="146" x2="121" y2="146" stroke="#E5E7EB" stroke-width="1.1" stroke-linecap="round"/>
+<text x="112" y="159.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >3</tspan></text>
+<line x1="133" y1="146" x2="151" y2="146" stroke="#E5E7EB" stroke-width="1.1" stroke-linecap="round"/>
+<text x="142" y="159.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >4</tspan></text>
+<rect x="163" y="88" width="18" height="58" rx="2" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="172" y="159.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >5</tspan></text>
+<line x1="193" y1="146" x2="211" y2="146" stroke="#E5E7EB" stroke-width="1.1" stroke-linecap="round"/>
+<text x="202" y="159.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >6</tspan></text>
+<line x1="223" y1="146" x2="241" y2="146" stroke="#E5E7EB" stroke-width="1.1" stroke-linecap="round"/>
+<text x="232" y="159.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >7</tspan></text>
+<text x="18" y="85.91" text-anchor="middle" font-size="9.2" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="180.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >例：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=8</tspan><tspan >，</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan > 为集合 {</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">0,1,2,5</tspan><tspan >} 的指示函数</tspan></text>
+<text x="129.33" y="204.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >函数值可取振幅与相位（复数）</tspan></text>
+<rect x="16" y="220" width="228" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="130" y="238.5" text-anchor="middle" font-size="10" fill="#1F2933" font-weight="600"><tspan >Z</tspan><tspan font-size="7" dy="2">N</tspan><tspan dy="-2"> 是加法循环群，x 按模 N 相加</tspan></text>
+<text x="129.33" y="284.77" text-anchor="middle" font-size="10.2" fill="#2F6FD0" font-weight="600"><tspan >傅立叶变换把 f 拆成各频率的波</tspan></text>
+<text x="129.33" y="308.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >核心问题：哪些频率分量特别大</tspan></text></g></g>
+<g clip-path="url(#ke05cb0_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >变换：对每个频率 ξ 做加权求和</tspan></text>
+<rect x="8" y="28" width="242" height="42" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="50.58" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂(ξ)=∑</tspan><tspan font-size="7.35" dy="2.1">x∈ℤ_(N)</tspan><tspan dy="-2.1" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="7.35" dy="-4.41">-2π iξ x/N</tspan></text>
+<circle cx="70" cy="132" r="40" fill="none" stroke="#E5E7EB" stroke-width="1.2"/>
+<circle cx="110" cy="132" r="8" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="98.28" cy="103.72" r="8" fill="#d5ebed" stroke="#14919B" stroke-width="1.1"/>
+<circle cx="70" cy="92" r="8" fill="#d9eee1" stroke="#2E9E5B" stroke-width="1.1"/>
+<circle cx="41.72" cy="103.72" r="8" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<circle cx="30" cy="132" r="8" fill="#f7dddd" stroke="#D14343" stroke-width="1.1"/>
+<circle cx="41.72" cy="160.28" r="8" fill="#e7dff3" stroke="#7A4FBF" stroke-width="1.1"/>
+<circle cx="70" cy="172" r="8" fill="#eae1d9" stroke="#8C5A2B" stroke-width="1.1"/>
+<circle cx="98.28" cy="160.28" r="8" fill="#e4e6e8" stroke="#6B7280" stroke-width="1.1"/>
+<path d="M116.98 114.9 A50 50 0 1 0 113.3 157" fill="none" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="113.3,157 106.18,162.13 112.42,165.73" fill="#6B7280"/>
+<text x="70" y="193.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-size="6.44" dy="-3.86">-2π i x/8</tspan><tspan dy="3.86"> 绕单位圆</tspan></text>
+<text x="166" y="108.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ξ=0,1,…,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1</tspan></text>
+<text x="166" y="134.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >每个 ξ 给出一个</tspan></text>
+<text x="166" y="157.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >频率分量</tspan></text>
+<rect x="160" y="168" width="90" height="30" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="205" y="184.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">↦</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂</tspan></text>
+<text x="129.33" y="228.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >傅立叶变换是可逆的线性变换</tspan></text>
+<rect x="14" y="244" width="230" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="262.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan >把函数按频率重新展开</tspan></text>
+<text x="129.33" y="302.43" text-anchor="middle" font-size="9.8" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ξ</tspan><tspan > 是频率标签：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">0</tspan><tspan > 到 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1</tspan></text></g></g>
+<g clip-path="url(#ke05cb0_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="11.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >含义：零频是总质量，其他频率看振荡</tspan></text>
+<rect x="8" y="28" width="242" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="47.58" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂(0)=∑</tspan><tspan font-size="7.35" dy="2.1">x</tspan><tspan dy="-2.1" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=4</tspan><tspan >（总质量）</tspan></text>
+<line x1="12" y1="158" x2="248" y2="158" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="17" y="94" width="22" height="64" rx="2" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="28" y="171.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="47" y="135.37" width="22" height="22.63" rx="2" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="58" y="171.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >1</tspan></text>
+<rect x="77" y="126" width="22" height="32" rx="2" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="88" y="171.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >2</tspan></text>
+<rect x="107" y="135.37" width="22" height="22.63" rx="2" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="118" y="171.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >3</tspan></text>
+<rect x="137" y="158" width="22" height="0" rx="2" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="148" y="171.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >4</tspan></text>
+<rect x="167" y="135.37" width="22" height="22.63" rx="2" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="178" y="171.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >5</tspan></text>
+<rect x="197" y="126" width="22" height="32" rx="2" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="208" y="171.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >6</tspan></text>
+<rect x="227" y="135.37" width="22" height="22.63" rx="2" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="238" y="171.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >7</tspan></text>
+<text x="129.33" y="194.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >柱高 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂(ξ)|</tspan><tspan >（频率谱）</tspan></text>
+<text x="129.33" y="218.43" text-anchor="middle" font-size="9.8" fill="#E07B1F" font-weight="600"><tspan >较大的非零频率 ⇒ 周期结构</tspan></text>
+<rect x="16" y="234" width="228" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="130" y="252.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan >零频给总量，其他频率给结构</tspan></text>
+<text x="129.33" y="298.77" text-anchor="middle" font-size="10.2" fill="#2F6FD0" font-weight="600"><tspan >加性组合用大频率找等差结构</tspan></text></g></g>
+</svg>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 424" width="880" height="424" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Blichfeldt 定理</title>
+<defs>
+<clipPath id="k2587b3_0"><rect x="22" y="86.5" width="258.67" height="324.48" rx="4"/></clipPath>
+<clipPath id="k2587b3_1"><rect x="310.67" y="86.5" width="258.67" height="324.48" rx="4"/></clipPath>
+<clipPath id="k2587b3_2"><rect x="599.33" y="86.5" width="258.67" height="324.48" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Blichfeldt 定理</text>
+<rect x="14" y="56" width="274.67" height="354.98" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >条件：vol(S) &gt; det Λ</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="354.98" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >折叠：各片段平移回 F</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="354.98" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >矛盾：必有重叠，差为格向量</tspan></text>
+<g clip-path="url(#k2587b3_0)"><g transform="translate(22 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >条件：可测集体积超过格行列式</tspan></text>
+<rect x="8" y="28" width="242" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="46.88" text-anchor="middle" font-size="12.5" fill="#1F2933" font-weight="600"><tspan >vol</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)&gt;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">det</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(Λ)</tspan></text>
+<rect x="10" y="76" width="238" height="136" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+<ellipse cx="136" cy="144" rx="84" ry="46" fill="#f7dec7" stroke="#E07B1F" stroke-width="1.8"/>
+<circle cx="40" cy="106" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="40" cy="144" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="40" cy="182" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="88" cy="106" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="88" cy="144" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="88" cy="182" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="136" cy="106" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="136" cy="144" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="136" cy="182" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="184" cy="106" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="184" cy="144" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="184" cy="182" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="232" cy="106" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="232" cy="144" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="232" cy="182" r="2.8" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<polygon points="40,106 88,106 88,144 40,144" fill="none" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="64" y="160.17" text-anchor="middle" font-size="9.5" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">det</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Λ</tspan></text>
+<text x="136" y="146.4" text-anchor="middle" font-size="16" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan></text>
+<text x="129.33" y="232.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >S 可以横跨好几个基本域</tspan></text>
+<rect x="14" y="248" width="230" height="34" rx="8" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="129.33" y="263.03" text-anchor="middle" font-size="10.5" fill="#E07B1F" font-weight="600"><tspan >体积太大，折叠后必然重叠</tspan></text>
+<text x="129.33" y="304.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >关键：vol(S) 比一个基本域更大</tspan></text></g></g>
+<g clip-path="url(#k2587b3_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="11.29" text-anchor="middle" font-size="10.8" fill="#6B7280"><tspan >按格向量平移：把每块折回基本域 F</tspan></text>
+<rect x="12" y="38" width="70" height="54" rx="4" fill="#f0f1f2" stroke="#6B7280" stroke-width="1.1"/>
+<rect x="22" y="52" width="50" height="26" rx="8" fill="#f6dac0" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="47" y="66.28" text-anchor="middle" font-size="8.5" fill="#E07B1F"><tspan >S 片段</tspan></text>
+<rect x="88" y="38" width="70" height="54" rx="4" fill="#f0f1f2" stroke="#6B7280" stroke-width="1.1"/>
+<rect x="98" y="52" width="50" height="26" rx="8" fill="#f6dac0" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="123" y="66.28" text-anchor="middle" font-size="8.5" fill="#E07B1F"><tspan >S 片段</tspan></text>
+<rect x="164" y="38" width="70" height="54" rx="4" fill="#f0f1f2" stroke="#6B7280" stroke-width="1.1"/>
+<rect x="174" y="52" width="50" height="26" rx="8" fill="#f6dac0" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="199" y="66.28" text-anchor="middle" font-size="8.5" fill="#E07B1F"><tspan >S 片段</tspan></text>
+<text x="47" y="104.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℱ-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan></text>
+<text x="123" y="104.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℱ</tspan></text>
+<text x="199" y="104.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℱ+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan></text>
+<line x1="47" y1="108" x2="104.24" y2="128.64" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="108,130 104.06,126.19 102.53,130.42" fill="#6B7280"/>
+<line x1="123" y1="108" x2="127.95" y2="126.14" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="129,130 129.86,124.58 125.51,125.77" fill="#6B7280"/>
+<line x1="199" y1="108" x2="153.65" y2="128.36" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="150,130 155.48,130 153.64,125.9" fill="#6B7280"/>
+<rect x="78" y="138" width="92" height="58" rx="5" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.3"/>
+<rect x="88" y="146" width="80" height="44" rx="8" fill="#f7dec7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="128" y="169.57" text-anchor="middle" font-size="10.5" fill="#D14343" font-weight="600"><tspan >重叠区域</tspan></text>
+<text x="129.33" y="221.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >平移保持每块面积</tspan></text>
+<rect x="16" y="236" width="226" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="254.62" text-anchor="middle" font-size="10.8" fill="#1F2933" font-weight="600"><tspan >把各 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-size="7.56" dy="2.16">λ</tspan><tspan dy="-2.16"> 平移到同一个 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℱ</tspan></text>
+<text x="129.33" y="296.77" text-anchor="middle" font-size="10.2" fill="#2F6FD0" font-weight="600"><tspan >折回后所有片段堆在同一基本域</tspan></text></g></g>
+<g clip-path="url(#k2587b3_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="11.12" text-anchor="middle" font-size="10.6" fill="#6B7280"><tspan >折叠后总测度 &gt; vol(F) ⇒ 必有重叠</tspan></text>
+<rect x="26" y="36" width="130" height="104" rx="6" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="91" y="51.46" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℱ</tspan></text>
+<ellipse cx="96" cy="88" rx="48" ry="30" fill="#f4d1b1" stroke="#E07B1F" stroke-width="1.2"/>
+<ellipse cx="126" cy="104" rx="42" ry="26" fill="#b6ddc6" stroke="#2E9E5B" stroke-width="1.2"/>
+<circle cx="114" cy="96" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="126" cy="102" r="5" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="114" y="94.6" text-anchor="end" font-size="10" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<text x="134" y="112.6" text-anchor="start" font-size="10" fill="#D14343"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan></text>
+<rect x="166" y="58" width="86" height="62" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="209" y="76.94" text-anchor="middle" font-size="9.5" fill="#1F2933" font-weight="600"><tspan >两点重合</tspan></text>
+<text x="209" y="90.42" text-anchor="middle" font-size="9.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=λ≠0</tspan></text>
+<text x="209" y="103.91" text-anchor="middle" font-size="9.5" fill="#1F2933" font-weight="600"><tspan >格向量</tspan></text>
+<text x="129.33" y="170.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >同一个 F 内两点重合，来自不同平移</tspan></text>
+<rect x="12" y="186" width="234" height="36" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="205.53" text-anchor="middle" font-size="10.2" fill="#1F2933" font-weight="600"><tspan >平移保体积 ⇒ 折叠总测度 &gt; vol(F)</tspan></text>
+<line x1="129.33" y1="224" x2="129.33" y2="234" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,238 131.58,233 127.08,233" fill="#6B7280"/>
+<rect x="34" y="242" width="190" height="34" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="129" y="260.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan >必有重叠 ⇒ 存在两格点差</tspan></text>
+<text x="129.33" y="306.77" text-anchor="middle" font-size="10.2" fill="#2F6FD0" font-weight="600"><tspan >即 S 中存在两点差为非零格向量</tspan></text></g></g>
+</svg>

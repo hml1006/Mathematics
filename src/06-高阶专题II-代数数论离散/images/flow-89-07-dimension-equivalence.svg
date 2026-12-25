@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 418" width="880" height="418" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>分形维数的等价性定理</title>
+<defs>
+<clipPath id="kfd9f0e_0"><rect x="22" y="86.5" width="258.67" height="318.07" rx="4"/></clipPath>
+<clipPath id="kfd9f0e_1"><rect x="310.67" y="86.5" width="258.67" height="318.07" rx="4"/></clipPath>
+<clipPath id="kfd9f0e_2"><rect x="599.33" y="86.5" width="258.67" height="318.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">分形维数的等价性定理</text>
+<rect x="14" y="56" width="274.67" height="348.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >估计：H</tspan><tspan font-size="9.1" dy="-5.46">s</tspan><tspan font-size="9.1" dy="8.06">δ</tspan><tspan dy="-2.6"> ≤ N</tspan><tspan font-size="9.1" dy="2.6">δ</tspan><tspan dy="-2.6"> δ</tspan><tspan font-size="9.1" dy="-5.46">s</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="348.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >推导：对数不等式得维数下界</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="348.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：dim</tspan><tspan font-size="9.1" dy="2.6">H</tspan><tspan dy="-2.6"> ≤ 下盒维 ≤ 上盒维</tspan></text>
+<g clip-path="url(#kfd9f0e_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >由覆盖估计 Hausdorff 测度</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.32" text-anchor="middle" font-size="8.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ℋ</tspan><tspan font-size="6.16" dy="-3.7">s</tspan><tspan font-size="6.16" dy="5.46">δ</tspan><tspan dy="-1.76" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-size="6.16" dy="1.76">δ</tspan><tspan dy="-1.76" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)δ</tspan><tspan font-size="6.16" dy="-3.7">s</tspan></text>
+<rect x="58" y="80" width="30" height="22" rx="2" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="92" y="132" width="30" height="22" rx="2" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="126" y="106" width="30" height="22" rx="2" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<rect x="160" y="80" width="30" height="22" rx="2" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="129.33" y="174.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >用 N</tspan><tspan font-size="5.67" dy="1.62">δ</tspan><tspan dy="-1.62"> 个直径 δ 的集合覆盖 F</tspan></text>
+<rect x="8" y="186" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="204.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >每个覆盖块成本 δ</tspan><tspan font-size="5.67" dy="-3.4">s</tspan><tspan dy="3.4">，共 N</tspan><tspan font-size="5.67" dy="1.62">δ</tspan><tspan dy="-1.62"> 个</tspan></text>
+<text x="129.33" y="246.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >覆盖估计是维数比较的第一步</tspan></text>
+<text x="129.33" y="268.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >下确界不超过任何一种覆盖成本</tspan></text>
+<text x="129.33" y="291.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >H</tspan><tspan font-size="5.95" dy="-3.57">s</tspan><tspan font-size="5.95" dy="5.27">δ</tspan><tspan dy="-1.7"> 被 N</tspan><tspan font-size="5.95" dy="1.7">δ</tspan><tspan dy="-1.7"> δ</tspan><tspan font-size="5.95" dy="-3.57">s</tspan><tspan dy="3.57"> 控住</tspan></text></g></g>
+<g clip-path="url(#kfd9f0e_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="9.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >若 s &lt; dim</tspan><tspan font-size="6.3" dy="1.8">H</tspan><tspan dy="-1.8"> F，则 H</tspan><tspan font-size="6.3" dy="-3.78">s</tspan><tspan font-size="6.3" dy="5.58">δ</tspan><tspan dy="-1.8"> &gt; 1（δ 小时）</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="37.3" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1&lt;ℋ</tspan><tspan font-size="5.88" dy="-3.53">s</tspan><tspan font-size="5.88" dy="5.21">δ</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-size="5.88" dy="1.68">δ</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">δ</tspan><tspan font-size="5.88" dy="-3.53">s</tspan></text>
+<text x="129" y="49.22" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">_(δ))/(-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">δ)&gt;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">s</tspan></text>
+<text x="129.33" y="85.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >取对数：log N</tspan><tspan font-size="5.74" dy="1.64">δ</tspan><tspan dy="-1.64"> − s log δ &gt; 0</tspan></text>
+<text x="129.33" y="103.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >即 log N</tspan><tspan font-size="5.74" dy="1.64">δ</tspan><tspan dy="-1.64"> / (−log δ) &gt; s</tspan></text>
+<text x="129.33" y="122.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >对足够小 δ 都成立</tspan></text>
+<rect x="8" y="134" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="152.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >对上、下极限都成立</tspan></text>
+<text x="129.33" y="195.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >因此 s ≤ 下盒维数 ≤ 上盒维数</tspan></text>
+<text x="129.33" y="216.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >令 s ↑ dim</tspan><tspan font-size="5.67" dy="1.62">H</tspan><tspan dy="-1.62"> F 得结论</tspan></text>
+<text x="129.33" y="239.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >对数把指数估计变成线性比较</tspan></text></g></g>
+<g clip-path="url(#kfd9f0e_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >dim</tspan><tspan font-size="6.86" dy="1.96">H</tspan><tspan dy="-1.96"> F ≤ 下盒维数 ≤ 上盒维数</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-size="5.88" dy="1.68">H</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-size="5.88" dy="1.68">B</tspan><tspan font-size="5.88" dy="-5.21">-</tspan><tspan dy="3.53" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≤</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-size="5.88" dy="1.68">B</tspan><tspan font-size="5.88" dy="-5.21">+</tspan><tspan dy="3.53" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan></text>
+<rect x="89" y="76" width="80" height="24" rx="5" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1"/>
+<text x="129" y="89.2" text-anchor="middle" font-size="8" fill="#E07B1F" font-weight="600"><tspan >Hausdorff</tspan></text>
+<rect x="69" y="108" width="120" height="24" rx="5" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1"/>
+<text x="129" y="121.2" text-anchor="middle" font-size="8" fill="#2E9E5B" font-weight="600"><tspan >下盒维数</tspan></text>
+<rect x="49" y="140" width="160" height="24" rx="5" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="129" y="153.2" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >上盒维数</tspan></text>
+<text x="129.33" y="184.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >规整分形上三者相等</tspan></text>
+<rect x="8" y="196" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="214.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >维数链条：Hausdorff ≤ 盒维数</tspan></text>
+<text x="129.33" y="256.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >自相似集常满足三者相等</tspan></text>
+<text x="129.33" y="278.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >Hausdorff 维数是最精细的维数</tspan></text>
+<text x="129.33" y="301.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >等价性定理连接三种维数</tspan></text></g></g>
+</svg>

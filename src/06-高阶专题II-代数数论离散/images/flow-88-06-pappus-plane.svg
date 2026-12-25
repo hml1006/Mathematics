@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 424" width="880" height="424" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Pappus平面</title>
+<defs>
+<clipPath id="kbe279c_0"><rect x="22" y="86.5" width="258.67" height="324.07" rx="4"/></clipPath>
+<clipPath id="kbe279c_1"><rect x="310.67" y="86.5" width="258.67" height="324.07" rx="4"/></clipPath>
+<clipPath id="kbe279c_2"><rect x="599.33" y="86.5" width="258.67" height="324.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Pappus平面</text>
+<rect x="14" y="56" width="274.67" height="354.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >设定：两线上各取三点</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="354.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：交叉连线三交点共线</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="354.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >关系：Pappus ⇒ Desargues</tspan></text>
+<g clip-path="url(#kbe279c_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >两线上各取三点 A,B,C 与 A',B',C'</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan >两条线上各放三个点</tspan></text>
+<line x1="34" y1="90" x2="224" y2="90" stroke="#2F6FD0" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="66" cy="90" r="5.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="66" y="85.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >A</tspan></text>
+<circle cx="122" cy="90" r="5.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="122" y="85.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >B</tspan></text>
+<circle cx="178" cy="90" r="5.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="178" y="85.05" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >C</tspan></text>
+<line x1="34" y1="148" x2="224" y2="148" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="78" cy="148" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="78" y="165.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >A'</tspan></text>
+<circle cx="130" cy="148" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="130" y="165.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >B'</tspan></text>
+<circle cx="182" cy="148" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="182" y="165.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >C'</tspan></text>
+<text x="129.33" y="186.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >上下两条线上各三个点</tspan></text>
+<rect x="8" y="198" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="216.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >Pappus 配置：两线各三点</tspan></text>
+<text x="129.33" y="258.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >两线可以相交也可以平行</tspan></text>
+<text x="129.33" y="280.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >点与点的交叉对应关系是核心</tspan></text>
+<text x="129.33" y="303.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Pappus 定理讨论交叉连线</tspan></text></g></g>
+<g clip-path="url(#kbe279c_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >交叉连线三交点共线</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >AB'∩A'B、AC'∩A'C、BC'∩B'C 共线</tspan></text>
+<line x1="34" y1="76" x2="218" y2="76" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="34" y1="158" x2="218" y2="158" stroke="#f4d2b3" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="66" cy="76" r="4.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="66" y="72.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >A</tspan></text>
+<circle cx="120" cy="76" r="4.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="120" y="72.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >B</tspan></text>
+<circle cx="172" cy="76" r="4.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="172" y="72.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >C</tspan></text>
+<circle cx="78" cy="158" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="78" y="176.54" text-anchor="middle" font-size="7.6" fill="#E07B1F" font-weight="600"><tspan >A'</tspan></text>
+<circle cx="134" cy="158" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="134" y="176.54" text-anchor="middle" font-size="7.6" fill="#E07B1F" font-weight="600"><tspan >B'</tspan></text>
+<circle cx="192" cy="158" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="192" y="176.54" text-anchor="middle" font-size="7.6" fill="#E07B1F" font-weight="600"><tspan >C'</tspan></text>
+<line x1="66" y1="76" x2="134" y2="158" stroke="#b8dec7" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="120" y1="76" x2="78" y2="158" stroke="#b8dec7" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="120" y1="76" x2="192" y2="158" stroke="#b8dec7" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="172" y1="76" x2="134" y2="158" stroke="#b8dec7" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="100" cy="117" r="4.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="156" cy="117" r="4.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="186" cy="125" r="4.4" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<line x1="86" y1="130" x2="202" y2="112" stroke="#D14343" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="129.33" y="190.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >三个交点落在同一条直线上</tspan></text>
+<rect x="8" y="202" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="220.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >Pappus 定理：交叉三交点共线</tspan></text>
+<text x="129.33" y="262.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >Pappus 是比 Desargues 更强的条件</tspan></text>
+<text x="129.33" y="285.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >对应底层域的交换性</tspan></text>
+<text x="129.33" y="307.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Pappus 平面绑定交换域</tspan></text></g></g>
+<g clip-path="url(#kbe279c_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.34" text-anchor="middle" font-size="9.7" fill="#6B7280"><tspan >Pappus ⇒ Desargues，反之不必然</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >满足 Pappus 定理的平面必满足 Desargues</tspan></text>
+<rect x="18" y="80" width="102" height="56" rx="7" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="69" y="105.05" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >Pappus 平面</tspan></text>
+<text x="69" y="122.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >域可交换</tspan></text>
+<rect x="140" y="80" width="102" height="56" rx="7" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="191" y="104.79" text-anchor="middle" font-size="7.9" fill="#2F6FD0" font-weight="600"><tspan >Desargues 平面</tspan></text>
+<text x="191" y="122.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0"><tspan >域不一定交换</tspan></text>
+<line x1="134" y1="108" x2="128" y2="108" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="124,108 129,110.25 129,105.75" fill="#6B7280"/>
+<text x="129" y="158.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >强 ⇒ 弱，单向</tspan></text>
+<rect x="8" y="170" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="188.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >Pappus ⇒ Desargues，反之不成立</tspan></text>
+<text x="129.33" y="231.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >Pappus 等价于底域交换</tspan></text>
+<text x="129.33" y="252.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >Desargues 只要求域结构</tspan></text>
+<text x="129.33" y="275.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >两条定理的强弱界定域性质</tspan></text></g></g>
+</svg>

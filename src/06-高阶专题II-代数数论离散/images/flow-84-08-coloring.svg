@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 436" width="880" height="436" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>拟阵的着色</title>
+<defs>
+<clipPath id="kcad530_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kcad530_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kcad530_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">拟阵的着色</text>
+<rect x="14" y="56" width="274.67" height="366.85" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：把 E 分成独立色类</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="366.85" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >计数：特征多项式数着色</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="366.85" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：最小色数 χ(M)</tspan></text>
+<g clip-path="url(#kcad530_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >定义：把 E 划分成若干独立集（色类）</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan >每个色类是独立集，色类互不相交且覆盖 E</tspan></text>
+<rect x="34" y="66" width="190" height="30" rx="6" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1.1"/>
+<circle cx="84" cy="81" r="9" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1"/>
+<text x="84" y="82.14" text-anchor="middle" font-size="7.6" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<circle cx="134" cy="81" r="9" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1"/>
+<text x="134" y="82.14" text-anchor="middle" font-size="7.6" fill="#E07B1F" font-weight="600"><tspan >3</tspan></text>
+<text x="46" y="82.17" text-anchor="middle" font-size="7.8" fill="#E07B1F"><tspan >色类</tspan></text>
+<rect x="34" y="106" width="190" height="30" rx="6" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="84" cy="121" r="9" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="1"/>
+<text x="84" y="122.14" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >2</tspan></text>
+<circle cx="134" cy="121" r="9" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="1"/>
+<text x="134" y="122.14" text-anchor="middle" font-size="7.6" fill="#2F6FD0" font-weight="600"><tspan >5</tspan></text>
+<text x="46" y="122.17" text-anchor="middle" font-size="7.8" fill="#2F6FD0"><tspan >色类</tspan></text>
+<rect x="34" y="146" width="190" height="30" rx="6" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.1"/>
+<circle cx="84" cy="161" r="9" fill="#d5ecde" stroke="#2E9E5B" stroke-width="1"/>
+<text x="84" y="162.14" text-anchor="middle" font-size="7.6" fill="#2E9E5B" font-weight="600"><tspan >4</tspan></text>
+<circle cx="134" cy="161" r="9" fill="#d5ecde" stroke="#2E9E5B" stroke-width="1"/>
+<text x="134" y="162.14" text-anchor="middle" font-size="7.6" fill="#2E9E5B" font-weight="600"><tspan >6</tspan></text>
+<text x="46" y="162.17" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >色类</tspan></text>
+<text x="129.33" y="199.22" text-anchor="middle" font-size="8.4" fill="#6B7280"><tspan >每色类内部不能含圈（独立）</tspan></text>
+<rect x="8" y="210" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="228.29" text-anchor="middle" font-size="8.6" fill="#1F2933" font-weight="600"><tspan >拟阵着色 = 用独立集覆盖 E</tspan></text>
+<text x="129.33" y="269.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >最少需要的颜色数记为 χ(M)</tspan></text>
+<text x="129.33" y="291.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >图拟阵着色 = 图边着色</tspan></text>
+<text x="129.33" y="311.48" text-anchor="middle" font-size="8.7" fill="#2F6FD0" font-weight="600"><tspan >着色把“冲突”翻译成分层独立</tspan></text></g></g>
+<g clip-path="url(#kcad530_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >计数：特征多项式给出合法着色的数目</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.35" text-anchor="middle" font-size="9" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="6.3" dy="1.8">M</tspan><tspan dy="-1.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=∑</tspan><tspan font-size="6.3" dy="1.8">A⊆ E</tspan><tspan dy="-1.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(-1)</tspan><tspan font-size="6.3" dy="-3.78">|A|</tspan><tspan dy="3.78" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-size="6.3" dy="-3.78">r(E)-r(A)</tspan></text>
+<text x="129.33" y="81.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="6.02" dy="1.72">M</tspan><tspan dy="-1.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=|</tspan><tspan >合法 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan >-着色数</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan >（整数）</tspan></text>
+<rect x="6" y="102" width="246" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="120.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >例：独立集多 ⇒ 着色容易 ⇒ P</tspan><tspan font-size="5.74" dy="1.64">M</tspan><tspan dy="-1.64">(k) 大</tspan></text>
+<rect x="80" y="186" width="24" height="10" rx="3" fill="#e1e3e6" stroke="#6B7280" stroke-width="1"/>
+<text x="92" y="208.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >k=1</tspan></text>
+<rect x="122" y="179.4" width="24" height="16.6" rx="3" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="1"/>
+<text x="134" y="208.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >k=2</tspan></text>
+<rect x="164" y="159.6" width="24" height="36.4" rx="3" fill="#d5ecde" stroke="#2E9E5B" stroke-width="1"/>
+<text x="176" y="208.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >k=3</tspan></text>
+<rect x="206" y="120" width="24" height="76" rx="3" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1"/>
+<text x="218" y="208.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >k=4</tspan></text>
+<text x="129.33" y="229.22" text-anchor="middle" font-size="8.4" fill="#6B7280"><tspan >P</tspan><tspan font-size="5.88" dy="1.68">M</tspan><tspan dy="-1.68">(k) 随 k 增大而变正</tspan></text>
+<rect x="8" y="240" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="258.31" text-anchor="middle" font-size="8.7" fill="#1F2933" font-weight="600"><tspan >合法着色数 = |P</tspan><tspan font-size="6.09" dy="1.74">M</tspan><tspan dy="-1.74">(k)|</tspan></text>
+<text x="129.33" y="301.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >拟阵特征多项式对口计数</tspan></text>
+<text x="129.33" y="319.48" text-anchor="middle" font-size="8.7" fill="#2F6FD0" font-weight="600"><tspan >着色问题变成多项式取值</tspan></text></g></g>
+<g clip-path="url(#kcad530_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.86" text-anchor="middle" font-size="10.3" fill="#6B7280"><tspan >结论：χ(M) 是最小可用色数</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.38" text-anchor="middle" font-size="9.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">χ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">M</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">min</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥1:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="6.44" dy="1.84">M</tspan><tspan dy="-1.84" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">k</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)&gt;0</tspan><tspan >}</tspan></text>
+<text x="129.33" y="79.22" text-anchor="middle" font-size="8.4" fill="#6B7280"><tspan >试 k=1,2,3…：第一个使 P</tspan><tspan font-size="5.88" dy="1.68">M</tspan><tspan dy="-1.68">(k)&gt;0 的 k</tspan></text>
+<rect x="22" y="96" width="44" height="36" rx="6" fill="#faecec" stroke="#D14343" stroke-width="1.2"/>
+<text x="44" y="115.57" text-anchor="middle" font-size="8.8" fill="#D14343" font-weight="600"><tspan >k=1</tspan></text>
+<text x="44" y="130.6" text-anchor="middle" font-size="10" fill="#D14343" font-weight="700"><tspan >✗</tspan></text>
+<rect x="77" y="96" width="44" height="36" rx="6" fill="#faecec" stroke="#D14343" stroke-width="1.2"/>
+<text x="99" y="115.57" text-anchor="middle" font-size="8.8" fill="#D14343" font-weight="600"><tspan >k=2</tspan></text>
+<text x="99" y="130.6" text-anchor="middle" font-size="10" fill="#D14343" font-weight="700"><tspan >✗</tspan></text>
+<rect x="132" y="96" width="44" height="36" rx="6" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="154" y="115.57" text-anchor="middle" font-size="8.8" fill="#2E9E5B" font-weight="600"><tspan >k=3</tspan></text>
+<text x="154" y="130.6" text-anchor="middle" font-size="10" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<rect x="187" y="96" width="44" height="36" rx="6" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="209" y="115.57" text-anchor="middle" font-size="8.8" fill="#2E9E5B" font-weight="600"><tspan >k=4</tspan></text>
+<text x="209" y="130.6" text-anchor="middle" font-size="10" fill="#2E9E5B" font-weight="700"><tspan >✓</tspan></text>
+<text x="129.33" y="155.31" text-anchor="middle" font-size="8.5" fill="#2E9E5B" font-weight="600"><tspan >第一个可行 k 就是 χ(M)=3</tspan></text>
+<rect x="8" y="168" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="186.28" text-anchor="middle" font-size="8.5" fill="#1F2933" font-weight="600"><tspan >χ(M) 由特征多项式正性定出</tspan></text>
+<text x="129.33" y="229.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >着色冲突 = 某色类含圈</tspan></text>
+<text x="129.33" y="251.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >把颜色看作独立集的标签</tspan></text>
+<text x="129.33" y="273.31" text-anchor="middle" font-size="8.5" fill="#6B7280"><tspan >不同颜色互不干扰</tspan></text>
+<text x="129.33" y="295.48" text-anchor="middle" font-size="8.7" fill="#2F6FD0" font-weight="600"><tspan >χ(M) 度量拟阵的“着色难度”</tspan></text></g></g>
+</svg>

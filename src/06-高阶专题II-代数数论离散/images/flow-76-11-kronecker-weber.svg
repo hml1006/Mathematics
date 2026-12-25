@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 411" width="880" height="411" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Kronecker-Weber定理</title>
+<defs>
+<clipPath id="kf9ca12_0"><rect x="22" y="86.5" width="258.67" height="310.75" rx="4"/></clipPath>
+<clipPath id="kf9ca12_1"><rect x="310.67" y="86.5" width="258.67" height="310.75" rx="4"/></clipPath>
+<clipPath id="kf9ca12_2"><rect x="599.33" y="86.5" width="258.67" height="310.75" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Kronecker-Weber定理</text>
+<rect x="14" y="56" width="274.67" height="341.25" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >问题：K/ℚ 阿贝尔扩张</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="341.25" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >类域论：K 对应射线类群</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="341.25" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：K ⊆ ℚ(ζ</tspan><tspan font-size="9.1" dy="2.6">m</tspan><tspan dy="-2.6">)</tspan></text>
+<g clip-path="url(#kf9ca12_0)"><g transform="translate(22 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/ℚ</tspan><tspan > 为阿贝尔扩张：Gal</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/ℚ)</tspan><tspan > 交换</tspan></text>
+<line x1="52" y1="140" x2="52" y2="62" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="52,75.5 48.85,82.5 55.15,82.5" fill="#6B7280"/>
+<line x1="52" y1="62" x2="200" y2="62" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="186.5,62 179.5,58.85 179.5,65.15" fill="#6B7280"/>
+<line x1="52" y1="140" x2="200" y2="140" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="186.5,140 179.5,136.85 179.5,143.15" fill="#6B7280"/>
+<line x1="200" y1="140" x2="200" y2="62" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="200,75.5 196.85,82.5 203.15,82.5" fill="#6B7280"/>
+<circle cx="52" cy="140" r="15" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="52" y="141.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >1</tspan></text>
+<circle cx="52" cy="62" r="15" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="52" y="63.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >σ</tspan></text>
+<circle cx="200" cy="140" r="15" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<text x="200" y="141.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >τ</tspan></text>
+<circle cx="200" cy="62" r="15" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<text x="200" y="63.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >στ</tspan></text>
+<text x="129.33" y="177.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >先 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">σ</tspan><tspan > 后 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">τ</tspan><tspan > 与先 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">τ</tspan><tspan > 后 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">σ</tspan><tspan > 到达同一点</tspan></text>
+<text x="129.33" y="200.51" text-anchor="middle" font-size="13" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇔ στ=τσ</tspan></text>
+<text x="129.33" y="223.11" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan >例：Gal</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(ℚ(√2,√3)/ℚ)≅(ℤ/2)</tspan><tspan font-size="8.4" dy="-5.04">2</tspan></text>
+<text x="129.33" y="245.15" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >阿贝尔扩张：Galois 群是交换群</tspan></text></g></g>
+<g clip-path="url(#kf9ca12_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >类域论：两类群的对应</tspan></text>
+<rect x="8" y="30" width="106" height="46" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="61" y="46.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >模 m 射线类群</tspan></text>
+<text x="61" y="62.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Cl</tspan><tspan font-size="8.05" dy="2.3">K</tspan><tspan font-size="8.05" dy="-7.13">m</tspan></text>
+<rect x="144" y="30" width="106" height="46" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="197" y="46.56" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Galois 群</tspan></text>
+<text x="197" y="62.89" text-anchor="middle" font-size="11.5" fill="#1F2933"><tspan >Gal</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="116" y1="53" x2="137.2" y2="53" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="142,53 136,50.3 136,55.7" fill="#6B7280"/>
+<line x1="116" y1="53" x2="120.8" y2="53" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="116,53 122,55.7 122,50.3" fill="#6B7280"/>
+<text x="129.33" y="96.32" text-anchor="middle" font-size="12" fill="#1F2933"><tspan >一一对应（Artin 互反）</tspan></text>
+<text x="129.33" y="122.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan >例：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℚ(ζ</tspan><tspan font-size="8.75" dy="2.5">5</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)↔(ℤ/5)</tspan><tspan font-size="8.75" dy="-5.25">×</tspan></text>
+<line x1="56" y1="162" x2="198" y2="162" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="184.5,162 177.5,158.85 177.5,165.15" fill="#6B7280"/>
+<line x1="198" y1="162" x2="198" y2="226" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="198,212.5 201.15,205.5 194.85,205.5" fill="#6B7280"/>
+<line x1="198" y1="226" x2="56" y2="226" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="69.5,226 76.5,229.15 76.5,222.85" fill="#6B7280"/>
+<line x1="56" y1="226" x2="56" y2="162" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="56,175.5 52.85,182.5 59.15,182.5" fill="#6B7280"/>
+<circle cx="56" cy="162" r="15" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="56" y="163.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >1</tspan></text>
+<circle cx="198" cy="162" r="15" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="198" y="163.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >2</tspan></text>
+<circle cx="198" cy="226" r="15" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="198" y="227.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >4</tspan></text>
+<circle cx="56" cy="226" r="15" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<text x="56" y="227.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >3</tspan></text>
+<text x="129.33" y="260.32" text-anchor="middle" font-size="12" fill="#2F6FD0"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2</tspan><tspan > 生成 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(ℤ/5)</tspan><tspan font-size="8.4" dy="-5.04">×</tspan><tspan dy="5.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≅ℤ/4</tspan></text>
+<text x="129.33" y="285.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >理想类群与 Galois 群一样大</tspan></text></g></g>
+<g clip-path="url(#kf9ca12_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="14.32" text-anchor="middle" font-size="12" fill="#6B7280"><tspan >每个阿贝尔扩张都包含在某个分圆域里</tspan></text>
+<ellipse cx="129.33" cy="86" rx="118" ry="52" fill="#e6eef9" stroke="#2F6FD0" stroke-width="1.6"/>
+<ellipse cx="112" cy="94" rx="58" ry="30" fill="#f7dec7" stroke="#E07B1F" stroke-width="1.6"/>
+<text x="198" y="62.32" text-anchor="middle" font-size="12" fill="#2a64bb" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℚ(ζ</tspan><tspan font-size="8.4" dy="2.4">m</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="112" y="96.1" text-anchor="middle" font-size="14" fill="#b36219" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan></text>
+<text x="129.33" y="162.75" text-anchor="middle" font-size="12.5" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊆ℚ(ζ</tspan><tspan font-size="8.75" dy="2.5">m</tspan><tspan dy="-2.5" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >：藏在某个分圆域中</tspan></text>
+<rect x="24" y="178.75" width="220" height="24" rx="0" fill="#dae5f7" stroke="none" stroke-width="1.2"/>
+<text x="80" y="192.55" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >阿贝尔扩张 K</tspan></text>
+<text x="190" y="192.55" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >所在分圆域</tspan></text>
+<text x="80" y="216.55" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℚ(√2)</tspan></text>
+<text x="190" y="216.55" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℚ(ζ</tspan><tspan font-size="8.4" dy="2.4">8</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="80" y="240.55" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℚ(√5)</tspan></text>
+<text x="190" y="240.55" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℚ(ζ</tspan><tspan font-size="8.4" dy="2.4">5</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="80" y="264.55" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℚ(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="190" y="264.55" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℚ(ζ</tspan><tspan font-size="8.4" dy="2.4">4</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="80" y="288.55" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℚ(√(-3))</tspan></text>
+<text x="190" y="288.55" text-anchor="middle" font-size="12" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ℚ(ζ</tspan><tspan font-size="8.4" dy="2.4">3</tspan><tspan dy="-2.4" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<line x1="24" y1="178.75" x2="24" y2="298.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="136" y1="178.75" x2="136" y2="298.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="244" y1="178.75" x2="244" y2="298.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="178.75" x2="244" y2="178.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="202.75" x2="244" y2="202.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="226.75" x2="244" y2="226.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="250.75" x2="244" y2="250.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="274.75" x2="244" y2="274.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="298.75" x2="244" y2="298.75" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/></g></g>
+</svg>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 429" width="880" height="429" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>阈值函数</title>
+<defs>
+<clipPath id="k4e9007_0"><rect x="22" y="86.5" width="258.67" height="328.78" rx="4"/></clipPath>
+<clipPath id="k4e9007_1"><rect x="310.67" y="86.5" width="258.67" height="328.78" rx="4"/></clipPath>
+<clipPath id="k4e9007_2"><rect x="599.33" y="86.5" width="258.67" height="328.78" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">阈值函数</text>
+<rect x="14" y="56" width="274.67" height="359.28" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >性质：单调性（加边保持成立）</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="359.28" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：比值远离 1 时概率趋于 0 或 1</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="359.28" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >现象：跨过阈值 p* 图景骤变</tspan></text>
+<g clip-path="url(#k4e9007_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >单调性质：加边只会帮 P 成立</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.33" text-anchor="middle" font-size="8.9" fill="#1F2933" font-weight="600"><tspan >G 满足 P ⇒ 添加任意新边后仍满足 P</tspan></text>
+<line x1="32" y1="90" x2="86" y2="90" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="86" y1="144" x2="32" y2="144" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="32" cy="90" r="9" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="86" cy="90" r="9" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="86" cy="144" r="9" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="32" cy="144" r="9" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="59" y="169.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan >P 不成立</tspan></text>
+<line x1="104" y1="118" x2="130" y2="118" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="134,118 129,115.75 129,120.25" fill="#E07B1F"/>
+<text x="119" y="111.22" text-anchor="middle" font-size="8.4" fill="#E07B1F" font-weight="600"><tspan >+边</tspan></text>
+<line x1="152" y1="90" x2="206" y2="90" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="206" y1="144" x2="152" y2="144" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="152" y1="90" x2="152" y2="144" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="206" y1="90" x2="206" y2="144" stroke="#D14343" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="152" cy="90" r="9" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="206" cy="90" r="9" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="206" cy="144" r="9" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="152" cy="144" r="9" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="179" y="169.4" text-anchor="middle" font-size="8.6" fill="#2E9E5B" font-weight="600"><tspan >加红边后连通：P 成立</tspan></text>
+<text x="129.33" y="191.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >例：P = 连通，加边一定保持连通</tspan></text>
+<rect x="8" y="202" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="220.34" text-anchor="middle" font-size="8.9" fill="#1F2933" font-weight="600"><tspan >单调性质：边越多越容易满足</tspan></text>
+<text x="129.33" y="261.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan >连通、含三角形、含团都是单调性质</tspan></text>
+<text x="129.33" y="283.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >补集反单调：删边不会破坏反例</tspan></text>
+<text x="129.33" y="305.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="600"><tspan >阈值现象只对单调性质最干净</tspan></text></g></g>
+<g clip-path="url(#k4e9007_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.34" text-anchor="middle" font-size="9.7" fill="#6B7280"><tspan >定义：p/p* 远离 1 时概率趋于 0 或 1</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.32" text-anchor="middle" font-size="8.8" fill="#1F2933" font-weight="600"><tspan >p/p*→0 ⇒ 概率→0；p/p*→∞ ⇒ 概率→1</tspan></text>
+<line x1="38" y1="170" x2="232" y2="170" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="38" y1="70" x2="38" y2="174" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<polyline points="42,170 44.33,170 46.65,170 48.98,170 51.3,170 53.62,169.99 55.95,169.99 58.27,169.99 60.6,169.99 62.92,169.98 65.25,169.98 67.58,169.97 69.9,169.96 72.22,169.94 74.55,169.93 76.88,169.9 79.2,169.87 81.53,169.83 83.85,169.78 86.17,169.71 88.5,169.62 90.83,169.5 93.15,169.34 95.47,169.13 97.8,168.86 100.12,168.5 102.45,168.04 104.78,167.44 107.1,166.66 109.42,165.65 111.75,164.35 114.08,162.7 116.4,160.62 118.72,158.03 121.05,154.86 123.38,151.03 125.7,146.52 128.03,141.36 130.35,135.61 132.68,129.42 135,123 137.32,116.58 139.65,110.39 141.97,104.64 144.3,99.48 146.62,94.97 148.95,91.14 151.28,87.97 153.6,85.38 155.93,83.3 158.25,81.65 160.57,80.35 162.9,79.34 165.22,78.56 167.55,77.96 169.88,77.5 172.2,77.14 174.53,76.87 176.85,76.66 179.18,76.5 181.5,76.38 183.82,76.29 186.15,76.22 188.47,76.17 190.8,76.13 193.12,76.1 195.45,76.07 197.78,76.06 200.1,76.04 202.43,76.03 204.75,76.02 207.07,76.02 209.4,76.01 211.72,76.01 214.05,76.01 216.38,76.01 218.7,76 221.03,76 223.35,76 225.68,76 228,76" fill="none" stroke="#2F6FD0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="135" y1="70" x2="135" y2="174" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="135" y="66.43" text-anchor="middle" font-size="9.8" fill="#E07B1F" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="6.86" dy="-4.12">*</tspan></text>
+<text x="34" y="169.22" text-anchor="end" font-size="8.4" fill="#6B7280"><tspan >0</tspan></text>
+<text x="34" y="87.22" text-anchor="end" font-size="8.4" fill="#6B7280"><tspan >1</tspan></text>
+<text x="92" y="107.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >p ≪ p*：概率→0</tspan></text>
+<text x="188" y="111.22" text-anchor="middle" font-size="8.4" fill="#E07B1F" font-weight="600" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan >p ≫ p*：概率→1</tspan></text>
+<text x="232" y="189.57" text-anchor="end" font-size="8.8" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan></text>
+<text x="129.33" y="203.57" text-anchor="middle" font-size="8.8" fill="#2F6FD0" font-weight="600"><tspan >p/p* → 0 时满足 P 的概率趋于 0</tspan></text>
+<text x="129.33" y="221.57" text-anchor="middle" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan >p/p* → ∞ 时满足 P 的概率趋于 1</tspan></text>
+<rect x="8" y="232" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="250.36" text-anchor="middle" font-size="9.1" fill="#1F2933" font-weight="600"><tspan >p* 就是性质 P 的阈值函数</tspan></text>
+<text x="129.33" y="291.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >过渡带通常极窄（例如 1/n 量级）</tspan></text>
+<text x="129.33" y="311.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="600"><tspan >曲线像开关：0 到 1 一步跨越</tspan></text></g></g>
+<g clip-path="url(#k4e9007_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.34" text-anchor="middle" font-size="9.7" fill="#6B7280"><tspan >现象：p 一过 p*，性质几乎必然出现</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.33" text-anchor="middle" font-size="8.9" fill="#1F2933" font-weight="600"><tspan >阈值像水位线：跨过 p* 开关翻转</tspan></text>
+<rect x="42" y="74" width="70.68" height="96" rx="4" fill="#eef3fb" stroke="none" stroke-width="1.2"/>
+<rect x="157.32" y="74" width="70.68" height="96" rx="4" fill="#fcf2e9" stroke="none" stroke-width="1.2"/>
+<line x1="38" y1="170" x2="232" y2="170" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="38" y1="76" x2="38" y2="174" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<polyline points="42,170 44.33,170 46.65,170 48.98,170 51.3,170 53.62,170 55.95,170 58.27,170 60.6,170 62.92,170 65.25,169.99 67.58,169.99 69.9,169.99 72.22,169.99 74.55,169.98 76.88,169.97 79.2,169.96 81.53,169.95 83.85,169.93 86.17,169.91 88.5,169.87 90.83,169.82 93.15,169.75 95.47,169.66 97.8,169.53 100.12,169.35 102.45,169.1 104.78,168.76 107.1,168.29 109.42,167.66 111.75,166.79 114.08,165.62 116.4,164.05 118.72,161.98 121.05,159.29 123.38,155.85 125.7,151.58 128.03,146.45 130.35,140.5 132.68,133.93 135,127 137.32,120.07 139.65,113.5 141.97,107.55 144.3,102.42 146.62,98.15 148.95,94.71 151.28,92.02 153.6,89.95 155.93,88.38 158.25,87.21 160.57,86.34 162.9,85.71 165.22,85.24 167.55,84.9 169.88,84.65 172.2,84.47 174.53,84.34 176.85,84.25 179.18,84.18 181.5,84.13 183.82,84.09 186.15,84.07 188.47,84.05 190.8,84.04 193.12,84.03 195.45,84.02 197.78,84.01 200.1,84.01 202.43,84.01 204.75,84.01 207.07,84 209.4,84 211.72,84 214.05,84 216.38,84 218.7,84 221.03,84 223.35,84 225.68,84 228,84" fill="none" stroke="#2F6FD0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="135" y1="72" x2="135" y2="174" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="135" cy="127" r="4.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="135" y="68.43" text-anchor="middle" font-size="9.8" fill="#E07B1F" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="6.86" dy="-4.12">*</tspan></text>
+<text x="36" y="169.22" text-anchor="end" font-size="8.4" fill="#6B7280"><tspan >0</tspan></text>
+<text x="36" y="95.22" text-anchor="end" font-size="8.4" fill="#6B7280"><tspan >1</tspan></text>
+<text x="82" y="163.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >P 几乎不成立</tspan></text>
+<text x="186" y="163.22" text-anchor="middle" font-size="8.4" fill="#E07B1F" font-weight="600"><tspan >几乎必然成立</tspan></text>
+<text x="129.33" y="201.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >p 低于 p*：概率贴近 0（冷色区）</tspan></text>
+<text x="129.33" y="219.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >p 高于 p*：概率贴近 1（暖色区）</tspan></text>
+<rect x="8" y="230" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="248.36" text-anchor="middle" font-size="9.1" fill="#1F2933" font-weight="600"><tspan >跨过 p* 的那一刻，图景骤变</tspan></text>
+<text x="129.33" y="289.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="600"><tspan >阈值把“随机”变成“几乎必然”</tspan></text>
+<text x="129.33" y="311.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >例：连通性阈值 p* = log n/n</tspan></text></g></g>
+</svg>

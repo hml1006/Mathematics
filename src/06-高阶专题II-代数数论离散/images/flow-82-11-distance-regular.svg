@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 439" width="880" height="439" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>距离正则图</title>
+<defs>
+<clipPath id="kf04652_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kf04652_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kf04652_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">距离正则图</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Distance-Regular Graphs</text>
+<rect x="14" y="56" width="274.67" height="369.14" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >分层：按到 u 的距离分成 L</tspan><tspan font-size="9.1" dy="2.6">i</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="369.14" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >交叉数：b</tspan><tspan font-size="9.1" dy="2.6">i</tspan><tspan dy="-2.6">、c</tspan><tspan font-size="9.1" dy="2.6">i</tspan><tspan dy="-2.6"> 只依赖层号</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="369.14" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >关键：参数不随起点 u 改变</tspan></text>
+<g clip-path="url(#kf04652_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >分层：按到 u 的距离把顶点分层</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.47" text-anchor="middle" font-size="9.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="6.86" dy="1.96">i</tspan><tspan dy="-1.96" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan >dist</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">u</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan >}</tspan></text>
+<line x1="42" y1="122" x2="100" y2="86" stroke="#b0c8ed" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="42" y1="122" x2="100" y2="122" stroke="#b0c8ed" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="42" y1="122" x2="100" y2="158" stroke="#b0c8ed" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="100" y1="86" x2="160" y2="86" stroke="#b0c8ed" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="100" y1="86" x2="160" y2="122" stroke="#b0c8ed" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="100" y1="122" x2="160" y2="86" stroke="#b0c8ed" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="100" y1="122" x2="160" y2="158" stroke="#b0c8ed" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="100" y1="158" x2="160" y2="122" stroke="#b0c8ed" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="100" y1="158" x2="160" y2="158" stroke="#b0c8ed" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="160" y1="86" x2="220" y2="122" stroke="#b0c8ed" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="160" y1="122" x2="220" y2="122" stroke="#b0c8ed" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="160" y1="158" x2="220" y2="122" stroke="#b0c8ed" stroke-width="1.2" stroke-linecap="round"/>
+<text x="42" y="75.91" text-anchor="middle" font-size="9.2" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="6.44" dy="1.84">0</tspan></text>
+<circle cx="42" cy="122" r="9" fill="#faeadb" stroke="#E07B1F" stroke-width="1.2"/>
+<text x="100" y="75.91" text-anchor="middle" font-size="9.2" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="6.44" dy="1.84">1</tspan></text>
+<circle cx="100" cy="86" r="6.5" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="100" cy="122" r="6.5" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<circle cx="100" cy="158" r="6.5" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="160" y="75.91" text-anchor="middle" font-size="9.2" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="6.44" dy="1.84">2</tspan></text>
+<circle cx="160" cy="86" r="6.5" fill="#deefe5" stroke="#2E9E5B" stroke-width="1.2"/>
+<circle cx="160" cy="122" r="6.5" fill="#deefe5" stroke="#2E9E5B" stroke-width="1.2"/>
+<circle cx="160" cy="158" r="6.5" fill="#deefe5" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="220" y="75.91" text-anchor="middle" font-size="9.2" fill="#7A4FBF" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="6.44" dy="1.84">3</tspan></text>
+<circle cx="220" cy="122" r="6.5" fill="#eae3f5" stroke="#7A4FBF" stroke-width="1.2"/>
+<text x="42" y="146.26" text-anchor="middle" font-size="9.6" fill="#E07B1F" font-weight="700"><tspan >u</tspan></text>
+<text x="129.33" y="191.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >固定顶点 u（L₀ 橙点），按距离分层</tspan></text>
+<text x="129.33" y="209.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >距离 0,1,2,3 的顶点各成一层</tspan></text>
+<rect x="8" y="220" width="242" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="238.41" text-anchor="middle" font-size="9.4" fill="#1F2933" font-weight="600"><tspan >层 L</tspan><tspan font-size="6.58" dy="1.88">i</tspan><tspan dy="-1.88"> 只连向相邻两层</tspan></text>
+<text x="129.33" y="279.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >BFS 把整张图排成整齐的层带</tspan></text>
+<text x="129.33" y="301.91" text-anchor="middle" font-size="9.2" fill="#2F6FD0" font-weight="600"><tspan >分层结构是距离正则的骨架</tspan></text>
+<text x="129.33" y="319.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >所有顶点都落在某一层 L</tspan><tspan font-size="6.23" dy="1.78">i</tspan><tspan dy="-1.78"> 中</tspan></text></g></g>
+<g clip-path="url(#kf04652_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >交叉数：b</tspan><tspan font-size="7" dy="2">i</tspan><tspan dy="-2"> 与 c</tspan><tspan font-size="7" dy="2">i</tspan><tspan dy="-2"> 只依赖层号 i</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="37.79" text-anchor="middle" font-size="9.3" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)∩ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="6.51" dy="1.86">i+1</tspan><tspan dy="-1.86" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="6.51" dy="1.86">i</tspan></text>
+<text x="129" y="51" text-anchor="middle" font-size="9.3" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)∩ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="6.51" dy="1.86">i-1</tspan><tspan dy="-1.86" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="6.51" dy="1.86">i</tspan><tspan dy="-1.86" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">  (</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="6.51" dy="1.86">i</tspan><tspan dy="-1.86" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="42" y="91.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="6.3" dy="1.8">i-1</tspan></text>
+<text x="216" y="91.74" text-anchor="middle" font-size="9" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="6.3" dy="1.8">i+1</tspan></text>
+<line x1="129" y1="136" x2="42" y2="102" stroke="#b0c8ed" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129" y1="136" x2="42" y2="136" stroke="#b0c8ed" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129" y1="136" x2="42" y2="170" stroke="#b0c8ed" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129" y1="136" x2="216" y2="102" stroke="#f3cdaa" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129" y1="136" x2="216" y2="136" stroke="#f3cdaa" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="129" y1="136" x2="216" y2="170" stroke="#f3cdaa" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="42" cy="102" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="42" cy="136" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="42" cy="170" r="6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="216" cy="102" r="6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="216" cy="136" r="6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="216" cy="170" r="6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="129" cy="136" r="12" fill="#eae3f5" stroke="#7A4FBF" stroke-width="1.4"/>
+<text x="129" y="137.57" text-anchor="middle" font-size="10.5" fill="#7A4FBF" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan></text>
+<text x="86" y="112.6" text-anchor="middle" font-size="10" fill="#2F6FD0" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="7" dy="2">i</tspan></text>
+<text x="172" y="112.6" text-anchor="middle" font-size="10" fill="#E07B1F" font-weight="700" stroke="#FFFFFF" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="7" dy="2">i</tspan></text>
+<text x="129.33" y="211.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >v 向上一层有 c</tspan><tspan font-size="6.3" dy="1.8">i</tspan><tspan dy="-1.8"> 个邻居，向下一层有 b</tspan><tspan font-size="6.3" dy="1.8">i</tspan><tspan dy="-1.8"> 个</tspan></text>
+<rect x="8" y="222" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="240.32" text-anchor="middle" font-size="8.8" fill="#1F2933" font-weight="600"><tspan >Q₃ 的交叉数：b=(3,2,1,0)，c=(0,1,2,3)</tspan></text>
+<text x="129.33" y="281.83" text-anchor="middle" font-size="9.1" fill="#6B7280"><tspan >层间连接数完全由层号 i 决定</tspan></text>
+<text x="129.33" y="303.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="600"><tspan >数一数交叉数，就读出整张图的骨架</tspan></text>
+<text x="129.33" y="321.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >b</tspan><tspan font-size="6.23" dy="1.78">i</tspan><tspan dy="-1.78">、c</tspan><tspan font-size="6.23" dy="1.78">i</tspan><tspan dy="-1.78"> 就是距离正则图的“DNA”</tspan></text></g></g>
+<g clip-path="url(#kf04652_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.94" text-anchor="middle" font-size="10.4" fill="#6B7280"><tspan >关键：参数不随起点 u 改变</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.39" text-anchor="middle" font-size="9.3" fill="#1F2933" font-weight="600"><tspan >从任一顶点出发，交叉数数组都相同</tspan></text>
+<line x1="56" y1="68" x2="202" y2="68" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="86" y1="88" x2="172" y2="88" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="56" y1="68" x2="86" y2="88" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="202" y1="68" x2="202" y2="154" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="172" y1="88" x2="172" y2="134" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="202" y1="68" x2="172" y2="88" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="202" y1="154" x2="56" y2="154" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="172" y1="134" x2="86" y2="134" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="202" y1="154" x2="172" y2="134" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="56" y1="154" x2="56" y2="68" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="86" y1="134" x2="86" y2="88" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="56" y1="154" x2="86" y2="134" stroke="#b8ceef" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="56" cy="68" r="7.5" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="202" cy="68" r="7.5" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="202" cy="154" r="7.5" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="56" cy="154" r="7.5" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="86" cy="88" r="7.5" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="172" cy="88" r="7.5" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="172" cy="134" r="7.5" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="86" cy="134" r="7.5" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="56" cy="68" r="8.5" fill="#faeadb" stroke="#E07B1F" stroke-width="1.4"/>
+<text x="44" y="72.43" text-anchor="end" font-size="9.8" fill="#E07B1F" font-weight="700"><tspan >u</tspan></text>
+<circle cx="172" cy="134" r="8.5" fill="#eae3f5" stroke="#7A4FBF" stroke-width="1.4"/>
+<text x="182" y="146.43" text-anchor="start" font-size="9.8" fill="#7A4FBF" font-weight="700"><tspan >v</tspan></text>
+<text x="129.33" y="175.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >从 u（橙）或 v（紫）出发都一样</tspan></text>
+<text x="68" y="195.26" text-anchor="end" font-size="8.4" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">L</tspan><tspan font-size="5.88" dy="1.68">i</tspan><tspan dy="-1.68" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan></text>
+<rect x="76" y="184" width="32" height="18" rx="3" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="92" y="194.29" text-anchor="middle" font-size="8.6" fill="#2F6FD0" font-weight="600"><tspan >1</tspan></text>
+<rect x="112" y="184" width="32" height="18" rx="3" fill="#fcf2e9" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="128" y="194.29" text-anchor="middle" font-size="8.6" fill="#E07B1F" font-weight="600"><tspan >3</tspan></text>
+<rect x="148" y="184" width="32" height="18" rx="3" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="164" y="194.29" text-anchor="middle" font-size="8.6" fill="#2E9E5B" font-weight="600"><tspan >3</tspan></text>
+<rect x="184" y="184" width="32" height="18" rx="3" fill="#f2edf9" stroke="#7A4FBF" stroke-width="0.9"/>
+<text x="200" y="194.29" text-anchor="middle" font-size="8.6" fill="#7A4FBF" font-weight="600"><tspan >1</tspan></text>
+<text x="68" y="215.26" text-anchor="end" font-size="8.4" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-size="5.88" dy="1.68">i</tspan></text>
+<rect x="76" y="204" width="32" height="18" rx="3" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="92" y="214.29" text-anchor="middle" font-size="8.6" fill="#2F6FD0" font-weight="600"><tspan >3</tspan></text>
+<rect x="112" y="204" width="32" height="18" rx="3" fill="#fcf2e9" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="128" y="214.29" text-anchor="middle" font-size="8.6" fill="#E07B1F" font-weight="600"><tspan >2</tspan></text>
+<rect x="148" y="204" width="32" height="18" rx="3" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="164" y="214.29" text-anchor="middle" font-size="8.6" fill="#2E9E5B" font-weight="600"><tspan >1</tspan></text>
+<rect x="184" y="204" width="32" height="18" rx="3" fill="#f2edf9" stroke="#7A4FBF" stroke-width="0.9"/>
+<text x="200" y="214.29" text-anchor="middle" font-size="8.6" fill="#7A4FBF" font-weight="600"><tspan >0</tspan></text>
+<text x="68" y="235.26" text-anchor="end" font-size="8.4" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-size="5.88" dy="1.68">i</tspan></text>
+<rect x="76" y="224" width="32" height="18" rx="3" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="0.9"/>
+<text x="92" y="234.29" text-anchor="middle" font-size="8.6" fill="#2F6FD0" font-weight="600"><tspan >0</tspan></text>
+<rect x="112" y="224" width="32" height="18" rx="3" fill="#fcf2e9" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="128" y="234.29" text-anchor="middle" font-size="8.6" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<rect x="148" y="224" width="32" height="18" rx="3" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="0.9"/>
+<text x="164" y="234.29" text-anchor="middle" font-size="8.6" fill="#2E9E5B" font-weight="600"><tspan >2</tspan></text>
+<rect x="184" y="224" width="32" height="18" rx="3" fill="#f2edf9" stroke="#7A4FBF" stroke-width="0.9"/>
+<text x="200" y="234.29" text-anchor="middle" font-size="8.6" fill="#7A4FBF" font-weight="600"><tspan >3</tspan></text>
+<text x="129.33" y="257.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >无论 u 选在哪，序列 1,3,3,1 与 b,c 完全相同</tspan></text>
+<rect x="8" y="266" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="284.37" text-anchor="middle" font-size="9.1" fill="#1F2933" font-weight="600"><tspan >交叉数 b</tspan><tspan font-size="6.37" dy="1.82">i</tspan><tspan dy="-1.82">、c</tspan><tspan font-size="6.37" dy="1.82">i</tspan><tspan dy="-1.82"> 与起点 u 无关</tspan></text>
+<text x="129.33" y="319.91" text-anchor="middle" font-size="9.2" fill="#2F6FD0" font-weight="600"><tspan >图从每一点看都同样对称</tspan></text></g></g>
+</svg>

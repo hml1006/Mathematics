@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 439" width="880" height="439" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理1：图的谱定理</title>
+<defs>
+<clipPath id="k931f15_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k931f15_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k931f15_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理1：图的谱定理</text>
+<rect x="14" y="56" width="274.67" height="369.28" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >前提：A 是实对称矩阵</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="369.28" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >正交基：特征向量两两正交</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="369.28" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对角化：A=QΛQᵀ</tspan></text>
+<g clip-path="url(#k931f15_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >前提：无向图的 A 是实对称矩阵</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.35" text-anchor="middle" font-size="9" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="6.3" dy="1.8">ij</tspan><tspan dy="-1.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan font-size="6.3" dy="1.8">ji</tspan><tspan dy="-1.8" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-size="6.3" dy="-3.78">⊤</tspan><tspan dy="3.78" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan >，特征值全为实数</tspan></text>
+<rect x="78" y="76" width="22" height="22" rx="3" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="1"/>
+<text x="89" y="88.35" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="103" y="76" width="22" height="22" rx="3" fill="#faeadb" stroke="#E07B1F" stroke-width="1"/>
+<text x="114" y="88.35" text-anchor="middle" font-size="9" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<rect x="128" y="76" width="22" height="22" rx="3" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="1"/>
+<text x="139" y="88.35" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="153" y="76" width="22" height="22" rx="3" fill="#d9edef" stroke="#14919B" stroke-width="1"/>
+<text x="164" y="88.35" text-anchor="middle" font-size="9" fill="#14919B" font-weight="600"><tspan >1</tspan></text>
+<rect x="78" y="101" width="22" height="22" rx="3" fill="#faeadb" stroke="#E07B1F" stroke-width="1"/>
+<text x="89" y="113.35" text-anchor="middle" font-size="9" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<rect x="103" y="101" width="22" height="22" rx="3" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="1"/>
+<text x="114" y="113.35" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="128" y="101" width="22" height="22" rx="3" fill="#eae3f5" stroke="#7A4FBF" stroke-width="1"/>
+<text x="139" y="113.35" text-anchor="middle" font-size="9" fill="#7A4FBF" font-weight="600"><tspan >1</tspan></text>
+<rect x="153" y="101" width="22" height="22" rx="3" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="1"/>
+<text x="164" y="113.35" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="78" y="126" width="22" height="22" rx="3" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="1"/>
+<text x="89" y="138.35" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="103" y="126" width="22" height="22" rx="3" fill="#eae3f5" stroke="#7A4FBF" stroke-width="1"/>
+<text x="114" y="138.35" text-anchor="middle" font-size="9" fill="#7A4FBF" font-weight="600"><tspan >1</tspan></text>
+<rect x="128" y="126" width="22" height="22" rx="3" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="1"/>
+<text x="139" y="138.35" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="153" y="126" width="22" height="22" rx="3" fill="#deefe5" stroke="#2E9E5B" stroke-width="1"/>
+<text x="164" y="138.35" text-anchor="middle" font-size="9" fill="#2E9E5B" font-weight="600"><tspan >1</tspan></text>
+<rect x="78" y="151" width="22" height="22" rx="3" fill="#d9edef" stroke="#14919B" stroke-width="1"/>
+<text x="89" y="163.35" text-anchor="middle" font-size="9" fill="#14919B" font-weight="600"><tspan >1</tspan></text>
+<rect x="103" y="151" width="22" height="22" rx="3" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="1"/>
+<text x="114" y="163.35" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="128" y="151" width="22" height="22" rx="3" fill="#deefe5" stroke="#2E9E5B" stroke-width="1"/>
+<text x="139" y="163.35" text-anchor="middle" font-size="9" fill="#2E9E5B" font-weight="600"><tspan >1</tspan></text>
+<rect x="153" y="151" width="22" height="22" rx="3" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="1"/>
+<text x="164" y="163.35" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >0</tspan></text>
+<text x="129.33" y="193.83" text-anchor="middle" font-size="9.1" fill="#6B7280"><tspan >关于主对角线对称：a</tspan><tspan font-size="6.37" dy="1.82">i</tspan><tspan dy="-1.82">j = a</tspan><tspan font-size="6.37" dy="1.82">j</tspan><tspan dy="-1.82">i</tspan></text>
+<text x="129.33" y="211.83" text-anchor="middle" font-size="9.1" fill="#6B7280"><tspan >每对镜像格颜色相同，数值相等</tspan></text>
+<rect x="8" y="222" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="240.39" text-anchor="middle" font-size="9.3" fill="#1F2933" font-weight="600"><tspan >Aᵀ = A ⇒ 特征值全部是实数</tspan></text>
+<text x="129.33" y="281.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >实对称矩阵的特征值不会出现虚数</tspan></text>
+<text x="129.33" y="303.91" text-anchor="middle" font-size="9.2" fill="#2F6FD0" font-weight="600"><tspan >这是谱定理成立的第一块基石</tspan></text>
+<text x="129.33" y="321.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >实对称 + 正交变换 = 可对角化</tspan></text></g></g>
+<g clip-path="url(#k931f15_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >正交基：不同特征值的特征向量正交</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="37.74" text-anchor="middle" font-size="9.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">i</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≠ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">j</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">: </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="6.58" dy="1.88">i</tspan><tspan dy="-1.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">· </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="6.58" dy="1.88">j</tspan><tspan dy="-1.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=0</tspan></text>
+<text x="129" y="51.08" text-anchor="middle" font-size="9.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="6.58" dy="1.88">i</tspan><tspan dy="-1.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|=1</tspan><tspan >（每个都是单位向量）</tspan></text>
+<circle cx="129" cy="126" r="60" fill="none" stroke="#E5E7EB" stroke-width="1.1"/>
+<line x1="63" y1="126" x2="195" y2="126" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="129" y1="60" x2="129" y2="192" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="129" y1="126" x2="182.32" y2="111.71" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="186.96,110.47 180.46,109.42 181.86,114.63" fill="#E07B1F"/>
+<line x1="129" y1="126" x2="114.71" y2="72.68" stroke="#2F6FD0" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="113.47,68.04 112.42,74.54 117.63,73.14" fill="#2F6FD0"/>
+<polyline points="138.66,123.41 136.07,113.75 126.41,116.34" fill="none" stroke="#6B7280" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="176" y="124.43" text-anchor="start" font-size="9.8" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="6.86" dy="1.96">1</tspan></text>
+<text x="112" y="92.43" text-anchor="end" font-size="9.8" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="6.86" dy="1.96">2</tspan></text>
+<text x="129.33" y="204.08" text-anchor="middle" font-size="9.4" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Av</tspan><tspan font-size="6.58" dy="1.88">1</tspan><tspan dy="-1.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=λ</tspan><tspan font-size="6.58" dy="1.88">1</tspan><tspan dy="-1.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="6.58" dy="1.88">1</tspan><tspan dy="-1.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,   </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Av</tspan><tspan font-size="6.58" dy="1.88">2</tspan><tspan dy="-1.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=λ</tspan><tspan font-size="6.58" dy="1.88">2</tspan><tspan dy="-1.88" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-size="6.58" dy="1.88">2</tspan></text>
+<rect x="8" y="214" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="232.36" text-anchor="middle" font-size="9.1" fill="#1F2933" font-weight="600"><tspan >标准正交基：两两垂直且长度为 1</tspan></text>
+<text x="129.33" y="273.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >对称矩阵不同特征值的特征向量必正交</tspan></text>
+<text x="129.33" y="295.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >重根时可在特征子空间内正交化</tspan></text>
+<text x="129.33" y="315.83" text-anchor="middle" font-size="9.1" fill="#2F6FD0" font-weight="600"><tspan >于是得到 n 个标准正交特征向量</tspan></text></g></g>
+<g clip-path="url(#k931f15_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.94" text-anchor="middle" font-size="10.4" fill="#6B7280"><tspan >对角化：A 被正交矩阵对角化</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="38.85" text-anchor="middle" font-size="9.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Λ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-size="6.44" dy="-3.86">⊤</tspan></text>
+<text x="129" y="51.91" text-anchor="middle" font-size="9.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">Λ=</tspan><tspan >diag</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(λ</tspan><tspan font-size="6.44" dy="1.84">1</tspan><tspan dy="-1.84" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,…,λ</tspan><tspan font-size="6.44" dy="1.84">n</tspan><tspan dy="-1.84" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">),   </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-size="6.44" dy="-3.86">⊤</tspan><tspan dy="3.86" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">I</tspan></text>
+<rect x="22" y="84" width="26" height="26" rx="3" fill="#faeadb" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="35" y="98.38" text-anchor="middle" font-size="9.2" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">λ</tspan><tspan font-size="6.44" dy="1.84">1</tspan></text>
+<rect x="50" y="84" width="26" height="26" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="63" y="98.26" text-anchor="middle" font-size="8.4" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="78" y="84" width="26" height="26" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="91" y="98.26" text-anchor="middle" font-size="8.4" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="22" y="112" width="26" height="26" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="35" y="126.26" text-anchor="middle" font-size="8.4" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="50" y="112" width="26" height="26" rx="3" fill="#deefe5" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="63" y="126.38" text-anchor="middle" font-size="9.2" fill="#2E9E5B" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">λ</tspan><tspan font-size="6.44" dy="1.84">2</tspan></text>
+<rect x="78" y="112" width="26" height="26" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="91" y="126.26" text-anchor="middle" font-size="8.4" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="22" y="140" width="26" height="26" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="35" y="154.26" text-anchor="middle" font-size="8.4" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="50" y="140" width="26" height="26" rx="3" fill="#f6f7f7" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="63" y="154.26" text-anchor="middle" font-size="8.4" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="78" y="140" width="26" height="26" rx="3" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="91" y="154.38" text-anchor="middle" font-size="9.2" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">λ</tspan><tspan font-size="6.44" dy="1.84">3</tspan></text>
+<text x="64" y="74.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Λ</tspan><tspan >（对角）</tspan></text>
+<line x1="118" y1="124" x2="142" y2="124" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="146,124 141,121.75 141,126.25" fill="#6B7280"/>
+<text x="132" y="116.08" text-anchor="middle" font-size="9.4" fill="#7A4FBF" font-weight="700"><tspan >Q</tspan></text>
+<circle cx="194" cy="124" r="34" fill="none" stroke="#E5E7EB" stroke-width="1.1"/>
+<line x1="156" y1="124" x2="232" y2="124" stroke="#E5E7EB" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="194" y1="86" x2="194" y2="162" stroke="#E5E7EB" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="194" y1="124" x2="220.49" y2="109.92" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="224.02,108.04 218.55,108.4 220.66,112.37" fill="#E07B1F"/>
+<line x1="194" y1="124" x2="179.92" y2="97.51" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="178.04,93.98 178.4,99.45 182.37,97.34" fill="#2F6FD0"/>
+<text x="194" y="173.48" text-anchor="middle" font-size="8.7" fill="#7A4FBF"><tspan >Q：旋转后的正交基</tspan></text>
+<text x="129.33" y="193.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >Q 的列是标准正交特征向量</tspan></text>
+<text x="129.33" y="211.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >Λ 沿各特征方向按 λ</tspan><tspan font-size="6.3" dy="1.8">i</tspan><tspan dy="-1.8"> 伸缩</tspan></text>
+<rect x="8" y="222" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="240.38" text-anchor="middle" font-size="9.2" fill="#1F2933" font-weight="600"><tspan >正交对角化：谱信息全部显露</tspan></text>
+<text x="129.33" y="281.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >Qᵀ = Q⁻¹：正交矩阵只旋转不拉伸</tspan></text>
+<text x="129.33" y="303.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >A 的多项式、幂都经 Λ 快速计算</tspan></text>
+<text x="129.33" y="321.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="600"><tspan >谱定理：对称矩阵都可这样分解</tspan></text></g></g>
+</svg>

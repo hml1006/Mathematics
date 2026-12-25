@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>凸包算法正确性证明 — Graham扫描</title>
+<defs>
+<clipPath id="ka87f42_0"><rect x="22" y="86.5" width="258.67" height="330.07" rx="4"/></clipPath>
+<clipPath id="ka87f42_1"><rect x="310.67" y="86.5" width="258.67" height="330.07" rx="4"/></clipPath>
+<clipPath id="ka87f42_2"><rect x="599.33" y="86.5" width="258.67" height="330.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">凸包算法正确性证明 — Graham扫描</text>
+<rect x="14" y="56" width="274.67" height="360.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >排序：按与 p₀ 的极角排序</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="360.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >栈操作：非左转就弹出栈顶</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="360.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：栈即凸包，O(n log n)</tspan></text>
+<g clip-path="url(#ka87f42_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >取最低点 p₀，其余点按极角排序</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >p₀ 为 y 最小点；按极角从小到大排序</tspan></text>
+<circle cx="64" cy="154" r="5.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="64" y="173.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >p₀</tspan></text>
+<line x1="64" y1="154" x2="168" y2="84" stroke="#c4c7cc" stroke-width="1" stroke-linecap="round"/>
+<circle cx="168" cy="84" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="174" y="82.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >1</tspan></text>
+<line x1="64" y1="154" x2="188" y2="132" stroke="#c4c7cc" stroke-width="1" stroke-linecap="round"/>
+<circle cx="188" cy="132" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="194" y="130.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >2</tspan></text>
+<line x1="64" y1="154" x2="104" y2="76" stroke="#c4c7cc" stroke-width="1" stroke-linecap="round"/>
+<circle cx="104" cy="76" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="110" y="74.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >3</tspan></text>
+<line x1="64" y1="154" x2="156" y2="148" stroke="#c4c7cc" stroke-width="1" stroke-linecap="round"/>
+<circle cx="156" cy="148" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="162" y="146.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >4</tspan></text>
+<line x1="64" y1="154" x2="52" y2="104" stroke="#c4c7cc" stroke-width="1" stroke-linecap="round"/>
+<circle cx="52" cy="104" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="58" y="102.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >5</tspan></text>
+<line x1="64" y1="154" x2="116" y2="110" stroke="#c4c7cc" stroke-width="1" stroke-linecap="round"/>
+<circle cx="116" cy="110" r="5" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="122" y="108.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >6</tspan></text>
+<text x="129.33" y="197.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >扇形扫描：p₁,p₂,… 按极角展开</tspan></text>
+<rect x="8" y="208" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="226.25" text-anchor="middle" font-size="8.3" fill="#1F2933" font-weight="600"><tspan >排序费用 O(n log n)</tspan></text>
+<text x="129.33" y="269.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >极角排序保证后续栈扫描有序</tspan></text>
+<text x="129.33" y="291.14" text-anchor="middle" font-size="8.3" fill="#6B7280"><tspan >p₀ 一定在凸包上</tspan></text>
+<text x="129.33" y="313.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >排序是扫描的第一步</tspan></text></g></g>
+<g clip-path="url(#ka87f42_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >栈操作：非左转就弹出栈顶</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">cross</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan >栈顶两点</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="5.6" dy="1.6">i</tspan><tspan dy="-1.6" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤0⇒</tspan><tspan > 弹出栈顶</tspan></text>
+<rect x="10" y="74" width="110" height="84" rx="7" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="65" y="87.05" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >左转：保留</tspan></text>
+<line x1="32" y1="136" x2="66" y2="102" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="66" y1="102" x2="100" y2="128" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="32" cy="136" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="66" cy="102" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="100" cy="128" r="4.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<rect x="128" y="74" width="110" height="84" rx="7" fill="#fbf0f0" stroke="#D14343" stroke-width="1.1"/>
+<text x="183" y="86.88" text-anchor="middle" font-size="8" fill="#D14343" font-weight="600"><tspan >右转/共线：弹出</tspan></text>
+<line x1="148" y1="100" x2="184" y2="136" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="184" y1="136" x2="220" y2="96" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="148" y1="100" x2="220" y2="96" stroke="#D14343" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="148" cy="100" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="184" cy="136" r="4.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="220" cy="96" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="180.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >叉积非正 ⇒ 中间点不是凸包顶点</tspan></text>
+<rect x="8" y="192" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="210.25" text-anchor="middle" font-size="8.3" fill="#1F2933" font-weight="600"><tspan >栈始终维护下凸壳</tspan></text>
+<text x="129.33" y="253.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >每个点最多入栈出栈各一次</tspan></text>
+<text x="129.33" y="275.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >扫描阶段只需线性时间</tspan></text>
+<text x="129.33" y="297.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >栈操作把非凸点逐一剔除</tspan></text></g></g>
+<g clip-path="url(#ka87f42_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >结论：扫描完栈就是凸包</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >处理前 i+1 点后，栈 = 前 i+1 点的凸包</tspan></text>
+<polygon points="52,122 78,80 150,72 202,104 176,152 104,158" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1.6"/>
+<circle cx="92" cy="112" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="136" cy="96" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="156" cy="126" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="116" cy="138" r="4.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="52" cy="122" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="78" cy="80" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="150" cy="72" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="202" cy="104" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="176" cy="152" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="104" cy="158" r="5.2" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="188.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >橙色：凸包；蓝色：被剔除的非凸点</tspan></text>
+<rect x="8" y="200" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="218.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >Graham 扫描总复杂度 O(n log n)</tspan></text>
+<text x="129.33" y="261.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >排序 O(n log n) + 扫描 O(n)</tspan></text>
+<text x="129.33" y="282.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >正确性由栈的凸性不变量保证</tspan></text>
+<text x="129.33" y="305.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >极角排序 + 栈 = 凸包经典算法</tspan></text></g></g>
+</svg>

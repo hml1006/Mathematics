@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 437" width="880" height="437" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>随机图模型</title>
+<defs>
+<clipPath id="k824c77_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k824c77_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k824c77_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">随机图模型</text>
+<rect x="14" y="56" width="274.67" height="367.28" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >模型：G(n,p) 每对独立连边</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="367.28" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >分布：概率只依赖边数</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="367.28" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对比：G(n,m) 固定边数均匀随机</tspan></text>
+<g clip-path="url(#k824c77_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >模型 G(n,p)：每对顶点独立抛硬币</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.33" text-anchor="middle" font-size="8.9" fill="#1F2933" font-weight="600"><tspan >n 个标记顶点；每对顶点独立以概率 p 连边</tspan></text>
+<line x1="129" y1="72" x2="172.75" y2="103.79" stroke="#2F6FD0" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="129" y1="72" x2="156.04" y2="155.21" stroke="#2F6FD0" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="129" y1="72" x2="101.96" y2="155.21" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="129" y1="72" x2="85.25" y2="103.79" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="172.75" y1="103.79" x2="156.04" y2="155.21" stroke="#2F6FD0" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="172.75" y1="103.79" x2="101.96" y2="155.21" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="172.75" y1="103.79" x2="85.25" y2="103.79" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="156.04" y1="155.21" x2="101.96" y2="155.21" stroke="#2F6FD0" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="156.04" y1="155.21" x2="85.25" y2="103.79" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="101.96" y1="155.21" x2="85.25" y2="103.79" stroke="#2F6FD0" stroke-width="1.7" stroke-linecap="round"/>
+<circle cx="129" cy="72" r="13" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="73.47" text-anchor="middle" font-size="9.8" fill="#2F6FD0" font-weight="700"><tspan >1</tspan></text>
+<circle cx="172.75" cy="103.79" r="13" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="172.75" y="105.26" text-anchor="middle" font-size="9.8" fill="#2F6FD0" font-weight="700"><tspan >2</tspan></text>
+<circle cx="156.04" cy="155.21" r="13" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="156.04" y="156.68" text-anchor="middle" font-size="9.8" fill="#2F6FD0" font-weight="700"><tspan >3</tspan></text>
+<circle cx="101.96" cy="155.21" r="13" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="101.96" y="156.68" text-anchor="middle" font-size="9.8" fill="#2F6FD0" font-weight="700"><tspan >4</tspan></text>
+<circle cx="85.25" cy="103.79" r="13" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="85.25" y="105.26" text-anchor="middle" font-size="9.8" fill="#2F6FD0" font-weight="700"><tspan >5</tspan></text>
+<text x="129.33" y="187.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan >实线为已连边，虚线为未连（各自独立）</tspan></text>
+<text x="129.33" y="205.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >n=5：共有 C(5,2)=10 对顶点</tspan></text>
+<rect x="8" y="216" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="234.32" text-anchor="middle" font-size="8.8" fill="#1F2933" font-weight="600"><tspan >每对独立 ⇒ 共 2</tspan><tspan font-size="6.16" dy="-3.7">(</tspan><tspan dy="3.7">C(n,2)) 种可能图</tspan></text>
+<text x="129.33" y="275.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >p 越大，边越密</tspan></text>
+<text x="129.33" y="295.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >固定 p 时，局部像独立小事件</tspan></text>
+<text x="129.33" y="313.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="600"><tspan >G(n,p) 最常用的随机图模型</tspan></text></g></g>
+<g clip-path="url(#k824c77_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >分布：每个图 G 的概率有闭式</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.41" text-anchor="middle" font-size="9.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="6.58" dy="-3.95">|E(G)|</tspan><tspan dy="3.95" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="6.58" dy="-3.95">Cₙ²-|E(G)|</tspan></text>
+<line x1="129" y1="70" x2="165.14" y2="96.26" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="129" y1="70" x2="151.34" y2="138.74" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="165.14" y1="96.26" x2="151.34" y2="138.74" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="151.34" y1="138.74" x2="106.66" y2="138.74" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="106.66" y1="138.74" x2="92.86" y2="96.26" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="92.86" y1="96.26" x2="129" y2="70" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="129" cy="70" r="11" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="129" y="71.35" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="700"><tspan >1</tspan></text>
+<circle cx="165.14" cy="96.26" r="11" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="165.14" y="97.61" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="700"><tspan >2</tspan></text>
+<circle cx="151.34" cy="138.74" r="11" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="151.34" y="140.09" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="700"><tspan >3</tspan></text>
+<circle cx="106.66" cy="138.74" r="11" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="106.66" y="140.09" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="700"><tspan >4</tspan></text>
+<circle cx="92.86" cy="96.26" r="11" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="92.86" y="97.61" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="700"><tspan >5</tspan></text>
+<text x="129.33" y="169.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >此图 |E(G)|=6，非边数 = 10−6 = 4</tspan></text>
+<text x="129.33" y="192.94" text-anchor="middle" font-size="10.4" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-size="7.28" dy="-4.37">6</tspan><tspan dy="4.37" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(1-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-size="7.28" dy="-4.37">4</tspan></text>
+<rect x="8" y="204" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="222.34" text-anchor="middle" font-size="8.9" fill="#1F2933" font-weight="600"><tspan >只依赖边数，与具体形状无关</tspan></text>
+<text x="129.33" y="263.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >同一 m 的所有图概率完全相同</tspan></text>
+<text x="129.33" y="285.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >边数越多，概率含 p 的幂越高</tspan></text>
+<text x="129.33" y="307.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="600"><tspan >概率分布由 |E| 一维参数控制</tspan></text></g></g>
+<g clip-path="url(#k824c77_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >对比：G(n,m) 固定边数，均匀随机</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.32" text-anchor="middle" font-size="8.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >：从 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-size="6.16" dy="1.76">Cₙ²</tspan><tspan font-size="6.16" dy="-5.46">m</tspan><tspan dy="3.7"> 个图中等概率选一个</tspan></text>
+<rect x="8" y="66" width="242" height="34" rx="6" fill="#f5f5f6" stroke="#6B7280" stroke-width="1"/>
+<text x="129.33" y="77.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >全部 5 顶点、4 条边的简单图</tspan></text>
+<text x="129.33" y="91.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >共 C(10,4)=210 个，等概率抽取</tspan></text>
+<line x1="48" y1="102" x2="48" y2="112.8" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="48,116 49.8,112 46.2,112" fill="#6B7280"/>
+<rect x="14" y="118" width="68" height="74" rx="6" fill="#FFFFFF" stroke="#acc5ec" stroke-width="1.1"/>
+<line x1="48" y1="136" x2="67.02" y2="149.82" stroke="#c1d4f1" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="67.02" y1="149.82" x2="59.76" y2="172.18" stroke="#c1d4f1" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="59.76" y1="172.18" x2="36.24" y2="172.18" stroke="#c1d4f1" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="36.24" y1="172.18" x2="28.98" y2="149.82" stroke="#c1d4f1" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="48" cy="136" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="67.02" cy="149.82" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="59.76" cy="172.18" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="36.24" cy="172.18" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="28.98" cy="149.82" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="129" y1="102" x2="129" y2="112.8" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="129,116 130.8,112 127.2,112" fill="#6B7280"/>
+<rect x="95" y="118" width="68" height="74" rx="6" fill="#FFFFFF" stroke="#acc5ec" stroke-width="1.1"/>
+<line x1="129" y1="136" x2="148.02" y2="149.82" stroke="#c1d4f1" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="148.02" y1="149.82" x2="140.76" y2="172.18" stroke="#c1d4f1" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="140.76" y1="172.18" x2="129" y2="136" stroke="#c1d4f1" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="117.24" y1="172.18" x2="109.98" y2="149.82" stroke="#c1d4f1" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="129" cy="136" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="148.02" cy="149.82" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="140.76" cy="172.18" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="117.24" cy="172.18" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="109.98" cy="149.82" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="210" y1="102" x2="210" y2="112.8" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="210,116 211.8,112 208.2,112" fill="#6B7280"/>
+<rect x="176" y="118" width="68" height="74" rx="6" fill="#FFFFFF" stroke="#acc5ec" stroke-width="1.1"/>
+<line x1="210" y1="136" x2="229.02" y2="149.82" stroke="#c1d4f1" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="210" y1="136" x2="221.76" y2="172.18" stroke="#c1d4f1" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="210" y1="136" x2="198.24" y2="172.18" stroke="#c1d4f1" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="210" y1="136" x2="190.98" y2="149.82" stroke="#c1d4f1" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="210" cy="136" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="229.02" cy="149.82" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="221.76" cy="172.18" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="198.24" cy="172.18" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="190.98" cy="149.82" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="211.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >每个图被选中的概率都是 1/210</tspan></text>
+<rect x="8" y="222" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="240.35" text-anchor="middle" font-size="9" fill="#1F2933" font-weight="600"><tspan >G(n,m) 的边数完全固定</tspan></text>
+<text x="129.33" y="281.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >G(n,m)：边数固定，均匀分布</tspan></text>
+<text x="129.33" y="301.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >G(n,p)：每对独立，边数随机</tspan></text>
+<text x="129.33" y="319.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="600"><tspan >两者在大 n 下常可互相转化</tspan></text></g></g>
+</svg>

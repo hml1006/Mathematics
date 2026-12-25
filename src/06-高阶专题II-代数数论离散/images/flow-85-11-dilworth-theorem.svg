@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Dilworth 定理</title>
+<defs>
+<clipPath id="k55af95_0"><rect x="22" y="86.5" width="258.67" height="330.07" rx="4"/></clipPath>
+<clipPath id="k55af95_1"><rect x="310.67" y="86.5" width="258.67" height="330.07" rx="4"/></clipPath>
+<clipPath id="k55af95_2"><rect x="599.33" y="86.5" width="258.67" height="330.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Dilworth 定理</text>
+<rect x="14" y="56" width="274.67" height="360.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >下界：反链元素必须分属不同链</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="360.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >构造：按最大反链分开归纳</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="360.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：最少链数 = 宽度 w(P)</tspan></text>
+<g clip-path="url(#k55af95_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >下界：反链中元素不能同链</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan >反链元素两两不可比 ⇒ 属于不同链</tspan></text>
+<rect x="20" y="82" width="126" height="28" rx="5" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="84" y="97.2" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >链 1</tspan></text>
+<circle cx="104" cy="96" r="5.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="128" cy="96" r="5.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<rect x="20" y="118" width="126" height="28" rx="5" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1"/>
+<text x="84" y="133.2" text-anchor="middle" font-size="8" fill="#2E9E5B" font-weight="600"><tspan >链 2</tspan></text>
+<circle cx="104" cy="132" r="5.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="128" cy="132" r="5.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<rect x="20" y="154" width="126" height="28" rx="5" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1"/>
+<text x="84" y="169.2" text-anchor="middle" font-size="8" fill="#E07B1F" font-weight="600"><tspan >链 3</tspan></text>
+<circle cx="104" cy="168" r="5.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="128" cy="168" r="5.2" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="188" y="102.88" text-anchor="middle" font-size="8" fill="#D14343" font-weight="600"><tspan >同一反链</tspan></text>
+<text x="188" y="116.88" text-anchor="middle" font-size="8" fill="#D14343"><tspan >三个元素</tspan></text>
+<text x="188" y="130.88" text-anchor="middle" font-size="8" fill="#D14343"><tspan >必须分居</tspan></text>
+<text x="188" y="144.88" text-anchor="middle" font-size="8" fill="#D14343"><tspan >三条不同链</tspan></text>
+<text x="129.33" y="203.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >每条链至多容纳反链中的一个元素</tspan></text>
+<rect x="8" y="214" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="232.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >至少需要 w(P) 条链才能覆盖 P</tspan></text>
+<text x="129.33" y="275.14" text-anchor="middle" font-size="8.3" fill="#6B7280"><tspan >下界由最大反链直接给出</tspan></text>
+<text x="129.33" y="297.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >所需最少链数 ≥ w(P)</tspan></text></g></g>
+<g clip-path="url(#k55af95_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >构造：最大反链把 P 切成上下两块</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="5.88" dy="-3.53">+</tspan><tspan dy="3.53" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&gt;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan >}</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-size="5.88" dy="-3.53">-</tspan><tspan dy="3.53" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&lt;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">a</tspan><tspan >}</tspan></text>
+<rect x="18" y="74" width="198" height="34" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="117" y="92.2" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >P⁺：在 A 上方</tspan></text>
+<rect x="18" y="144" width="198" height="34" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="117" y="162.2" text-anchor="middle" font-size="8" fill="#E07B1F" font-weight="600"><tspan >P⁻：在 A 下方</tspan></text>
+<rect x="18" y="114" width="198" height="24" rx="5" fill="#fbf0f0" stroke="#D14343" stroke-width="1"/>
+<text x="117" y="127.2" text-anchor="middle" font-size="8" fill="#D14343" font-weight="600"><tspan >A：最大反链（w 个点）</tspan></text>
+<line x1="228" y1="150" x2="228" y2="113.2" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="228,110 226.2,114 229.8,114" fill="#6B7280"/>
+<text x="117" y="196.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >上下两块各自归纳成链，再沿 A 拼接</tspan></text>
+<rect x="8" y="208" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="226.25" text-anchor="middle" font-size="8.3" fill="#1F2933" font-weight="600"><tspan >归纳构造出 w(P) 条链</tspan></text>
+<text x="129.33" y="269.14" text-anchor="middle" font-size="8.3" fill="#6B7280"><tspan >P⁺ 与 P⁻ 各自严格更小</tspan></text>
+<text x="129.33" y="290.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >每个反链点接管一条拼接后的链</tspan></text>
+<text x="129.33" y="313.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >构造证明与下界吻合</tspan></text></g></g>
+<g clip-path="url(#k55af95_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.86" text-anchor="middle" font-size="10.3" fill="#6B7280"><tspan >结论：最少链覆盖数 = 宽度</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.35" text-anchor="middle" font-size="9" fill="#1F2933" font-weight="600"><tspan >最少链数</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">w</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">P</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >（Dilworth）</tspan></text>
+<rect x="20" y="58" width="212" height="26" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="126" y="72.23" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >∅&lt;1&lt;12&lt;123</tspan></text>
+<rect x="20" y="112" width="212" height="26" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="126" y="126.23" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >2&lt;23</tspan></text>
+<rect x="20" y="166" width="212" height="26" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="126" y="180.23" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >3&lt;13</tspan></text>
+<text x="129.33" y="215.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >w(B₃)=3：三条链覆盖全部 8 个元素</tspan></text>
+<rect x="8" y="226" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="244.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >Dilworth：链覆盖数 = 最大反链大小</tspan></text>
+<text x="129.33" y="287.14" text-anchor="middle" font-size="8.3" fill="#6B7280"><tspan >下界与构造相遇，定理成立</tspan></text>
+<text x="129.33" y="309.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >有限偏序集的对偶定理</tspan></text></g></g>
+</svg>

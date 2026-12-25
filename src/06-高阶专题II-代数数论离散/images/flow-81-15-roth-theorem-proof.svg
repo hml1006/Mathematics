@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>定理3：Roth定理</title>
+<defs>
+<clipPath id="kfc83d0_0"><rect x="22" y="86.5" width="258.67" height="330.48" rx="4"/></clipPath>
+<clipPath id="kfc83d0_1"><rect x="310.67" y="86.5" width="258.67" height="330.48" rx="4"/></clipPath>
+<clipPath id="kfc83d0_2"><rect x="599.33" y="86.5" width="258.67" height="330.48" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">定理3：Roth定理</text>
+<rect x="14" y="56" width="274.67" height="360.98" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >嵌入：A 收进 Z</tspan><tspan font-size="9.1" dy="2.6">N</tspan><tspan dy="-2.6"> 并用特征函数表示</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="360.98" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >计数：三项等差 = 傅立叶谱的和</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="360.98" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >大频率：非零 ξ 处高柱逼出密度增量</tspan></text>
+<g clip-path="url(#kfc83d0_0)"><g transform="translate(22 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >嵌入：把 A 看成 Z</tspan><tspan font-size="8.05" dy="2.3">N</tspan><tspan dy="-2.3"> 的子集</tspan></text>
+<circle cx="129" cy="40" r="6.6" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<circle cx="152" cy="46.16" r="6.6" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<circle cx="168.84" cy="63" r="4.8" fill="#f6f7f7" stroke="#6B7280" stroke-width="1.1"/>
+<circle cx="175" cy="86" r="6.6" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<circle cx="168.84" cy="109" r="6.6" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<circle cx="152" cy="125.84" r="4.8" fill="#f6f7f7" stroke="#6B7280" stroke-width="1.1"/>
+<circle cx="129" cy="132" r="6.6" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<circle cx="106" cy="125.84" r="4.8" fill="#f6f7f7" stroke="#6B7280" stroke-width="1.1"/>
+<circle cx="89.16" cy="109" r="6.6" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<circle cx="83" cy="86" r="6.6" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<circle cx="89.16" cy="63" r="4.8" fill="#f6f7f7" stroke="#6B7280" stroke-width="1.1"/>
+<circle cx="106" cy="46.16" r="6.6" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="129" y="96.32" text-anchor="middle" font-size="12" fill="#E07B1F" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan></text>
+<text x="129.33" y="152.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⊆ℤ</tspan><tspan font-size="6.72" dy="1.92">N</tspan><tspan dy="-1.92">，密度 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">δ=|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan></text>
+<rect x="38" y="164" width="14" height="14" rx="2" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="45" y="172.08" text-anchor="middle" font-size="7.2" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<rect x="54" y="164" width="14" height="14" rx="2" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="61" y="172.08" text-anchor="middle" font-size="7.2" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<rect x="70" y="164" width="14" height="14" rx="2" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="77" y="172.08" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="86" y="164" width="14" height="14" rx="2" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="93" y="172.08" text-anchor="middle" font-size="7.2" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<rect x="102" y="164" width="14" height="14" rx="2" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="109" y="172.08" text-anchor="middle" font-size="7.2" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<rect x="118" y="164" width="14" height="14" rx="2" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="125" y="172.08" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="134" y="164" width="14" height="14" rx="2" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="141" y="172.08" text-anchor="middle" font-size="7.2" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<rect x="150" y="164" width="14" height="14" rx="2" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="157" y="172.08" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="166" y="164" width="14" height="14" rx="2" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="173" y="172.08" text-anchor="middle" font-size="7.2" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<rect x="182" y="164" width="14" height="14" rx="2" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="189" y="172.08" text-anchor="middle" font-size="7.2" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<rect x="198" y="164" width="14" height="14" rx="2" fill="#f5f5f6" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="205" y="172.08" text-anchor="middle" font-size="7.2" fill="#6B7280"><tspan >0</tspan></text>
+<rect x="214" y="164" width="14" height="14" rx="2" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.9"/>
+<text x="221" y="172.08" text-anchor="middle" font-size="7.2" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<text x="129.33" y="198.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >特征函数 f = 1</tspan><tspan font-size="6.58" dy="1.88">A</tspan><tspan dy="-1.88">：取 1 的位置正是 A</tspan></text>
+<rect x="8" y="210" width="242" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="228.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:ℤ</tspan><tspan font-size="7.35" dy="2.1">N</tspan><tspan dy="-2.1" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">0,1</tspan><tspan >}</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,   </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=1</tspan><tspan font-size="7.35" dy="2.1">A</tspan><tspan dy="-2.1" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="270.77" text-anchor="middle" font-size="10.2" fill="#2F6FD0" font-weight="600"><tspan >集合被翻译成一条 0-1 信号</tspan></text>
+<text x="129.33" y="292.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >可做傅立叶、求和与平均</tspan></text>
+<text x="129.33" y="312.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >指示函数保留 A 的全部信息</tspan></text></g></g>
+<g clip-path="url(#kfc83d0_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >计数：三项等差 = 傅立叶谱的和</tspan></text>
+<rect x="8" y="26" width="242" height="44" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="49.59" text-anchor="middle" font-size="10.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Λ</tspan><tspan font-size="7.42" dy="2.12">3</tspan><tspan dy="-2.12" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=1/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∑</tspan><tspan font-size="7.42" dy="2.12">ξ</tspan><tspan dy="-2.12" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂(ξ)</tspan><tspan font-size="7.42" dy="-4.45">2</tspan><tspan dy="4.45" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂(-2ξ)</tspan></text>
+<text x="129.33" y="86.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >两翼 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">, </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan > 给出 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂(ξ)</tspan><tspan font-size="6.58" dy="-3.95">2</tspan></text>
+<text x="129.33" y="103.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >中点 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan > 给出 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂(-2ξ)</tspan></text>
+<line x1="34" y1="140" x2="224" y2="140" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="62" cy="140" r="13" fill="#d5ebed" stroke="#14919B" stroke-width="1.4"/>
+<circle cx="62" cy="140" r="3.2" fill="#14919B" stroke="none" stroke-width="1.2"/>
+<circle cx="129" cy="140" r="13" fill="#dae5f7" stroke="#2F6FD0" stroke-width="1.4"/>
+<circle cx="129" cy="140" r="3.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="196" cy="140" r="13" fill="#d5ebed" stroke="#14919B" stroke-width="1.4"/>
+<circle cx="196" cy="140" r="3.2" fill="#14919B" stroke="none" stroke-width="1.2"/>
+<text x="62" y="166.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan></text>
+<text x="129" y="166.26" text-anchor="middle" font-size="9.6" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<text x="196" y="166.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan></text>
+<line x1="78" y1="140" x2="109.8" y2="140" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="113,140 109,138.2 109,141.8" fill="#E07B1F"/>
+<line x1="142" y1="140" x2="173.8" y2="140" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="177,140 173,138.2 173,141.8" fill="#E07B1F"/>
+<text x="95" y="120.17" text-anchor="middle" font-size="9.5" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan></text>
+<text x="161" y="120.17" text-anchor="middle" font-size="9.5" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan></text>
+<text x="129.33" y="182.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan >三项等差就是等距三点 x−h, x, x+h</tspan></text>
+<rect x="8" y="200" width="242" height="36" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="219.53" text-anchor="middle" font-size="10.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Λ</tspan><tspan font-size="7.14" dy="2.04">3</tspan><tspan dy="-2.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=∑</tspan><tspan font-size="7.14" dy="2.04">x,h</tspan><tspan dy="-2.04" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">h</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="264.77" text-anchor="middle" font-size="10.2" fill="#2F6FD0" font-weight="600"><tspan >傅立叶展开：平移变为乘相位</tspan></text>
+<text x="129.33" y="288.08" text-anchor="middle" font-size="9.4" fill="#6B7280"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂(ξ)</tspan><tspan font-size="6.58" dy="-3.95">2</tspan><tspan dy="3.95"> 与 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂(-2ξ)</tspan><tspan > 相位对齐才留项</tspan></text>
+<text x="129.33" y="310.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >无三项等差时，这个和几乎为零</tspan></text></g></g>
+<g clip-path="url(#kfc83d0_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >大频率：非零 ξ 处出现高柱</tspan></text>
+<rect x="8" y="24" width="242" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.58" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∃ ξ≠ 0: |</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂(ξ)|≥ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">δ</tspan><tspan font-size="7.35" dy="-4.41">2</tspan><tspan dy="4.41" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">N</tspan></text>
+<line x1="26" y1="136" x2="238" y2="136" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="36" y="108" width="9" height="28" rx="1.5" fill="#cddcf4" stroke="#2F6FD0" stroke-width="1"/>
+<rect x="49" y="132" width="9" height="4" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<rect x="62" y="130" width="9" height="6" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<rect x="75" y="131" width="9" height="5" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<rect x="88" y="128" width="9" height="8" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<rect x="101" y="96" width="9" height="40" rx="1.5" fill="#f8dfc9" stroke="#E07B1F" stroke-width="1"/>
+<rect x="114" y="130" width="9" height="6" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<rect x="127" y="131" width="9" height="5" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<rect x="140" y="129" width="9" height="7" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<rect x="153" y="132" width="9" height="4" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<rect x="166" y="130" width="9" height="6" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<rect x="179" y="131" width="9" height="5" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<rect x="192" y="130" width="9" height="6" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<rect x="205" y="132" width="9" height="4" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<rect x="218" y="131" width="9" height="5" rx="1.5" fill="#fdfdfd" stroke="#6B7280" stroke-width="0.7"/>
+<text x="40" y="104.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >0</tspan></text>
+<text x="105" y="90.6" text-anchor="middle" font-size="10" fill="#E07B1F" font-weight="700"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ξ</tspan></text>
+<text x="129" y="153.91" text-anchor="middle" font-size="9.2" fill="#6B7280"><tspan >柱高 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">̂(ξ)|</tspan><tspan >：除 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">ξ=0</tspan><tspan > 外，某非零 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">ξ</tspan><tspan > 也高</tspan></text>
+<rect x="26" y="166" width="146" height="22" rx="4" fill="#f3f4f5" stroke="#6B7280" stroke-width="1.1"/>
+<circle cx="39" cy="177" r="3.4" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<circle cx="52.4" cy="177" r="3.4" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<circle cx="65.8" cy="177" r="2.6" fill="#f0f1f2" stroke="#6B7280" stroke-width="0.8"/>
+<circle cx="79.2" cy="177" r="3.4" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<circle cx="92.6" cy="177" r="3.4" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<circle cx="106" cy="177" r="2.6" fill="#f0f1f2" stroke="#6B7280" stroke-width="0.8"/>
+<circle cx="119.4" cy="177" r="3.4" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<circle cx="132.8" cy="177" r="3.4" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<circle cx="146.2" cy="177" r="2.6" fill="#f0f1f2" stroke="#6B7280" stroke-width="0.8"/>
+<circle cx="159.6" cy="177" r="3.4" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<text x="178" y="173.08" text-anchor="start" font-size="9.4" fill="#6B7280"><tspan >长段 N</tspan></text>
+<text x="178" y="186.74" text-anchor="start" font-size="9" fill="#6B7280"><tspan >密度 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">δ</tspan></text>
+<line x1="46" y1="190" x2="46" y2="198" stroke="#E07B1F" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="46,202 48.25,197 43.75,197" fill="#E07B1F"/>
+<rect x="46" y="204" width="96" height="22" rx="4" fill="#fbefe4" stroke="#E07B1F" stroke-width="1.2"/>
+<circle cx="56" cy="215" r="2.8" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<circle cx="64.4" cy="215" r="2.8" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<circle cx="81.2" cy="215" r="2.8" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<circle cx="89.6" cy="215" r="2.8" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<circle cx="106.4" cy="215" r="2.8" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<circle cx="114.8" cy="215" r="2.8" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<circle cx="131.6" cy="215" r="2.8" fill="#f9e5d2" stroke="#E07B1F" stroke-width="0.8"/>
+<text x="150" y="211.08" text-anchor="start" font-size="9.4" fill="#E07B1F"><tspan >短段 N′</tspan></text>
+<text x="150" y="224.74" text-anchor="start" font-size="9" fill="#E07B1F"><tspan >密度 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">δ'&gt;δ</tspan></text>
+<text x="129.33" y="246.86" text-anchor="middle" font-size="10.3" fill="#E07B1F" font-weight="600"><tspan >重标度回长段：</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">δ'=δ+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">δ</tspan><tspan font-size="7.21" dy="-4.33">2</tspan></text>
+<text x="129.33" y="268" text-anchor="middle" font-size="9.3" fill="#6B7280"><tspan >挤短后密度上升，再做傅立叶找大频率</tspan></text>
+<text x="129.33" y="290.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >密度每次至少增 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">δ</tspan><tspan font-size="6.65" dy="-3.99">2</tspan><tspan dy="3.99">，迭代必超 1</tspan></text>
+<text x="129.33" y="312.77" text-anchor="middle" font-size="10.2" fill="#2E9E5B" font-weight="600"><tspan >矛盾 ⇒ A 必含非平凡三项等差</tspan></text></g></g>
+</svg>

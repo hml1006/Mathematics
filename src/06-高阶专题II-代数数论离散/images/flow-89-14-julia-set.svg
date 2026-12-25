@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 419" width="880" height="419" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Julia 集</title>
+<defs>
+<clipPath id="k3fb605_0"><rect x="22" y="86.5" width="258.67" height="319.36" rx="4"/></clipPath>
+<clipPath id="k3fb605_1"><rect x="310.67" y="86.5" width="258.67" height="319.36" rx="4"/></clipPath>
+<clipPath id="k3fb605_2"><rect x="599.33" y="86.5" width="258.67" height="319.36" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Julia 集</text>
+<rect x="14" y="56" width="274.67" height="349.86" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >迭代：f</tspan><tspan font-size="9.1" dy="2.6">c</tspan><tspan dy="-2.6">(z)=z²+c 的轨道</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="349.86" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >集合：有界轨道的起点集 K</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="349.86" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >边界：Julia 集 J(f</tspan><tspan font-size="9.1" dy="2.6">c</tspan><tspan dy="-2.6">)</tspan></text>
+<g clip-path="url(#k3fb605_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >对 f</tspan><tspan font-size="7.07" dy="2.02">c</tspan><tspan dy="-2.02">(z)=z²+c 反复迭代</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.29" text-anchor="middle" font-size="8.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-size="6.02" dy="1.72">n+1</tspan><tspan dy="-1.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-size="6.02" dy="1.72">n</tspan><tspan font-size="6.02" dy="-5.33">2</tspan><tspan dy="3.61" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">c</tspan><tspan >，考察 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-size="6.02" dy="1.72">n</tspan><tspan dy="-1.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan > 是否有界</tspan></text>
+<circle cx="54" cy="112" r="12" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<text x="54" y="113.08" text-anchor="middle" font-size="7.2" fill="#2F6FD0" font-weight="600"><tspan >z0</tspan></text>
+<line x1="69" y1="112" x2="76.8" y2="112" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="80,112 76,110.2 76,113.8" fill="#6B7280"/>
+<circle cx="96" cy="112" r="12" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1"/>
+<text x="96" y="113.08" text-anchor="middle" font-size="7.2" fill="#2E9E5B" font-weight="600"><tspan >z1</tspan></text>
+<line x1="111" y1="112" x2="118.8" y2="112" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="122,112 118,110.2 118,113.8" fill="#6B7280"/>
+<circle cx="138" cy="112" r="12" fill="#fbede0" stroke="#E07B1F" stroke-width="1"/>
+<text x="138" y="113.08" text-anchor="middle" font-size="7.2" fill="#E07B1F" font-weight="600"><tspan >z2</tspan></text>
+<line x1="153" y1="112" x2="160.8" y2="112" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="164,112 160,110.2 160,113.8" fill="#6B7280"/>
+<circle cx="180" cy="112" r="12" fill="#ece6f6" stroke="#7A4FBF" stroke-width="1"/>
+<text x="180" y="113.08" text-anchor="middle" font-size="7.2" fill="#7A4FBF" font-weight="600"><tspan >z3</tspan></text>
+<text x="129.33" y="150.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >从 z₀ 出发不断平方加 c</tspan></text>
+<rect x="8" y="162" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="180.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >轨道有界：|z</tspan><tspan font-size="5.74" dy="1.64">n</tspan><tspan dy="-1.64">| 不变穷大</tspan></text>
+<text x="129.33" y="222.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >参数 c 是复数，决定动力学</tspan></text>
+<text x="129.33" y="245.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >轨道行为可能有序或混沌</tspan></text>
+<text x="129.33" y="267.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Julia 集研究迭代动力学</tspan></text></g></g>
+<g clip-path="url(#k3fb605_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >填充 Julia 集 K(f</tspan><tspan font-size="6.65" dy="1.9">c</tspan><tspan dy="-1.9">)：有界轨道集</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="5.46" dy="1.56">c</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">: </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">f</tspan><tspan font-size="5.46" dy="1.56">c</tspan><tspan font-size="5.46" dy="-4.84">∘ n</tspan><tspan dy="3.28" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">z</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan > 对一切 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan > 有界}</tspan></text>
+<circle cx="129" cy="112" r="56" fill="#f0f5fc" stroke="#2F6FD0" stroke-width="1.1"/>
+<circle cx="129" cy="112" r="42" fill="#f0f8f4" stroke="#2E9E5B" stroke-width="1.1"/>
+<circle cx="129" cy="112" r="28" fill="#fdf6ef" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="129" y="119.4" text-anchor="middle" font-size="8.6" fill="#2F6FD0" font-weight="700"><tspan >K(f</tspan><tspan font-size="6.02" dy="1.72">c</tspan><tspan dy="-1.72">)</tspan></text>
+<text x="129" y="74.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0"><tspan >有界轨道</tspan></text>
+<text x="129.33" y="186.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >使得轨道始终有界的起点全体</tspan></text>
+<rect x="8" y="198" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="216.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >K(f</tspan><tspan font-size="5.67" dy="1.62">c</tspan><tspan dy="-1.62">) 是有界轨道的起点集</tspan></text>
+<text x="129.33" y="258.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >K 是紧集，边界最复杂</tspan></text>
+<text x="129.33" y="280.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >外部点轨道逃逸到无穷</tspan></text>
+<text x="129.33" y="302.88" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >填充 Julia 集是动力学稳定区</tspan></text></g></g>
+<g clip-path="url(#k3fb605_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >Julia 集 J(f</tspan><tspan font-size="7.07" dy="2.02">c</tspan><tspan dy="-2.02">) = ∂K(f</tspan><tspan font-size="7.07" dy="2.02">c</tspan><tspan dy="-2.02">)</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.24" text-anchor="middle" font-size="8.3" fill="#1F2933" font-weight="600"><tspan >J 是 K 的边界，紧且自相似</tspan></text>
+<polyline points="179,112 180.48,114.84 180.8,117.74 179.78,120.53 177.39,123.01 173.76,124.98 169.18,126.33 164.07,127.04 158.86,127.19 153.99,126.94 149.78,126.55 146.44,126.29 143.98,126.43 142.28,127.17 141.07,128.58 140.04,130.66 138.86,133.24 137.27,136.11 135.1,138.96 132.32,141.51 129,143.5 125.32,144.77 121.48,145.24 117.7,144.95 114.14,144.02 110.89,142.61 107.96,140.9 105.3,139.07 102.84,137.21 100.48,135.37 98.22,133.55 96.07,131.69 94.14,129.73 92.59,127.62 91.6,125.34 91.31,122.93 91.79,120.46 93.01,118.05 94.8,115.79 96.91,113.77 99,112 100.72,110.44 101.78,108.98 101.99,107.46 101.3,105.7 99.85,103.55 97.9,100.91 95.86,97.78 94.14,94.27 93.16,90.57 93.22,86.95 94.48,83.71 96.96,81.13 100.48,79.42 104.75,78.69 109.42,78.92 114.14,79.98 118.59,81.66 122.59,83.65 126.04,85.68 129,87.5 131.59,88.94 133.99,89.93 136.38,90.5 138.86,90.76 141.5,90.87 144.28,91.01 147.1,91.32 149.86,91.9 152.44,92.79 154.78,93.95 156.9,95.32 158.86,96.81 160.81,98.36 162.88,99.91 165.22,101.5 167.88,103.16 170.8,104.98 173.82,107.03 176.66,109.37 179,112" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="129" cy="112" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="129" y="82.71" text-anchor="middle" font-size="7.8" fill="#E07B1F" font-weight="600"><tspan >边界 J(f</tspan><tspan font-size="5.46" dy="1.56">c</tspan><tspan dy="-1.56">)</tspan></text>
+<text x="129.33" y="172.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >c 变化：J 可能连通或碎成 Cantor 集</tspan></text>
+<rect x="8" y="184" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="202.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >Julia 集是迭代的混沌边界</tspan></text>
+<text x="129.33" y="244.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >自相似性来自二次映射</tspan></text>
+<text x="129.33" y="266.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >边界上轨道对初值极度敏感</tspan></text>
+<text x="129.33" y="288.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0" font-weight="600"><tspan >Julia 集连接二次动力系统与分形</tspan></text></g></g>
+</svg>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>分形的定义</title>
+<defs>
+<clipPath id="ke803ba_0"><rect x="22" y="86.5" width="258.67" height="330.07" rx="4"/></clipPath>
+<clipPath id="ke803ba_1"><rect x="310.67" y="86.5" width="258.67" height="330.07" rx="4"/></clipPath>
+<clipPath id="ke803ba_2"><rect x="599.33" y="86.5" width="258.67" height="330.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">分形的定义</text>
+<rect x="14" y="56" width="274.67" height="360.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >现象：自相似，放大后一样</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="360.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：Hausdorff 维数大于拓扑维数</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="360.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >特征：简单规则反复生成</tspan></text>
+<g clip-path="url(#ke803ba_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >分形：局部与整体在某种意义下相似</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >放大局部，看起来仍和原来一样</tspan></text>
+<polygon points="129,62 80.5,146 177.5,146" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<polygon points="129,62 104.75,104 153.25,104" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<polygon points="129,62 116.88,83 141.12,83" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<polygon points="116.88,83 104.75,104 129,104" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<polygon points="141.12,83 129,104 153.25,104" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<polygon points="104.75,104 80.5,146 129,146" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<polygon points="104.75,104 92.63,125 116.88,125" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<polygon points="92.63,125 80.5,146 104.75,146" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<polygon points="116.88,125 104.75,146 129,146" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<polygon points="153.25,104 129,146 177.5,146" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<polygon points="153.25,104 141.12,125 165.37,125" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<polygon points="141.12,125 129,146 153.25,146" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<polygon points="165.37,125 153.25,146 177.5,146" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<text x="129.33" y="186.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >Sierpiński 三角：局部与整体相似</tspan></text>
+<rect x="8" y="198" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="216.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >自相似：细节在所有尺度重复</tspan></text>
+<text x="129.33" y="258.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >放大后仍见同样的结构</tspan></text>
+<text x="129.33" y="281.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >简单规则生成复杂图形</tspan></text>
+<text x="129.33" y="303.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >自相似是分形的第一特征</tspan></text></g></g>
+<g clip-path="url(#ke803ba_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >Mandelbrot 定义：维数比较</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="44.29" text-anchor="middle" font-size="8.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-size="6.02" dy="1.72">H</tspan><tspan dy="-1.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">&gt;</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">dim</tspan><tspan font-size="6.02" dy="1.72">top</tspan><tspan dy="-1.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">⇒ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan > 是分形</tspan></text>
+<text x="48" y="82.88" text-anchor="start" font-size="8" fill="#6B7280"><tspan >拓扑维数</tspan></text>
+<rect x="48" y="88" width="50" height="16" rx="4" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1"/>
+<text x="73" y="97.2" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >1</tspan></text>
+<text x="48" y="124.88" text-anchor="start" font-size="8" fill="#6B7280"><tspan >Hausdorff 维数</tspan></text>
+<rect x="48" y="130" width="112" height="16" rx="4" fill="#fbede0" stroke="#E07B1F" stroke-width="1"/>
+<text x="104" y="139.2" text-anchor="middle" font-size="8" fill="#E07B1F" font-weight="600"><tspan >1.26</tspan></text>
+<text x="129.33" y="172.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >Hausdorff 维数严格大于拓扑维数</tspan></text>
+<rect x="8" y="184" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="202.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >分形的维数通常不是整数</tspan></text>
+<text x="129.33" y="244.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >维数可非整数：1.26、1.58…</tspan></text>
+<text x="129.33" y="267.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >分数维度量“粗糙程度”</tspan></text>
+<text x="129.33" y="289.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Mandelbrot 定义强调维数差</tspan></text></g></g>
+<g clip-path="url(#ke803ba_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >特征：简单规则反复生成</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >从简单规则出发不断重复</tspan></text>
+<rect x="24" y="78" width="48" height="30" rx="5" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1"/>
+<text x="48" y="94.08" text-anchor="middle" font-size="7.2" fill="#2F6FD0" font-weight="600"><tspan >规则 1</tspan></text>
+<line x1="74" y1="93" x2="76.8" y2="93" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="80,93 76,91.2 76,94.8" fill="#6B7280"/>
+<rect x="84" y="78" width="48" height="30" rx="5" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1"/>
+<text x="108" y="94.08" text-anchor="middle" font-size="7.2" fill="#2E9E5B" font-weight="600"><tspan >重复 n 次</tspan></text>
+<line x1="134" y1="93" x2="136.8" y2="93" stroke="#6B7280" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="140,93 136,91.2 136,94.8" fill="#6B7280"/>
+<rect x="144" y="78" width="48" height="30" rx="5" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1"/>
+<text x="168" y="94.08" text-anchor="middle" font-size="7.2" fill="#E07B1F" font-weight="600"><tspan >极限图形</tspan></text>
+<text x="129.33" y="134.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >Koch 雪花、Julia 集都由简单规则生成</tspan></text>
+<rect x="40" y="144" width="178" height="46" rx="6" fill="#fcf2e9" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="129" y="165.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >细节在任何尺度都不消失</tspan></text>
+<text x="129" y="182.88" text-anchor="middle" font-size="8" fill="#E07B1F"><tspan >维数通常不是整数</tspan></text>
+<rect x="8" y="208" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="226.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >分形 = 自相似 + 分数维 + 简单生成</tspan></text>
+<text x="129.33" y="269.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >迭代规则造就无限细节</tspan></text>
+<text x="129.33" y="290.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >分形在自然界与动力系统中常见</tspan></text>
+<text x="129.33" y="313.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >分形几何刻画复杂与粗糙</tspan></text></g></g>
+</svg>

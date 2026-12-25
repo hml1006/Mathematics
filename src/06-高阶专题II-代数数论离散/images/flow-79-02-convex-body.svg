@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 422" width="880" height="422" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>凸体</title>
+<defs>
+<clipPath id="k9ee54a_0"><rect x="22" y="86.5" width="258.67" height="322.48" rx="4"/></clipPath>
+<clipPath id="k9ee54a_1"><rect x="310.67" y="86.5" width="258.67" height="322.48" rx="4"/></clipPath>
+<clipPath id="k9ee54a_2"><rect x="599.33" y="86.5" width="258.67" height="322.48" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">凸体</text>
+<rect x="14" y="56" width="274.67" height="352.98" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：有界、凸、闭、内部非空</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="352.98" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >凸性：任意两点连线仍在体内</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="352.98" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >对称：x∈K 蕴含 −x∈K</tspan></text>
+<g clip-path="url(#k9ee54a_0)"><g transform="translate(22 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >凸体的四个条件</tspan></text>
+<text x="129.33" y="39.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >闭 + 有界 + 凸 + 内部非空</tspan></text>
+<rect x="42" y="46" width="174" height="96" rx="6" fill="none" stroke="#6B7280" stroke-width="1" stroke-dasharray="4 3"/>
+<ellipse cx="129" cy="94" rx="72" ry="36" fill="#d9eee1" stroke="#2E9E5B" stroke-width="1.8"/>
+<circle cx="112" cy="94" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="156" y="95.42" text-anchor="start" font-size="9.5" fill="#1F2933"><tspan >内部非空</tspan></text>
+<text x="129.33" y="160.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >有界：落在有限虚线框内</tspan></text>
+<text x="129.33" y="182.6" text-anchor="middle" font-size="10" fill="#2F6FD0"><tspan >闭：包含整条边界</tspan></text>
+<text x="129.33" y="204.6" text-anchor="middle" font-size="10" fill="#E07B1F"><tspan >非空内部：能放进一个小圆盘</tspan></text>
+<rect x="18" y="222" width="222" height="36" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="241.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan >有界 + 凸 + 闭 + 内部非空</tspan></text>
+<text x="129.33" y="285.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >四个条件缺一不可</tspan></text></g></g>
+<g clip-path="url(#k9ee54a_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >凸性：任两点连线全在 K 内</tspan></text>
+<text x="64" y="45.46" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="600"><tspan >凸集</tspan></text>
+<text x="192" y="45.46" text-anchor="middle" font-size="11" fill="#D14343" font-weight="600"><tspan >有凹陷：非凸</tspan></text>
+<ellipse cx="64" cy="96" rx="48" ry="34" fill="#d9eee1" stroke="#2E9E5B" stroke-width="1.6"/>
+<circle cx="26" cy="108" r="4.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="102" cy="84" r="4.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<line x1="26" y1="108" x2="102" y2="84" stroke="#2E9E5B" stroke-width="1.8" stroke-linecap="round"/>
+<text x="24" y="127.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan></text>
+<text x="106" y="87.03" text-anchor="middle" font-size="10.5" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan></text>
+<polygon points="148,62 168,62 168,104 216,104 216,62 236,62 236,130 148,130" fill="#f8e3e3" stroke="#D14343" stroke-width="1.5"/>
+<circle cx="158" cy="76" r="4.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<circle cx="226" cy="76" r="4.5" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<line x1="158" y1="76" x2="226" y2="76" stroke="#D14343" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="158" y="68.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan></text>
+<text x="230" y="68.6" text-anchor="middle" font-size="10" fill="#1F2933"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">D</tspan></text>
+<text x="64" y="156.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >任取 A、B，线段都在内</tspan></text>
+<text x="192" y="156.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >线段穿出体外</tspan></text>
+<rect x="10" y="174" width="238" height="44" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="189.84" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >对任意 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan></text>
+<text x="129" y="205.46" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >整条线段 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">[</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">]⊂ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">K</tspan></text>
+<text x="129.33" y="247.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >没有凹陷、没有空洞</tspan></text>
+<text x="129.33" y="271.46" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="600"><tspan >凸性 = 线段封闭性</tspan></text>
+<text x="129.33" y="295.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >这是凸体最核心的性质</tspan></text></g></g>
+<g clip-path="url(#k9ee54a_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="11.46" text-anchor="middle" font-size="11" fill="#6B7280"><tspan >中心对称：x ∈ K 蕴含 −x ∈ K</tspan></text>
+<line x1="24" y1="102" x2="234" y2="102" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="129" y1="40" x2="129" y2="164" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<ellipse cx="129" cy="102" rx="70" ry="42" fill="#e0e9f8" stroke="#2F6FD0" stroke-width="1.6"/>
+<line x1="88" y1="126" x2="170" y2="78" stroke="#E07B1F" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="170" cy="78" r="4.5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="88" cy="126" r="4.5" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="129" cy="102" r="4" fill="#1F2933" stroke="none" stroke-width="1.2"/>
+<text x="178" y="83.46" text-anchor="start" font-size="11" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<text x="80" y="139.46" text-anchor="end" font-size="11" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan></text>
+<text x="137" y="114.6" text-anchor="start" font-size="10" fill="#6B7280"><tspan >0</tspan></text>
+<circle cx="50" cy="190" r="20" fill="#d9eee1" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="103" y="174" width="52" height="32" rx="3" fill="#f9e7d7" stroke="#E07B1F" stroke-width="1.4"/>
+<ellipse cx="208" cy="190" rx="26" ry="16" fill="#e7dff3" stroke="#7A4FBF" stroke-width="1.4"/>
+<text x="50" y="232.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >圆盘</tspan></text>
+<text x="129" y="232.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >方盒</tspan></text>
+<text x="208" y="232.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >椭圆</tspan></text>
+<rect x="16" y="246" width="226" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="264.57" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan >关于原点对称的典型凸体</tspan></text>
+<text x="129.33" y="304.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >对称性让数论估计更方便</tspan></text></g></g>
+</svg>

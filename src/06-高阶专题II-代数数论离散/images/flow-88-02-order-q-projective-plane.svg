@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 434" width="880" height="434" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>阶为 q 的射影平面</title>
+<defs>
+<clipPath id="k104d1a_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k104d1a_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="k104d1a_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">阶为 q 的射影平面</text>
+<rect x="14" y="56" width="274.67" height="364.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定阶：每条线有 q+1 个点</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="364.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >计数：点数 = 线数 = q²+q+1</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="364.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >示例：Fano 平面与 q=3</tspan></text>
+<g clip-path="url(#k104d1a_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >每条线上有 q+1 个点 ⇒ 阶为 q</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >每条线 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1</tspan><tspan > 个点，每个点 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1</tspan><tspan > 条线</tspan></text>
+<line x1="34" y1="104" x2="210" y2="104" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="56" cy="104" r="5.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="56" y="126.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >1</tspan></text>
+<circle cx="96" cy="104" r="5.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="96" y="126.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >2</tspan></text>
+<circle cx="136" cy="104" r="5.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="136" y="126.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >3</tspan></text>
+<circle cx="176" cy="104" r="5.2" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="176" y="126.54" text-anchor="middle" font-size="7.6" fill="#6B7280"><tspan >4</tspan></text>
+<text x="129.33" y="94.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >q=3 时一条线上的 4 个点</tspan></text>
+<text x="129.33" y="155.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >一条线含 q+1 个点定出阶 q</tspan></text>
+<rect x="8" y="166" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="184.25" text-anchor="middle" font-size="8.3" fill="#1F2933" font-weight="600"><tspan >阶 q：每条线 q+1 个点</tspan></text>
+<text x="129.33" y="226.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >q 是射影平面的大小参数</tspan></text>
+<text x="129.33" y="249.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >每条线大小相同：q+1</tspan></text>
+<text x="129.33" y="271.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >q 决定了整个平面的规模</tspan></text></g></g>
+<g clip-path="url(#k104d1a_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >阶 q 平面的点数与线数</tspan></text>
+<rect x="4" y="24" width="250" height="38" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="38.3" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">v</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-size="5.88" dy="-3.53">2</tspan><tspan dy="3.53" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1</tspan></text>
+<text x="129" y="50.22" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan >每点过 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1</tspan><tspan > 条线，每线含 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">+1</tspan><tspan > 点</tspan></text>
+<rect x="16" y="74" width="226" height="26" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="42" y="88.2" text-anchor="middle" font-size="8" fill="#2F6FD0" font-weight="600"><tspan >点数 v</tspan></text>
+<text x="156" y="88.26" text-anchor="start" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >q²+q+1</tspan></text>
+<rect x="16" y="108" width="226" height="26" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="42" y="122.2" text-anchor="middle" font-size="8" fill="#E07B1F" font-weight="600"><tspan >线数 b</tspan></text>
+<text x="156" y="122.26" text-anchor="start" font-size="8.4" fill="#E07B1F" font-weight="600"><tspan >q²+q+1</tspan></text>
+<rect x="16" y="142" width="226" height="26" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="42" y="156.2" text-anchor="middle" font-size="8" fill="#2E9E5B" font-weight="600"><tspan >每点线数</tspan></text>
+<text x="156" y="156.26" text-anchor="start" font-size="8.4" fill="#2E9E5B" font-weight="600"><tspan >q+1</tspan></text>
+<rect x="16" y="176" width="226" height="26" rx="5" fill="#f4f1fa" stroke="#7A4FBF" stroke-width="1"/>
+<text x="42" y="190.2" text-anchor="middle" font-size="8" fill="#7A4FBF" font-weight="600"><tspan >每线点数</tspan></text>
+<text x="156" y="190.26" text-anchor="start" font-size="8.4" fill="#7A4FBF" font-weight="600"><tspan >q+1</tspan></text>
+<text x="129.33" y="200.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >对偶给出点线数量相等</tspan></text>
+<rect x="8" y="212" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="230.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan >v = b = q²+q+1</tspan></text>
+<text x="129.33" y="272.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >每条线恰好含 q+1 个点</tspan></text>
+<text x="129.33" y="294.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >每个点恰好落在 q+1 条线上</tspan></text>
+<text x="129.33" y="317.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >计数由关联关系推出</tspan></text></g></g>
+<g clip-path="url(#k104d1a_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >示例：q=2 的 Fano 平面</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=2</tspan><tspan >：7 个点、7 条线、每线 3 点</tspan></text>
+<line x1="129" y1="72" x2="74" y2="104" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="74" y1="104" x2="184" y2="104" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="129" y1="72" x2="62" y2="152" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="62" y1="152" x2="196" y2="152" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="129" y1="72" x2="129" y2="140" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="129" y1="140" x2="129" y2="172" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="74" y1="104" x2="62" y2="152" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="62" y1="152" x2="129" y2="140" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="74" y1="104" x2="196" y2="152" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="196" y1="152" x2="129" y2="172" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="184" y1="104" x2="62" y2="152" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="62" y1="152" x2="129" y2="172" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="184" y1="104" x2="196" y2="152" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<line x1="196" y1="152" x2="129" y2="140" stroke="#97b7e8" stroke-width="1" stroke-linecap="round"/>
+<circle cx="129" cy="72" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="135" y="70.02" text-anchor="middle" font-size="7" fill="#E07B1F" font-weight="600"><tspan >1</tspan></text>
+<circle cx="74" cy="104" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="80" y="102.02" text-anchor="middle" font-size="7" fill="#E07B1F" font-weight="600"><tspan >2</tspan></text>
+<circle cx="184" cy="104" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="190" y="102.02" text-anchor="middle" font-size="7" fill="#E07B1F" font-weight="600"><tspan >3</tspan></text>
+<circle cx="62" cy="152" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="68" y="150.02" text-anchor="middle" font-size="7" fill="#E07B1F" font-weight="600"><tspan >4</tspan></text>
+<circle cx="196" cy="152" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="202" y="150.02" text-anchor="middle" font-size="7" fill="#E07B1F" font-weight="600"><tspan >5</tspan></text>
+<circle cx="129" cy="140" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="135" y="138.02" text-anchor="middle" font-size="7" fill="#E07B1F" font-weight="600"><tspan >6</tspan></text>
+<circle cx="129" cy="172" r="4.6" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="135" y="170.02" text-anchor="middle" font-size="7" fill="#E07B1F" font-weight="600"><tspan >7</tspan></text>
+<text x="129.33" y="196.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >Fano 平面：7 点、7 线</tspan></text>
+<rect x="8" y="208" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="226.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >q=2：7 点 7 线；q=3：13 点</tspan></text>
+<text x="129.33" y="269.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >q=3 时 q²+q+1=13</tspan></text>
+<text x="129.33" y="290.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >阶 q 平面存在于 q 为素数幂时</tspan></text>
+<text x="129.33" y="313.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >计数公式是射影平面基本盘</tspan></text></g></g>
+</svg>

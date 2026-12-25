@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 439" width="880" height="439" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Ramanujan图</title>
+<defs>
+<clipPath id="kfae446_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kfae446_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kfae446_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Ramanujan图</text>
+<text x="864" y="31" text-anchor="end" font-size="12.5" fill="#6B7280">Ramanujan Graphs</text>
+<rect x="14" y="56" width="274.67" height="369.28" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >背景：λ₂ 有理论下界</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="369.28" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：非主特征值的界</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="369.28" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：最优展开图</tspan></text>
+<g clip-path="url(#kfae446_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.94" text-anchor="middle" font-size="10.4" fill="#6B7280"><tspan >背景：λ₂ 不能低于 2√(d−1)</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.44" text-anchor="middle" font-size="9.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">λ</tspan><tspan font-size="6.72" dy="1.92">2</tspan><tspan dy="-1.92" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">≥2√(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1)</tspan><tspan >（</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">→∞</tspan><tspan > 下界）</tspan></text>
+<rect x="40" y="108" width="136" height="24" rx="3" fill="#fbf0f0" stroke="none" stroke-width="1.2"/>
+<line x1="36" y1="120" x2="232" y2="120" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="176" y1="88" x2="176" y2="150" stroke="#2F6FD0" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="170" y1="98" x2="134" y2="98" stroke="#D14343" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="130,98 135,100.25 135,95.75" fill="#D14343"/>
+<text x="150" y="89.4" text-anchor="middle" font-size="8.6" fill="#D14343" font-weight="600"><tspan >λ₂ 不能更低</tspan></text>
+<circle cx="210" cy="120" r="5.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="238" y="107.57" text-anchor="end" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">λ</tspan><tspan font-size="6.16" dy="1.76">1</tspan><tspan dy="-1.76" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan></text>
+<circle cx="182.12" cy="120" r="4.6" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="60.4" cy="120" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="84.2" cy="120" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="108" cy="120" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="131.8" cy="120" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="40" y="137.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan >0</tspan></text>
+<text x="176" y="137.57" text-anchor="middle" font-size="8.8" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2√(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1)</tspan></text>
+<text x="129.33" y="175.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >除 λ₁=d 外，λ₂ 被 2√(d−1) 托底</tspan></text>
+<rect x="8" y="186" width="242" height="34" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="129" y="204.39" text-anchor="middle" font-size="9.3" fill="#1F2933" font-weight="600"><tspan >想压低 λ₂？下界挡在这里</tspan></text>
+<text x="129.33" y="245.91" text-anchor="middle" font-size="9.2" fill="#E07B1F" font-weight="600"><tspan >2√(d−1) 是第二特征值的最优极限</tspan></text>
+<text x="129.33" y="267.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >所以谱隙至多 d−2√(d−1)</tspan></text>
+<text x="129.33" y="289.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >能否达到这个下界？这就是 Ramanujan 图</tspan></text>
+<text x="129.33" y="311.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="600"><tspan >Alon–Boppana 下界</tspan></text></g></g>
+<g clip-path="url(#kfae446_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >定义：除 λ₁=d 外，谱全落在区间内</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.47" text-anchor="middle" font-size="9.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|λ|≤2√(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1)</tspan><tspan >（所有 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">λ≠ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan >）</tspan></text>
+<rect x="54.37" y="110" width="156.57" height="24" rx="3" fill="#e2f1e8" stroke="none" stroke-width="1.2"/>
+<line x1="36" y1="122" x2="232" y2="122" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="132.66" y1="88" x2="132.66" y2="154" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="54.37" y1="94" x2="54.37" y2="150" stroke="#2E9E5B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="210.95" y1="94" x2="210.95" y2="150" stroke="#2E9E5B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="223.06" cy="122" r="5.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="223.06" y="85.57" text-anchor="end" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">λ</tspan><tspan font-size="6.16" dy="1.76">1</tspan><tspan dy="-1.76" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=4</tspan></text>
+<circle cx="60.34" cy="122" r="4.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="89.72" cy="122" r="4.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="119.1" cy="122" r="4.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="148.48" cy="122" r="4.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="177.86" cy="122" r="4.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="202.72" cy="122" r="4.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="132.66" y="139.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan >0</tspan></text>
+<text x="54.37" y="139.31" text-anchor="middle" font-size="8.5" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-2√(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1)</tspan></text>
+<text x="210.95" y="139.31" text-anchor="middle" font-size="8.5" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2√(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1)</tspan></text>
+<text x="129.33" y="175.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >d=4 示意：2√3 ≈ 3.46 &lt; 4</tspan></text>
+<rect x="8" y="186" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="204.36" text-anchor="middle" font-size="9.1" fill="#1F2933" font-weight="600"><tspan >主特征值 d 单独例外，其余全在带内</tspan></text>
+<text x="129.33" y="245.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >带内特征值可正可负，但绝不能越界</tspan></text>
+<text x="129.33" y="267.83" text-anchor="middle" font-size="9.1" fill="#E07B1F" font-weight="600"><tspan >满足此界的 d-正则图叫 Ramanujan 图</tspan></text>
+<text x="129.33" y="289.65" text-anchor="middle" font-size="8.9" fill="#6B7280"><tspan >它同时压小最大与最负的非主特征值</tspan></text>
+<text x="129.33" y="311.83" text-anchor="middle" font-size="9.1" fill="#2F6FD0" font-weight="600"><tspan >Ramanujan 图 = 谱最优的稀疏图</tspan></text></g></g>
+<g clip-path="url(#kfae446_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >结论：Ramanujan 图是最优展开图</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.44" text-anchor="middle" font-size="9.6" fill="#1F2933" font-weight="600"><tspan >谱间隙推到理论极限 d−2√(d−1)</tspan></text>
+<rect x="176" y="103" width="34" height="22" rx="3" fill="#f9e5d2" stroke="none" stroke-width="1.2"/>
+<line x1="36" y1="114" x2="228" y2="114" stroke="#1F2933" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="210" cy="114" r="5.8" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="176" cy="114" r="5.4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="121.6" cy="114" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="145.4" cy="114" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="162.4" cy="114" r="4" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<line x1="178" y1="96" x2="188.8" y2="96" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="192,96 188,94.2 188,97.8" fill="#E07B1F"/>
+<line x1="208" y1="96" x2="197.2" y2="96" stroke="#E07B1F" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="194,96 198,97.8 198,94.2" fill="#E07B1F"/>
+<text x="178" y="87.74" text-anchor="middle" font-size="9" fill="#E07B1F" font-weight="600"><tspan >谱隙 1</tspan></text>
+<text x="240" y="73.57" text-anchor="end" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">λ</tspan><tspan font-size="6.16" dy="1.76">1</tspan><tspan dy="-1.76" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=5</tspan></text>
+<text x="40" y="131.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan >0</tspan></text>
+<text x="176" y="131.4" text-anchor="middle" font-size="8.6" fill="#2F6FD0" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">2√(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1)=4</tspan></text>
+<text x="129.33" y="159.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >d=5：谱隙被推到上限，λ₂ 无法更小</tspan></text>
+<rect x="8" y="172" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="190.39" text-anchor="middle" font-size="9.3" fill="#1F2933" font-weight="600"><tspan >Ramanujan 图达到下界：最优展开</tspan></text>
+<text x="129.33" y="231.83" text-anchor="middle" font-size="9.1" fill="#6B7280"><tspan >稀疏（d 固定）却拥有最强混合</tspan></text>
+<rect x="8" y="244" width="242" height="34" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="262.39" text-anchor="middle" font-size="9.3" fill="#1F2933" font-weight="600"><tspan >谱间隙最大 ⇒ 扩张最快</tspan></text>
+<text x="129.33" y="303.91" text-anchor="middle" font-size="9.2" fill="#2F6FD0" font-weight="600"><tspan >把谱与扩张同时做到极致</tspan></text>
+<text x="129.33" y="321.74" text-anchor="middle" font-size="9" fill="#6B7280"><tspan >Ramanujan 图是最优展开图的代名词</tspan></text></g></g>
+</svg>

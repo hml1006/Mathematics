@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 422" width="880" height="422" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Svarc-Milnor 引理</title>
+<defs>
+<clipPath id="k7b5608_0"><rect x="22" y="86.5" width="258.67" height="321.5" rx="4"/></clipPath>
+<clipPath id="k7b5608_1"><rect x="310.67" y="86.5" width="258.67" height="321.5" rx="4"/></clipPath>
+<clipPath id="k7b5608_2"><rect x="599.33" y="86.5" width="258.67" height="321.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Svarc-Milnor 引理</text>
+<rect x="14" y="56" width="274.67" height="352" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >条件：拟等距、真不连续、紧商空间</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="352" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >生成：半径 3R 内的群元素生成 G</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="352" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >结论：轨道映射是拟等距嵌入</tspan></text>
+<g clip-path="url(#k7b5608_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >群 G 规整作用在良好空间 X 上</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >拟等距作用 + 真不连续 + 商 X/G 紧</tspan></text>
+<rect x="20" y="74" width="218" height="26" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="60" y="88.23" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >测地</tspan></text>
+<text x="108" y="88.2" text-anchor="start" font-size="8" fill="#2F6FD0"><tspan >有最短路径</tspan></text>
+<rect x="20" y="108" width="218" height="26" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="60" y="122.23" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >固有</tspan></text>
+<text x="108" y="122.2" text-anchor="start" font-size="8" fill="#2E9E5B"><tspan >闭球紧</tspan></text>
+<rect x="20" y="142" width="218" height="26" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="60" y="156.23" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >拟测地</tspan></text>
+<text x="108" y="156.2" text-anchor="start" font-size="8" fill="#E07B1F"><tspan >粗保距离</tspan></text>
+<text x="129.33" y="202.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >X 是良好几何空间，G 作用规整</tspan></text>
+<rect x="8" y="214" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="232.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >商 X/G 紧：基本域有界</tspan></text>
+<text x="129.33" y="274.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >作用像铺瓷砖覆盖整个 X</tspan></text>
+<text x="129.33" y="297.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >轨道点分布足够均匀</tspan></text></g></g>
+<g clip-path="url(#k7b5608_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >半径 3R 内的群元素生成 G</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.29" text-anchor="middle" font-size="8.6" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">S</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan >{</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">:</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="6.02" dy="1.72">0</tspan><tspan dy="-1.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">gx</tspan><tspan font-size="6.02" dy="1.72">0</tspan><tspan dy="-1.72" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤3</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">R</tspan><tspan >}</tspan></text>
+<circle cx="116" cy="116" r="48" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1" fill-opacity="0.35" stroke-dasharray="4 3"/>
+<circle cx="116" cy="116" r="5.4" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<text x="116" y="111.05" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >x₀</tspan></text>
+<circle cx="154" cy="96" r="4.8" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="152" cy="138" r="4.8" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="78" cy="132" r="4.8" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<circle cx="120" cy="162" r="4.8" fill="#2E9E5B" stroke="none" stroke-width="1.2"/>
+<text x="176" y="106.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >g x₀</tspan></text>
+<text x="176" y="120.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >在 3R 内</tspan></text>
+<text x="129.33" y="188.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >沿测地线分段找到不超过 3R 的步</tspan></text>
+<rect x="8" y="200" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="218.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >S 中的元素生成整个群 G</tspan></text>
+<text x="129.33" y="260.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >把长测地线切成长度 3R 的小段</tspan></text>
+<text x="129.33" y="283.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >每段对应一个生成元</tspan></text>
+<text x="129.33" y="304.97" text-anchor="middle" font-size="8.1" fill="#2F6FD0" font-weight="600"><tspan >有限生成性由紧商空间保证</tspan></text></g></g>
+<g clip-path="url(#k7b5608_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.34" text-anchor="middle" font-size="9.7" fill="#6B7280"><tspan >轨道映射 g ↦ g x₀ 是拟等距嵌入</tspan></text>
+<rect x="4" y="24" width="250" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="43.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">1/3</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">Rd</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.46" dy="1.56">0</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">gx</tspan><tspan font-size="5.46" dy="1.56">0</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤ℓ</tspan><tspan font-size="5.46" dy="1.56">S</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">g</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≤ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">C</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="5.46" dy="1.56">0</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">gx</tspan><tspan font-size="5.46" dy="1.56">0</tspan><tspan dy="-1.56" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan></text>
+<text x="129.33" y="80.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >左不等式：每步至多走 3R</tspan></text>
+<text x="129.33" y="100.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >右不等式：沿测地线分段生成</tspan></text>
+<rect x="8" y="114" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="132.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >轨道映射双向控制距离</tspan></text>
+<text x="129.33" y="175.31" text-anchor="middle" font-size="8.5" fill="#E07B1F" font-weight="600"><tspan >因此 G 与 X 拟等距等价</tspan></text>
+<rect x="8" y="186" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="204.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >群 ≈QI 空间：Svarc-Milnor 引理</tspan></text>
+<text x="129.33" y="246.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >几何地看：群是空间的粗模型</tspan></text>
+<text x="129.33" y="269.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >可把群问题化为空间问题</tspan></text>
+<text x="129.33" y="291.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Svarc-Milnor 是几何群论的桥</tspan></text></g></g>
+</svg>

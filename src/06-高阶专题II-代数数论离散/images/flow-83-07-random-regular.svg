@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 439" width="880" height="439" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>随机正则图</title>
+<defs>
+<clipPath id="kc3cf4c_0"><rect x="22" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kc3cf4c_1"><rect x="310.67" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+<clipPath id="kc3cf4c_2"><rect x="599.33" y="86.5" width="258.67" height="331.5" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">随机正则图</text>
+<rect x="14" y="56" width="274.67" height="369.14" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定义：d-正则简单图上均匀随机</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="369.14" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >配置模型：半名片随机配对</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="369.14" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >性质：度数固定，结构随 d 剧变</tspan></text>
+<g clip-path="url(#kc3cf4c_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.26" text-anchor="middle" font-size="9.6" fill="#6B7280"><tspan >定义：在所有 d-正则简单图上均匀随机</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.32" text-anchor="middle" font-size="8.8" fill="#1F2933" font-weight="600"><tspan >每种 d-正则简单图被选中的概率相同</tspan></text>
+<rect x="18" y="66" width="102" height="106" rx="6" fill="#FFFFFF" stroke="#a8c3eb" stroke-width="1.1"/>
+<rect x="134" y="66" width="102" height="106" rx="6" fill="#FFFFFF" stroke="#a8c3eb" stroke-width="1.1"/>
+<line x1="44" y1="92" x2="88" y2="92" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="44" y1="92" x2="88" y2="118" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="44" y1="92" x2="88" y2="144" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="44" y1="118" x2="88" y2="92" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="44" y1="118" x2="88" y2="118" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="44" y1="118" x2="88" y2="144" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="44" y1="144" x2="88" y2="92" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="44" y1="144" x2="88" y2="118" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="44" y1="144" x2="88" y2="144" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<circle cx="44" cy="92" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="44" cy="118" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="44" cy="144" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="88" cy="92" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="88" cy="118" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="88" cy="144" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="69" y="167.22" text-anchor="middle" font-size="8.4" fill="#6B7280"><tspan >K₃,₃</tspan></text>
+<line x1="185" y1="84" x2="214.44" y2="135" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="185" y1="100" x2="200.59" y2="127" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="185" y1="84" x2="185" y2="100" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="214.44" y1="135" x2="155.56" y2="135" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="200.59" y1="127" x2="169.41" y2="127" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="214.44" y1="135" x2="200.59" y2="127" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="155.56" y1="135" x2="185" y2="84" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="169.41" y1="127" x2="185" y2="100" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<line x1="155.56" y1="135" x2="169.41" y2="127" stroke="#bcd1f0" stroke-width="1" stroke-linecap="round"/>
+<circle cx="185" cy="84" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="214.44" cy="135" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="155.56" cy="135" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="185" cy="100" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="200.59" cy="127" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="169.41" cy="127" r="4.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="185" y="167.22" text-anchor="middle" font-size="8.4" fill="#6B7280"><tspan >三棱柱</tspan></text>
+<text x="129.33" y="191.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan >同一 (n,d)=(6,3) 下的两个 3-正则图</tspan></text>
+<text x="129.33" y="209.48" text-anchor="middle" font-size="8.7" fill="#6B7280"><tspan >每个图机会相同：等概率抽取</tspan></text>
+<rect x="8" y="220" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="238.32" text-anchor="middle" font-size="8.8" fill="#1F2933" font-weight="600"><tspan >固定度数，只让“接法”随机</tspan></text>
+<text x="129.33" y="279.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >存在性要求 nd 为偶数</tspan></text>
+<text x="129.33" y="301.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >d=2 时只能是若干环的并</tspan></text>
+<text x="129.33" y="321.65" text-anchor="middle" font-size="8.9" fill="#2F6FD0" font-weight="600"><tspan >随机正则图：度定、结构随机</tspan></text></g></g>
+<g clip-path="url(#kc3cf4c_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >配置模型：d 张半名片随机配对</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.29" text-anchor="middle" font-size="8.6" fill="#1F2933" font-weight="600"><tspan >每顶点发出 d 张半名片，全部两两配对成边</tspan></text>
+<line x1="74" y1="98" x2="48" y2="78" stroke="#a8c3eb" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="74" y1="98" x2="48" y2="118" stroke="#a8c3eb" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="184" y1="98" x2="210" y2="78" stroke="#a8c3eb" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="184" y1="98" x2="210" y2="118" stroke="#a8c3eb" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="184" y1="162" x2="210" y2="182" stroke="#a8c3eb" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="184" y1="162" x2="210" y2="142" stroke="#a8c3eb" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="74" y1="162" x2="48" y2="182" stroke="#a8c3eb" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="74" y1="162" x2="48" y2="142" stroke="#a8c3eb" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="48" y1="78" x2="210" y2="78" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="210" y1="118" x2="210" y2="142" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="210" y1="182" x2="48" y2="182" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="48" y1="142" x2="48" y2="118" stroke="#E07B1F" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="48" cy="78" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="48" cy="118" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="210" cy="78" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="210" cy="118" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="210" cy="182" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="210" cy="142" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="48" cy="182" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="48" cy="142" r="5" fill="#E07B1F" stroke="none" stroke-width="1.2"/>
+<circle cx="74" cy="98" r="14" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="74" y="99.41" text-anchor="middle" font-size="9.4" fill="#2F6FD0" font-weight="700"><tspan >1</tspan></text>
+<circle cx="184" cy="98" r="14" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="184" y="99.41" text-anchor="middle" font-size="9.4" fill="#2F6FD0" font-weight="700"><tspan >2</tspan></text>
+<circle cx="184" cy="162" r="14" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="184" y="163.41" text-anchor="middle" font-size="9.4" fill="#2F6FD0" font-weight="700"><tspan >3</tspan></text>
+<circle cx="74" cy="162" r="14" fill="#dee8f7" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="74" y="163.41" text-anchor="middle" font-size="9.4" fill="#2F6FD0" font-weight="700"><tspan >4</tspan></text>
+<text x="129.33" y="211.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan >每点 2 张半名片 → 共 8 张 → 配对成 4 条边</tspan></text>
+<text x="129.33" y="229.4" text-anchor="middle" font-size="8.6" fill="#6B7280"><tspan >配对可能出重边或自环，需要筛选或重抽</tspan></text>
+<rect x="8" y="240" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="258.32" text-anchor="middle" font-size="8.8" fill="#1F2933" font-weight="600"><tspan >配对完成后每点度数恰为 d</tspan></text>
+<text x="129.33" y="299.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >配置模型是随机正则图的概率引擎</tspan></text>
+<text x="129.33" y="319.57" text-anchor="middle" font-size="8.8" fill="#2F6FD0" font-weight="600"><tspan >修掉坏配对近似得到均匀分布</tspan></text></g></g>
+<g clip-path="url(#kc3cf4c_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.51" text-anchor="middle" font-size="9.9" fill="#6B7280"><tspan >性质：度数固定后，结构随 d 剧变</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.28" text-anchor="middle" font-size="8.5" fill="#1F2933" font-weight="600"><tspan >度数全等于 d，但连通/直径/染色由 d 主导</tspan></text>
+<rect x="8" y="68" width="242" height="44" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<rect x="14" y="76" width="52" height="28" rx="5" fill="#d5e2f6" stroke="#2F6FD0" stroke-width="1"/>
+<text x="40" y="91.32" text-anchor="middle" font-size="8.8" fill="#2F6FD0" font-weight="700"><tspan >连通性</tspan></text>
+<text x="74" y="90.14" text-anchor="start" font-size="8.3" fill="#2F6FD0"><tspan >d=2 可断成小环；d≥3 几乎必然连通</tspan></text>
+<rect x="8" y="120" width="242" height="44" rx="6" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<rect x="14" y="128" width="52" height="28" rx="5" fill="#d5ecde" stroke="#2E9E5B" stroke-width="1"/>
+<text x="40" y="143.32" text-anchor="middle" font-size="8.8" fill="#2E9E5B" font-weight="700"><tspan >直径</tspan></text>
+<text x="74" y="142.14" text-anchor="start" font-size="8.3" fill="#2E9E5B"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∼</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-size="5.81" dy="1.66">d-1</tspan><tspan dy="-1.66" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan >：d 越大，直径越小</tspan></text>
+<rect x="8" y="172" width="242" height="44" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<rect x="14" y="180" width="52" height="28" rx="5" fill="#f9e5d2" stroke="#E07B1F" stroke-width="1"/>
+<text x="40" y="195.32" text-anchor="middle" font-size="8.8" fill="#E07B1F" font-weight="700"><tspan >染色数</tspan></text>
+<text x="74" y="194.14" text-anchor="start" font-size="8.3" fill="#E07B1F"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">∼ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/(2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">log</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif"> </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">d</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)</tspan><tspan >：d 越大，染色数缓升</tspan></text>
+<rect x="8" y="232" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="250.34" text-anchor="middle" font-size="8.9" fill="#1F2933" font-weight="600"><tspan >d 固定后，性质由 d 一家说了算</tspan></text>
+<text x="129.33" y="291.57" text-anchor="middle" font-size="8.8" fill="#6B7280"><tspan >固定 d 后典型行为高度可预测</tspan></text>
+<text x="129.33" y="311.74" text-anchor="middle" font-size="9" fill="#2F6FD0" font-weight="600"><tspan >d 是随机正则图的唯一主参数</tspan></text></g></g>
+</svg>

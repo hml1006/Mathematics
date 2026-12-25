@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 424" width="880" height="424" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>平面扫描</title>
+<defs>
+<clipPath id="k2f2405_0"><rect x="22" y="86.5" width="258.67" height="324.21" rx="4"/></clipPath>
+<clipPath id="k2f2405_1"><rect x="310.67" y="86.5" width="258.67" height="324.21" rx="4"/></clipPath>
+<clipPath id="k2f2405_2"><rect x="599.33" y="86.5" width="258.67" height="324.21" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">平面扫描</text>
+<rect x="14" y="56" width="274.67" height="354.71" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >范式：扫描线从左到右推进</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="354.71" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >事件：扫到关键位置才更新状态</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="354.71" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >意义：二维问题化为一维顺序</tspan></text>
+<g clip-path="url(#k2f2405_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.34" text-anchor="middle" font-size="9.7" fill="#6B7280"><tspan >平面扫描：一条扫描线从左到右移动</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan >维护与扫描线相交的局部几何结构</tspan></text>
+<rect x="20" y="74" width="216" height="90" rx="5" fill="none" stroke="#E5E7EB" stroke-width="1.1"/>
+<line x1="34" y1="92" x2="150" y2="148" stroke="#b0c8ed" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="66" y1="80" x2="196" y2="130" stroke="#b0c8ed" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="44" y1="130" x2="214" y2="100" stroke="#b0c8ed" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="90" y1="152" x2="200" y2="84" stroke="#b0c8ed" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="124" y1="66" x2="124" y2="172" stroke="#E07B1F" stroke-width="2" stroke-linecap="round"/>
+<line x1="124" y1="60" x2="176" y2="60" stroke="#E07B1F" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="180,60 175,57.75 175,62.25" fill="#E07B1F"/>
+<text x="130" y="61.05" text-anchor="start" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >扫描方向</tspan></text>
+<circle cx="34" cy="92" r="3.6" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="44" cy="130" r="3.6" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="90" cy="152" r="3.6" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="196" cy="130" r="3.6" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<circle cx="214" cy="100" r="3.6" fill="#6B7280" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="187.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >扫描线切到的线段集合随 x 变化</tspan></text>
+<rect x="8" y="198" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="216.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >扫描线把平面问题“竖着切”</tspan></text>
+<text x="129.33" y="259.14" text-anchor="middle" font-size="8.3" fill="#6B7280"><tspan >只关心当前扫描线附近的信息</tspan></text>
+<text x="129.33" y="281.14" text-anchor="middle" font-size="8.3" fill="#6B7280"><tspan >从左到右逐个处理</tspan></text>
+<text x="129.33" y="303.4" text-anchor="middle" font-size="8.6" fill="#2F6FD0" font-weight="600"><tspan >在线算法：边扫边答</tspan></text></g></g>
+<g clip-path="url(#k2f2405_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >事件：只在关键位置更新状态</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.26" text-anchor="middle" font-size="8.4" fill="#1F2933" font-weight="600"><tspan >扫到端点 / 交点才触发局部更新</tspan></text>
+<rect x="28" y="78" width="130" height="26" rx="5" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1"/>
+<text x="93" y="92.23" text-anchor="middle" font-size="8.2" fill="#2E9E5B" font-weight="600"><tspan >线段开始</tspan></text>
+<line x1="170" y1="91" x2="194.8" y2="91" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="198,91 194,89.2 194,92.8" fill="#6B7280"/>
+<text x="204" y="92.17" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >更新</tspan></text>
+<rect x="28" y="112" width="130" height="26" rx="5" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1"/>
+<text x="93" y="126.23" text-anchor="middle" font-size="8.2" fill="#E07B1F" font-weight="600"><tspan >交点事件</tspan></text>
+<line x1="170" y1="125" x2="194.8" y2="125" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="198,125 194,123.2 194,126.8" fill="#6B7280"/>
+<text x="204" y="126.17" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >更新</tspan></text>
+<rect x="28" y="146" width="130" height="26" rx="5" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1"/>
+<text x="93" y="160.23" text-anchor="middle" font-size="8.2" fill="#2F6FD0" font-weight="600"><tspan >线段结束</tspan></text>
+<line x1="170" y1="159" x2="194.8" y2="159" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="198,159 194,157.2 194,160.8" fill="#6B7280"/>
+<text x="204" y="160.17" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >更新</tspan></text>
+<text x="129.33" y="191.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >事件按 x 坐标排序依次处理</tspan></text>
+<rect x="8" y="202" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="220.25" text-anchor="middle" font-size="8.3" fill="#1F2933" font-weight="600"><tspan >事件之间不做多余操作</tspan></text>
+<text x="129.33" y="262.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >每次只处理扫描线附近的局部信息</tspan></text>
+<text x="129.33" y="285.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >状态结构可用平衡树维护</tspan></text>
+<text x="129.33" y="307.4" text-anchor="middle" font-size="8.6" fill="#2F6FD0" font-weight="600"><tspan >事件驱动让复杂度可控</tspan></text></g></g>
+<g clip-path="url(#k2f2405_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >意义：二维找交 → 一维先后顺序</tspan></text>
+<rect x="4" y="24" width="250" height="32" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="41.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >扫描线上线段的上下次序即局部信息</tspan></text>
+<line x1="34" y1="84" x2="200" y2="84" stroke="#2F6FD0" stroke-width="1.6" stroke-linecap="round"/>
+<text x="74" y="80.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0"><tspan >线 1</tspan></text>
+<line x1="34" y1="112" x2="200" y2="112" stroke="#2E9E5B" stroke-width="1.6" stroke-linecap="round"/>
+<text x="74" y="108.71" text-anchor="middle" font-size="7.8" fill="#2E9E5B"><tspan >线 2</tspan></text>
+<line x1="34" y1="140" x2="200" y2="140" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<text x="74" y="136.71" text-anchor="middle" font-size="7.8" fill="#E07B1F"><tspan >线 3</tspan></text>
+<line x1="214" y1="70" x2="214" y2="156" stroke="#E07B1F" stroke-width="1.6" stroke-linecap="round"/>
+<text x="224" y="118.71" text-anchor="start" font-size="7.8" fill="#E07B1F"><tspan >扫描线</tspan></text>
+<text x="129.33" y="181.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >二维交点问题 → 维护一维次序</tspan></text>
+<rect x="8" y="192" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="210.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >相邻次序变化时处理交点</tspan></text>
+<text x="129.33" y="252.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >扫描线扫过时只比较相邻线段</tspan></text>
+<text x="129.33" y="275.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >避免两两比较的平方开销</tspan></text>
+<text x="129.33" y="297.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >平面扫描是计算几何的基本范式</tspan></text></g></g>
+</svg>

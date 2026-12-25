@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 406" width="880" height="406" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>Stallings 端定理</title>
+<defs>
+<clipPath id="k5da140_0"><rect x="22" y="86.5" width="258.67" height="305.93" rx="4"/></clipPath>
+<clipPath id="k5da140_1"><rect x="310.67" y="86.5" width="258.67" height="305.93" rx="4"/></clipPath>
+<clipPath id="k5da140_2"><rect x="599.33" y="86.5" width="258.67" height="305.93" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">Stallings 端定理</text>
+<rect x="14" y="56" width="274.67" height="336.43" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >定理：e(G)&gt;1 当且仅当可分裂</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="336.43" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >几何：紧集外至少两个无界分支</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="336.43" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >分类：e=∞ 则 virtually 自由</tspan></text>
+<g clip-path="url(#k5da140_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >Stallings 端定理：端数多则群分裂</tspan></text>
+<rect x="4" y="24" width="250" height="40" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="45.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">e</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)&gt;1⟺ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">*</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">B</tspan><tspan > 或 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">G</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">*</tspan><tspan font-size="5.46" dy="1.56">C</tspan><tspan dy="-1.56">（C 有限）</tspan></text>
+<rect x="16" y="78" width="226" height="36" rx="6" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.1"/>
+<text x="129" y="97.57" text-anchor="middle" font-size="8.8" fill="#2F6FD0" font-weight="600"><tspan >自由积 A*B</tspan></text>
+<text x="129" y="110.71" text-anchor="middle" font-size="7.8" fill="#2F6FD0"><tspan >两块自由拼接</tspan></text>
+<rect x="16" y="126" width="226" height="36" rx="6" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="129" y="145.57" text-anchor="middle" font-size="8.8" fill="#E07B1F" font-weight="600"><tspan >HNN 扩张 A*</tspan><tspan font-size="6.16" dy="1.76">C</tspan></text>
+<text x="129" y="158.71" text-anchor="middle" font-size="7.8" fill="#E07B1F"><tspan >沿有限子群 C 粘合</tspan></text>
+<text x="129.33" y="194.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >端数大于 1 迫使群沿有限子群分裂</tspan></text>
+<rect x="8" y="206" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="224.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >群分裂成自由积或 HNN 扩张</tspan></text>
+<text x="129.33" y="266.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >分裂让群有多条无穷远出路</tspan></text>
+<text x="129.33" y="289.22" text-anchor="middle" font-size="8.4" fill="#2F6FD0" font-weight="600"><tspan >端数与群结构互相决定</tspan></text></g></g>
+<g clip-path="url(#k5da140_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.17" text-anchor="middle" font-size="9.5" fill="#6B7280"><tspan >几何等价：紧集外至少两个无界分支</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.17" text-anchor="middle" font-size="7.8" fill="#1F2933" font-weight="600"><tspan >存在紧集 K，使 Γ∖K 至少两个无界分支</tspan></text>
+<circle cx="64" cy="104" r="22" fill="none" stroke="#E5E7EB" stroke-width="1"/>
+<circle cx="64" cy="104" r="34" fill="none" stroke="#E5E7EB" stroke-width="1"/>
+<circle cx="64" cy="104" r="46" fill="none" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="102" y="78" width="54" height="56" rx="6" fill="#faecec" stroke="#D14343" stroke-width="1.1" stroke-dasharray="4 2"/>
+<text x="129" y="107.29" text-anchor="middle" font-size="8.6" fill="#D14343" font-weight="700"><tspan >K</tspan></text>
+<line x1="52" y1="86" x2="96" y2="86" stroke="#b0c8ed" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="162" y1="86" x2="206" y2="86" stroke="#f3cdaa" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="52" y1="102" x2="96" y2="102" stroke="#b0c8ed" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="162" y1="102" x2="206" y2="102" stroke="#f3cdaa" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="52" y1="118" x2="96" y2="118" stroke="#b0c8ed" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="162" y1="118" x2="206" y2="118" stroke="#f3cdaa" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="52" y1="134" x2="96" y2="134" stroke="#b0c8ed" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="162" y1="134" x2="206" y2="134" stroke="#f3cdaa" stroke-width="1.1" stroke-linecap="round"/>
+<text x="70" y="80.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0"><tspan >无界分支 1</tspan></text>
+<text x="186" y="80.54" text-anchor="middle" font-size="7.6" fill="#E07B1F"><tspan >无界分支 2</tspan></text>
+<text x="129.33" y="164.79" text-anchor="middle" font-size="7.9" fill="#6B7280"><tspan >紧集 K 截断后左右各剩一个无界分支</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >几何端数 e(G)&gt;1：多条无穷远出路</tspan></text>
+<text x="129.33" y="236.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >切割紧集后图不再连通</tspan></text>
+<text x="129.33" y="259.05" text-anchor="middle" font-size="8.2" fill="#6B7280"><tspan >几何图像与代数分裂对应</tspan></text>
+<text x="129.33" y="281.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >端数把几何连通性代数化</tspan></text></g></g>
+<g clip-path="url(#k5da140_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.69" text-anchor="middle" font-size="10.1" fill="#6B7280"><tspan >端数为 ∞：virtually 自由</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.2" text-anchor="middle" font-size="8" fill="#1F2933" font-weight="600"><tspan >若 e(G)=∞，则 G 含有限指数自由子群</tspan></text>
+<rect x="16" y="76" width="108" height="56" rx="7" fill="#fdf4ed" stroke="#E07B1F" stroke-width="1.1"/>
+<text x="70" y="103.57" text-anchor="middle" font-size="8.8" fill="#E07B1F" font-weight="700"><tspan >G：e=∞</tspan></text>
+<text x="70" y="120.88" text-anchor="middle" font-size="8" fill="#E07B1F"><tspan >多条出路</tspan></text>
+<line x1="128" y1="104" x2="146" y2="104" stroke="#6B7280" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="150,104 145,101.75 145,106.25" fill="#6B7280"/>
+<rect x="154" y="76" width="90" height="56" rx="7" fill="#eef7f2" stroke="#2E9E5B" stroke-width="1.1"/>
+<text x="199" y="103.74" text-anchor="middle" font-size="9" fill="#2E9E5B" font-weight="700"><tspan >F</tspan><tspan font-size="6.3" dy="1.8">r</tspan></text>
+<text x="199" y="120.88" text-anchor="middle" font-size="8" fill="#2E9E5B"><tspan >有限指数</tspan></text>
+<text x="129.33" y="152.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >virtually free：含有限指数自由子群</tspan></text>
+<rect x="8" y="164" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="182.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >端数 ∞ ⇒ virtually 自由</tspan></text>
+<text x="129.33" y="224.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >群论分类与端数几何性质对应</tspan></text>
+<text x="129.33" y="246.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >Stallings 端定理是经典结构定理</tspan></text>
+<text x="129.33" y="269.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >端数把群的代数结构照亮</tspan></text></g></g>
+</svg>

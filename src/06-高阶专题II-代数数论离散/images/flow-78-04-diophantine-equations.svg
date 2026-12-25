@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 421" width="880" height="421" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>丢番图逼近与丢番图方程的联系</title>
+<defs>
+<clipPath id="k4a4712_0"><rect x="22" y="86.5" width="258.67" height="320.91" rx="4"/></clipPath>
+<clipPath id="k4a4712_1"><rect x="310.67" y="86.5" width="258.67" height="320.91" rx="4"/></clipPath>
+<clipPath id="k4a4712_2"><rect x="599.33" y="86.5" width="258.67" height="320.91" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">丢番图逼近与丢番图方程的联系</text>
+<rect x="14" y="56" width="274.67" height="351.41" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >联系：逼近越精确，方程越易解</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="351.41" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Thue 方程：Roth 推出整解有限</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="351.41" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >Siegel：亏格 ≥1 曲线整点有限</tspan></text>
+<g clip-path="url(#k4a4712_0)"><g transform="translate(22 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >高精度逼近与整系数方程</tspan></text>
+<rect x="26" y="30" width="206" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="49.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|α-</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan > 非常小</tspan></text>
+<line x1="129.33" y1="68" x2="129.33" y2="81.2" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="129.33,86 132.03,80 126.63,80" fill="#6B7280"/>
+<text x="138" y="78.47" text-anchor="start" font-size="9.8" fill="#6B7280"><tspan >代入整系数 F</tspan></text>
+<rect x="26" y="90" width="206" height="36" rx="6" fill="#fbede0" stroke="#E07B1F" stroke-width="1.3"/>
+<text x="129" y="109.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">|</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)|</tspan><tspan > 被压得很小</tspan></text>
+<line x1="129.33" y1="128" x2="129.33" y2="141.2" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="129.33,146 132.03,140 126.63,140" fill="#6B7280"/>
+<text x="138" y="138.47" text-anchor="start" font-size="9.8" fill="#6B7280"><tspan >小于 1 的整数</tspan></text>
+<rect x="26" y="150" width="206" height="36" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="169.73" text-anchor="middle" font-size="11.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">q</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=0</tspan><tspan > ⇒ 得到整数解</tspan></text>
+<text x="129.33" y="219.29" text-anchor="middle" font-size="10.8" fill="#2F6FD0" font-weight="600"><tspan >逼近越精确，越能锁定方程的解</tspan></text>
+<text x="129.33" y="242.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >Roth 限制逼近精度，反推解集有限</tspan></text>
+<rect x="8" y="256" width="242" height="34" rx="8" fill="#eaf1fa" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="129.33" y="271.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >逼近精度与方程解一一挂钩</tspan></text></g></g>
+<g clip-path="url(#k4a4712_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="11.89" text-anchor="middle" font-size="11.5" fill="#6B7280"><tspan >Thue 方程：整系数齐次式 = m</tspan></text>
+<rect x="12" y="28" width="234" height="36" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="47.95" text-anchor="middle" font-size="13" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-size="9.1" dy="-5.46">3</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-size="9.1" dy="-5.46">3</tspan><tspan dy="5.46" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan></text>
+<rect x="12" y="86" width="112" height="46" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="68" y="103.12" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan >Thue 方程</tspan></text>
+<text x="68" y="118.03" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">F</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">,</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)=</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan></text>
+<line x1="126" y1="109" x2="141.2" y2="109" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="146,109 140,106.3 140,111.7" fill="#6B7280"/>
+<rect x="148" y="86" width="102" height="46" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="199" y="103.12" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan >整数解</tspan></text>
+<text x="199" y="118.03" text-anchor="middle" font-size="10.5" fill="#1F2933" font-weight="600"><tspan >有限个</tspan></text>
+<text x="129.33" y="158.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >若有无限多解，则 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">/</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">y</tspan><tspan > 给出 </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">α</tspan><tspan > 的</tspan></text>
+<text x="129.33" y="180.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >无限多个精度超过 2 的有理逼近</tspan></text>
+<line x1="129.33" y1="188" x2="129.33" y2="200" stroke="#6B7280" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="129.33,204 131.58,199 127.08,199" fill="#6B7280"/>
+<rect x="20" y="208" width="218" height="34" rx="6" fill="#f9e5e5" stroke="#D14343" stroke-width="1.3"/>
+<text x="129" y="226.8" text-anchor="middle" font-size="12" fill="#1F2933" font-weight="600"><tspan >与 Roth 定理矛盾</tspan></text>
+<text x="129.33" y="273.46" text-anchor="middle" font-size="11" fill="#2F6FD0" font-weight="600"><tspan >故 Thue 方程整数解只有有限多个</tspan></text>
+<text x="129.33" y="296.77" text-anchor="middle" font-size="10.2" fill="#D14343"><tspan >Roth 是非有效的：只证有限，不给界</tspan></text></g></g>
+<g clip-path="url(#k4a4712_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="11.29" text-anchor="middle" font-size="10.8" fill="#6B7280"><tspan >Siegel：亏格 ≥1 的曲线上整点有限</tspan></text>
+<rect x="8" y="28" width="242" height="84" rx="8" fill="#eef3fb" stroke="#2F6FD0" stroke-width="1.2"/>
+<text x="129.33" y="43.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >代数曲线 C（亏格 g ≥ 1）</tspan></text>
+<ellipse cx="88" cy="78" rx="42" ry="24" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.5"/>
+<text x="88" y="79.65" text-anchor="middle" font-size="11" fill="#2E9E5B" font-weight="600"><tspan >g=1</tspan></text>
+<ellipse cx="188" cy="78" rx="42" ry="24" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.5"/>
+<ellipse cx="188" cy="78" rx="12" ry="7" fill="#eef3fb" stroke="#2E9E5B" stroke-width="1.2"/>
+<circle cx="60" cy="72" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="94" cy="86" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="70" cy="90" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="166" cy="86" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="196" cy="68" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<circle cx="214" cy="84" r="3.8" fill="#D14343" stroke="none" stroke-width="1.2"/>
+<text x="129.33" y="106.17" text-anchor="middle" font-size="9.5" fill="#D14343"><tspan >红点：整点示例（总数为有限）</tspan></text>
+<rect x="8" y="126" width="242" height="40" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="147.65" text-anchor="middle" font-size="11" fill="#1F2933" font-weight="600"><tspan >Thue / Siegel 型方程：整点个数有限</tspan></text>
+<text x="129.33" y="191.03" text-anchor="middle" font-size="10.5" fill="#6B7280"><tspan >证明依赖丢番图逼近（Thue–Siegel–Roth）</tspan></text>
+<text x="129.33" y="214.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >亏格越大，有理点与整点越稀少</tspan></text>
+<rect x="8" y="230" width="116" height="44" rx="6" fill="#faecec" stroke="#D14343" stroke-width="1.2"/>
+<text x="66" y="245.03" text-anchor="middle" font-size="10.5" fill="#D14343" font-weight="600"><tspan >Roth：非有效</tspan></text>
+<text x="66" y="264.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >只证有限性</tspan></text>
+<rect x="134" y="230" width="116" height="44" rx="6" fill="#eaf5ef" stroke="#2E9E5B" stroke-width="1.2"/>
+<text x="192" y="245.03" text-anchor="middle" font-size="10.5" fill="#2E9E5B" font-weight="600"><tspan >Baker：有效</tspan></text>
+<text x="192" y="264.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >给出具体界</tspan></text>
+<text x="129.33" y="303.03" text-anchor="middle" font-size="10.5" fill="#2F6FD0" font-weight="600"><tspan >丢番图逼近是解丢番图方程的钥匙</tspan></text></g></g>
+</svg>

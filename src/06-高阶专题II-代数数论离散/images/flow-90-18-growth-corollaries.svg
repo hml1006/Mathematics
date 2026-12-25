@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 414" width="880" height="414" font-family="'Noto Sans CJK SC','Source Han Sans SC','WenQuanYi Zen Hei','PingFang SC','Microsoft YaHei','Noto Sans Symbols 2','DejaVu Sans',sans-serif">
+<title>推论</title>
+<defs>
+<clipPath id="k1c8b5f_0"><rect x="22" y="86.5" width="258.67" height="314.07" rx="4"/></clipPath>
+<clipPath id="k1c8b5f_1"><rect x="310.67" y="86.5" width="258.67" height="314.07" rx="4"/></clipPath>
+<clipPath id="k1c8b5f_2"><rect x="599.33" y="86.5" width="258.67" height="314.07" rx="4"/></clipPath>
+</defs>
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="440" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1F2933">推论</text>
+<rect x="14" y="56" width="274.67" height="344.57" rx="10" fill="#FFFFFF" stroke="#2F6FD0" stroke-width="1.4"/>
+<rect x="14" y="56" width="274.67" height="30.5" rx="10" fill="#2F6FD0" fill-opacity="0.12"/>
+<circle cx="33" cy="75" r="10" fill="#2F6FD0"/>
+<text x="33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">1</text>
+<text x="48" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >多项式：Zⁿ 增长次数为 n</tspan></text>
+<rect x="302.67" y="56" width="274.67" height="344.57" rx="10" fill="#FFFFFF" stroke="#2E9E5B" stroke-width="1.4"/>
+<rect x="302.67" y="56" width="274.67" height="30.5" rx="10" fill="#2E9E5B" fill-opacity="0.12"/>
+<circle cx="321.67" cy="75" r="10" fill="#2E9E5B"/>
+<text x="321.67" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">2</text>
+<text x="336.67" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >指数：自由群 F</tspan><tspan font-size="9.1" dy="2.6">n</tspan><tspan dy="-2.6"> 指数增长</tspan></text>
+<rect x="591.33" y="56" width="274.67" height="344.57" rx="10" fill="#FFFFFF" stroke="#E07B1F" stroke-width="1.4"/>
+<rect x="591.33" y="56" width="274.67" height="30.5" rx="10" fill="#E07B1F" fill-opacity="0.12"/>
+<circle cx="610.33" cy="75" r="10" fill="#E07B1F"/>
+<text x="610.33" y="79.5" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="700">3</text>
+<text x="625.33" y="76.18" font-size="13" fill="#1F2933" font-weight="600"><tspan >中间：Grigorchuk 群的增长</tspan></text>
+<g clip-path="url(#k1c8b5f_0)"><g transform="translate(22 86.5)"><text x="129.33" y="10.43" text-anchor="middle" font-size="9.8" fill="#6B7280"><tspan >Zⁿ 多项式增长，增长次数恰为 n</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.32" text-anchor="middle" font-size="8.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">β</tspan><tspan font-size="6.16" dy="1.76">ℤⁿ</tspan><tspan dy="-1.76" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≈ </tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-size="6.16" dy="-3.7">n</tspan></text>
+<circle cx="84" cy="86" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="110" cy="86" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="136" cy="86" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="84" cy="108" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="110" cy="108" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="136" cy="108" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="84" cy="130" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="110" cy="130" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<circle cx="136" cy="130" r="3.8" fill="#2F6FD0" stroke="none" stroke-width="1.2"/>
+<text x="176" y="110.71" text-anchor="middle" font-size="7.8" fill="#6B7280"><tspan >方格格点</tspan></text>
+<text x="129.33" y="164.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >半径 m 的球约有 (2m)</tspan><tspan font-size="5.6" dy="-3.36">n</tspan><tspan dy="3.36"> 个格点</tspan></text>
+<rect x="8" y="176" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="194.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >Zⁿ 是多项式增长的代表</tspan></text>
+<text x="129.33" y="236.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >增长次数等于维数 n</tspan></text>
+<text x="129.33" y="258.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >几何直观：球体积按 m</tspan><tspan font-size="5.6" dy="-3.36">n</tspan><tspan dy="3.36"> 长</tspan></text>
+<text x="129.33" y="281.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >Zⁿ 也是 virtually 幂零</tspan></text></g></g>
+<g clip-path="url(#k1c8b5f_1)"><g transform="translate(310.67 86.5)"><text x="129.33" y="10.6" text-anchor="middle" font-size="10" fill="#6B7280"><tspan >自由群 F</tspan><tspan font-size="7" dy="2">n</tspan><tspan dy="-2">（n≥2）指数增长</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.32" text-anchor="middle" font-size="8.8" fill="#1F2933" font-weight="600"><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">β</tspan><tspan font-size="6.16" dy="1.76">Fₙ</tspan><tspan dy="-1.76" font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">(</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">m</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">)≈(2</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif" font-style="italic">n</tspan><tspan font-family="'STIX Two Math','STIX Two Text','Cambria Math','DejaVu Serif','Times New Roman',serif">-1)</tspan><tspan font-size="6.16" dy="-3.7">m</tspan></text>
+<line x1="48" y1="156" x2="48" y2="76" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="156" x2="224" y2="156" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="56,151 60,150.02 64,148.79 68,147.26 72,145.36 76,142.98 80,140.03 84,136.34 88,131.75 92,126.03 96,118.9 100,110.02 104,98.95 108,85.15 112,80 116,80 120,80 124,80 128,80 132,80 136,80 140,80 144,80 148,80 152,80 156,80 160,80 164,80 168,80 172,80 176,80 180,80 184,80 188,80 192,80 196,80 200,80 204,80 208,80 212,80 216,80" fill="none" stroke="#E07B1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="168" y="98.88" text-anchor="middle" font-size="8" fill="#E07B1F" font-weight="600"><tspan >指数增长</tspan></text>
+<text x="129.33" y="180.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >树上球大小按 (2n−1)</tspan><tspan font-size="5.6" dy="-3.36">m</tspan><tspan dy="3.36"> 膨胀</tspan></text>
+<rect x="8" y="192" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="210.22" text-anchor="middle" font-size="8.1" fill="#1F2933" font-weight="600"><tspan >F</tspan><tspan font-size="5.67" dy="1.62">n</tspan><tspan dy="-1.62"> 指数增长（树状分叉）</tspan></text>
+<text x="129.33" y="252.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >每个词几乎都对应不同元素</tspan></text>
+<text x="129.33" y="274.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >指数增长与双曲性相容</tspan></text>
+<text x="129.33" y="297.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >自由群是爆炸增长的典型</tspan></text></g></g>
+<g clip-path="url(#k1c8b5f_2)"><g transform="translate(599.33 86.5)"><text x="129.33" y="10.77" text-anchor="middle" font-size="10.2" fill="#6B7280"><tspan >Grigorchuk 群：中间增长</tspan></text>
+<rect x="4" y="24" width="250" height="34" rx="6" fill="#e2ebf8" stroke="#2F6FD0" stroke-width="1.3"/>
+<text x="129" y="42.23" text-anchor="middle" font-size="8.2" fill="#1F2933" font-weight="600"><tspan >既非多项式增长，也非指数增长</tspan></text>
+<line x1="50" y1="156" x2="50" y2="76" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<line x1="50" y1="156" x2="224" y2="156" stroke="#E5E7EB" stroke-width="1" stroke-linecap="round"/>
+<polyline points="58,148 110,138 162,126 212,110" fill="none" stroke="#2F6FD0" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58,148 110,132 162,108 212,74" fill="none" stroke="#E07B1F" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58,148 110,142 162,134 212,124" fill="none" stroke="#2E9E5B" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="184" y="102.54" text-anchor="middle" font-size="7.6" fill="#E07B1F"><tspan >指数</tspan></text>
+<text x="184" y="120.54" text-anchor="middle" font-size="7.6" fill="#2E9E5B"><tspan >中间</tspan></text>
+<text x="184" y="136.54" text-anchor="middle" font-size="7.6" fill="#2F6FD0"><tspan >多项式</tspan></text>
+<text x="129.33" y="180.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >三种增长类型：中间型介于两者之间</tspan></text>
+<rect x="8" y="192" width="242" height="34" rx="6" fill="#e2f1e8" stroke="#2E9E5B" stroke-width="1.3"/>
+<text x="129" y="210.19" text-anchor="middle" font-size="7.9" fill="#1F2933" font-weight="600"><tspan >Grigorchuk 群是第一个中间增长例子</tspan></text>
+<text x="129.33" y="252.97" text-anchor="middle" font-size="8.1" fill="#6B7280"><tspan >中间增长打破二分类直觉</tspan></text>
+<text x="129.33" y="274.88" text-anchor="middle" font-size="8" fill="#6B7280"><tspan >增长类型比多项式/指数更丰富</tspan></text>
+<text x="129.33" y="297.31" text-anchor="middle" font-size="8.5" fill="#2F6FD0" font-weight="600"><tspan >增长函数给出群粗细纹理</tspan></text></g></g>
+</svg>
